@@ -27,11 +27,11 @@ related:
   - D.138
 source: FPF Part B (Transdisciplinary)
 status: deprecated
-summary: Apply a principle learned in one domain to a task in a new domain. This tests
-  maturity in the intellectual role at the Specialist stage of the School of Systems
-  Management (ShSM). This is transfer of learning in education, not transfer learning
-  in machine learning. The test requires ≥2 documented cases of transfer between fundamentally
-  different domains.
+summary: 'Applying a principle learned in one domain to a task in a new domain. This
+  tests the maturity of the intellectual at the Specialist stage of the School of
+  Systems Management (ShSM). This is transfer of learning in education, not transfer
+  learning in machine learning. Test: ≥2 documented cases of transfer between fundamentally
+  different domains.'
 title: Transfer of Learning
 type: method
 valid_from: 2026-05-18
@@ -39,19 +39,19 @@ valid_from: 2026-05-18
 
 # Method: Transfer of Learning
 
-> **The pack author withdrew this method on 15 December 2026. The entry described two different approaches under one name, and the material on cross-domain transfer came only from a version of the guide that the pack author did not write.** The text below remains unchanged as a historical record.
+> **The author withdrew this method on 15 December 2026. The card described two approaches under one name, and cross-domain transfer appeared only in a version of the guide that the author did not write.** The text below remains unchanged as a historical record.
 
 ## 1. Purpose
 
-Turn a principle learned in one domain into a **working tool** in a new domain. Transfer is not just recalling a principle that might apply. It means **mapping the principle's parts onto the new situation** without losing its essence. This is a core competency for the intellectual role at the Specialist stage of the School of Systems Management (ShSM).
+Turn a principle you know from one domain into a **working tool** in a new domain. Transfer is not about recalling something that might apply. It means **breaking down the principle anew** using elements of the new situation while preserving its essence. This is a core competency for the intellectual at the Specialist stage of the School of Systems Management (ShSM).
 
-**Distinction:** transfer of learning (in education) ≠ transfer learning (in machine learning). This method deals with how people transfer principles between domains.
+**Distinction:** transfer of learning (in education) ≠ transfer learning (in machine learning). This method concerns how people transfer principles between domains.
 
 **When to use it:**
-- When applying theory to a real task
-- When working in a new domain after changing projects or jobs
-- When spotting an analogy between domains
-- When preparing for the ShSM Specialist defense (requirement: ≥2 cases of transfer)
+- When you try to apply theory to a real task
+- When you work in a new domain after changing projects or jobs
+- When you notice an analogy between domains
+- When you prepare for the ShSM Specialist defense (requirement: ≥2 cases of transfer)
 
 ---
 
@@ -61,29 +61,29 @@ _(Optional) The competing pressures the method balances._
 
 | Force | Tension |
 |-------|---------|
-| Speed of near transfer ↔ value of far transfer (§4, defense requirement: ≥1 intermediate case and ≥1 far case) | Near transfer is quick and comes naturally, but intermediate and far transfer demonstrate maturity at the Specialist stage. |
-| Extracting the essence of the principle (step 2: what is universal) ↔ mapping it accurately to the new domain (step 3) | The more abstractly you express the principle's essence, the harder it is to find clear counterparts in the new domain. |
-| Persuasiveness of a metaphor ("it is like physics or programming") ↔ evidence of transfer in an artifact (§8, "Endless analogy") | A metaphor takes seconds to come up with and sounds convincing. Producing an actual artifact takes time and requires steps 3–5. |
+| Speed of near transfer ↔ value of far transfer (§4, defense requirement: ≥1 intermediate and ≥1 far transfer case) | Near transfer is quick and intuitive, but intermediate and far transfer demonstrate maturity at the Specialist stage. |
+| Extracting the essence of the principle (step 2: what is universal) ↔ mapping it accurately to a new domain (step 3) | The more abstract the principle, the harder it is to find clear matches for its elements in a specific new domain. |
+| Persuasiveness of a metaphor (“it is like physics or programming”) ↔ presence of a transfer artifact (§8, “Endless analogy”) | You can come up with a convincing metaphor in seconds, but producing an artifact takes time and requires steps 3–5. |
 
 ---
 
-## 2. Method steps
+## 2. Steps
 
-Transfer takes **5 steps**:
+Transfer consists of **5 steps**:
 
-1. **Identify the principle** — What principle, method, or pattern from domain A do I want to transfer?
-2. **Extract the essence** — What is universal about this principle, and what is domain-specific? (Use FPF: Is it an Object, a Description, or a Carrier?)
-3. **Map the elements** — Which elements in domain B correspond to the elements of the original principle? (This often means using different terms.)
-4. **Apply the principle** — Use it on a task in domain B.
-5. **Calibrate** — Document what worked, what did not, and where the principle stops applying.
+1. **Identify the principle** — Which principle, method, or pattern from domain A do I want to transfer?
+2. **Extract its essence** — What is universal about the principle, and what is domain-specific? Use FPF: Is it an Object, Description, or Carrier?
+3. **Map the elements** — Which elements in domain B correspond to the elements of the original principle? You often need to rename terms.
+4. **Apply the principle** — Use the principle to address a task in domain B.
+5. **Calibrate** — What worked, what did not, and where does the principle stop applying? Document the result.
 
-### Step 3 in more detail: required relationships between participants
+### Step 3 in detail: required relationships between participants
 
-When mapping, check not only what the elements are called but also what relationships they must have. If the original method requires independent parties with interests or rights, or requires an external result, identify who fulfills those functions in the target case. One person playing several roles does not replace the required independent parties. Calling a tool an "agent" does not make it an independent party with interests of its own.
+When you map the elements, check both their names and the relationships they must have. If the original method requires independent parties with their own interests or rights, or requires an external result, identify who fulfills the corresponding functions in the target case. One person performing several roles cannot replace independent parties when the method requires them. Calling a tool an “agent” does not give it interests of its own.
 
-A personal practice can involve an external client or supplier. If a required party is missing, you cannot transfer the mechanism directly, but you may still be able to transfer some of its components. Having all the required parties does not prove that the method transfers. You still need to check the assumptions, apply the method, and calibrate it. This heuristic clarifies what to check. It does not rule out transferring entire bodies of knowledge to personal practice. See D.002 and PD.FORM.044 (roles and their holders).
+A personal practice can involve an external client or supplier. If a required party is missing, that limits direct transfer of the mechanism, but some components may still transfer. Having the required parties does not prove that the mechanism transfers. You still need to check the assumptions, apply the method, and calibrate the result. This heuristic clarifies the mapping step. It does not prohibit transferring whole bodies of knowledge into personal practice. See D.002 and PD.FORM.044 (roles and their holders).
 
-**Evidence of transfer:** an **artifact** in the new domain and a **rationale** that explains why the principle applies, what is universal, and which parts you had to map differently.
+**Evidence of transfer:** an **artifact** in the new domain and a **rationale** for why the principle worked. Explain what was universal and what you had to break down anew.
 
 ---
 
@@ -91,11 +91,11 @@ A personal practice can involve an external client or supplier. If a required pa
 
 | When | What to do |
 |---|---|
-| When learning a transdiscipline (FPF) | Look right away for ways to use it in your current work domain. |
-| When changing projects or jobs | Identify ≥3 principles you can transfer. |
-| When stuck on a new task | Look for an analogy: "This task is like X from domain A." Then transfer the method. |
-| At the Specialist defense | Present ≥2 documented cases of transfer and explain why the principle applies in each case. |
-| When spotting a new inconsistency | Look for a similar case in another domain. Someone there may already have worked it out. |
+| When you study a transdiscipline (FPF) | Look for an immediate application in your current work domain. |
+| When you change projects or jobs | Identify ≥3 principles you can transfer. |
+| When you get stuck on a new task | Look for an analogy: “This task resembles X from domain A.” Then transfer the method. |
+| At the Specialist defense | Present ≥2 documented cases of transfer and explain why each worked. |
+| When you spot a new inconsistency | Look for an analogous case. Another domain may already have addressed it. |
 
 ---
 
@@ -103,8 +103,8 @@ A personal practice can involve an external client or supplier. If a required pa
 
 | Type | Distance | Example |
 |---|---|---|
-| **Near** | Adjacent domains (software engineering → DevOps) | Using the Repository pattern from ORM in API design |
-| **Intermediate** | Domains connected through a transdiscipline (programming → management) | Applying a CI/CD approach to documentation review |
+| **Near** | Adjacent domains (software engineering → DevOps) | Applying the Repository pattern from ORM to API design |
+| **Intermediate** | Domains linked by a transdiscipline (programming → management) | Applying the CI/CD approach to documentation review workflows |
 | **Far** | Fundamentally different domains (biology → organizational development) | Applying the principle of evolution to team strategy |
 | **Transdisciplinary** | Through FPF (physics → systems thinking → any domain) | Applying the principle of conservation of energy to attention management |
 
@@ -116,41 +116,41 @@ A personal practice can involve an external client or supplier. If a required pa
 
 | Level | Indicator |
 |---|---|
-| 1. Explanation | Knows that transfer is possible but does not do it. |
+| 1. Explanation | Knows that transfer exists but does not do it. |
 | 2. Ability | Performs near transfer with a prompt. |
-| 3. Skill | Regularly performs intermediate and far transfer and documents ≥2 cases. |
-| 4. Mastery | Regularly performs transdisciplinary transfer and formulates generalizations others can use. |
+| 3. Skill | Performs intermediate and far transfer regularly and documents ≥2 cases. |
+| 4. Mastery | Performs transdisciplinary transfer regularly and formulates generalizations for others. |
 
 Target level at the ShSM Specialist stage: **3 (Skill)**.
 
 ---
 
-## 6. Connection to the Intelligence Stack (PD.FORM.019)
+## 6. Connection to the intelligence stack (PD.FORM.019)
 
-> The FPF Intelligence Stack consists of 16–18 transdisciplines, including systems thinking, rationality, and ontology. Each transdiscipline is a **source of universal patterns** to transfer.
+> The FPF intelligence stack comprises 16–18 transdisciplines, including systems thinking, rationality, and ontology. Each transdiscipline is a **source of universal patterns** for transfer.
 
-Learn a transdiscipline, then transfer its principles to your work domain. This is a **two-way process**:
-- Top-down: transdiscipline → specific domain (application)
-- Bottom-up: specific domain → new transdisciplinary regularity (generalization)
+As you learn a transdiscipline, transfer its principles to your work domain. This is a **two-way process**:
+- Top down: transdiscipline → specific domain (application)
+- Bottom up: specific domain → new transdisciplinary pattern (generalization)
 
-A mature performer in the intellectual role works in both directions at once.
+A mature intellectual works in both directions at once.
 
 ---
 
 ## 7. Work product
 
-[PD.WP.003 Educational Notes](../04-work-products/PD.WP.003-educational-notes.md) or [PD.WP.004 Draft](../04-work-products/PD.WP.004-draft.md) — documented cases of transfer. Structure: principle + domain A + domain B + result + calibration.
+Document cases of transfer in [PD.WP.003 Educational Notes](../04-work-products/PD.WP.003-educational-notes.md) or a [PD.WP.004 Draft](../04-work-products/PD.WP.004-draft.md). Structure: principle + domain A + domain B + result + calibration.
 
 ---
 
 ## Bias-Annotation (tentative)
 
-_(Optional) Where the practitioner's attention tends to drift. The failure modes section describes what can go wrong. This section describes where attention drifts._
+_(Optional) Where the practitioner's attention tends to drift. “Failure Modes” describes what goes wrong. This section describes where attention goes instead._
 
 | Bias | Direction of distortion |
 |------|--------------------------|
-| Perceived similarity takes the place of mapping (step 3) | Recognizing a pattern ("That is the same thing") gives an immediate sense of understanding. Explicitly mapping the elements of domain A to those of domain B takes effort without making the practitioner feel any more certain. The practitioner stops at the moment of recognition and skips the mapping. |
-| The practitioner gives more weight to successful application (step 4) than to calibration (step 5) | A successful result stands out and feels like a finish line. Recording what did NOT work (step 5) does not give the same sense of completion. The practitioner focuses on the positive outcome and skips documenting the limits of the principle. |
+| A sense of similarity replaces mapping (step 3) | Recognizing a pattern (“This is the same thing”) creates an immediate sense of understanding. Explicitly matching elements in domain A to elements in domain B takes effort and does not strengthen that feeling. Attention stops at the “aha” moment, before mapping begins. |
+| Successful application (step 4) gets more weight than calibration (step 5) | A successful result stands out and makes the task feel finished. Recording what did NOT work (step 5) does not give the same sense of completion. Attention stays on the positive outcome, and the limits of applicability go undocumented. |
 
 ---
 
@@ -158,17 +158,17 @@ _(Optional) Where the practitioner's attention tends to drift. The failure modes
 
 | Failure | Description | Remedy |
 |---|---|---|
-| **"That is the same thing"** | Applies the principle without breaking it down for the new situation. Ignores domain-specific details. | Do not skip step 2 (extract the essence). Separate what is universal from what is domain-specific. |
-| **Transfer of terminology** | Borrows the words but not the substance ("We use Agile too," without following Agile principles). | In step 3 (map the elements), look for matching elements, not matching words. |
-| **Endless analogy** | Every situation is "like physics or programming or something else." The metaphor takes the place of transfer. | Test: Is there an artifact in the new domain? Without one, it is a metaphor, not transfer. |
-| **Transfer without calibration** | Applies the principle and calls it done. Does not record where it stops applying. | Do not skip step 5. Document what did NOT work. |
-| **Imitation: retelling someone else's transfer** | Cites cases from others without doing any transfer firsthand. | The defense requires an artifact you produce yourself. |
+| **“This is the same thing”** | The practitioner applies the principle as is and ignores domain-specific details. | Do not skip step 2 (extracting the essence). Distinguish what is universal from what is specific. |
+| **Terminology transfer** | The practitioner borrows the words but not the substance (“We do Agile too,” without following Agile principles). | In step 3 (mapping), match elements, not words. |
+| **Endless analogy** | Every situation is “like physics or programming.” Metaphor replaces transfer. | Check for an artifact in the new domain. Without one, it is a metaphor, not transfer. |
+| **Transfer without calibration** | The practitioner applies the principle and stops without recording where it does not apply. | Do not skip step 5. Document what did NOT work. |
+| **Imitation: retelling someone else's transfer** | The practitioner cites other people's transfers but does not carry out their own. | Present your own artifact at the defense. |
 
 ---
 
 ## 9. Related documents
 
-- [PD.METHOD.037 Building a Concept Network](PD.METHOD.037-conceptual-work.md) — the basis for transfer (concepts are universal)
+- [PD.METHOD.037 Building a Concept Network](PD.METHOD.037-conceptual-work.md) — the basis for transfer: concepts are universal
 - [PD.METHOD.038 Modelling as Thinking Technique](PD.METHOD.038-modelling.md) — building a model in the new domain
 - [PD.FORM.019 Intelligence Stack](../02-domain-entities/formalizations/PD.FORM.019-intelligence-stack.md) — source of transdisciplines
 - [PD.FORM.022 Worldview Structure](../02-domain-entities/formalizations/PD.FORM.022-worldview-structure.md)
@@ -182,7 +182,7 @@ _(Optional) Where the practitioner's attention tends to drift. The failure modes
 
 ---
 
-> 23 July 2026 — The card moved to the expanded format (Forces + Bias-Annotation). Format template: `pack/_template/03-methods/_method-card-template.md`.
+> 23 July 2026 — The card moved to the expanded format (Forces + Bias-Annotation). Format reference: `pack/_template/03-methods/_method-card-template.md`.
 
-> 15 December 2026 — The pack author withdrew the method.
+> 15 December 2026 — The author withdrew the method.
 

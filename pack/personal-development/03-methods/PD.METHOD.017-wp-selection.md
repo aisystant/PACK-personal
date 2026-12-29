@@ -30,17 +30,17 @@ tags:
 
 # [PD.METHOD.017] Work Product Selection
 
-> **The pack author retired this method on 16 December 2026. It has no result or steps of its own: [Strategizing (PD.METHOD.008)](PD.METHOD.008-strategizing.md) produces the WeekPlan with budgets, and Strategizing and [Planning (PD.METHOD.009)](PD.METHOD.009-planning.md) already cover the steps. Part 3 of the weekly Strategizing session covers decisions on individual items in progress (the stop list). Part 4 covers selecting priority projects and items for the week using the pack author's personal criteria. Strategizing covers checking category shares alongside the reverse check. Step 5 of Planning covers budgeting and fitting the plan to available hours. Part 6 of the weekly Strategizing session covers the weekly constraint. Linking work items to bets in the hypothesis log is part of how IWE works and does not carry over to the learner pack. The pack author also removed deadline-based priority labels and the 10% budget overrun allowance because they conflict with Planning.** The text below remains unchanged as a historical record.
+> **The author retired this method on 16 December 2026. It has no result or steps of its own. [Strategizing (PD.METHOD.008)](PD.METHOD.008-strategizing.md) produces the WeekPlan with budgets, and the steps already appear there and in [Planning (PD.METHOD.009)](PD.METHOD.009-planning.md). Part 3 of the weekly strategizing session covers what to do with each item already in progress (the stop list). Part 4 covers selecting priority projects and weekly work items using the author's personal criteria. The check of time shares by category appears next to the reverse check in Strategizing. Step 5 of Planning covers budgeting and fitting work to available hours. Part 6 of the weekly strategizing session covers the weekly constraint. Linking work items to bets in the hypothesis log is part of the IWE setup and does not carry over to the learner pack. Deadline-based priority marks and the allowance to exceed the budget by up to 10% were removed because they conflict with Planning.** The text below is retained as a historical record.
 
 ---
 
 ## Definition
 
-**Work Product Selection** is a method for choosing which work products (WPs) enter the week's plan. It operates between strategizing (determining what to pursue over the month or year) and planning (scheduling work). Given a candidate pool — monthly priorities plus carry-over from the previous week — the method produces an ordered list of WPs with budgets that fit the available time.
+**Work Product Selection** is a method for choosing which work products (WPs) enter the WeekPlan. It operates between strategizing (determining what to pursue over the month or year) and planning (arranging work in physical time). Given a candidate pool — monthly priorities plus carry-over from the previous week — the method produces an ordered list of WPs with budgets that fit the available time.
 
 Selection is NOT:
-- Strategizing (which determines WHICH projects matter, not which ones fit this week)
-- Planning (which defines the work for selected WPs and assigns it to time slots)
+- Strategizing (that determines WHICH projects matter, not which ones fit this week)
+- Planning (that formulates work for chosen WPs and places it in time slots)
 - Execution
 
 ---
@@ -49,22 +49,22 @@ Selection is NOT:
 
 | Function | Description |
 |----------|-------------|
-| **Budget realism** | Requires an explicit check that the total budget for selected WPs fits the available hours |
+| **Budget realism** | Requires the total budget for selected WPs to fit the available hours |
 | **Priority visibility** | Makes trade-offs explicit: which WPs displace which |
-| **Carry-over handling** | Ensures unfinished work from the previous week is triaged, not silently dropped |
+| **Carry-over handling** | Ensures you triage unfinished work from the previous week rather than silently drop it |
 | **Constraint focus** | Identifies the weekly bottleneck that limits throughput |
 
 ---
 
 ## Forces
 
-_(Optional) Competing pressures the method holds in balance._
+_Optional. Competing pressures the method holds in balance._
 
 | Force | Tension |
 |-------|---------|
-| Budget realism ↔ priority visibility | Fitting selected WPs to available hours (Purpose: Budget realism) competes with keeping every trade-off explicit (Priority visibility). Trimming the list to fit the budget can silently demote a WP whose priority was never made explicit. |
-| Carry-over triage ↔ new WP admission | Every pending WP from the previous week needs a fresh review. These WPs compete for space with new WPs that enter the same pool through WP Gate during the week. |
-| Named constraint (Action step 4) ↔ coverage across WPs | Naming one bottleneck focuses attention on a single constraint, while the candidate pool (Action step 1) creates pressure to cover every active R1-RN priority. |
+| Budget realism ↔ priority visibility | Fitting selected WPs to available hours (Purpose: Budget realism) competes with keeping every trade-off explicit (Priority visibility) — trimming the list to fit the budget can silently demote a WP whose priority was never made explicit |
+| Carry-over triage ↔ new WP admission | Every pending WP from the previous week needs a fresh decision (Constraints: "Carry-over triage"). These WPs compete with new WPs that enter the same pool via WP Gate during the week |
+| Named constraint (Action step 4) ↔ coverage across WPs | Naming one bottleneck focuses attention on a single constraint, while the candidate pool (Action step 1) pulls toward representing every active R1-RN priority |
 
 ---
 
@@ -72,9 +72,9 @@ _(Optional) Competing pressures the method holds in balance._
 
 | Input | Source | Required? |
 |-------|--------|-----------|
-| Monthly priority results (R1–RN) | Strategy.md § Monthly focus | Yes |
+| Monthly priority results (R1–RN) | Strategy.md § Monthly Focus | Yes |
 | Carry-over WPs | Previous WeekPlan (pending/in_progress) | Yes |
-| Time budget for the week | Time Accounting (PD.METHOD.001) | Yes |
+| Time Budget for the week | Time Accounting (PD.METHOD.001) | Yes |
 | Deadlines and dependencies | WP context files | Yes |
 | Events of the week | Calendar (meetings, commitments) | Yes |
 
@@ -82,18 +82,18 @@ _(Optional) Competing pressures the method holds in balance._
 
 ## Action
 
-Follow these four steps in order during the Monday strategy session:
+Follow these four steps in order during the strategy session on Monday:
 
-1. **Candidate pool.** Gather all WPs in one list: (a) WPs for active R1-RN phases, (b) carry-over, and (c) new WPs registered during the week through WP Gate.
+1. **Candidate pool.** Gather all WPs in one list: (a) R1-RN active phases, (b) carry-over, (c) new WPs registered during the week via WP Gate.
 2. **Priority marking.** Assign each WP a priority: 🔴 critical (blocker or deadline ≤2 days), 🟡 high (deadline within the week), 🟢 medium (planned), ⚪ low/ongoing. Base priorities on deadlines, dependencies, and the weekly constraint.
 
-   _Clarification:_ A formal monthly priority label (the ★ list) does not account for operational dependencies or blockers. A labeled WP may be unable to move forward without a separate decision from the practitioner. This creates the appearance of focus without clearing the bottlenecks. If the pool looks too large, triage candidates using a table that compares several independent signals (monthly priority × today's focus × dependency × blocker × whether the practitioner needs to decide × proposed action). Do not cut candidates based on a single formal label.
-3. **Budget fit.** Add up the estimated hours for all selected WPs. Compare the total with the available budget. If it exceeds the budget, demote or defer lower-priority WPs. If it is below budget, pull from the backlog. Give ongoing WPs the minimum maintenance budget (typically 0.5–3 hours).
+   _Clarification:_ A formal monthly priority mark (the ★ list) does not account for operational dependencies or blockers on its own. A marked WP may not move forward without a separate decision by the practitioner. That creates the illusion of focus while leaving the same bottlenecks in place. If the candidate pool looks too large, triage candidates using a table that combines several independent signals (monthly priority × today's focus × dependency × blocker × whether the practitioner needs to decide × proposed action). Do not cut the list based on a single formal mark.
+3. **Budget fit.** Add up the estimated hours for all selected WPs. Compare the total with the available budget. If it exceeds the budget, demote or defer lower-priority WPs. If it falls short, pull from the Backlog. Give ongoing WPs the minimum maintenance budget (typically 0.5–3 hours).
 
-   _Clarification:_ If you use a work-in-progress limit (WIP limit) instead of or alongside an hourly budget, derive it from measured throughput. For example, use twice the average number of WPs completed per week over the past few weeks. Do not use a standard range without checking it against actual throughput. A standard range does not distinguish between teams completing 1–2 WPs per week and those completing 10. For the former, even the low end may be too high.
+   _Clarification:_ If you use a limit on concurrent WPs (a WIP limit) instead of or alongside an hourly budget, derive it from measured throughput. For example, use twice the average number of WPs completed per week over the past few weeks. Do not adopt a standard range without checking it against actual throughput. A generic range gives no reason to treat a pace of 1–2 WPs per week differently from a pace of 10. At the lower pace, even the bottom of that range may be too high.
 
-   _Clarification:_ The total number of hours is not the only check. If the strategy sets rules for category shares (for example, "spend no more than 25% of the time developing the environment itself" or "spend at least N% on the month's main result"), calculate the draft plan's shares before approval. Check them against each rule and against recent decisions. A draft built by carrying over unfinished WPs, automatically or manually, reproduces the previous week's actual allocation, including any imbalance. Each WP can look justified on its own. The imbalance only becomes visible when you add up the hours by category. In one case, a weekly draft built from unfinished WPs allocated 57% of the hours to foundational work despite a 25% cap, and just 9% to the month's main result. After the check, the pack author set an explicit upper limit of 40% for foundational work and shifted hours to the main result. You can depart from a rule, but only through an explicit decision with a recorded limit, not by inheriting the previous allocation.
-4. **Weekly constraint.** Name the one constraint whose removal would improve throughput the most. List it as a separate item in the plan header.
+   _Clarification:_ The total hours are not the only check. If the Strategy (Document) sets rules for how to divide time (for example, "at most 25% of time goes to developing the environment itself" or "at least N% goes to the month's main result"), calculate each category's share in the draft before approval. Compare those shares with each rule and with recent decisions. A draft that carries over unfinished WPs, whether automatically or manually, can reproduce the previous week's allocation and its imbalances. Each WP may look justified on its own. The imbalance only shows up in the category totals. In one case, a draft built from unfinished WPs allocated 57% of hours to foundational work against a 25% rule and only 9% to the month's main result. After the check, the team deliberately capped foundational work at 40% and shifted the freed hours to the main result. You can depart from a rule, but make the decision explicit and record the new limit. Do not inherit the allocation by default.
+4. **Weekly constraint.** Name the one constraint whose removal would increase throughput the most. List it separately in the plan header.
 
 ---
 
@@ -101,21 +101,23 @@ Follow these four steps in order during the Monday strategy session:
 
 | Output | Link | Description |
 |--------|------|-------------|
-| Priority Projects List | [PD.WP.007](../04-work-products/PD.WP.007-priority-projects-list.md) | An ordered list of WPs for the week with budgets. In IWE, it feeds into the WeekPlan. |
+| Priority Projects List | [PD.WP.007](../04-work-products/PD.WP.007-priority-projects-list.md) | Ordered WPs for the week with budgets. In IWE, this list feeds the WeekPlan document. |
 
-## Linking WPs to bets
+## Linking work products to bets
 
-A WP does not have to be an experiment, but it needs an explicit rationale before work begins:
+A WP does not have to be an experiment, but it needs an explicit basis before work begins:
 `tests H-NNN`, `enables H-NNN`, `responds H-NNN`, `researches`, or
-`operational`. The first three allow exactly one primary hypothesis. Otherwise,
-you cannot tell which result belongs to which bet. A WP marked `researches`
-produces a draft hypothesis. A WP marked `operational` maintains a standard,
-resolves an incident, or fulfills a commitment. It does not count as a hypothesis test.
+`operational`. For the first three, specify exactly one primary hypothesis.
+Otherwise, you cannot tell which result relates to which bet. A `researches` WP
+produces a draft hypothesis. An `operational` WP keeps operations within normal
+limits, resolves an incident, or fulfills a commitment. It does not count as
+a hypothesis test.
 
-During weekly selection, the strategist checks that WPs testing the month's main
-hypotheses link to the monthly result and the constraint, and that supporting WPs
-use only the capacity they need. The WeekPlan shows this link alongside the WP's
-source. Week Close records it as a fact for the next review.
+During weekly selection, the strategist checks that WPs testing the month's
+main hypotheses link to the monthly result and its constraint, and that
+supporting WPs use only the capacity they need. Record this link in the WeekPlan
+alongside the source of the WP. Bring it back at Week Close as a fact for the
+next review.
 
 ---
 
@@ -123,7 +125,7 @@ source. Week Close records it as a fact for the next review.
 
 | Role | Responsibility in This Method |
 |------|------------------------------|
-| [Learner](../02-domain-entities/02A-roles.md#learner) | Selects WPs during the strategy session |
+| [Learner](../02-domain-entities/02A-roles.md#learner) | Performs selection during the strategy session |
 
 ---
 
@@ -131,8 +133,8 @@ source. Week Close records it as a fact for the next review.
 
 | Method | Relationship |
 |--------|--------------|
-| [PD.METHOD.008 Strategizing](./PD.METHOD.008-strategizing.md) | Precedes selection and produces the R1-RN monthly priorities that feed it |
-| [PD.METHOD.009 Planning](./PD.METHOD.009-planning.md) | Follows selection: defines the work for selected WPs and schedules it |
+| [PD.METHOD.008 Strategizing](./PD.METHOD.008-strategizing.md) | Precedes — strategizing produces R1-RN monthly priorities that feed selection |
+| [PD.METHOD.009 Planning](./PD.METHOD.009-planning.md) | Follows — once you select the WPs, planning defines the work and schedules it |
 | [PD.METHOD.001 Time Accounting](./PD.METHOD.001-time-accounting.md) | Provides the data for a realistic weekly budget |
 
 ---
@@ -141,20 +143,20 @@ source. Week Close records it as a fact for the next review.
 
 | Distinction | Why It Matters |
 |-------------|---------------|
-| PD.D.042 Important / Current | Selection protects important WPs from being crowded out by day-to-day demands |
-| PD.D.043 Planned / Urgent | When urgent WPs arrive midweek, revisit the selection within the existing budget rather than simply adding them |
-| PD.D.044 Permanent / Temporary | Permanent (ongoing) WPs get the minimum budget. Temporary WPs get the full estimate. |
+| PD.D.042 Important / Current | Selection protects important WPs from displacement by current noise |
+| PD.D.043 Planned / Urgent | Reassess urgent WPs that come in midweek against the existing budget rather than simply adding them |
+| PD.D.044 Permanent / Temporary | Permanent (ongoing) WPs get a minimum budget; temporary WPs get their full estimate |
 
 ---
 
 ## Bias-Annotation
 
-_(Optional) Where a practitioner's attention systematically drifts._
+_Optional. Where a practitioner's attention systematically drifts._
 
 | Bias | Direction of distortion |
 |------|--------------------------|
-| Priority marks (Action step 2) read as fixed facts | Once a WP has a 🔴/🟡/🟢/⚪ mark, the practitioner tends to treat the label as settled instead of checking whether it still applies |
-| Carry-over triage overweights "keep" | The practitioner tends to add pending WPs back by default (Constraints: "Carry-over triage"). Closing or demoting requires an explicit justification, but keeping does not. The four-way decision shrinks to two options. |
+| Priority marks (Action step 2) read as fixed facts | Once a WP has a 🔴/🟡/🟢/⚪ mark, the practitioner starts treating it as settled instead of checking whether it still holds |
+| Carry-over triage overweights "keep" | The practitioner tends to add pending WPs back by default (Constraints: "Carry-over triage"). Closing or demoting a WP requires an explicit justification, but keeping it does not. The four-way decision narrows to two options. |
 
 ---
 
@@ -162,12 +164,12 @@ _(Optional) Where a practitioner's attention systematically drifts._
 
 | Failure Mode | Description |
 |-------------|-------------|
-| Budget overflow without trade-off | The practitioner selects all candidates even though their total exceeds available hours. Nothing is explicitly demoted, and some work remains unfinished at the end of the week. |
-| Silent carry-over | The practitioner carries over unfinished WPs without rechecking their priorities or deadlines |
-| Inherited allocation drift | A draft built from carry-over passes individual WP triage and fits the total budget, but reproduces the previous week's category shares. This violates strategy rules (e.g., infrastructure ≤ 25%) without an explicit decision. To detect this, calculate the draft's category shares and compare them with each strategy rule before approval. |
-| Missing constraint | The practitioner does not name a bottleneck, so the week has no clear focus and throughput stays flat |
-| PD.FAIL.017 | The practitioner blames planning for a selection failure: they chose the wrong WPs |
-| PD.FAIL.018 | Urgent work displaces important work because priority marks are missing |
+| Budget overflow without trade-off | The practitioner selects every candidate and exceeds the available hours without explicitly demoting any WP. The week ends with work unfinished. |
+| Silent carry-over | The practitioner carries over unfinished WPs without checking their priorities or deadlines again. |
+| Inherited allocation drift | A draft built from carry-over passes the checks on individual WPs and fits the total budget, yet reproduces last week's category shares. It breaks allocation rules (e.g., infrastructure ≤ 25%) without anyone deciding to do so. To detect this, calculate the draft's category shares and compare them with each strategy rule before approval. |
+| Missing constraint | The practitioner names no bottleneck. The week proceeds without a clear focus, and throughput stays flat. |
+| PD.FAIL.017 Blaming Everything on Planning | The practitioner blames planning for a failure that starts with selecting the wrong WPs. |
+| PD.FAIL.018 Too Much Urgent Displacing Important | Urgent work displaces important work because priority marks are missing. |
 
 ---
 
@@ -175,18 +177,18 @@ _(Optional) Where a practitioner's attention systematically drifts._
 
 | Constraint | Description |
 |-----------|-------------|
-| **Weekly horizon** | The learner selects WPs once a week during the strategy session |
-| **Explicit budget fit** | The sum of the estimates for selected WPs must not exceed the available budget by more than 10% |
+| **Weekly horizon** | Selection happens once per week during the strategy session |
+| **Explicit budget fit** | The total estimated hours for selected WPs must not exceed the available budget by more than 10% |
 | **Named constraint** | Name one bottleneck each week |
-| **Carry-over triage** | For every pending WP from the previous week, decide whether to keep, demote, defer, or close it |
+| **Carry-over triage** | Decide what to do with each pending WP from the previous week: keep / demote / defer / close |
 
 ### When Applicable
-- At the start of each week (Monday strategy session)
-- After a significant external change (a deadline shift, a new blocker, or a reversal of priorities), revisit the selection midweek
+- At the start of each week (strategy session, Monday)
+- Midweek, if a significant external change warrants selecting again (a deadline shifts, a new blocker appears, or priorities reverse)
 
 ### When Not Applicable
-- Weeks with only one WP (rare; skip directly to planning)
-- Emergency mode (all work is urgent and there is no capacity for planned WPs)
+- Single-WP weeks (rare; skip directly to planning)
+- Emergency mode (all work is urgent, with no capacity for planned WPs)
 
 ---
 
@@ -194,22 +196,22 @@ _(Optional) Where a practitioner's attention systematically drifts._
 
 **Status**: `current`
 
-**Basis**: Weekly WP selection as a distinct stage between strategizing and planning draws on systems engineering (iteration backlog selection), Scrum (sprint planning), Shape Up (betting table), and Theory of Constraints (bottleneck focus).
+**Basis**: Weekly WP selection as a distinct stage between strategizing and planning draws from systems engineering (iteration backlog selection), Scrum (sprint planning), Shape Up (betting table), and Theory of Constraints (bottleneck focus).
 
-**Revision criterion**: Revise the status if (a) AI-driven selection achieves better throughput in multiweek benchmarks or (b) continuous flow replaces weekly iterations.
+**Revision criterion**: The status changes if (a) AI-driven selection performs better on multi-week throughput benchmarks, or (b) continuous flow replaces the weekly horizon and its discrete iterations.
 
 ---
 
 ## References to Related Items
 
-- Work product: [PD.WP.007 Priority Projects List](../04-work-products/PD.WP.007-priority-projects-list.md)
+- Work Product: [PD.WP.007 Priority Projects List](../04-work-products/PD.WP.007-priority-projects-list.md)
 - Method: [PD.METHOD.008 Strategizing](./PD.METHOD.008-strategizing.md)
 - Method: [PD.METHOD.009 Planning](./PD.METHOD.009-planning.md)
 - Map: [PD.MAP.001 Pack Navigation Map](../07-map/PD.MAP.001.md)
 
 ---
 
-> 23 July 2026 — The card moved to the expanded format (Forces + Bias-Annotation). Format template: `pack/_template/03-methods/_method-card-template.md`.
+> 23 July 2026 — The card moved to the expanded format (Forces + Bias-Annotation). Format reference: `pack/_template/03-methods/_method-card-template.md`.
 
-> 16 December 2026 — The pack author retired the method.
+> 16 December 2026 — The author retired the method.
 

@@ -29,10 +29,10 @@ related:
 source: PD.FORM.102
 status: deprecated
 summary: 'Build a model of a situation or system instead of memorizing a formulation.
-  The model includes the object, its parts, and the links between them. You can revise
-  the model when the situation changes. Use it in systems analysis, when working through
-  contradictions, and in strategizing. The test: you can revise a model, but a quotation
-  stays fixed.'
+  The model captures the object, its parts, and their relationships. You can revise
+  it when the situation changes. Use modelling in systems analysis, when working through
+  contradictions, and in strategizing. The test is simple: you can revise a model,
+  but you cannot revise a quotation.'
 title: Modelling as Thinking Technique
 type: method
 valid_from: 2026-05-18
@@ -40,18 +40,18 @@ valid_from: 2026-05-18
 
 # Method: Modelling as Thinking Technique
 
-> **The pack author withdrew this method on 15 December 2026. In the pack author's guides, "Modelling" names a set of course assignments, not a standalone method with its own steps. The assignments remain in the guides.** The text below remains unchanged as a historical record.
+> **The author withdrew this method on 15 December 2026. In the author's guides, "Modelling" names a set of course assignments, not a separate method with its own steps. The assignments remain in the guides.** The text below remains unchanged as a historical record.
 
 ## 1. Purpose
 
-Shift from memorizing a formulation to building a model. A model is a structure of objects and links that explains a situation. **You can revise the model when the situation changes.** A quotation preserves a fixed formulation. When the situation changes, the quotation may no longer apply, but it does not change.
+Shift from memorizing a formulation to building a model. A model is a structure of objects and relationships that explains a situation and **can be revised when the situation changes**. A quotation is static. When the situation changes, the quotation may no longer apply, but it does not change.
 
 **When to use it:**
-- When trying to understand a new situation, such as a task at work, a conflict, or a design decision
-- During systems analysis (roles, boundaries, emergence)
-- When you find that the model no longer matches reality and needs revision
-- During strategizing (a model of a project, team, or enterprise)
-- When defending a qualification for the Strategist or Specialist degree at the School of Systems Management (ShSM)
+- To understand a new situation, such as a work task, a conflict, or a design decision
+- To analyze a system's roles, boundaries, or emergent properties
+- When the model conflicts with reality and needs revision
+- To model a project, team, or enterprise when strategizing
+- When defending a qualification at the Strategist or Specialist stage of the School of Systems Management (ShSM)
 
 ---
 
@@ -61,22 +61,22 @@ _(Optional) The competing pressures the method balances._
 
 | Force | Tension |
 |-------|---------|
-| Completeness of decomposition (step 2) ↔ clarity of the boundary (step 4) | The more detail you add about parts and subsystems, the harder it is to keep a clear boundary around the model. Depth competes with the ability to see the whole. |
-| Model stability ↔ readiness to revise the model when new data arrives | A familiar model saves effort on each new task. Those savings can tempt you to protect the model from the data instead of revising it (FPF F-G-R principle). |
-| Your own modelling technique ↔ extending models developed by others | Developing a deep perspective in your own profession (finance, marketing, or engineering, §5) competes for time with reading and integrating a model from another discipline. |
+| Completeness of decomposition (step 2) ↔ clarity of the boundary (step 4) | The more detail you add about parts and subsystems, the harder it is to keep what lies outside the model clear. Depth competes with readability. |
+| Model stability ↔ readiness to revise when new data arrives | A familiar model saves effort on each new task. That same saving makes it tempting to protect the model from the data instead of revising it (FPF F-G-R principle). |
+| Your own modelling technique ↔ building on other people's models | Going deeper into your own professional perspective (finance, marketing, or engineering, §5) competes for the time you need to read and incorporate a model from another discipline. |
 
 ---
 
-## 2. Steps
+## 2. How to build the model
 
-Build a model in **four steps**:
+Build the model in **4 steps**:
 
-1. **Object of modelling** — What are you modelling? (Use the Anchor Question "Description of What?", METHOD.035.)
+1. **Object of modelling** — What are you modelling? Use the Anchor Question "Description of What?" (METHOD.035).
 2. **Decomposition** — What parts does the object contain? Which parts are themselves systems (subsystems)?
-3. **Links** — How do the parts relate? (Part–whole, flow, control, supplier–consumer, precedent–consequence.)
-4. **Boundary** — What stays outside the model? What is in the supersystem?
+3. **Relationships** — How do the parts relate? Examples include part–whole, flow, control, supplier–consumer, and precedent–consequence.
+4. **Boundary** — What lies outside the model? What is in the supersystem?
 
-**How to tell that you have built a model:** You can redraw the diagram from memory and explain it to someone else without consulting the source.
+**How to tell the model is ready:** You can redraw the diagram from memory and explain it to someone else without consulting the source.
 
 ---
 
@@ -84,15 +84,15 @@ Build a model in **four steps**:
 
 | When | What to do |
 |--------|------------|
-| When you receive a new task | Build a model that includes the system of interest, the supersystem, and the systems that create the system of interest (FORM.027). |
-| During systems analysis | Model the roles: who owes what to whom? Model the activities: who does what? (FORM.096 3×3.) |
-| When you find an inconsistency (FORM.099, marker #4) | Revise the model. What do you need to add or remove? Which links have changed? |
-| During strategizing (METHOD.008) | Model the project, team, or DEP (Dissatisfaction–Emotion–Problem) across system levels. |
-| When defending the ShSM Strategist qualification | Present at least three system models of real tasks. Revise a model in response to a question. |
+| When you receive a new task | Model the system of interest, its supersystem, and the systems that create it (FORM.027). |
+| When you analyze a system | Model the roles: who owes what to whom? Model the activities: who does what? (FORM.096 3×3) |
+| When you spot an inconsistency (FORM.099, marker #4) | Revise the model. What do you add or remove? Which relationships change? |
+| When strategizing (METHOD.008) | Model the project, team, or DEP (Dissatisfaction–Emotion–Problem) across system levels. |
+| When defending the ShSM Strategist qualification | Present ≥3 system models of real tasks. Revise a model in response to a question. |
 
 ---
 
-## 4. Levels of Mastery
+## 4. Levels of mastery
 
 | Level | Indicator |
 |---|---|
@@ -105,54 +105,54 @@ The target level for the transition from Strategist to Specialist is **3 (Skill)
 
 ---
 
-## 5. How the Model Depends on Who Builds It
+## 5. How the model depends on who builds it
 
-> Different professionals build different models of the same situation. The question is not whose model is more correct. They use **different modelling techniques and different concepts** (see PD.FORM.102 §4, "How the Model Depends on Who Builds It").
+> Different professionals build different models of the same situation. The point is not whose model is more correct. They use **different modelling techniques and different concepts** (see PD.FORM.102, §4, "How the model depends on who builds it").
 
 **Example:** an early-stage startup:
-- Finance professional → model of cash flow / runway / burn rate
-- Marketer → model of PMF / ICP / CAC/LTV
-- Engineer → model of architecture / technical debt
+- Finance professional → cash flow / runway / burn rate model
+- Marketer → PMF / ICP / CAC/LTV model
+- Engineer → architecture / technical debt model
 
-A fuller picture comes from **combining perspectives across models**, not from picking the "right" model. A mature Intellectual can read models from other disciplines and use them to extend their own.
+You get a fuller picture by **combining models**, not by picking the "right" one. At an advanced level, an intellectual can read models from other disciplines and use them to extend their own.
 
 ---
 
-## 6. Work Product
+## 6. Work product
 
-Capture models as diagrams with accompanying text in [PD.WP.003 Educational Notes](../04-work-products/PD.WP.003-educational-notes.md) or [PD.WP.004 Draft](../04-work-products/PD.WP.004-draft.md). At the Specialist stage, include the models in the draft domain pack.
+[PD.WP.003 Educational Notes](../04-work-products/PD.WP.003-educational-notes.md) or [PD.WP.004 Draft](../04-work-products/PD.WP.004-draft.md) — record the models as diagrams with explanatory text. At the Specialist stage, include the models in the draft domain pack.
 
 ---
 
 ## Bias-Annotation (tentative)
 
-_(Optional) Where the practitioner's attention tends to drift. This does not duplicate "Failure Modes": that section covers what goes wrong, while this one covers where attention drifts._
+_(Optional) Where the practitioner's attention tends to drift. "Failure Modes" describes what goes wrong. This section describes where attention goes._
 
 | Bias | Direction of distortion |
 |------|--------------------------|
-| The boundary check (step 4) takes a back seat | You focus on drawing a polished diagram of the links (step 3), which feels like finishing the task. You treat "What stays outside the model?" as a secondary question. |
-| You mistake a diagram for a finished model | You focus on whether you have drawn the diagram rather than whether you can revise it ("What changes if N changes?", §5). You mistake a static drawing for a model you can revise. |
+| The boundary check (step 4) takes a back seat | Drawing a polished relationship diagram in step 3 feels like finishing the task. The question "What lies outside the model?" starts to seem less important. |
+| A diagram looks like a finished model | Attention shifts from whether the model can be revised ("What changes if N changes?", §5) to whether the diagram exists. The practitioner mistakes a static drawing for a model they can revise. |
 
 ---
 
-## 7. Typical Failure Modes
+## 7. Typical failure modes
 
 | Failure | Description | Remedy |
 |---|---|---|
-| **Model = quotation** | You reproduce someone else's diagram but cannot revise it. | Test whether you can revise it: "What changes if N changes?" |
-| **Abstraction without grounding** | You build an abstract model without linking it to a material object. | Apply Grounding a Concept (METHOD.034) to each model. |
-| **Protecting the model from the data** | You ignore conflicts with reality to preserve the model. | Apply the FPF F-G-R principle: assign the model a confidence level and lower it when you find a contradiction. |
+| **Model = quotation** | You reproduce someone else's diagram without revising it. | Test whether you can revise it: "What changes if N changes?" |
+| **Staying in the abstract** | You build an abstract model without connecting it to a physical object. | Use Grounding a Concept (METHOD.034) for each model. |
+| **Protecting the model from the data** | You ignore contradictions with reality to preserve the model. | Apply the FPF F-G-R principle: assign the model a confidence level and lower it when you find a contradiction. |
 | **Modelling at only one level** | You do not distinguish levels of abstraction (object → subsystem → subsystem of that subsystem). | Practice switching levels (FORM.099, marker #5). |
-| **Model without a boundary** | You assume you have accounted for everything and do not distinguish what is inside the model from what is outside it. | Always complete step 4. |
+| **Model without a boundary** | You assume you have accounted for everything and do not distinguish what is inside the model from what is outside. | Do not skip step 4. |
 
 ---
 
-## 8. Related Documents
+## 8. Related documents
 
 - [PD.METHOD.034 Grounding a Concept](PD.METHOD.034-grounding.md)
-- [PD.METHOD.035 Anchor Question "Description of What?"](PD.METHOD.035-description-of-what.md) — step 1 (anchor question)
-- [PD.METHOD.037 Building a Concept Network](PD.METHOD.037-conceptual-work.md) — precedes modelling
-- [PD.METHOD.040 Transfer of Learning](PD.METHOD.040-transfer-of-learning.md) — applies modelling
+- [PD.METHOD.035 Anchor Question "Description of What?"](PD.METHOD.035-description-of-what.md) — step 1
+- [PD.METHOD.037 Building a Concept Network](PD.METHOD.037-conceptual-work.md) — comes before modelling
+- [PD.METHOD.040 Transfer of Learning](PD.METHOD.040-transfer-of-learning.md) — an application of modelling
 - [PD.FORM.097 Worldview as Executable Code](../02-domain-entities/formalizations/PD.FORM.097-worldview-as-executable-code.md)
 - [PD.FORM.102 Thinking as Modelling](../02-domain-entities/formalizations/PD.FORM.102-thinking-as-modeling.md)
 - [PD.FAIL.070 Conceptualization Without Grounding](../05-failure-modes/PD.FAIL.070-conceptualization-without-grounding.md)
@@ -161,11 +161,11 @@ _(Optional) Where the practitioner's attention tends to drift. This does not dup
 
 ---
 
-*Created: 18 May 2026 | Modelling as a thinking technique for the Intellectual*
+*Created: 18 May 2026 | Modelling as a thinking technique for an intellectual*
 
 ---
 
-> On 23 July 2026, the card moved to the expanded format (Forces + Bias-Annotation). Format reference: `pack/_template/03-methods/_method-card-template.md`.
+> 23 July 2026 — The card moved to the expanded format (Forces + Bias-Annotation). Format template: `pack/_template/03-methods/_method-card-template.md`.
 
-> The pack author withdrew the method on 15 December 2026.
+> 15 December 2026 — The author withdrew the method.
 

@@ -4,10 +4,10 @@ name: Strategizing
 name_en: Strategizing
 type: method
 status: active
-summary: 'A route through submethods: a seven-stage cascade that covers signals, the
-  weekly session, the workday, week close, and the monthly session. Each stage feeds
-  the next. The person chooses which projects to pursue and which weekly tasks support
-  them, then tests the strategy hypotheses through action'
+summary: 'A route through submethods: a seven-stage cascade that covers signals, the weekly session,
+  the workday, the weekly close, and the monthly session. Each stage feeds the next.
+  The person chooses which projects to pursue and which weekly items move them forward,
+  then tests their strategy hypotheses through action'
 catalog_code:
 - LMS.M.009
 - LMS.M.012
@@ -67,386 +67,384 @@ tags:
 
 # [PD.METHOD.008] Strategizing
 
-> This description covers the following entries in the AI-era lifestyle and work methods catalog: **LMS.M.009** Learner Planning Cascade (the full cascade is described here); **LMS.M.012** Weekly Strategizing (the weekly session submethod is described here); **LMS.M.026** DEP Extraction Method (see DP.METHOD.053 for the main description); **LMS.M.052** Note Composition (see PD.METHOD.019 for the main description). The catalog itself records the cadence, requirement, dependency graph, and program mapping.
+> This description covers four entries in the catalog of lifestyle and work methods for the AI era: **LMS.M.009** Learner Planning Cascade (the full cascade of stages is described here); **LMS.M.012** Weekly Strategizing (the weekly session submethod is described here); **LMS.M.026** DEP Extraction Method (see DP.METHOD.053 for the main description); and **LMS.M.052** Note-Taking (see PD.METHOD.019 for the main description). The catalog itself records cadence, requirements, the dependency graph, and links to the program.
 
 ## Definition
 
-**Strategizing** is a method for developing, testing, and implementing a personal strategy. The person identifies dissatisfactions, proposes ways to resolve them, selects priority projects, and tests the hypotheses by doing weekly tasks tied to monthly outcomes.
+**Strategizing** is a method for developing, testing, and implementing a personal strategy. The person identifies dissatisfactions, formulates hypotheses about how to resolve them, selects priority projects, and tests the hypotheses through weekly items linked to monthly outcomes.
 
-**Method type: a route through submethods.** The method uses a seven-stage cascade with different cadences: continuous, daily, weekly, and monthly. Each stage feeds the next. Unfinished items carry forward to the next iteration at the same level. This page describes two submethods in full: the weekly session and the monthly session. For stages or parts with their own descriptions, such as Day Open and Day Close, the DEP Extraction Method, note review, and Caliber Lens, this page links to the relevant method rather than repeating it.
+**Method type: a route through submethods.** The method uses a seven-stage cascade with different rhythms: continuous, daily, weekly, and monthly. The output of each stage is the input to the next. Unfinished items carry over to the next iteration at the same level. This page describes two stages in full, including all their parts: the weekly session and the monthly session. It links to separate descriptions for opening and closing the day, the DEP Extraction Method, note review, and the Caliber Lens.
 
-**Continuity.** Strategizing is a recurring cycle, not a one-off session or a document. The strategy document captures the hypotheses as they stand at the session. Between sessions, one action keeps the cycle going: record a signal when it occurs (stage 1), then review it at the next session.
+**Continuity.** Strategizing is a recurring cycle, not a one-off session or a document. The Strategy (Document) captures the hypotheses as they stand at the session. One action keeps the cycle going between sessions: record a signal when it arises (stage 1) and review it at the next session.
 
-**Boundary between method and execution.** This description specifies a repeatable way of working, not a particular system in operation. The person does the strategizing and can choose to involve an AI environment or a mentor. A session that takes place is an instance of applying the method. Its agenda, plan, and record describe the session or capture its results; they are not the session itself. The person decides their own priorities.
+**Boundary between method and execution.** This description specifies a repeatable way of working, not a particular operating system. The person does the strategizing, with an AI environment or a mentor if they choose. A session is an instance of applying the method. Its agenda, plan, and record describe the session or capture its results; they are not the session itself. The person decides their own priorities.
 
 Strategizing is NOT:
-- Planning (Planning schedules tasks in time — [PD.METHOD.009](PD.METHOD.009-planning.md); Strategizing determines which projects to pursue and which tasks support them);
-- just setting goals (Strategizing includes testing hypotheses and changing course, not just stating goals);
-- a one-off session (the method runs as a recurring cycle);
-- thinking without writing (record all results using Thinking in Writing, [PD.METHOD.004](PD.METHOD.004-thinking-in-writing.md)).
+- Planning: Planning puts items on a timeline ([PD.METHOD.009](PD.METHOD.009-planning.md)); Strategizing decides which projects to pursue and which items move them forward.
+- Just setting goals: Strategizing also includes testing hypotheses and changing course.
+- A one-off session: The method runs as a recurring cycle.
+- Thinking things through in your head: Write down all results using Thinking in Writing ([PD.METHOD.004](PD.METHOD.004-thinking-in-writing.md)).
 
 ## Purpose
 
 | Function | Benefit |
 |---|---|
-| **Focus on what matters** | Explicit priorities protect attention from minor urgent tasks. |
-| **Connect tasks to goals** | Each weekly task names a monthly outcome, and each outcome names a project. A task without that connection stands out immediately. |
-| **Free up the week** | The session settles what to pursue and why, so those questions do not interrupt work every day. In the author's experience: “The strategizing session is the most important meeting you have with yourself. Talk candidly through the sequence: dissatisfactions → projects → methods → work products for the week. Settle the strategic questions so you start the week's work knowing what to do.” Without a session, these questions compete with work every day. The author compares it to showing up for a practice session without a plan and not knowing where to start. |
-| **Test hypotheses** | Task results put the strategy to the test instead of leaving it as a statement of intent. |
-| **Develop strategic mastery** | The person gets better at making and revising strategic decisions. |
+| **Focus on what matters** | Explicit priorities protect attention from minor urgent items. |
+| **Link each item to a goal** | Each weekly item names a monthly outcome, and each outcome names a project. An item without this link is easy to spot. |
+| **Clear the week for execution** | The session settles what to pursue and why, so these questions do not interrupt work every day. As the pack author puts it: “A strategizing session is the most important meeting you have with yourself. Talk through the chain candidly: dissatisfactions → projects → methods → work products for the week. This clears the strategic questions off your plate so you can start the week knowing what to do.” Without the session, these questions compete with the work each day. It is like showing up for a practice session without a plan and not knowing where to start. |
+| **Test hypotheses** | The results of the work test the strategy instead of leaving it as a declaration. |
+| **Build strategic mastery** | The person gets better at making and revising strategic decisions. |
 
-“Less worry through working through dissatisfactions” and “fewer unpleasant surprises through forecasting” are **the author's hypotheses**. No one has tested them in other people's use of the method. “Either you do your own strategizing or others plan for you” is the author's position, not a conclusion from data.
+The claims that working through dissatisfactions reduces worry and that forecasting reduces unpleasant surprises are **the pack author's hypotheses**. They have not been tested with other practitioners. “Either you strategize or other people plan for you” is the pack author's position, not a finding from data.
 
 ## Method components
 
-### The cascade: seven stages
+### The seven-stage cascade
 
-Stage numbers stay fixed because other descriptions refer to them, for example, “stage 7 — month close.”
+The stage numbers stay fixed because other descriptions refer to them, for example, “stage 7: monthly close.”
 
-| No. | Stage | Cadence | Input | Action | Output | Where described |
+| No. | Stage | Rhythm | Input | Action | Output | Where described |
 |---|---|---|---|---|---|---|
-| 1 | **Signal Capture** | Continuously | 1. Life, work, reading, conversations<br>2. Conversations with AI, reflection<br>3. Work done during the day *(stage 4 output)* | Notice the signal as it occurs (“this grabs me / I do not like this / I cannot resolve this”). Make a fleeting note without reviewing it yet. | Fleeting Notes | Here. For writing, see Thinking in Writing ([PD.METHOD.004](PD.METHOD.004-thinking-in-writing.md)). |
-| 2 | **Weekly Session** | Once a week, at the start of the week, on a fixed day and time | 1. Last week's WeekPlan with results *(stage 6 output)*<br>2. Updated master task list *(stage 6 output)*<br>3. In-progress task list with finished tasks removed *(stage 6 output)*<br>4. Records of work done last week *(stage 4 output)*<br>5. Accumulated fleeting notes *(stage 1 output)*<br>6. Strategy document with the current monthly focus *(output of the previous stage 2, or stage 7 if this is the first session of the month)*<br>7. For the first session of the month, last month's strategy archive *(stage 7 output)*: read before reviewing the focus<br>8. Project List *(standing document, updated at stage 7)*<br>9. Dissatisfaction List *(standing document, updated in this session)*<br>10. Session agenda *(standing template)*<br>11. For a full session at stage 4 of mastery and above, the Caliber Lens inputs *(see [PD.METHOD.086](PD.METHOD.086-calibre-lens.md))*<br>12. If the plan follows the learner's planning horizons, the weekly growth hypothesis *(see [PD.METHOD.025](PD.METHOD.025-planning-cascade.md))*<br>13. For a full session from stage 3 of mastery, the [My Roles List](../04-work-products/PD.WP.041-my-roles-list.md) *(standing document, updated in parts 3b and 3c; create the first list using [PD.METHOD.093](PD.METHOD.093-personal-roles-identification-choice.md))* | Follow the weekly session submethod below. | New WeekPlan; updated Dissatisfaction List; strategy document with an adjusted monthly focus; revised in-progress task list; Strategizing Session Record. After part 3b, an updated My Roles List, Project List, and Stop List. | Here, in the submethod. |
-| 3 | **Day Open** | Each workday, in the morning | 1. Final day record from yesterday *(stage 5 output)*<br>2. New fleeting notes *(stage 1 output)*<br>3. In-progress task list with yesterday's statuses *(stage 5 output)*<br>4. WeekPlan *(stage 2 output)*<br>5. Meeting calendar *(external)* | Open the day using [PD.METHOD.012](PD.METHOD.012-day-rhythm.md). Review new notes using [PD.METHOD.019](PD.METHOD.019-creative-pipeline.md). | DayPlan; in-progress task list with statuses; notes marked as reviewed. | [PD.METHOD.012](PD.METHOD.012-day-rhythm.md) |
-| 4 | **Execution** | During the day, between Day Open and Day Close | 1. DayPlan *(stage 3 output)*<br>2. Task records: phases, decisions, and obstacles *(carried over from previous iterations of stage 4)*<br>3. New signals that arise during work *(external)* | Work on the tasks in the plan. Define a result and a completion criterion for each task ([PD.METHOD.072](PD.METHOD.072-work-product-per-task.md)). For each new signal, ask “Act now or defer?” Record deferred signals as fleeting notes. At a work milestone, write down what you learned. | Task results (documents, drafts, code); task records; recorded knowledge; new notes. | Here. |
-| 5 | **Day Close** | Each workday, in the evening | 1. Work done during the day *(stage 4 output)*<br>2. Recorded knowledge *(stage 4 output)*<br>3. New notes from the day *(stage 1 output)*<br>4. Time Accounting for the day *(external)*<br>5. DayPlan for comparison *(stage 3 output)* | Close the day using [PD.METHOD.012](PD.METHOD.012-day-rhythm.md). | Final day record (what got done and what comes first tomorrow); statuses of in-progress tasks. | [PD.METHOD.012](PD.METHOD.012-day-rhythm.md) |
-| 6 | **Week Close** | Once a week, before the weekly session | 1. Records of work done during the week *(stage 4 output)*<br>2. Final day records for the week *(stage 5 output)*<br>3. In-progress task list with statuses *(stage 5 output)*<br>4. Knowledge recorded during the week *(stage 4 output)*<br>5. Time Accounting for the week *(external)*<br>6. WeekPlan for comparison *(stage 2 output)*<br>7. Dissatisfaction List *(standing document)* | Summarize what got done and how many hours it took. Calculate the multiplier by comparing budgeted and actual time ([PD.METHOD.049](PD.METHOD.049-iwe-multiplier-calculation.md)). Review completed and carried-over tasks. Move completed tasks from the in-progress list to the master task list. Check tasks against dissatisfactions. Remove or merge entries for resolved dissatisfactions. Write a “Results” section with recommended changes to the Dissatisfaction List and strategy. | WeekPlan with a “Results” section; updated Dissatisfaction List; cleaned-up in-progress task list; updated master task list; archive of plans and completed task records. | Here. For the learner's short version, see “Short form of Week Close” below. |
-| 7 | **Month Close (Monthly Session)** | In the last few days of the month, or in the first session of the new month if not done earlier | 1. WeekPlans with results for the month *(stage 6 output)*<br>2. Master task list for the month *(stage 6 output)*<br>3. Archive of completed task records for the month *(stage 6 output)*<br>4. Records of work done during the month *(stage 4 output)*<br>5. Project List *(standing document)*<br>6. Dissatisfaction List *(standing document)*<br>7. Strategy document with the current monthly focus, for comparison *(output of the previous stage 7 or this month's stage 2 sessions)*<br>8. From stage 3 of mastery, the My Roles List *(standing document, updated in parts 3b and 3c)* | Follow the monthly session submethod below. | Strategy document with a new focus; reviewed Project List with priority projects marked; checked Dissatisfaction List; snapshot in the strategy archive; Strategizing Session Record. After part 3c, an updated My Roles List. | Here, in the submethod. |
+| 1 | **Signal Capture** | Continuously | 1. Life, work, reading, conversations<br>2. Conversations with AI, reflection<br>3. Work done during the day *(stage 4 output)* | Notice a signal as it arises (“catches my attention / I dislike it / it keeps coming back”); write a fleeting note; do not review it yet | Fleeting Notes | Here; use Thinking in Writing to record signals ([PD.METHOD.004](PD.METHOD.004-thinking-in-writing.md)) |
+| 2 | **Weekly Session** | Once a week, at the start of the week, on a fixed day and at a fixed time | 1. Last week's WeekPlan with results *(stage 6 output)*<br>2. Updated master task list *(stage 6 output)*<br>3. In-progress task list with completed items removed *(stage 6 output)*<br>4. Records of work done last week *(stage 4 output)*<br>5. Accumulated Fleeting Notes *(stage 1 output)*<br>6. Strategy (Document) with the current monthly focus *(output of the previous stage 2, or stage 7 if this is the first session of the month)*<br>7. For the first session of the month, last month's strategy archive *(stage 7 output)*: read it before reviewing the focus<br>8. Project List *(ongoing; stage 7 updates it)*<br>9. Dissatisfaction List *(ongoing; this session updates it)*<br>10. Session agenda *(standard template)*<br>11. For a full session at stage 4 or higher, the Caliber Lens inputs *(see [PD.METHOD.086](PD.METHOD.086-calibre-lens.md))*<br>12. If the plan follows the learner's planning horizons, the weekly growth hypothesis *(see [PD.METHOD.025](PD.METHOD.025-planning-cascade.md))*<br>13. For a full session from stage 3 onward, the [My Roles List](../04-work-products/PD.WP.041-my-roles-list.md) *(ongoing; parts 3b and 3c update it; create the first list using [PD.METHOD.093](PD.METHOD.093-personal-roles-identification-choice.md))* | Follow the Weekly Session submethod below | New WeekPlan; updated Dissatisfaction List; Strategy (Document) with a revised monthly focus; revised in-progress task list; Strategizing Session Record; after part 3b, updated My Roles List, Project List, and Stop List | The submethod below |
+| 3 | **Day Open** | Every workday in the morning | 1. Yesterday's finalized day record *(stage 5 output)*<br>2. New Fleeting Notes *(stage 1 output)*<br>3. In-progress task list with yesterday's statuses *(stage 5 output)*<br>4. WeekPlan *(stage 2 output)*<br>5. Meeting calendar *(external)* | Open the day using [PD.METHOD.012](PD.METHOD.012-day-rhythm.md); review new notes using [PD.METHOD.019](PD.METHOD.019-creative-pipeline.md) | DayPlan; updated statuses on the in-progress task list; notes marked as reviewed | [PD.METHOD.012](PD.METHOD.012-day-rhythm.md) |
+| 4 | **Execution** | During the day, between Day Open and Day Close | 1. DayPlan *(stage 3 output)*<br>2. Item records: phases, decisions, and obstacles *(carried over from earlier iterations of stage 4)*<br>3. New signals that arise during work *(external)* | Work on the planned items. Give every task a result with a completion criterion ([PD.METHOD.072](PD.METHOD.072-work-product-per-task.md)). For each new signal, decide whether to act now or defer it. Capture deferred signals in fleeting notes. Record what you learn at a work milestone. | Item results (documents, drafts, code); item records; recorded knowledge; new notes | Here |
+| 5 | **Day Close** | Every workday in the evening | 1. Work done during the day *(stage 4 output)*<br>2. Recorded knowledge *(stage 4 output)*<br>3. New notes from the day *(stage 1 output)*<br>4. Time Accounting for the day *(external)*<br>5. DayPlan for comparison *(stage 3 output)* | Close the day using [PD.METHOD.012](PD.METHOD.012-day-rhythm.md) | Finalized day record (what happened and what comes first tomorrow); statuses of items in progress | [PD.METHOD.012](PD.METHOD.012-day-rhythm.md) |
+| 6 | **Week Close** | Once a week, before the weekly session | 1. Records of work done during the week *(stage 4 output)*<br>2. Finalized day records for the week *(stage 5 output)*<br>3. In-progress task list with statuses *(stage 5 output)*<br>4. Knowledge recorded during the week *(stage 4 output)*<br>5. Time Accounting for the week *(external)*<br>6. WeekPlan for comparison *(stage 2 output)*<br>7. Dissatisfaction List *(ongoing)* | Summarize what got done and how many hours it took. Calculate the multiplier by comparing budgeted and actual time ([PD.METHOD.049](PD.METHOD.049-iwe-multiplier-calculation.md)). Review completed and carried-over items. Move completed items from the in-progress task list to the master task list. Check items against dissatisfactions. Remove or merge resolved entries. Write a “Results” section with recommendations for changes to the Dissatisfaction List and strategy. | WeekPlan with a “Results” section; updated Dissatisfaction List; cleared in-progress task list; updated master task list; archive of plans and completed item records | Here; see “Short Week Close: Plan Versus Actual” below for the learner version |
+| 7 | **Monthly Close (Monthly Session)** | In the final days of the month, or at the first session of the new month if not already done | 1. WeekPlans with results for the month *(stage 6 output)*<br>2. Master task list for the month *(stage 6 output)*<br>3. Archive of completed item records for the month *(stage 6 output)*<br>4. Records of work done during the month *(stage 4 output)*<br>5. Project List *(ongoing)*<br>6. Dissatisfaction List *(ongoing)*<br>7. Strategy (Document) with the current monthly focus, for comparison *(output of the previous stage 7 or of stage 2 sessions this month)*<br>8. From stage 3 onward, the My Roles List *(ongoing; parts 3b and 3c update it)* | Follow the Monthly Session submethod below | Strategy (Document) with a new focus; revised Project List with priority projects marked; reviewed Dissatisfaction List; strategy archive snapshot; Strategizing Session Record; after part 3c, updated My Roles List | The submethod below |
 
-**Input order.** For closing stages (5, 6, 7), start with results from previous stages: work done, updates, and new notes. Then review external facts, such as Time Accounting. Compare the results against the plan last. For opening stages (2, 3), start with outputs from the previous stage at the same level: the plan with results and the task list with statuses. Then review accumulated signals and standing documents. Use supporting materials such as the agenda and calendar last.
+**Input order.** For closing stages (5, 6, and 7), start with results from previous stages: completed work, updates, and new notes. Then consult external facts such as Time Accounting. Consult the plan last to compare it with actual results. For opening stages (2 and 3), start with outputs from the previous stage at the same level, such as a plan with results or a task list with statuses. Then review accumulated signals and ongoing documents. Consult supporting materials, such as the agenda or calendar, last.
 
-**Inputs and outputs.** Each stage takes outputs from earlier stages, standing documents, and a plan for comparison. If an input appears that no stage produces, either a stage is missing or the input is external. Label external inputs explicitly as *(external)*.
+**Inputs and outputs.** Each stage takes outputs from earlier stages, ongoing documents, and a plan for comparison. If no stage produces an input, either a stage is missing or the input is external. Mark external inputs explicitly as *(external)*.
 
-**Carryover.** At each level (day, week, month), carry unfinished items from the previous iteration's output into the new iteration's input.
+**Carryover.** At each level (day, week, or month), carry unfinished items from the previous iteration's output into the new iteration's input.
 
-**Failure signal.** If stage 2 or 7 cannot link a task to a monthly outcome and that outcome to a project, the cascade is broken. Do not invent a placeholder. Stop and review: either the item is unnecessary or you need to state a new outcome or project explicitly.
+**Failure signal.** If you cannot link an item to a monthly outcome and that outcome to a project in stage 2 or 7, the cascade breaks. Do not invent a placeholder. Stop and review whether you need the item or need to name a new outcome or project explicitly.
 
-**The person makes the decisions.** Only stages 2 and 7 produce the strategy document, and both require the person's participation. An AI environment, a program, or a scheduled process can prepare facts for these stages without the person, but cannot produce their outputs. Only the session changes the monthly focus and outcomes. A document presented as a stage 2 or 7 output without the person's participation is a draft input, not evidence that the stage took place.
+**The person makes the decisions.** Only stages 2 and 7 produce the Strategy (Document), and both require the person's participation. An AI environment, program, or schedule can prepare facts for these stages, but cannot produce their outputs without the person. Only a session changes the monthly focus and outcomes. A document generated without the person is a draft input, not a completed stage.
 
-### Submethod: weekly session (stage 2)
+### Submethod: Weekly Session (stage 2)
 
-**Session format.** A full session covers all parts. A short session covers parts 1, 1b, 2, and 3–7, skipping the DEP Extraction Method (part 0), Caliber Lens (part 2b), and Cross-Scope Activity Alignment (part 3b). Hold a full session on the first session date of each calendar month or whenever the person chooses. If a short session turns up signs of dissatisfaction in the notes, record them in the WeekPlan as candidates for the next full session.
+**Session format.** A full session covers all parts. A short session covers parts 1, 1b, 2, and 3–7, except for part 3b. It skips the DEP Extraction Method (part 0), the Caliber Lens (part 2b), and Aligning Activity Across Scope Levels (part 3b). Hold a full session at the first session of the calendar month or whenever you choose. If a short session uncovers signals of dissatisfaction in the notes, record them in the WeekPlan as candidates for the next full session.
 
-**First sessions and missed sessions.** Limit the first sessions to 1–2 pomodoros and an agenda of 3–4 questions. The person chooses which parts of the table to cover. Writing the plan (part 7) is mandatory, as is reviewing the previous week's results (part 1) starting with the second session. The requirement to complete these two parts is an interpretation of the method. It is fine not to cover everything: “At first, consistency matters more” (*Self-Development Methods*, section 8, “Strategizing Session Agenda”). If you miss a session, set aside at least 15 minutes for it the following day (same section, “Additional Materials”).
+**First sessions and missed sessions.** Limit the first sessions to one or two pomodoros and an agenda of three or four questions. Choose which parts of the table to cover. Always write the plan (part 7), and starting with the second session, cover last week's results (part 1). The requirement to include those two parts is an interpretation. It is fine if you do not cover everything: “At first, regularity matters more” (*Self-Development Methods*, section 8, “Strategizing Session Agenda”). If you miss a session, set aside at least 15 minutes for it the next day (same source, “Additional Materials”).
 
 | Part | What happens | Completion criterion |
 |---|---|---|
-| 0. DEP Extraction Method *(full session)* | Add new entries, update emotions, and check priorities using [DP.METHOD.053](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/03-methods/DP.METHOD.053-nep-extraction.md). | The Dissatisfaction List is up to date. Each new entry names a problem, a dissatisfaction, and an emotion. |
-| 1. Previous week's results | Use the WeekPlan with results (stage 6 output). Check the share of completed tasks, actual results against the plan, and the multiplier. | The Strategizing Session Record includes the previous week's results. |
-| 1b. Review accumulated notes | Use [PD.METHOD.019](PD.METHOD.019-creative-pipeline.md) to sort notes into seven categories ([PD.FORM.083](../02-domain-entities/formalizations/PD.FORM.083-note-categories.md)). Route each note to the Dissatisfaction List, the WeekPlan, recorded knowledge, or drafts. | No accumulated notes remain unreviewed. |
-| 2. Review the monthly focus | If this is the month's first session, first read last month's strategy archive. Update the table of monthly outcomes, check the Monthly Constraint, and review the strategic position. Revise strategy hypotheses in light of the previous period's results. | The strategy document shows the strategic position state and the status of each monthly outcome. |
-| 2b. Caliber Lens *(full session, stage 4 of mastery and above)* | Follow [PD.METHOD.086](PD.METHOD.086-calibre-lens.md). | See [PD.METHOD.086](PD.METHOD.086-calibre-lens.md). |
-| 3. Stop List and reverse check | Decide whether to continue or take each in-progress task out of active work. Then run the reverse check below. | Each in-progress task has a “continue” or “not taking on” label, with a review date for tasks not taken on. |
-| 3b. Cross-Scope Activity Alignment *(full session, stage 3 of mastery and above)* | Follow the submethod below. Check projects and commitments against the My Roles List, name conflicts and ways roles or projects reinforce one another, make decisions about the affected roles, and update the plan. | See the submethod below. |
-| 4. Select priority projects and weekly tasks | Apply your selection criteria (see “Criteria for selecting priority projects” below). Select or confirm 1–7 priority projects tied to monthly outcomes (see the selection rule after the monthly session table), then choose weekly tasks that support them. For each task of 3 hours or more, name the monthly outcome and project it supports. For a project above your current caliber, identify what you lack (skills, resources, allies) rather than rejecting it. Calculate caliber from stage 4 of mastery using Caliber Lens ([PD.METHOD.086](PD.METHOD.086-calibre-lens.md)). Do not calculate it earlier. For each priority project, compare the current phase description (work product, deadline, hours) with actual progress. Replan if needed using [PD.METHOD.009](PD.METHOD.009-planning.md), “Describing the First Project Phase.” Choose one main task for the week: the one whose result matters most this week. Name that result. Choose the task in advance, not after it is done. | Each task in the plan names a monthly outcome, and each outcome names a project. For each priority project, you confirm the phase description or record what changed and why. You name one main task for the week and specify its result. |
-| 5. Time Budget | Set an hour budget for each task. Use a hard limit rather than a task estimate. To reconcile the Time Budget and schedule tasks across days, use Planning ([PD.METHOD.009](PD.METHOD.009-planning.md)). | Each task in the plan has a budget in hours. |
+| 0. DEP Extraction Method *(full session)* | Add new dissatisfactions, update emotions, and check priorities using [DP.METHOD.053](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/03-methods/DP.METHOD.053-nep-extraction.md) | The Dissatisfaction List is up to date. Each new entry names a problem, a dissatisfaction, and an emotion. |
+| 1. Last week's results | Use the WeekPlan with results (stage 6 output) to review the share of completed items, actual work versus the plan, and the multiplier. | The Strategizing Session Record includes last week's results. |
+| 1b. Review accumulated notes | Use [PD.METHOD.019](PD.METHOD.019-creative-pipeline.md) to classify notes into seven categories ([PD.FORM.083](../02-domain-entities/formalizations/PD.FORM.083-note-categories.md)). Route each note to dissatisfactions, the WeekPlan, recorded knowledge, or drafts. | No accumulated notes remain unreviewed. |
+| 2. Review the monthly focus | At the first session of the month, read last month's strategy archive first. Update the monthly outcomes table, check the Monthly Constraint, and review the strategic position state. Revisit the strategy hypotheses in light of the previous period's results. | The Strategy (Document) shows the strategic position state and the status of each monthly outcome. |
+| 2b. Caliber Lens *(full session, stage 4 or higher)* | Follow [PD.METHOD.086](PD.METHOD.086-calibre-lens.md). | See [PD.METHOD.086](PD.METHOD.086-calibre-lens.md). |
+| 3. Stop List and reverse check | Decide whether to continue or stop each item in progress. Then run the reverse check below. | Every item in progress has a “continue” or “do not take on” decision, with a review date for items you do not take on. |
+| 3b. Aligning Activity Across Scope Levels *(full session, stage 3 or higher)* | Follow the submethod below. Check projects and commitments against the My Roles List. Identify conflicts and activities that reinforce each other. Decide what to do with the affected roles and adjust the plan. | See the submethod below. |
+| 4. Select priority projects and weekly items | Apply your selection criteria (see “Criteria for Choosing Priority Projects” below). Select or confirm one to seven priority projects linked to monthly outcomes, and choose weekly items that support them. See the selection rule after the monthly session table. For each item of three hours or more, name the monthly outcome and project it supports. If a project exceeds your current caliber, name the missing skills, resources, or allies instead of rejecting it. Use the Caliber Lens to calculate caliber from stage 4 onward ([PD.METHOD.086](PD.METHOD.086-calibre-lens.md)); do not calculate it before then. For each priority project, compare the current phase description (work product, deadline, and hours) with actual progress. Revise the plan if needed using [PD.METHOD.009](PD.METHOD.009-planning.md), “Describing the First Phase of a Project.” Choose one main item for the week: the one whose result matters most this week. Name that result in advance, not after the work is done. | Every item in the plan names a monthly outcome, and every outcome names a project. For each priority project, confirm the phase description or record what changed and why. The plan names one main item for the week and its result. |
+| 5. Time Budget | Set a hard hourly limit for each item instead of estimating tasks. Use Planning ([PD.METHOD.009](PD.METHOD.009-planning.md)) to reconcile the Time Budget and place items on particular days. | Every item in the plan has an hourly budget. |
 | 6. Weekly Constraint | Name the Monthly Constraint that gets this week's attention. | The WeekPlan names the Weekly Constraint. |
-| 7. Weekly Request and record | State the Weekly Request. Write the WeekPlan and the Strategizing Session Record: what you decided, which options you rejected, and what carries forward. Put the week's commitments in writing (the Weekly Contract): which topics to review, how many notes to write, and which practical assignment to complete. Set no rewards or consequences. The daily development slot is outside this contract and follows its own rule (PD.METHOD.073). | You save the WeekPlan and Strategizing Session Record. The WeekPlan lists the week's commitments and puts the main task first. |
+| 7. Weekly request and record | Formulate the weekly request. Write the WeekPlan and the Strategizing Session Record: what you decided, which options you rejected, and what carries over. Write down the week's commitments in a weekly contract: what topics to revisit, how many notes to write, and which practical assignment to complete. Do not attach rewards or penalties. The daily development slot is outside the contract and follows its own protection rule (PD.METHOD.073). | The WeekPlan and Strategizing Session Record are saved. The WeekPlan records the week's commitments and lists the main item first. |
 
-**Stop List criteria.** Check each in-progress task against these six signs. If any apply, the person decides what to do about the task in the same session.
+**Stop List criteria.** Check each item in progress for these six signs. If any sign applies, decide what to do with the item in the same session. The person makes the decision.
 
 | Sign | How to spot it | What to do |
 |---|---|---|
-| The budget is exhausted | You have used more than 150% of the Time Budget with no visible progress. | Stop and determine what is wrong: the estimate or the approach. |
-| The task has stalled for more than two weeks | An external obstacle blocks the task and shows no sign of moving. | Pause the task and give its hours to another one. |
-| The hypothesis did not hold up | The assumption that motivated the task turned out to be wrong. | Close the task or reframe it. |
-| The priority has fallen | The dissatisfaction that prompted the task no longer worries you. | Defer or close the task. |
-| You got the result another way | Another task or an external event solved the problem. | Close the task and note what solved the problem. |
-| The task is well beyond your current ability | The task is clearly beyond you and you have no plan to build the necessary capability. From stage 4 of mastery, if you calculated caliber using [PD.METHOD.086](PD.METHOD.086-calibre-lens.md), the task is at least two caliber levels above yours. | Break the task into manageable parts or find an ally. |
+| The budget is exhausted | The item has consumed more than one and a half times its allotted time, with no visible progress. | Stop and determine whether the estimate or the approach is wrong. |
+| The item has stalled for more than two weeks | An external obstacle remains unresolved. | Pause the item and give its hours to another one. |
+| The hypothesis did not hold | The assumption that justified starting the item proved wrong. | Close or reformulate the item. |
+| The priority has dropped | The dissatisfaction that prompted the item no longer concerns you. | Defer or close the item. |
+| Something else delivered the result | Another item or an external event solved the problem. | Close the item and record what solved it. |
+| The item is well beyond current capability | The item is clearly beyond your capability and you have no growth plan. From stage 4 onward, if you use [PD.METHOD.086](PD.METHOD.086-calibre-lens.md), the item's caliber is at least two levels above your own. | Break the item into manageable parts or find a partner. |
 
-Ignore the argument “I have already put so much into it that I hate to stop.” Decide based on what the task can deliver from now on, not what it already cost. These criteria come from the author's weekly session practice in IWE; the guides do not provide such a list.
+“I have already put so much into this that I cannot drop it” is not a reason to continue. Decide based on what the item can deliver from now on, not on sunk costs. The pack author's weekly sessions in IWE inform these criteria. The guides do not provide this list.
 
-**Reverse check after the Stop List.** After reviewing the Stop List, check the monthly scope: each monthly outcome must still have at least one task in progress.
-- If you take all the main tasks supporting an outcome out of active work, you will not deliver that outcome by month-end. Make an explicit decision in the same session: (a) start at least one task for the outcome or (b) move the outcome to the following month. Do not leave it in the monthly scope without comment.
-- Do not delete tasks you take out of active work. List them under “not taking on” with a review date, usually the next session. That way they do not disappear without a record.
+**Reverse check after the Stop List.** Check the monthly plan after updating the Stop List. Each monthly outcome must still have at least one item in progress.
+- If you stop all the main items supporting an outcome, you are not on track to achieve it by the end of the month. Decide explicitly in the same session: (a) take on at least one item that supports the outcome, or (b) move the outcome to next month. Do not leave it in the plan without a decision.
+- Do not delete stopped items from the plan. Mark them “do not take on” and set a review date, usually the next session.
 
-**Check allocations by category (the author's practice in IWE).** If the strategy sets allocation rules, such as the share of weekly hours you can spend on one task category, calculate those shares in the draft and check them before recording the plan. If you depart from a rule, decide explicitly in the same session and record the new limit. Do not silently carry over last week's allocation.
+**Check time shares by category (a practice the pack author uses in IWE).** If the strategy sets rules for time shares, such as the maximum share of weekly hours for a category, calculate the shares in the draft before finalizing the plan. Check them against the rules. If you depart from a rule, make the decision explicitly in the same session and record the limit. Do not silently carry over last week's allocation.
 
-**Overarching Goal (parts 2 and 4).** If you have not recorded your overarching goals, write them next to the Project List in the strategy document during a full session. In each subsequent session, read them, adjust them as needed, and check whether at least one priority project supports them. That last check is an interpretation of the method. The author says, “Read and adjust your overarching goals at every strategizing session” (*Systemic Self-Development*, section 9, “Overarching Goals and Big Ideas”).
-- An overarching goal is “something that matters immensely to you and that you want intensely to achieve, even though it seems impossible.” You do not have just one for life: “It is more like an ongoing succession of overarching goals” (same section).
-- Move from an overarching goal to a project in manageable steps: “raise the difficulty one step at a time” so you “do not overestimate your current mastery and make a fatal error” (*Self-Development Methods*, section 8, “Principles of Strategizing Practice,” point 17).
+**Overarching Goal (parts 2 and 4).** If you have not written down your overarching goals, record them in the Strategy (Document) next to the Project List during a full session. At each subsequent session, read them, revise them if needed, and check whether at least one priority project moves you toward them. The last check is an interpretation. As the pack author writes, “You need to read and revise your overarching goals at every strategizing session” (*Systemic Self-Development*, section 9, “Overarching Goals and Great Ideas”).
+- An overarching goal is “something that matters enormously to you and that you desperately want to achieve, even if it seems impossible.” You do not have just one for life. Rather, “you have a succession of overarching goals over time” (same source).
+- Move from the overarching goal to a project in manageable steps. “Raise the difficulty in stages” so you do not “overestimate your current mastery and make a fatal mistake” (*Self-Development Methods*, section 8, “Principles of Strategizing Practice,” item 17).
 
 **Project List (part 4).**
-- If you have more than seven priority projects, group them or defer the extras (*Self-Development Methods*, section 8, “Principles of Strategizing Practice,” point 16). Compare how soon you would see the first results if you ran the projects in parallel or one at a time. The author notes that “working through projects in sequence will probably deliver the first results sooner” (same section, point 9).
-- Include the main method and final work product in the project name (same section, point 13; “Modeling 8.5”).
+- If you have more than seven priority projects, group them or defer the extras (*Self-Development Methods*, section 8, “Principles of Strategizing Practice,” item 16). Compare when the first results appear if you run projects in parallel versus in sequence. As the pack author writes, “Working on projects in sequence will probably get you to the first results sooner” (same source, item 9).
+- Name the main method and the final work product in the project title (same source, item 13; “Modeling 8.5”).
 
-**Criteria for selecting priority projects (part 4).**
-Choosing priority projects is itself a hypothesis: “We cannot carry out every project at once and therefore cannot resolve every dissatisfaction at once. We need to choose where to start” (the author's *Self-Development Methods* guide, section 8, “What a Person With Strategizing Mastery Does”). [PD.METHOD.105](PD.METHOD.105-priority-selection-by-criteria-scale.md), Choosing Priorities With Criteria and a Rating Scale, describes how to choose using your own criteria and an “Excellent” to “Unsatisfactory” scale without numerical weights. It also describes how to list what you will definitely not take on and how to describe the first phase of the selected project.
+**Criteria for Choosing Priority Projects (part 4).**
+The choice of priority projects is itself a hypothesis: “We cannot carry out every project at once and resolve every dissatisfaction, so we need to choose where to start” (*Self-Development Methods*, section 8, “What a Person with Mastery of Strategizing Does”). [PD.METHOD.105](PD.METHOD.105-priority-selection-by-criteria-scale.md), Choosing Priorities With Criteria and a Rating Scale, explains how to use your own criteria and a scale from “Excellent” to “Unsatisfactory,” without numeric weights. It also explains how to list what you rule out and how to describe the first phase of a selected project.
 
-### Submethod: Cross-Scope Activity Alignment (part 3b of the weekly session and part 3c of the monthly session)
+### Submethod: Aligning Activity Across Scope Levels (weekly session part 3b and monthly session part 3c)
 
-A Project List does not show everything a person does. Some roles (parent, neighbor, mentor) have no project but still take time and create commitments. Before selecting priority projects, this submethod checks projects against the My Roles List at every scope level. Here, scope refers to [Creator Activity Scope Levels](../02-domain-entities/formalizations/PD.FORM.090-creator-scope-levels.md) (PD.FORM.090).
+The Project List does not show everything a person does. Roles such as parent, neighbor, or mentor may have no project but still take time and create obligations. Before you choose priority projects, compare the projects with the My Roles List at every scope level. Here, scale means scope level; see [PD.FORM.090](../02-domain-entities/formalizations/PD.FORM.090-creator-scope-levels.md).
 
-**Why ask both questions in one session.** If activity grows without better alignment, the person may disrupt their own life. If everything aligns but the scope never grows, they may settle into comfortable stagnation. This is a hypothesis. In the same session, the person checks both alignment (step 2) and room for growth (step 3).
+**Why ask both questions in the same session?** If activity expands but the parts do not fit together, the person can disrupt their own life. If everything fits but the scope does not expand, the person can settle into comfortable stagnation. This is a hypothesis. Check both alignment (step 2) and opportunities for growth (step 3) in the same session.
 
-**Input:** My Roles List ([PD.METHOD.093](PD.METHOD.093-personal-roles-identification-choice.md)), Project List, Dissatisfaction List, commitments already made (if recorded), and the previous period's Time Budget.
-
-| Step | What the person does | Completion criterion |
-|---|---|---|
-| 1. Check for blind spots | Review roles by scope level and note only what you missed: a role or scope level you overlooked, a commitment you stopped meeting, or a dissatisfaction you have grown used to ignoring. Review roles without projects as well. If you have not recorded role commitments, add them to the My Roles List first. | Every role lists its commitments or says “none.” You record at least one omission or write “List checked; no omissions.” |
-| 2. Check alignment | Ask which projects and roles compete for the same time, money, or energy. Where does an improvement in one make another worse? Which reinforce one another? Can one change resolve several dissatisfactions? | You name a conflict, the parties and commitments involved, and the resource they compete for. If there is no conflict, record which roles and hours you checked and that you found none. |
-| 3. Identify growth opportunities | Ask: At what scope level do I mostly operate now? What level of problems can I already handle? For each role affected by conflict or growth, decide whether to keep it, take it on, hand it over to another person, or stop. You can assign some work to an AI agent, but the person retains the role, its commitments, and responsibility for the result (the author decided this on 28 December 2026). Check whether a new role is manageable using submethod 2 of [PD.METHOD.093](PD.METHOD.093-personal-roles-identification-choice.md). Use Caliber Lens ([PD.METHOD.086](PD.METHOD.086-calibre-lens.md)) from stage 4 of mastery. Do not calculate caliber before then. | The Strategizing Session Record names the scope level at which you operate and the level you can handle. For each role affected by conflict or growth, record the decision and the hours it frees up or takes. If there is neither conflict nor growth, record that you reviewed the roles without changing them. |
-| 4. Update work products | Record decisions in the strategy document, the My Roles List, and the [Project List](../04-work-products/PD.WP.042-projects-list.md). Put discontinued tasks on the [Stop List](../04-work-products/PD.WP.046-stop-list.md). Do not write a separate alignment report. | Each decision appears in the document it changes: you update the plan, deadline, person responsible, or scope. If nothing needs to change, note that in the Strategizing Session Record. |
-
-**If you find no conflict.** Do not invent one. Record which roles and hours you checked. That completes the submethod. At stage 3 of mastery, only a session that identifies a conflict and changes the plan in response counts as evidence of activity alignment.
-
-**Check the decision.** At the next full session, check whether you met the commitments involved in the conflict and whether you had enough time, money, or energy to meet them. Write the conclusion in the [Strategizing Session Record](../04-work-products/PD.WP.045-strategizing-session-record.md).
-
-**Boundary with related methods.** Create the My Roles List using [PD.METHOD.093](PD.METHOD.093-personal-roles-identification-choice.md), then use and update it here. Select projects in part 4 using [PD.METHOD.105](PD.METHOD.105-priority-selection-by-criteria-scale.md). This submethod informs that choice by identifying conflicts and ways activities reinforce one another. Lifework documents ([PD.METHOD.018](PD.METHOD.018-lifework-pack-composition.md)) capture established principles. Do not add a decision from a single session to them.
-
-### Short form of Week Close: compare plan and actual results (stage 6)
-
-For a learner who does not yet run the full cascade, the short form of Week Close is a written comparison of the plan and actual results. This is an interpretation of the method. In the LMS edition of *Systemic Self-Development*, this comparison is the first homework item in sections 1–9: “Write a few words about how well you managed to study every day throughout the week and meet the plan of 5 hours a week. … Review what went wrong and formulate hypotheses for next week” (sections 1–2; sections 3–9 use the same exercise with different hours, rising to 8). The weekly routine is a hypothesis: “This is your hypothesis. You will test it later and change it if needed” (*Self-Development Methods*, titled *Self-Development Practices* in the course, assignment 1.1). In the full cascade, include the same steps in the stage 6 “Results” section. The short form of Week Close and the short weekly session are distinct: the former shortens stage 6 and the latter shortens stage 2. Both distinctions are interpretations of the method.
+**Input:** My Roles List ([PD.METHOD.093](PD.METHOD.093-personal-roles-identification-choice.md)), Project List, Dissatisfaction List, commitments already recorded, and the previous period's Time Budget.
 
 | Step | What the person does | Completion criterion |
 |---|---|---|
-| 1. Compare actual results with the plan | Record whether you studied every day and met the planned hours. If you planned a change for the week, report on it too. That extension is an interpretation of the method. Only the homework for sections 1–3 asks about moving an hour: “Did you manage to move 1 hour from the evening to the morning so that you could study for at least 30 minutes in the morning?” Use Time Accounting for the hours ([PD.METHOD.001](PD.METHOD.001-time-accounting.md)) and daily development slot records for the days ([PD.METHOD.073](PD.METHOD.073-daily-development-slot-protection.md)). That choice of records is also an interpretation. Report separately on the main task: whether it reached its result and where you can see the evidence. | You record how many days you studied, whether you met the planned hours, and whether the main task reached its result. |
-| 2. Build on success | If you met the plan, write down “how you can build on your success if you managed to set aside more than 5 hours during the week.” Think of a reward “if you managed to invest time each day and meet your planned total for the week” (*Self-Development Methods*, section 1, homework, point 3). | You record what to keep doing next week. |
-| 3. Review what went wrong | Write “which parts of the plan you could not carry out and the main reasons you could not do more during the week.” “It is important to write candidly” (*Self-Development Methods*, section 4, “Additional Materials,” five-paragraph draft template, paragraph 4). | You record a reason for each unfinished item. |
-| 4. Form hypotheses for next week | “Use Thinking in Writing to look for ways to solve the problems. Test the hypotheses you describe next week” (same template, paragraph 5). In the first week, test the schedule hypothesis from the introductory assignment: “Come back to this initial hypothesis in a week and write an adjustment to it” (*Systemic Self-Development*, “Assignments: Preparing to Learn”). Adjust future slots using step 5 of [PD.METHOD.073](PD.METHOD.073-daily-development-slot-protection.md). | You record at least one hypothesis or one adjustment to the schedule hypothesis. |
-| 5. Check last week's hypotheses (interpretation of the method) | Start the next review by checking whether last week's hypotheses held up. The author says to “test them next week” but does not specify a separate review step. | For each hypothesis from last week, you record “held up / did not hold up.” |
+| 1. Check for gaps | Review the My Roles List by scope level, including roles without projects. Note only what you have missed: a role or scope level you have overlooked, an obligation you have stopped meeting, or a dissatisfaction you have grown used to ignoring. If role obligations are missing, add them to the list first. | Every role lists its obligations or says “none.” Record at least one gap or write “list checked; no gaps.” |
+| 2. Check alignment | Ask which projects and roles compete for the same time, money, or energy. Check where improving one makes another worse, which activities reinforce each other, and whether one change can resolve several dissatisfactions. | Name the conflict, the roles or projects involved, their obligations, and the resource they compete for. If there is no conflict, record which roles and hours you checked. |
+| 3. Check growth opportunities | Ask: At what scope level do I mostly act now? At what level can I already handle problems? For each role affected by conflict or growth, decide whether to continue it, take it on, hand it to another person, or stop it. You can delegate parts of the work to an AI agent, but the person retains the role, its obligations, and responsibility for the outcome. The pack author decided this on 28 December 2026. Check whether you can handle a new role using submethod 2 of [PD.METHOD.093](PD.METHOD.093-personal-roles-identification-choice.md). Use the Caliber Lens from stage 4 onward ([PD.METHOD.086](PD.METHOD.086-calibre-lens.md)); do not calculate caliber before then. | The Strategizing Session Record names the scope level where you act and the level you can handle. Record the decision for each affected role and how many hours it frees up or takes. If there is neither conflict nor growth, record that you checked the roles and made no changes. |
+| 4. Update work products | Record decisions in the Strategy (Document), the My Roles List, and the [Project List](../04-work-products/PD.WP.042-projects-list.md). Put stopped items on the [Stop List](../04-work-products/PD.WP.046-stop-list.md). Do not write a separate alignment report. | Each decision appears in the document it changes. The plan, deadline, person responsible, or scope reflects the change. If nothing changes, note that in the Strategizing Session Record. |
 
-Steps 3–4 draw on paragraphs 4–5 of the template in Drafting With a Five-Paragraph Template ([PD.METHOD.104](PD.METHOD.104-five-paragraph-draft-template.md)). If you use that method, paragraphs 4–5 of your draft cover these steps. Once you have several weeks of records, the author recommends grouping the reasons: “You can identify the main kinds of reasons that hold back your development” (template, paragraph 4). The guide does not specify how many hypotheses to write, which day to review them, or what format to use.
+**If you find no conflict.** Do not invent one. Record which roles and hours you checked. That completes the submethod. To count as evidence of alignment at stage 3, a session must name a conflict and show how it changed the plan.
 
-### Submethod: monthly session (stage 7)
+**Check the decision.** At the next full session, check whether you met the obligations involved in the conflict and whether you had enough time, money, or energy for them. Record the conclusion in the [Strategizing Session Record](../04-work-products/PD.WP.045-strategizing-session-record.md).
+
+**Boundary with related methods.** Use [PD.METHOD.093](PD.METHOD.093-personal-roles-identification-choice.md) to create the My Roles List. Use and update it here. Choose projects in part 4 using [PD.METHOD.105](PD.METHOD.105-priority-selection-by-criteria-scale.md). This submethod identifies conflicts and mutually reinforcing activities for that decision. Lifework documents ([PD.METHOD.018](PD.METHOD.018-lifework-pack-composition.md)) record established principles, not decisions from a single session.
+
+### Short Week Close: Plan Versus Actual (stage 6)
+
+For a learner who does not yet use the full cascade, Week Close can consist of a written comparison of the plan with actual results. This is an interpretation. In the LMS version of *Systemic Self-Development*, the first homework item in each of sections 1–9 asks for this review: “Write a few words about how well you managed to study every day throughout the week and meet the plan of five hours per week. … Review what went wrong and formulate hypotheses for next week” (sections 1–2; sections 3–9 ask the same question but raise the target to eight hours over time). The weekly routine is a hypothesis: “This is your hypothesis. You will test it later and change it if needed” (*Self-Development Methods*, titled “Self-Development Practices” in the course text, assignment 1.1). In the full cascade, include these steps in the stage 6 “Results” section. The short Week Close shortens stage 6; the short weekly session shortens stage 2.
+
+| Step | What the person does | Completion criterion |
+|---|---|---|
+| 1. Compare actual results with the plan | Record whether you studied every day and reached the weekly hours target. If you planned a change, check that too. This extension is an interpretation; only sections 1–3 of the homework ask about shifting an hour: “Did you manage to move one hour from the evening to the morning so that you could study for at least 30 minutes each morning?” Take the hours from Time Accounting ([PD.METHOD.001](PD.METHOD.001-time-accounting.md)) and the days from the slot records ([PD.METHOD.073](PD.METHOD.073-daily-development-slot-protection.md)). Check the main item for the week separately: did it reach its intended result, and where can you see that result? | Record how many days you studied, whether you reached the weekly hours target, and whether you achieved the result of the main item. |
+| 2. Build on success | If you met the plan, write down “how you can build on your success if you managed to set aside more than five hours during the week.” Choose a reward “if you invested time every day and met the overall target for the week” (*Self-Development Methods*, section 1, homework, item 3). | Record what to keep doing next week. |
+| 3. Review what went wrong | State “which parts of the plan you did not carry out and the main reasons you could not do more during the week.” “It is important to write candidly” (*Self-Development Methods*, section 4, “Additional Materials,” five-paragraph template, paragraph 4). | Every unfinished item has a recorded reason. |
+| 4. Formulate hypotheses for next week | “Use Thinking in Writing to explore possible solutions to the problems. You will test these hypotheses next week” (same source, paragraph 5). In the first week, test the schedule hypothesis from the introductory assignment: “After a week, return to this initial hypothesis and write a revision” (*Systemic Self-Development*, “Assignments: Preparing to Learn”). Use phase 5 of [PD.METHOD.073](PD.METHOD.073-daily-development-slot-protection.md) to adjust future slots. | Record at least one hypothesis or a revision to the schedule hypothesis. |
+| 5. Check last week's hypotheses *(interpretation)* | At the next review, start by checking whether last week's hypotheses held. The pack author says to “test them next week” but does not specify a separate review step. | Mark each of last week's hypotheses as “held” or “did not hold.” |
+
+Steps 3 and 4 use paragraphs 4 and 5 of Drafting With a Five-Paragraph Template ([PD.METHOD.104](PD.METHOD.104-five-paragraph-draft-template.md)). If you use that template, those two paragraphs complete both steps. After a few weeks, group recurring reasons: “You can identify the main kinds of reasons that get in the way of your development” (template, paragraph 4). The guide does not specify the number of hypotheses, the review day, or the record format.
+
+### Submethod: Monthly Session (stage 7)
 
 | Part | What happens | Completion criterion |
 |---|---|---|
-| 1. Retrospective | Compare the planned monthly outcomes with what happened: completed, carried over, or failed. | You record what happened to each monthly outcome. |
+| 1. Retrospective | Compare planned monthly outcomes with what happened: achieved, carried over, or missed. | Record what happened to every monthly outcome. |
 | 2. Archive the focus | Save a snapshot of the current monthly focus in the strategy archive. | The strategy archive contains the snapshot. |
-| 3. Strategic position state | Declare the state: Growth, Chaos, Ceiling, or Pivot ([PD.FORM.078](../02-domain-entities/formalizations/PD.FORM.078-strategic-position-playbooks.md)). | You record the state and the signs that support it. |
-| 3b. Review the fields and recalculate caliber *(stage 4 of mastery and above)* | Follow the monthly part of [PD.METHOD.086](PD.METHOD.086-calibre-lens.md). | See [PD.METHOD.086](PD.METHOD.086-calibre-lens.md). |
-| 3c. Cross-Scope Activity Alignment *(stage 3 of mastery and above)* | Follow the submethod above. If the monthly session and a full weekly session run back-to-back, do the submethod once, in the monthly session. | See the submethod above. |
-| 4. Project review | Review active, paused, and new projects. Select 1–7 priority projects for the strategizing horizon. | You review the Project List and mark the priority projects. |
-| 5. Check dissatisfactions against outcomes | Identify which dissatisfactions the monthly outcomes resolve and which remain. | You check the Dissatisfaction List against the outcomes. |
-| 6. Monthly Constraint | Name 1–2 constraints for the new month. | You record the constraints. |
-| 7. Hypothesis | State what will unblock progress. | You record the hypothesis. |
-| 8. Monthly outcomes | Define monthly outcomes with completion criteria and budgets. | Each outcome has a completion criterion and a budget. |
-| 9. Tasks → outcomes | Match tasks to monthly outcomes. | Each outcome has at least one task and each task has an outcome. |
-| 10. Alignment with the year | Check whether each monthly outcome supports what you want to achieve this year. | Each outcome names what it supports for the year. |
+| 3. Strategic position state | Declare the state: Growth, Chaos, Ceiling, or Pivot ([PD.FORM.078](../02-domain-entities/formalizations/PD.FORM.078-strategic-position-playbooks.md)). | Record the state and the signs that justify choosing it. |
+| 3b. Review fields and recalculate caliber *(stage 4 or higher)* | Follow the monthly part of [PD.METHOD.086](PD.METHOD.086-calibre-lens.md). | See [PD.METHOD.086](PD.METHOD.086-calibre-lens.md). |
+| 3c. Aligning Activity Across Scope Levels *(stage 3 or higher)* | Follow the submethod above. If the monthly session and the full weekly session run back to back, use the submethod only once, in the monthly session. | See the submethod above. |
+| 4. Project review | Review active, paused, and new projects. Select one to seven priority projects for the strategizing horizon. | Review the Project List and mark the priority projects. |
+| 5. Check dissatisfactions against outcomes | Identify the dissatisfactions that the monthly outcomes resolved and the ones that remain. | The Dissatisfaction List reflects the review. |
+| 6. Monthly Constraint | Identify one or two constraints for the new month. | Record the constraints. |
+| 7. Hypothesis | State what you expect to unblock progress. | Record the hypothesis. |
+| 8. Monthly outcomes | Define the month's outcomes, with completion criteria and budgets. | Every outcome has a completion criterion and a budget. |
+| 9. Items → outcomes | Map items to monthly outcomes. | Every outcome has at least one item, and every item has an outcome. |
+| 10. Alignment with the year | Check whether each monthly outcome supports something you want to achieve this year. | Every monthly outcome names the desired outcome for the year that it supports. |
 
-**Which sessions can select priority projects.** On 11 December 2026, the author decided that either session can select the 1–7 priority projects: the weekly session (part 4) or the monthly session (part 4, “Project review”).
+**Who selects priority projects.** On 11 December 2026, the pack author decided that either session can select the one to seven priority projects: the weekly session (part 4) or the monthly session (part 4, “Project Review”).
 
 ### Who does what
 
 | Person | AI environment |
 |---|---|
-| Records signals. In sessions, decides what goes on the Stop List, which tasks to take on, what the monthly focus is, which projects have priority, and what state the strategic position is in. Confirms the record of each decision. | Prepares inputs: weekly and monthly results, the multiplier, and tasks with their statuses. Reminds the person to read last month's archive. Asks questions for each part of the session. Records decisions in the person's words. Any project or task it suggests remains a candidate until the person decides. |
+| Records signals. In sessions, decides what goes on the Stop List, which items to take on, what the monthly focus is, which projects take priority, and what the strategic position state is. Confirms each recorded decision. | Prepares input facts: weekly and monthly results, the multiplier, and the task list with statuses. Reminds the person to read last month's archive. Prompts the person through the session and records decisions in their words. Any project or item it proposes remains a candidate until the person decides. |
 
-A mentor is optional. The person can follow the route alone or with an AI environment. Caliber Lens applies from stage 4 of mastery (see [PD.METHOD.086](PD.METHOD.086-calibre-lens.md)).
+A mentor is optional. The person can follow the route alone or with an AI environment. The Caliber Lens applies from stage 4 onward (see [PD.METHOD.086](PD.METHOD.086-calibre-lens.md)).
 
-## When to use
+## When to use it
 
 - Several dissatisfactions compete for attention.
 - The direction of development is unclear.
-- Time and money are limited and need to be allocated.
-- At regular intervals: at the end of a week (stages 6 and 2) or a month (stage 7).
+- Time and money are limited, and you need to allocate them.
+- At the end of every week (stages 6 and 2) and every month (stage 7).
 
-## When not to use
+## When not to use it
 
-- You need to carry out one clear task, not make a strategic choice. Instead, name its result and completion criterion ([PD.METHOD.072](PD.METHOD.072-work-product-per-task.md)).
-- You have already chosen projects and tasks and need to schedule them. Use Planning ([PD.METHOD.009](PD.METHOD.009-planning.md)).
-- You need to break down a learner's plan across horizons from the program to the day. Use Learner Planning Cascade ([PD.METHOD.025](PD.METHOD.025-planning-cascade.md)).
+- You need to execute one clear task rather than make a strategic choice. Name the task's result and completion criterion instead ([PD.METHOD.072](PD.METHOD.072-work-product-per-task.md)).
+- You have already chosen projects and items and need to schedule them. Use Planning ([PD.METHOD.009](PD.METHOD.009-planning.md)).
+- You need to break a learner's plan into horizons from the program to the day. Use Learner Planning Cascade ([PD.METHOD.025](PD.METHOD.025-planning-cascade.md)).
 
 ## Inputs
 
 | Input | Description | Required? |
 |---|---|---|
-| Dissatisfactions | Problems, opportunities, emotions, and a sense of the gap between the current and desired situation. | Yes |
-| Fleeting Notes | Signals that accumulate between sessions. | Yes |
-| Previous strategizing materials | Earlier dissatisfaction and project lists, and criteria to revisit. | No |
-| My Roles List | The person's roles by scope level, including roles without a project ([PD.METHOD.093](PD.METHOD.093-personal-roles-identification-choice.md)). | From stage 3 of mastery, for the full weekly session and the monthly session. |
-| Time Accounting | How the person allocates time now ([PD.METHOD.001](PD.METHOD.001-time-accounting.md)). | No |
+| Dissatisfactions | Problems, opportunities, emotions, and a sense of the gap between what is and what you want | Yes |
+| Fleeting Notes | Signals accumulated between sessions | Yes |
+| Previous strategizing materials | Previous Dissatisfaction Lists and Project Lists, and criteria to review | No |
+| My Roles List | The person's roles by scope level, including roles without a project ([PD.METHOD.093](PD.METHOD.093-personal-roles-identification-choice.md)) | From stage 3 onward, for the full weekly session and the monthly session |
+| Time Accounting | How the person currently spends time ([PD.METHOD.001](PD.METHOD.001-time-accounting.md)) | No |
 
-See the cascade table for the inputs to each stage.
+See the cascade table for inputs to each stage.
 
 ## Results and how to check them
 
 | Output | Link | Description |
 |---|---|---|
-| Dissatisfaction List | [PD.WP.005](../04-work-products/PD.WP.005-dissatisfaction-list.md) | Problems, dissatisfactions, and emotions. |
-| Strategy (Document) | [PD.WP.006](../04-work-products/PD.WP.006-strategy.md) | Hypotheses about projects and methods; the monthly focus with outcomes, completion criteria, and budgets. |
-| Priority Projects List | [PD.WP.007](../04-work-products/PD.WP.007-priority-projects-list.md) | 1–7 projects for the strategizing horizon. |
-| Project List | [PD.WP.042](../04-work-products/PD.WP.042-projects-list.md) | All projects with their statuses. The priority projects are selected entries in the same list. |
-| Stop List | [PD.WP.046](../04-work-products/PD.WP.046-stop-list.md) | Tasks taken out of active work, with a reason and a review date for each. |
-| WeekPlan | — | Weekly tasks with budgets, each tied to a monthly outcome. |
-| Strategizing Session Record | [PD.WP.045](../04-work-products/PD.WP.045-strategizing-session-record.md) | Decisions, rejected options, and items carried forward. |
+| Dissatisfaction List | [PD.WP.005](../04-work-products/PD.WP.005-dissatisfaction-list.md) | Problems, dissatisfactions, and emotions |
+| Strategy (Document) | [PD.WP.006](../04-work-products/PD.WP.006-strategy.md) | Hypotheses about projects and methods; the monthly focus, including outcomes, completion criteria, and budgets |
+| Priority Projects List | [PD.WP.007](../04-work-products/PD.WP.007-priority-projects-list.md) | One to seven projects for the strategizing horizon |
+| Project List | [PD.WP.042](../04-work-products/PD.WP.042-projects-list.md) | All projects with their statuses; a subset of the rows marks the priority projects |
+| Stop List | [PD.WP.046](../04-work-products/PD.WP.046-stop-list.md) | Items taken out of progress, with a reason and a review date |
+| WeekPlan | — | Weekly items with budgets, each linked to a monthly outcome |
+| Strategizing Session Record | [PD.WP.045](../04-work-products/PD.WP.045-strategizing-session-record.md) | What the person decided, rejected, or carried over |
 
-Additional outputs: list of methods (practices), Selection Criteria, and Draft List.
+Additional outputs: a list of methods (practices), Selection Criteria, and a Draft List.
 
-A proposed project or task remains a candidate until the person decides. A list of options, a recorded commitment, and a task accepted into the plan are different states. An option in the session materials is not automatically in active work.
+A proposed project or item remains a candidate until the person decides. An option on a list, a recorded commitment, and an item accepted into the plan are different states. An option in the session materials is not automatically accepted for execution.
 
-**Check the result:** The Strategizing Session Record and WeekPlan show that each task names a monthly outcome and each outcome names a project. Each monthly outcome still has at least one task in progress or is explicitly marked for carryover.
+**Check the result:** The Strategizing Session Record and the WeekPlan show that each item names a monthly outcome and each outcome names a project. Every monthly outcome either still has at least one item in progress or is explicitly carried over.
 
-**First-use criterion (LMS.M.012, LMS.M.009).** You record a WeekPlan in which each task names the monthly outcome it supports.
+**First-use criterion (LMS.M.012, LMS.M.009).** A written WeekPlan names the monthly outcome that each item supports.
 
 ## Related methods
 
 | Method | Relationship |
 |---|---|
-| [PD.METHOD.012](PD.METHOD.012-day-rhythm.md) Day Rhythm | Submethod in the route: stages 3 and 5. |
-| [DP.METHOD.053](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/03-methods/DP.METHOD.053-nep-extraction.md) DEP Extraction Method | Submethod in the route: part 0 of the weekly session (main description of LMS.M.026). |
-| [PD.METHOD.019](PD.METHOD.019-creative-pipeline.md) Creative Pipeline | Submethod in the route: review notes in part 1b of the weekly session and in stage 3 (main description of LMS.M.052). |
-| [PD.METHOD.086](PD.METHOD.086-calibre-lens.md) Caliber Lens | Submethod in full sessions from stage 4 of mastery: part 2b of the weekly session and part 3b of the monthly session. |
-| [PD.METHOD.105](PD.METHOD.105-priority-selection-by-criteria-scale.md) Choosing Priorities With Criteria and a Rating Scale | Submethod in the route: select priority projects in part 4 of the weekly session. |
-| [PD.METHOD.093](PD.METHOD.093-personal-roles-identification-choice.md) Identifying and Choosing Personal Roles | Provides the My Roles List for parts 3b and 3c. Its second submethod checks whether a new role is manageable. |
-| [PD.METHOD.018](PD.METHOD.018-lifework-pack-composition.md) Composing a Scope-Level Document | Related method: captures established principles. Cross-Scope Activity Alignment changes the strategy and plans, not these documents. |
-| [PD.METHOD.106](PD.METHOD.106-goal-as-target-system.md) Defining a Goal as a System of Interest | Provides a list of possible future systems for the project review that selects priorities. |
-| [PD.METHOD.049](PD.METHOD.049-iwe-multiplier-calculation.md) IWE Multiplier Calculation Method | Calculates the multiplier at stage 6. |
-| [PD.METHOD.025](PD.METHOD.025-planning-cascade.md) Learner Planning Cascade | Related method: maps learner planning horizons from the program to the day within this cascade. |
-| [PD.METHOD.009](PD.METHOD.009-planning.md) Planning | Follows Strategizing: schedules the selected tasks. |
-| [PD.METHOD.072](PD.METHOD.072-work-product-per-task.md) Work Product per Task | Supports Strategizing by defining a result with a completion criterion. Use it on its own when you have one clear task. |
-| [PD.METHOD.004](PD.METHOD.004-thinking-in-writing.md) Thinking in Writing | Supports Strategizing: record all results in writing. |
+| [PD.METHOD.012](PD.METHOD.012-day-rhythm.md) Day Rhythm | Submethod in the route: stages 3 and 5 |
+| [DP.METHOD.053](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/03-methods/DP.METHOD.053-nep-extraction.md) DEP Extraction Method | Submethod in the route: part 0 of the weekly session; main description for LMS.M.026 |
+| [PD.METHOD.019](PD.METHOD.019-creative-pipeline.md) Creative Pipeline | Submethod in the route: note review in part 1b of the weekly session and in stage 3; main description for LMS.M.052 |
+| [PD.METHOD.086](PD.METHOD.086-calibre-lens.md) Caliber Lens | Submethod for full sessions from stage 4 onward: part 2b of the weekly session and part 3b of the monthly session |
+| [PD.METHOD.105](PD.METHOD.105-priority-selection-by-criteria-scale.md) Choosing Priorities With Criteria and a Rating Scale | Submethod in the route: selecting priority projects in part 4 of the weekly session |
+| [PD.METHOD.093](PD.METHOD.093-personal-roles-identification-choice.md) Identifying and Choosing Personal Roles | Provides the My Roles List for parts 3b and 3c. Use its second submethod to check whether you can handle a new role. |
+| [PD.METHOD.018](PD.METHOD.018-lifework-pack-composition.md) Composing a Scope-Level Document | Related method: records established principles. Alignment decisions change the strategy and plans, not these documents. |
+| [PD.METHOD.106](PD.METHOD.106-goal-as-target-system.md) Defining a Goal as a System of Interest | Provides a list of possible future systems for the project review that selects priority projects. |
+| [PD.METHOD.049](PD.METHOD.049-iwe-multiplier-calculation.md) IWE Multiplier Calculation Method | Provides the calculation for stage 6. |
+| [PD.METHOD.025](PD.METHOD.025-planning-cascade.md) Learner Planning Cascade | Related method: covers the learner's planning horizons from the program to the day within this cascade. |
+| [PD.METHOD.009](PD.METHOD.009-planning.md) Planning | Follows Strategizing: schedules the selected items. |
+| [PD.METHOD.072](PD.METHOD.072-work-product-per-task.md) Work Product per Task | Supports Strategizing by giving each item a result and a completion criterion. Use it instead of Strategizing when there is one clear task. |
+| [PD.METHOD.004](PD.METHOD.004-thinking-in-writing.md) Thinking in Writing | Supports Strategizing: write down all results. |
 | [PD.METHOD.003](PD.METHOD.003-systematic-slow-reading.md) Systematic Slow Reading | Follows Strategizing: select reading materials based on strategic priorities. |
-| [PD.METHOD.001](PD.METHOD.001-time-accounting.md) Time Accounting | Provides data for allocating the Time Budget. |
+| [PD.METHOD.001](PD.METHOD.001-time-accounting.md) Time Accounting | Supplies data for allocating the Time Budget. |
 
 ## Key distinctions
 
 | Distinction | Link | Why it matters |
 |---|---|---|
-| Strategizing ≠ Planning | [D.017](../01-domain-contract/01B-distinctions.md#d017-strategizing-vs-planning) | Strategizing determines WHAT to pursue. Planning determines WHEN and HOW to do it. |
-| Strategy (Document) ≠ strategy (method) | — | The document is a snapshot of hypotheses. The method is a way to achieve goals. |
-| Problem ≠ dissatisfaction ≠ emotion | [DP.METHOD.053](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/03-methods/DP.METHOD.053-nep-extraction.md) | A problem is a gap in the world. Dissatisfaction is a person's state. Emotion expresses that state. |
-| Project ≠ priority project ≠ weekly task | — | A project is a direction you pursue over years. A priority project is one of 1–7 projects you invest time in over the strategizing horizon. A weekly task is a work product that supports a monthly outcome. |
-| Caliber as a lens ≠ caliber as a filter | [PD.CHR.007](../02-domain-entities/characteristics/PD.CHR.007-personality-caliber.md) | A project above your current caliber is a reason to identify what you lack, not a reason to reject it. See [PD.METHOD.086](PD.METHOD.086-calibre-lens.md) for details. |
+| Strategizing ≠ Planning | [D.017](../01-domain-contract/01B-distinctions.md#d017-strategizing-vs-planning) | Strategizing decides WHAT to pursue. Planning decides WHEN and HOW to carry it out. |
+| Strategy (Document) ≠ strategy (method) | — | The document captures hypotheses at a point in time. The method is a way to achieve goals. |
+| Problem ≠ dissatisfaction ≠ emotion | [DP.METHOD.053](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/03-methods/DP.METHOD.053-nep-extraction.md) | A problem is a gap in the world. A dissatisfaction is a person's state. An emotion expresses that state. |
+| Project ≠ priority project ≠ weekly item | — | A project is a direction that spans years. A priority project is one of one to seven projects that receive time over the strategizing horizon. A weekly item is a work product that supports a monthly outcome. |
+| Caliber as a lens ≠ caliber as a filter | [PD.CHR.007](../02-domain-entities/characteristics/PD.CHR.007-personality-caliber.md) | If a project exceeds your current caliber, identify what you lack instead of rejecting the project. See [PD.METHOD.086](PD.METHOD.086-calibre-lens.md). |
 
 ## Key concepts
 
 | Concept | Definition | What it is NOT |
 |---|---|---|
-| **Strategy** | A direction for development that you choose based on your values and dissatisfactions. | ≠ plan, ≠ goal |
-| **Intent** | A direction for action that follows from your values. | ≠ goal, ≠ desire |
-| **Dissatisfaction** | An entry with three parts: a problem in the world, dissatisfaction (a state), and an emotion. The emotion is required because it signals priority and urgency. Without it, the entry tends to end up as low priority. An entry without an objective problem is a complaint, not a dissatisfaction: you cannot test it or turn it into a project. To review entries, use [DP.METHOD.053](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/03-methods/DP.METHOD.053-nep-extraction.md). | ≠ shortcoming, ≠ problem |
-| **Monthly Outcome** | A change to achieve by month-end, with a completion criterion and a budget, tied to a project. | ≠ task, ≠ project |
-| **Project** | A direction for development you pursue over years. You can give it priority for a particular strategizing horizon. | ≠ weekly task |
-| **Weekly Task (Work Product)** | A result with a completion criterion that supports a monthly outcome. | ≠ project |
-| **Constraint** | The bottleneck that limits progress for the whole system this month or week. | ≠ problem, ≠ weakness |
-| **Stalling** | A lack of progress despite effort. | ≠ procrastination, ≠ burnout |
-| **Time Multiplier** | A comparison of the budget for completed tasks against the time you actually spent ([PD.METHOD.049](PD.METHOD.049-iwe-multiplier-calculation.md)). | ≠ productivity, ≠ efficiency |
+| **Strategy** | A direction for development based on values and dissatisfactions | ≠ plan, ≠ goal |
+| **Intent** | A direction of action derived from values | ≠ goal, ≠ desire |
+| **Dissatisfaction** | A record with three parts: a problem in the world, dissatisfaction as a state, and an emotion. The emotion is required because it signals priority and urgency. Without it, the entry tends to fall in priority. An entry without an objective problem is a complaint, not a dissatisfaction record: you cannot verify it or turn it into a project. See [DP.METHOD.053](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/03-methods/DP.METHOD.053-nep-extraction.md) for the review method. | ≠ shortcoming, ≠ problem |
+| **Project** | A direction for development that spans years. It may enter the Priority Projects List for a given strategizing horizon. | ≠ weekly item |
+| **Monthly outcome** | A change to achieve by the end of the month, with a completion criterion and a budget, linked to a project | ≠ task, ≠ project |
+| **Weekly item (work product)** | A result with a completion criterion that supports a monthly outcome | ≠ project |
+| **Constraint** | The bottleneck that limits progress for the whole system this month or week | ≠ problem, ≠ weakness |
+| **Stalling** | Lack of progress despite effort | ≠ procrastination, ≠ burnout |
+| **Time multiplier** | A comparison of the budgeted time for completed items with the time actually spent ([PD.METHOD.049](PD.METHOD.049-iwe-multiplier-calculation.md)) | ≠ productivity, ≠ efficiency |
 
 ### Structure of a dissatisfaction
 
-**Dissatisfaction Level.** Label each dissatisfaction with its level: personal, team, societal, or global (*Systemic Self-Development*, section 4, “Dissatisfaction”). The author recommends starting with simpler examples. Initially, “the entries will skew toward the first, personal level.” With experience, you add more at the other levels (*Self-Development Methods*, “Modeling 8.5,” which uses three levels: personal, my surroundings, and society and humanity).
+**Dissatisfaction level.** Mark each dissatisfaction as personal, team, societal, or global (*Systemic Self-Development*, section 4, “Dissatisfaction”). Start with simpler cases. At first, “most entries will be at the first, or personal, level.” Add entries at other levels as you gain experience (*Self-Development Methods*, “Modeling 8.5,” which uses three levels: personal, my surroundings, and society and humanity).
 
-The author describes the causal chain as follows: **a problem in the world → an agent notices it → dissatisfaction within the agent → emotion as a conscious signal**. The problem is objective, the dissatisfaction is subjective, and the emotion connects them and signals priority. For the review procedure, see [DP.METHOD.053](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/03-methods/DP.METHOD.053-nep-extraction.md). The following example and the causal chain supplement that procedure.
+The pack author describes the causal chain as follows: **a problem in the world → the agent notices it → dissatisfaction within the agent → emotion as a conscious signal**. The problem is objective, the dissatisfaction is subjective, and the emotion bridges the two and signals priority. See [DP.METHOD.053](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/03-methods/DP.METHOD.053-nep-extraction.md) for the review procedure.
 
-| Component | Author's example |
+| Component | Example |
 |---|---|
-| Problem | “Our household income has not grown in two years, but expenses keep rising.” |
-| Dissatisfaction | “For two years I have been unable to maintain my family's previous standard of living, and I feel like I am losing control of our financial future.” |
-| Emotion | Frustration, anxiety, enthusiasm. |
+| Problem | “My family's income has not grown in two years, while expenses have risen.” |
+| Dissatisfaction | “For two years I have been unable to maintain my family's previous standard of living, and I feel that I am losing control of where our finances are headed.” |
+| Emotion | Frustration, anxiety, or enthusiasm |
 
 ### Strategic position states
 
-At any given time, the person is in one of four states. For signs, actions, traps, and transition conditions for each state, see Strategic Position States & Playbooks ([PD.FORM.078](../02-domain-entities/formalizations/PD.FORM.078-strategic-position-playbooks.md)).
+At any given time, a person is in one of four states. For each state, [PD.FORM.078](../02-domain-entities/formalizations/PD.FORM.078-strategic-position-playbooks.md), Strategic Position States & Playbooks, describes signs, actions, traps, and conditions for moving to another state.
 
 | State | Signal | Action |
 |---|---|---|
-| **Growth** | The share of completed tasks rises and projects move forward. | Stay with the current strategy and improve execution. |
-| **Chaos** | The share of completed tasks drops sharply, urgent tasks pile up, and there is no focus. | Narrow the scope sharply and stabilize 1–3 projects. |
-| **Ceiling** | The share of completed tasks is high, but there is no growth. | Change the strategy and look for new leverage: a method, tool, or partner. |
-| **Pivot** | The main assumption no longer holds. | Revisit the dissatisfactions. You may need an entirely new strategy. |
+| **Growth** | The share of completed items rises, and projects move forward. | Continue the current strategy and improve execution. |
+| **Chaos** | The share of completed items drops sharply. Urgent items pile up, and there is no focus. | Cut scope sharply and stabilize one to three projects. |
+| **Ceiling** | The share of completed items is high, but there is no growth. | Change the strategy and look for new leverage: a method, tool, or partner. |
+| **Pivot** | Evidence disproves the main assumption. | Rethink the dissatisfactions. You may need a new strategy altogether. |
 
-Declare the state in the monthly session and review it in the weekly session.
+Declare the state at the monthly session and review it at the weekly session.
 
-### Monthly Constraint and Weekly Constraint
+### Monthly and weekly constraints
 
-Each month, 1–2 constraints limit progress for the whole system. The Theory of Constraints holds that focusing on the constraint is more useful than improving the rest. In the monthly cycle, identify the constraint → focus resources on it → measure progress → reassess. In the weekly cycle, decide which constraint gets attention this week. The constraint connects to monthly outcomes and tasks and answers the question “What is blocking everything else?”
+Each month, one or two constraints limit progress for the whole system. The Theory of Constraints holds that focusing on the constraint helps more than improving the rest of the system. The monthly cycle is: identify the constraint → focus resources on it → measure progress → review it. Each week, choose which constraint gets attention. Link the constraint to monthly outcomes and items. It answers the question “What is blocking everything else?”
 
 ### Method records
 
 Each record has a producer (a stage) and at least one consumer.
 
 1. **Fleeting note and note list** — a short record of a signal and one place to keep such records. Stage 1 produces them. Stages 2 and 3 read them.
-2. **Dissatisfaction List** — a standing document that part 0 of the weekly session updates. Stages 2 and 7 read it.
-3. **Strategy (Document)** — what you want to achieve this year and the current monthly focus: monthly outcomes with completion criteria and budgets. Stages 2 and 7 produce it (stage 2 adjusts the focus, stage 7 sets a new one). Both read it.
-4. **Project List** — a list of projects you pursue over years, with priorities marked for the strategizing horizon. Update it infrequently, when you revisit the mission. Either session can mark priority projects (stage 2 or 7). Both read it.
-5. **WeekPlan** — weekly tasks with priorities, budgets, and completion criteria. Stage 2 produces it. Stages 3, 4, and 6 read it.
-6. **DayPlan** — 3–5 tasks from the WeekPlan plus calendar events. Stage 3 produces it. Stage 4 reads it.
-7. **Task (work product), master task list, in-progress task list, and task records** — respectively: a result with a completion criterion; a list of all tasks over time; current statuses of in-progress tasks; and the phases, decisions, and obstacles for an individual task. Almost every stage produces and reads these records.
-8. **Final Day Record** — the DayPlan with actual results and what comes first tomorrow. Stage 5 produces it. Stage 3 reads it.
+2. **Dissatisfaction List** — an ongoing document. Part 0 of the weekly session updates it. Stages 2 and 7 read it.
+3. **Strategy (Document)** — what you want to achieve this year and the current monthly focus: monthly outcomes with completion criteria and budgets. Stage 2 revises the focus, and stage 7 sets a new focus. Both stages read the document.
+4. **Project List** — a list of projects that span years, with priority projects marked for the strategizing horizon. The underlying list changes infrequently, when you review your mission. Either stage 2 or stage 7 can mark priority projects. Both stages read the list.
+5. **WeekPlan** — weekly items with priorities, budgets, and completion criteria. Stage 2 produces it. Stages 3, 4, and 6 read it.
+6. **DayPlan** — three to five items from the WeekPlan, plus calendar events. Stage 3 produces it. Stage 4 reads it.
+7. **Item (work product), master task list, in-progress task list, and item records** — respectively, a result with a completion criterion; all items to date; current statuses for items in progress; and the phases, decisions, and obstacles for a specific item. Almost every stage produces and reads these records.
+8. **Finalized day record** — the DayPlan with actual results and the first item for tomorrow. Stage 5 produces it. Stage 3 reads it.
 9. **WeekPlan with results** — the WeekPlan with the multiplier and results. Stage 6 produces it. Stage 2 reads it.
-10. **Strategizing Session Record** — what you decided, what you rejected, and what carries forward. Stages 2 and 7 produce it.
-11. **Recorded Knowledge** — a rule, domain knowledge, decision, or conclusion that you capture at a work milestone. Stages 4 and 5 produce it.
-12. **Archives** — previous WeekPlans, snapshots of the strategy document, and completed task records. Stages 6 and 7 produce them.
+10. **Strategizing Session Record** — what the person decided, rejected, or carried over. Stages 2 and 7 produce it.
+11. **Recorded knowledge** — a rule, domain knowledge, a decision, or a conclusion recorded at a work milestone. Stages 4 and 5 produce it.
+12. **Archives** — past WeekPlans, snapshots of the Strategy (Document), and records of completed items. Stages 6 and 7 produce them.
 
-See [PD.METHOD.086](PD.METHOD.086-calibre-lens.md) for Caliber Lens records: the three fields, caliber, and one recommendation in the Strategizing Session Record, based on a review of the Lifework documents.
+See [PD.METHOD.086](PD.METHOD.086-calibre-lens.md) for the Caliber Lens records: three fields, the caliber, and one recommendation in the Strategizing Session Record. The method checks the Lifework document set.
 
 ## Forces
 
 | Force | Tension |
 |---|---|
-| Continuous practice ↔ discrete sessions | Strategizing is a recurring cycle, but you make decisions once a week. Recording signals between sessions is what keeps the practice continuous. |
-| Many dissatisfactions ↔ a limit on projects | There is no limit to the dissatisfactions that can accumulate, but beginners can take on only 1–3 priority projects, and the maximum is 7. Many dissatisfactions do not get a project. |
-| Full coverage ↔ session cost | A full session with the DEP Extraction Method and Caliber Lens takes time. A short weekly session costs less, but defers revisiting the basis for the strategy until the first session of the month. |
+| Continuous practice ↔ discrete sessions | Strategizing is a regular cycle, but decisions happen weekly. Recording signals between sessions keeps the cycle continuous. |
+| Many dissatisfactions ↔ a limit on projects | Dissatisfactions can accumulate without limit, but beginners pursue one to three priority projects and no one pursues more than seven. Many dissatisfactions do not get a project. |
+| Session completeness ↔ session cost | A full session with the DEP Extraction Method and the Caliber Lens takes more time and effort. A short weekly session costs less but postpones review of the underlying assumptions until the first session of the month. |
 
 ## Distortions
 
-| Distortion | How it skews the method |
+| Distortion | Direction |
 |---|---|
-| Urgent tasks displace priorities | Attention shifts from tasks tied to monthly outcomes to minor urgent tasks that are easier to close. |
-| The multiplier gets too much weight | The person treats an easily measured number as an indicator of the strategy and gives too little weight to the harder-to-measure strategic position state (Growth, Chaos, Ceiling, or Pivot). |
+| Urgent items displace priority items | Attention shifts toward small, urgent items that are easier to finish and away from items linked to a monthly outcome. |
+| The multiplier gets too much weight | The visible number stands in for the quality of the strategy, while the harder-to-measure strategic position state (Growth, Chaos, Ceiling, or Pivot) gets too little attention. |
 
 ## Typical failures
 
 | Failure | Description |
 |---|---|
-| Strategizing without writing | Without written results, the person loses key ideas and makes worse decisions. |
-| Multitasking | More than seven priority projects spread attention too thin, and none finishes. |
+| Strategizing in your head | Without written results, key ideas get lost and decision quality falls. |
+| Multitasking | More than seven priority projects spread effort so thin that none reaches completion. |
 | No regular session | The person forgets decisions and goes back to acting on intuition. |
-| Drowning in dissatisfactions | Too many unreviewed dissatisfactions paralyze action. |
-| No hypothesis testing | The person chooses a strategy but does not test it through tasks. |
-| No limit on acceptable harm | The selection criteria do not specify the maximum acceptable harm. One mistake can wipe out years of progress. |
-| Negative utility of work | The person favors current comfort over future benefits and is not confident that the task is a priority. |
-| A monthly outcome silently falls through | The Stop List takes all supporting tasks out of active work, but the outcome remains in the monthly scope. The reverse check catches this. |
+| Drowning in dissatisfactions | Too many unreviewed dissatisfactions prevent action. |
+| No hypothesis testing | The person chooses a strategy but does not test it through action. |
+| No limit on acceptable harm | The selection criteria do not specify the maximum acceptable harm. One mistake can undo years of work. |
+| Negative utility of work | The person favors present comfort over future benefit because they are not sure the item deserves priority. |
+| Silent loss of a monthly outcome | The Stop List removes all items that support an outcome, but the outcome stays in the plan. The reverse check catches this. |
 
-Conditions for use: hold a regular session. The author describes it as “like a meeting with your manager: cancel only if you are ill.” At stages 2–3 of mastery, the session is a required part of the method. Beginners take on 1–3 priority projects, and no one takes on more than 7. Invest 50–500 hours in a priority project over 3–6 months. Record all results.
+Application constraints: Hold the session regularly. As the pack author puts it, treat it “like a meeting with your boss: cancel only if you are ill.” The session is a required part of the method at stages 2–3 of the learner's development. Beginners pursue one to three priority projects; the limit is seven. Invest 50–500 hours in a priority project over three to six months. Write down all results.
 
 Related failure mode: [PD.FAIL.010](../05-failure-modes/PD.FAIL.010-high-accounting-without-leisure.md), High Time Accounting Without Echeloned Leisure.
 
 ## Basis in the principles
 
-The catalog links Learner Planning Cascade (LMS.M.009) to pattern STR.11 through rule 2 of work culture. It links the DEP Extraction Method (LMS.M.026) to STR.3. The weekly session (LMS.M.012) inherits the cascade's link; it has no separate check. No full review of this description against the principles has taken place.
+The catalog links Learner Planning Cascade (LMS.M.009) to pattern STR.11 through rule 2 of the work culture, and the DEP Extraction Method (LMS.M.026) to STR.3. Weekly Strategizing (LMS.M.012) inherits the cascade link; it has no separate check. This description has not undergone a full review against the principles.
 
 ## SoTA
 
 **Status:** `current`.
 
-**Basis:** Personal strategizing draws on corporate strategy practice (Eisenhower, Mintzberg). The dissatisfaction-driven model and hypothesis-testing cycle come from Aisystant methodology. Applying conclusions from organizations to an individual is a **hypothesis**; this description does not justify the transfer. The link to Active Inference (reduced anxiety) is the author's hypothesis.
+**Basis:** Personal strategizing draws on corporate strategy practice (Eisenhower, Mintzberg). The dissatisfaction-driven model and hypothesis-testing cycle come from Aisystant methodology. Applying findings from organizations to one person is a **hypothesis**; this description does not establish that the findings transfer. The link to Active Inference, through reduced anxiety, is the pack author's hypothesis.
 
-The method combines five approaches. See Strategy Hierarchy ([PD.SOTA.007](../06-sota/PD.SOTA.007-strategy-hierarchy.md)) for the comparison table. Each transfer to the personal domain is a hypothesis.
+The method combines five approaches. See [PD.SOTA.007](../06-sota/PD.SOTA.007-strategy-hierarchy.md), Strategy Hierarchy, for a comparison. Each application to personal development is a hypothesis.
 
-| Approach | What the method uses |
+| Approach | What the method takes from it |
 |---|---|
-| **RBM** (results-based management) | The chain impact → outcomes → outputs → activities maps to what you want to achieve this year (stage 7) → monthly outcomes (stage 7 → stage 2) → weekly tasks (stage 2) → daily work (stage 4). Prioritize by contribution to the outcome, not by volume of activity. |
-| **OKR** | Distinguish direction, measurable result, and work: a project sets a direction, a monthly outcome is a measurable result, and a task is the work. |
-| **Theory of Constraints** | A constraint at each level: the Monthly Constraint (stage 7) and the Weekly Constraint (stage 2). |
-| **Shape Up** | Hour budget → bet (monthly outcome) → scope (tasks). Use a hard time limit rather than task estimates at stages 2 and 3. |
-| **JTBD** | Dissatisfactions as jobs to be done provide a source of goals outside the planning hierarchy. They feed stages 2 and 7. |
+| **RBM** (results-based management) | The chain from impact → outcomes → outputs → activities: what you want to achieve this year (stage 7) → monthly outcomes (stage 7 → stage 2) → weekly items (stage 2) → daily work (stage 4). Set priorities by contribution to outcomes, not by volume of activity. |
+| **OKR** | The distinction between direction, measurable result, and work: the project sets the direction, the monthly outcome is the measurable result, and the item is the work. |
+| **Theory of Constraints** | One constraint per level: the Monthly Constraint (stage 7) and the Weekly Constraint (stage 2). |
+| **Shape Up** | Time budget → bet (monthly outcome) → scope (items). Use a hard time limit instead of task estimates in stages 2 and 3. |
+| **JTBD** | Treat dissatisfactions as jobs to be done. They supply goals from outside the planning hierarchy and feed stages 2 and 7. |
 
-**Review criterion:** Revisit the method if evidence shows that intuitive decisions produce life outcomes comparable to systematic strategizing, or that using AI to optimize one's life removes the need for a personal strategy.
+**Review criterion:** Revisit the method if evidence shows that intuitive decisions produce life outcomes as good as systematic strategizing, or that using AI to optimize daily life removes the need for a personal strategy.
 
 ## Status
 
-**Implementation in IWE:** The strategizing session and month close skills guide the sessions. Their workflows refer to this method description, not the other way around.
+**Implementation in IWE:** The strategizing session and monthly close skills guide the sessions. Their workflows refer to this description, not the other way around.
 
-> In October 2026, the author decided to use two session formats: short and full.
+> In October 2026, the pack author decided to use two session formats: short and full.
 
-> On 11 December 2026, the author decided to structure the method as a route through submethods and allow either the weekly or the monthly session to select 1–7 priority projects. The cascade moved to one stage table, Caliber Lens moved to PD.METHOD.086, and LMS.M.027 no longer applied.
+> On 11 December 2026, the pack author adopted the route through submethods. The seven-stage table consolidates the two cascade views, and PD.METHOD.086 now covers the Caliber Lens. The method no longer uses LMS.M.027. The pack author also decided that either the weekly or the monthly session can select one to seven priority projects.
 
-> On 13 December 2026, the author removed “Vector → Domain → Milestone” and its component concepts from the method. That cascade was not part of the author's method.
+> On 13 December 2026, the pack author dropped the proposed “Vector → Domain → Milestone” cascade and its associated concepts because they were not part of the original method.
 
-> On 16 December 2026, the pilot decided to replace Work Product Selection (PD.METHOD.017) in the weekly session with criteria for choosing priority projects. The weekly session also gained a check on allocations by category.
+> On 16 December 2026, the pack author approved replacing Work Product Selection (PD.METHOD.017) in part 4 of the weekly session with criteria for selecting priority projects. The same change added the check on time shares by category.
 
-> On 17 December 2026, the author decided to add the short form of Week Close from the LMS editions of *Systemic Self-Development* and *Self-Development Methods*. The author confirmed the addition on 18 December 2026.
+> On 18 December 2026, the pack author approved the short Week Close and the use of PD.METHOD.105 for priority selection. PD.METHOD.106 provides a related input to the project review.
 
-> On 18 December 2026, Choosing Priorities With Criteria and a Rating Scale (PD.METHOD.105) became a submethod of the weekly session. Defining a Goal as a System of Interest (PD.METHOD.106) became a related method.
+> On 24 December 2026, the pack author added a check on the current project phase in part 4 of the weekly session, with replanning if needed.
 
-> On 24 December 2026, the author requested that part 4 of the weekly session include reviewing and replanning the current project phase.
+> On 26 December 2026, the pack author approved the Stop List criteria, the overarching goal, the Project List rules, the guidance for first and missed sessions, and the dissatisfaction level. The requirement to cover two specific parts in early sessions remains an interpretation. The method does not prescribe a number of overarching goals.
 
-> On 26 December 2026, the pilot decided to add the Stop List criteria, overarching goals, Project List rules, guidance for first and missed sessions, and Dissatisfaction Levels. The author confirmed these additions on 26 December 2026. The text clarifies that the requirement to complete two parts in the first sessions is an interpretation. It sets no fixed number of overarching goals.
-
-> On 28 December 2026, the author confirmed Cross-Scope Activity Alignment. Step 1 records missing role commitments, step 3 names the scope levels, and step 4 updates the Stop List. The next full session checks the decision and records the result.
+> On 28 December 2026, the pack author approved Aligning Activity Across Scope Levels, including recording role obligations before checking alignment, identifying the scope level the person can handle, adding stopped items to the Stop List, and recording the follow-up check.
 >
-> On 28 December 2026, the author confirmed the main task of the week, added on 26 December 2026. Choose one task in advance and name its result.
+> On 28 December 2026, the pack author approved naming one main item for the week and its result in advance, recording it first in the WeekPlan, and checking its result at Week Close.
 

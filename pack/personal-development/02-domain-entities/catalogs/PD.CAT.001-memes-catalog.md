@@ -4,21 +4,21 @@ id: PD.CAT.001
 related:
   superseded_by: SA.CAT.001
 status: superseded
-summary: MOVED to section B, "Unproductive Memes", of SA.CAT.001 (the unified meme
-  catalog in PACK-systems-art). M-NNN numbers stay the same.
+summary: MOVED to SA.CAT.001 (Unified Meme Catalog, PACK-systems-art), section B,
+  "Unproductive Memes". The M-NNN numbers remain unchanged.
 superseded_by: SA.CAT.001
 type: catalog
 ---
 
 # Unproductive Meme Catalog (PD.CAT.001) — MOVED
 
-> **The content now lives in the unified meme catalog SA.CAT.001** (PACK-systems-art), in section "B. Unproductive Memes".
+> **The content now lives in the Unified Meme Catalog (SA.CAT.001)** in PACK-systems-art, under "B. Unproductive Memes".
 
-**Reason (the pilot made this decision on 20 June 2026):** The pilot brought productive and unproductive memes together in one catalog. The catalog belongs in the systems art pack, which defines the meme (SA.D.002) and the productivity criterion (D.010). A meme is an object in its own right, not an add-on to a domain concept.
+**Reason (20 June 2026):** The systems art pack brings productive and unproductive memes together in one catalog. The pack defines both the concept of a meme (SA.D.002) and the productivity criterion (D.010). A meme is an object in its own right, not an add-on to a domain concept.
 
-- **M-NNN numbers stay the same** in SA.CAT.001.
-- The recommendations for Personal Development (LR), Work Development (RR), and Research Development (IR) are optional. See the "Recommended for Programs (Unproductive Memes)" table in the same catalog.
-- The productive antitheses now appear in section A of the same catalog.
+- SA.CAT.001 **retains the M-NNN numbers**.
+- The same catalog provides nonbinding recommendations for Personal Development (LR), Work Development (RR), and Research Development (IR) in the table "Recommended Programs for Unproductive Memes".
+- Section A of the same catalog contains the productive antitheses.
 
-This file serves as a redirect so existing links still work. Do not add content here. Make edits in SA.CAT.001.
+This file serves as a redirect to keep existing links working. Do not add content here. Make changes in SA.CAT.001.
 

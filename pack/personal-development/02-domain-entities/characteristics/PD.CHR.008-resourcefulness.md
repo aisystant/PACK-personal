@@ -8,9 +8,9 @@ related:
   - PD.PRINC.035
 status: active
 subtype: characteristic
-summary: 'Resourcefulness characteristic: the agent''s managed access to time, finances,
-  social capital, and institutional support, and ability to mobilize and reallocate
-  resources for tasks'
+summary: 'Resourcefulness characteristic: an agent''s ability to manage access to
+  time, money, social capital, and institutional support, and to mobilize and reallocate
+  these resources for tasks'
 type: domain-entity
 ---
 
@@ -18,7 +18,7 @@ type: domain-entity
 
 ## 1. Definition
 
-Resourcefulness is the agent's ability to mobilize and reallocate time, finances, social capital, and institutional support for tasks. It measures neither how many resources the agent has nor whether the agent can access them. Resource endowment covers resource availability and access. This distinction was clarified on 21 November 2026, following the pilot's decision on 20 November 2026. The “Mobilization” column in §2 measures resourcefulness, which has financial, social, institutional, and time components.
+Resourcefulness is an agent's ability to mobilize and reallocate time, money, social capital, and institutional support for tasks. It is not how many resources the agent has or can access. Having and being able to access resources is resource availability. This distinction was clarified on 21 November 2026. The **Mobilization** column in §2 gives the measure of resourcefulness. Resourcefulness has four components: financial, social, institutional, and time.
 
 ## 2. CSLC Description (FPF A.18)
 
@@ -26,24 +26,24 @@ Resourcefulness is the agent's ability to mobilize and reallocate time, finances
 |-----------|-------|
 | **Characteristic** | Resourcefulness |
 | **Scale** | Ordinal |
-| **Levels** | 1–5 |
-| **Coordinates** | 1: “The agent cannot manage resources and depends on external circumstances” — 5: “The agent quickly mobilizes a range of resources and reallocates them to match priorities” |
+| **Levels** | 1-5 |
+| **Coordinates** | 1: "The agent has no control over resources and depends on external circumstances" -- 5: "The agent quickly mobilizes diverse resources and reallocates them to match priorities" |
 
 | Level | Description | Mobilization |
 |-------|-------------|--------------|
-| 1 | The agent cannot manage resources and depends on external circumstances. Resources are scarce across all components. | None |
-| 2 | The agent has partial control over one or two resource types. Mobilization is slow and unreliable. | Fragmentary |
-| 3 | The agent manages time and finances and draws on social and institutional capital occasionally. | Partial |
-| 4 | The agent uses resources across all components and deliberately reallocates them to meet task needs. | Systematic |
-| 5 | The agent quickly mobilizes a range of resources and reallocates them to match priorities. The agent draws on diverse sources. | Integrated |
+| 1 | The agent has no control over resources, depends on external circumstances, and faces shortages in all four components | None |
+| 2 | The agent has partial control over one or two types of resources and mobilizes them slowly and unreliably | Fragmentary |
+| 3 | The agent manages time and money and occasionally draws on social capital and institutional support | Partial |
+| 4 | The agent draws on all four types of resources and deliberately reallocates them to match tasks | Systemic |
+| 5 | The agent quickly mobilizes diverse resources, reallocates them to match priorities, and draws on a diverse range of sources | Integrated |
 
 ## 3. Indicators
 
 | Indicator | What it measures |
 |-----------|------------------|
-| Amount of resources under the agent's control | The total resources the agent manages: time, finances, social capital, and institutional support |
-| Mobilization speed | The time from deciding to use a resource to putting it to use |
-| Diversity of sources | The number of independent channels for accessing resources |
+| Amount of resources under the agent's control | The total resources the agent manages: time, money, social capital, and institutional support |
+| Mobilization speed | The time between deciding to use a resource and putting it to use |
+| Source diversity | The number of independent channels through which the agent can access resources |
 
 ## 4. Related Documents
 
