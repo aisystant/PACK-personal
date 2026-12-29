@@ -6,8 +6,8 @@ related:
   uses: []
 status: draft
 subtype: formalization
-summary: Turning knowledge into a worldview through the cycle “read → apply → reflect
-  → repeat”
+summary: Turning knowledge into a worldview through the cycle "read → apply → reflect
+  → repeat"
 type: domain-entity
 ---
 
@@ -15,7 +15,7 @@ type: domain-entity
 
 ## 1. Definition
 
-Knowledge Compilation is a Method for turning knowledge into a worldview through the cycle: read → apply → reflect → repeat. It is distinct from learning and memorization. Parent concept: U.Method.
+Knowledge compilation is a method for turning knowledge into a worldview through the cycle "read → apply → reflect → repeat." It is distinct from learning and memorization. Parent concept: U.Method.
 
 ## 2. Related Documents
 

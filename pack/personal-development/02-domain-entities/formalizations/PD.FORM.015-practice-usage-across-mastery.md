@@ -10,8 +10,7 @@ related:
   - PD.FORM.003
   - PD.FORM.006
 status: active
-summary: Matrix showing how practitioners use TbS, TIW, and SSR at different mastery
-  levels
+summary: Matrix showing how TbS, TIW, and SSR are used at different mastery degrees
 type: domain-entity
 ---
 
@@ -19,28 +18,28 @@ type: domain-entity
 
 ## 1. Definition
 
-**Practice Usage Across Mastery Stages** is a matrix that shows how practitioners use three key practices (Thinking by Speaking, Thinking in Writing, and Systematic Slow Reading) differently at each mastery level.
+**Practice Usage Across Mastery Stages** is a matrix that shows how people use three key practices (Thinking by Speaking, Thinking in Writing, and Systematic Slow Reading) differently at each mastery degree.
 
 ## 2. Matrix
 
-| Mastery level | TbS (Thinking by Speaking) | TIW (Thinking in Writing) | SSR (Systematic Slow Reading) |
+| Mastery degree | TbS (Thinking by Speaking) | TIW (Thinking in Writing) | SSR (Systematic Slow Reading) |
 |--------------------|---------------------------|---------------------------|-------------------------------|
-| **Explanation** (1) | Learn concepts by talking them through | Take notes on what you read | Use reading as the main way to gather information |
-| **Ability** (2) | Check your understanding by explaining concepts to others | Turn notes into drafts | Keep reading and taking notes |
-| **Skill** (3) | Reflect regularly and make sense of what you learn | Share early drafts publicly | Read more deeply and reconsider your interpretations |
-| **Mastery** (4) | Teach others through dialogue | Publish articles and develop theory | Teach others the reading method |
+| **Explanation** (1) | Learn concepts by talking them through | Take notes while reading | Use reading as the main way to gather information |
+| **Ability** (2) | Check understanding by explaining concepts to others | Turn notes into drafts | Continue reading and taking notes |
+| **Skill** (3) | Reflect regularly and make sense of what you learn | Share Seeds publicly | Read more deeply and rethink your understanding |
+| **Mastery** (4) | Teach others through dialogue | Publish articles and develop theory | Teach the reading method to others |
 
 ## 3. Pattern of Change
 
-| Practice | Early stages | Later stages |
+| Practice | At earlier stages | At later stages |
 |----------|-------------------|---------------------|
-| **TbS** | Learn on your own by talking things through | Teach others |
-| **TIW** | Capture what you learn in notes | Create new knowledge through articles and theory |
-| **SSR** | Read for your own learning | Pass on the method by teaching others how to read |
+| **TbS** | Tool for self-directed learning (talking things through for yourself) | Tool for teaching others |
+| **TIW** | Tool for recording ideas (notes) | Tool for creating new knowledge (articles and theory) |
+| **SSR** | Tool for taking in information (reading for yourself) | Tool for passing on the method (teaching others how to read) |
 
 ## 4. Rule
 
-> At every mastery level, all three practices are **available and useful**, but their **function** shifts from taking in knowledge to creating and sharing it.
+> All three practices are **available and useful** at each mastery degree, but their **function** shifts from taking in information to creating and sharing knowledge.
 
 ## 5. Related Documents
 
@@ -48,5 +47,5 @@ type: domain-entity
 - [PD.METHOD.004 Thinking in Writing](../../03-methods/PD.METHOD.004-thinking-in-writing.md)
 - [PD.METHOD.005 Thinking by Speaking](../../03-methods/PD.METHOD.005-thinking-by-speaking.md)
 - [PD.FORM.003 Learner Stages](PD.FORM.003-learner-maturity.md)
-- [PD.FORM.006 Mastery Levels](PD.FORM.006-mastery-degrees.md)
+- [PD.FORM.006 Mastery Degrees](PD.FORM.006-mastery-degrees.md)
 

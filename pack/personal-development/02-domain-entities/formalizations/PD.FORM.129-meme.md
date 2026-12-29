@@ -6,7 +6,7 @@ related:
   uses: []
 status: draft
 subtype: formalization
-summary: 'A unit of cultural transmission: an idea, behavior, or style'
+summary: 'A unit of cultural transmission: an idea, a behavior, or a style'
 type: domain-entity
 ---
 
@@ -14,9 +14,9 @@ type: domain-entity
 
 ## 1. Definition
 
-A meme is a unit of cultural transmission: an idea, behavior, or style. It is the cultural counterpart of a gene. It is neither an idea virus (a metaphor) nor a trend. Parent concept: U.Kind.
+A meme is a unit of cultural transmission: an idea, a behavior, or a style. It is the cultural counterpart of a gene. ≠ a viral idea (a metaphor), ≠ a trend. Parent concept: U.Kind.
 
-## 2. Related documents
+## 2. Related Documents
 
 - [ontology.md](../../../../ontology.md)
 

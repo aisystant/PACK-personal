@@ -11,104 +11,103 @@ related:
   - PD.CAT.003
   - PD.FORM.087
 status: draft
-summary: 'Generic domain insert: a fallback when projects and the Persona do not provide
-  a clear professional context. It uses universal examples and neutral language.'
+summary: Generic domain insert — a fallback when projects and the Persona do not establish
+  a clear professional context. It uses universal examples and neutral language.
 type: work-product-seed
 valid_from: 2026-04-22
 ---
 
 # Domain insert: generic (universal)
 
-> Use this insert when the current projects and the Persona do not clearly indicate a Knowledge Worker profile during bootstrap, when there is not enough information about the learner's professional work, or when the learner has a broad profile. `cp.knw` can support the choice, but it does not replace the project context.
+> Use this insert when current projects and the Persona do not clearly indicate the Knowledge Worker domain during bootstrap, when there is not enough information about the learner's professional work, or when the learner has a broad profile. `cp.knw` can inform the choice, but it does not replace project context.
 
-> Skill rule: if you are unsure which domain fits, use generic. In the first conversation with Claude Code, the pilot clarifies their professional context. Claude Code then rewrites the core files for a more specific domain, using either the Knowledge Worker insert or a future domain template.
+> Skill rule: if you are unsure which domain applies, use generic. In the first conversation with Claude Code, the practitioner clarifies their professional context. The skill then rewrites the core files for a better fit, using either the Knowledge Worker insert or a future domain insert.
 
 ---
 
-## Types of work the Methods fit into
+## Types of work that the methods fit into
 
-| Method | Where it fits in the generic case |
+| Method | How it fits in the generic case |
 |-------|--------------------------------------|
-| **METHOD.001** (Time Tracking) | The "My Work" project covers your main professional activity, whatever it is. The "Personal Projects" project covers anything that is neither work nor leisure. The "Leisure" project is the third layer and connects to METHOD.006. |
-| **METHOD.003** (Slow Reading) | Focus on one textbook, guide, or book in your field. Use two screens: one for reading and one for notes. Unlike casual reading, you read at your workspace and take notes rather than reading just out of interest. |
-| **METHOD.004** (Writing) | Keep a "My Drafts" table and prepare pieces for a community or a personal blog. The genre does not matter. What matters is writing regularly and revising drafts in iterations. |
-| **METHOD.005** (Verbalization) | Use it in community discussions, meetings with colleagues or clients, and conversations where you explain something to family members. Prepare the concepts you plan to use in advance. |
-| **METHOD.006** (Leisure) | Use a "My Practices" table, the seven principles (METHOD.006), a calendar of leisure activities, and a sleep schedule. |
-| **METHOD.007** (Environment) | Your Environment includes people (family, colleagues, communities), information streams (feeds, subscriptions, channels), and the physical places where you work and live. |
-| **METHOD.008** (Strategizing) | Use Strategizing sessions for related work projects and personal goals. The six stages provide a framework that works in any Domain. |
-| **METHOD.009** (Planning) | Keep a weekly time budget, a weekly plan, and a daily plan. Use any tool: Google Calendar, Todoist, or a paper notebook. What matters is planning regularly. |
+| **METHOD.001** (Time Accounting) | Use the “My Work” project for your main professional activity, whatever it is. Use “Personal Projects” for anything that is neither work nor leisure. “Leisure” is the third layer (see METHOD.006). |
+| **METHOD.003** (Systematic Slow Reading) | Focus on one textbook, guide, or book in your field. Use two screens: one to read and one to take notes. Unlike casual reading, you do this at your workspace and take notes rather than reading just out of interest. |
+| **METHOD.004** (Thinking in Writing) | Keep a “My Drafts” table and prepare drafts for a community or a personal blog. The genre does not matter. What matters is writing regularly and revising your drafts. |
+| **METHOD.005** (Thinking by Speaking) | Use community discussions, meetings with colleagues or clients, or conversations where you explain something to family members. Prepare the concepts you plan to use in advance. |
+| **METHOD.006** (Leisure Organization (echeloned leisure)) | Keep a “My Practices” table, follow the seven principles in METHOD.006, and maintain a calendar of leisure activities and a sleep schedule. |
+| **METHOD.007** (Environment Formation (conscious shaping of one's social surroundings)) | Your environment includes people (family, colleagues, communities), information streams (feeds, subscriptions, channels), and the physical spaces where you work and live. |
+| **METHOD.008** (Strategizing) | Apply strategizing sessions to similar work projects and to personal goals. The six stages provide a universal framework that does not depend on the domain. |
+| **METHOD.009** (Planning) | Keep a weekly time budget, a WeekPlan, and a DayPlan. Use any tool, such as Google Calendar, Todoist, or a paper notebook. What matters is planning regularly. |
 
 ---
 
-## Examples by Mastery stage (universal)
+## Examples by stage (universal)
 
 ### Stage 2 (Practitioner)
 
-- Rhythm: 3–5 Pomodoro sessions per week in the "Learning" project.
-- A common Constraint is `cp.rhy` or `cp.skl`: everyday demands eat into development time, and any extra demand disrupts the rhythm.
-- First breakthrough: METHOD.001 shows that trying to "study whenever there is time" yields zero hours of study per week. Scheduling "3 slots × 25 minutes at specific times" yields 1.5 hours. The difference is setting specific times.
-- First Seed for METHOD.004: write 1–2 paragraphs on "what I am most dissatisfied with right now and what I am trying to do about it."
+- Rhythm: 3–5 pomodoros per week in the “Learning” project.
+- A common bottleneck is `cp.rhy` or `cp.skl`: daily life eats into self-development time, and any outside demand disrupts the rhythm.
+- First breakthrough: METHOD.001 shows that “study whenever there is time” results in 0 hours of study per week. “Schedule three 25-minute slots at specific times” results in 1.5 hours. The difference is setting specific times.
+- First draft for METHOD.004: write 1–2 paragraphs on “what I am most dissatisfied with right now and what I am trying to do about it.”
 
 ### Stage 3 (Systematic)
 
-- Daily Practice is part of the routine. The rhythm does not depend on your mood.
-- First iteration of METHOD.007: the "My Environment" table usually reveals channels people are reluctant to reconsider, such as family chats, news feeds, and groups they joined long ago. Revisiting these channels often prompts the first outward shift.
-- Community publishing: prepare one Seed per week for a single community. Look for a growing audience or more feedback.
+- Daily practice is part of the routine. The rhythm does not depend on mood.
+- First iteration of METHOD.007: the “My Environment” table usually highlights channels that are hard to reconsider, such as family chats, news feeds, and old groups. Rethinking these channels often prompts the first shift toward engaging with the wider world.
+- Community publishing: prepare one draft each week for one community. Look for growth in readership or feedback.
 
 ### Stage 4 (Disciplined)
 
-- Keep three active projects in your personal Development Trajectory. In the generic case, they often cover:
-  1. **Professional work:** a project in your current Role with a visible result within three to six months.
-  2. **Role development:** learn a new area, such as methodology, a new profession, or a related Domain.
-  3. **Community and contribution:** give talks, publish, mentor, or take part in initiatives.
-- Community: methodology clubs, groups in your field, or any group of like-minded people who meet regularly around a shared purpose.
-- Outward shift: from "I do my job" to "I contribute to something bigger than myself."
+- Three active projects on your development trajectory. In the generic case, they often look like this:
+  1. **Professional:** a project in your current role with a visible result in three to six months.
+  2. **Role development:** learn a new methodology, a new profession, or an adjacent domain.
+  3. **Community/contribution:** give talks, publish, mentor, or take part in initiatives.
+- Community: methodology clubs, professional groups, or any lasting group of like-minded people with a shared purpose.
+- Shift outward: from “I do my job” to “I help work on something bigger than myself.”
 
 ---
 
-## How to explain each Phase
+## How to explain each phase
 
 | Phase of the arc | Universal explanation |
 |-----------|--------------------------|
-| "I am a System" | "You usually think about yourself in terms of mood, how busy you are, or how much energy you have. These are all states of one System you can manage. But first you need to observe yourself as a System: use a tracker and pay attention to your sleep and time slots. Otherwise, you have nothing to work with." |
-| "My Environment affects me" | "When your development stalls, the problem is usually not you. It is the Environment that keeps you in the same patterns. The people you talk to every day, the channels you read, and the space where you work are parts of your System, not just background." |
-| "The world is a System, and I act within it" | "You stop being someone things happen to and start doing things that shape the world. Your actions do more than respond to circumstances: they help shape what the world looks like tomorrow. This is not a grand claim. It is a practical mindset." |
+| “I am a system” | “You usually think about yourself in terms of mood, workload, and energy level. These are all states of one system that you can manage. But you cannot manage what you do not observe. Start by using a tracker and paying attention to your sleep and scheduled slots.” |
+| “My environment shapes me” | “When people get stuck in their development, the problem is often not the person but an environment that reinforces the same patterns. The people you talk to every day, the channels you read, and the space you work in are part of your system. They are not just the backdrop.” |
+| “The world is a system, and I act within it” | “Instead of just letting things happen to you, you start shaping what happens. Your actions do more than respond to circumstances: they help shape the world you will live in tomorrow. That is not a lofty slogan. It is a practical way to approach your work.” |
 
 ---
 
-## Common beliefs in the generic case
+## Common memes in the generic case
 
-- *"Self-development is for people who have time"* — this reverses cause and effect. You make time by establishing a rhythm, not the other way around.
-- *"I need to sort out work first, then I can work on myself"* — this puts development off indefinitely. Start with the work you already do: apply METHOD.001 to the "My Work" project in your tracker.
-- *"I already know a lot. I have nothing left to learn"* — you have completed Stage 1 but have not started Stage 2. The Dissatisfaction list in METHOD.008 usually brings you back down to earth. Listing 10 or more Dissatisfactions quickly shows you what you still need to learn.
-- *"These Methods are for IT people, young people, gurus, or someone else"* — this stops you from starting. The Methods help you pay regular attention to your own development, regardless of your Domain.
+- *“Self-development is for people who have time”* — this reverses cause and effect. Time becomes available once you establish a rhythm, not before.
+- *“I need to get work under control before I can work on myself”* — this puts self-development off indefinitely. The way forward is to apply METHOD.001 to the work you already do. Start with a “My Work” project in your tracker.
+- *“I already know a lot. I have nothing left to learn”* — stage 1 is complete, but stage 2 has not started. METHOD.008 (the Dissatisfaction List) usually provides a reality check. Listing 10 or more dissatisfactions quickly shows what you need to learn.
+- *“These methods are only for IT people / young people / gurus / someone else”* — this stops you from getting started. The methods are about paying regular attention to yourself, regardless of your domain.
 
 ---
 
-## How the Skill adds the insert to the Profile
+## How the skill adds the insert to the profile
 
-When the Skill assembles `profile.md`, it adds this section:
+When it assembles `profile.md`, the skill adds this section:
 
 ```markdown
-## Work Context
+## Work context
 
-We will clarify your main Domain in your first conversation with Claude Code.
-For now, use this general framework:
+Use the universal framework for now. Clarify your main domain in your first
+conversation with Claude Code:
 
 - Main work: {domain.work_type} (fill this in when you are ready).
-- Main development focus: {domain.focus_area} (what you want to learn
-  or improve).
+- Main development focus: {domain.focus_area} (what you want to learn or improve).
 
-Fit the self-development Methods into the work you already do, whatever
-it is. Tell Claude Code what your work actually involves, and it will
-rewrite the guide's core files to fit that context.
+Fit the Self-Development Methods into the work you already do, whatever it is.
+Describe your actual work context in the Claude Code chat. The skill then
+rewrites the guide's core files to fit that context.
 ```
 
 ---
 
-## When to switch away from generic
+## When to switch from generic
 
-- The pilot describes their work as "software development, analytics, architecture, product management, or IT consulting" → switch to `domain-knowledge-worker.md`.
-- The pilot describes their work as "management," "entrepreneurship," or "methodology" outside IT → stay with generic for now. A specialized domain template is planned.
-- The pilot does not answer the Domain question and asks to use generic → stay with generic. This is a valid choice.
+- If the practitioner describes their work as “development, analytics, architecture, product management, or consulting in IT” → switch to `domain-knowledge-worker.md`.
+- If the practitioner describes their work as “management,” “entrepreneurship,” or “methodology” without an IT context → keep generic for now. A specialized domain insert is planned.
+- If the practitioner does not answer the domain question and asks to use generic → keep generic. It is a valid choice.
 

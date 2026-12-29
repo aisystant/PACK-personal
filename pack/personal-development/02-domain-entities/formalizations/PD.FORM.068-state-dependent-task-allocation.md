@@ -9,37 +9,32 @@ related:
   - PD.FORM.010
 status: active
 subtype: formalization
-summary: 'State-Based Task Allocation: maps the 0–5 productive state scale to allowed
-  task types'
+summary: 'Task Allocation by State: rules for using the level table in PD.FORM.038
+  §2 to choose a task'
 type: domain-entity
 ---
 
-# Formalization: State-Based Task Allocation
+# Formalization: Task Allocation by State
 
 ## 1. Definition
 
-This rule maps each level of the productive state scale (0–5) to the task types allowed at that level. The principle is simple: task difficulty must not exceed your current cognitive capacity. Breaking this rule leads to errors, frustration, and further decline.
+This rule matches each level on the Productive State Scale (0–5) to the types of tasks you can take on at that level. Choose a task that does not exceed your current cognitive capacity. If you exceed it, you make more mistakes, feel frustrated, and deepen the slump.
 
 ## 2. Model
 
-| State | Level | Allowed tasks | Not allowed | Priority |
-|-------|-------|---------------|-------------|----------|
-| **Peak** | 5 | Any new or complex task: architecture, strategy, creative work, or mastering a new method | — | Important, cognitively demanding tasks |
-| **Functional** | 4 | Important tasks: complex assignments, deep reading, writing code, and making decisions | Putting off important tasks in favor of routine work | Important tasks |
-| **Satisfactory** | 3 | Day-to-day work: routine tasks, communication, familiar assignments, and keeping processes running | Making critical decisions | Routine work and process support |
-| **Decline** | 2 | Simple tasks only: sorting, tidying, and administrative tasks | Complex decisions and new projects | Recovery and simple tasks |
-| **Failure** | 1 | Bare minimum: routine tasks that require no cognitive effort | Anything that requires concentration | Recovery |
-| **Critical** | 0 | STOP. Basic care only: sleep, food, and safety | Any work activity | Survival and recovery |
+The table in [PD.FORM.038 §2](./PD.FORM.038-productive-state-scale.md) shows which tasks suit each level and which to avoid. This section covers only how to use the table.
 
-### How to apply the rule
+### Rules for using the table
 
-- Assess your state before starting a work slot. Pause for a quick check-in or use a self-assessment.
-- At level 2 or below, prioritize recovery over tasks.
-- If you make no progress on a task for 30 minutes, reassess your state.
+- Assess your state before the slot begins. Pause to check in with yourself or use a self-assessment.
+- At level 2 or below, prioritize recovery. At level 2, recovery itself is what is urgent for you. The only exception is a task that is urgent for others and cannot wait, as specified in PD.FORM.038 §2.
+- If you make no progress on the task for 30 minutes, reassess your state.
 
 ## 3. Related documents
 
-- [PD.FORM.038](./PD.FORM.038-productive-state-model.md) — Productive State Model
-- [PD.PRINC.031](../../01-domain-contract/01B-distinctions.md#princ031) — State-Guided Work Principle
-- [PD.FORM.010](./PD.FORM.010-task-types.md) — Task Type Taxonomy
+- [PD.FORM.038](./PD.FORM.038-productive-state-scale.md) — Productive State Scale
+- [PD.PRINC.031](../../01-domain-contract/01B-distinctions.md#princ031) — Principle of Working Within Your Current State
+- [PD.FORM.010](./PD.FORM.010-task-types.md) — Task Typology
+
+> On 26 December 2026, the author decided to consolidate the level table in PD.FORM.038 §2.
 

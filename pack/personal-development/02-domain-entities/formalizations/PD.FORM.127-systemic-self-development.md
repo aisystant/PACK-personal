@@ -6,8 +6,8 @@ related:
   uses: []
 status: draft
 subtype: formalization
-summary: A project-based method for developing yourself as a System through iterations
-  and increments
+summary: A project-method for developing yourself as a system through iterations and
+  increments
 type: domain-entity
 ---
 
@@ -15,7 +15,7 @@ type: domain-entity
 
 ## 1. Definition
 
-Systemic Self-Development is a project-based Method for developing yourself as a System through iterations and increments. It is neither self-help nor coaching. Parent concept: U.Method.
+Systemic Self-Development is a project-method for developing yourself as a system through iterations and increments. It is neither self-help nor coaching. Parent concept: U.Method.
 
 ## 2. Related Documents
 

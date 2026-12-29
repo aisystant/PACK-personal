@@ -1,35 +1,37 @@
 ---
-created: 2026-12-16
 id: PD.WP.032
-last_updated: 2026-12-16
-name: Description of the Target Mastery for Teaching Others
+name: Target Mastery Card for Teaching Others
+aliases:
+- Target Mastery Description for Teaching Others
 name_en: Target Mastery Description for Teaching Others
+type: work-product
+status: draft
+summary: Describes which way of working another person can apply, under what conditions,
+  and what results show mastery.
+created: 2026-12-16
+last_updated: 2026-12-28
+source: LR.WPP.07
 related:
   see_also:
   - PD.METHOD.070
   - PD.FORM.139
-source: LR.WPP.07
-status: draft
-summary: Describes which method another person can use, under what conditions, and
-  what results demonstrate mastery.
-type: work-product
 ---
 
-# [PD.WP.032] Description of the Target Mastery for Teaching Others
+# [PD.WP.032] Target Mastery Card for Teaching Others
 
 ## Definition
 
-Describes which method another person can use, under what conditions, and what results demonstrate mastery.
+Describes which way of working another person can apply, under what conditions, and what results show mastery.
 
-## How to produce and use it
+## How to create and use the card
 
-Related method: [Work Product Formulation (PD.METHOD.070)](../03-methods/PD.METHOD.070-work-product-formulation.md). State the result in terms of observable evidence. The Description of Your Own Method (PD.WP.029) serves as input.
+Related method: [Work Product Formulation (PD.METHOD.070)](../03-methods/PD.METHOD.070-work-product-formulation.md). The result statement specifies what observable evidence to look for. The Method Card (PD.WP.029) serves as input.
 
-The person presents the result during a mastery assessment based on the Personal Development Program model. This card defines when the Work Product is ready. The criteria for awarding a Mastery stage are separate.
+The person presents the result during a mastery assessment based on the Personal Development (LR) program model. The card specifies how to tell when the work product is ready. The program describes the conditions for awarding a stage separately.
 
 ## Readiness criteria
 
-- Identify the method, the class of situations in which it applies, and the support allowed when using it.
-- Specify an observable result, quality criteria, and an example of a typical error.
-- Describe how to check that the person can independently apply the method in a different situation of the same class.
+- The card names the way of working, the class of situations it applies to, and the support the person may use.
+- The card specifies an observable result, its quality criteria, and an example of a typical error.
+- The card describes a check in a different situation of the same class, where the person applies the same way of working independently.
 

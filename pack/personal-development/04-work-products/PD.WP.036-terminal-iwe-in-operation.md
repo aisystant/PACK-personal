@@ -10,7 +10,7 @@ related:
   - PD.FORM.139
 source: LR.WPP.11
 status: draft
-summary: A working personal AI environment that a person uses to carry out tasks from
+summary: A working personal AI environment that lets a person carry out tasks from
   a terminal. A record of one verifiable work cycle shows that the environment works.
 type: work-product
 ---
@@ -19,21 +19,21 @@ type: work-product
 
 ## Definition
 
-A working personal AI environment that a person uses to carry out tasks from a terminal. A record of one verifiable work cycle shows that the environment works.
+A working personal AI environment that lets a person carry out tasks from a terminal. A record of one verifiable work cycle shows that the environment works.
 
-## How to obtain and use it
+## How to set it up and use it
 
-Related Method: [Using AI as an Exoskeleton (PD.METHOD.091)](../03-methods/PD.METHOD.091-ai-as-exoskeleton.md). This Method defines the person's Role in the work cycle. The Deployment procedure depends on the owner's Environment.
+Related method: [Using AI as an Exoskeleton (PD.METHOD.091)](../03-methods/PD.METHOD.091-ai-as-exoskeleton.md). This method defines the person's role in the work cycle. The deployment procedure depends on the owner's environment.
 
-The person presents the result during a Mastery Assessment based on the Personal Development Program model. This card defines the readiness criteria for the Work Product. The criteria for awarding a Mastery stage appear separately.
+The person presents the result during a mastery check under the Personal Development (LR) program model. This card defines the readiness criteria for the work product. The program defines the criteria for awarding a stage separately.
 
 ## Readiness criteria
 
-- From the terminal, the person opens the work context, completes a real task, and saves the result somewhere they can access it.
-- The person can show what they asked the AI to do, what the AI did, what result it produced, and how they checked it themselves. One successful program run does not meet the acceptance criteria.
-- The person resumes work from the saved state after an interruption. With the owner's consent, the Verifier needs only anonymized evidence.
+- From the terminal, the person opens the work context, carries out a real task, and saves the result somewhere they can access it.
+- The person can show what they asked the AI to do, what the AI did, the result, and how they checked it themselves. A single successful program run is not enough for acceptance.
+- After an interruption, the person resumes work from the saved state. De-identified evidence is sufficient for the reviewer, provided the owner consents to sharing it.
 
 ## Related descriptions
 
-- The [Description of Your Own AI Environment] (PD.WP.027) documents the tools and typical tasks.
+- The Personal AI Environment Passport (PD.WP.027) describes the tools and typical tasks.
 

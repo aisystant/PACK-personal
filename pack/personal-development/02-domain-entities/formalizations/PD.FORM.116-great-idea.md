@@ -12,8 +12,8 @@ related:
   - PD.FORM.003
 status: draft
 subtype: formalization
-summary: A broad idea that guides personal development and activity over the long
-  term. ≠ a goal, ≠ a plan, ≠ a dream
+summary: A big idea that sets the long-term direction for personal development and
+  activity. ≠ goal, ≠ plan, ≠ dream
 trust: 2
 type: domain-entity
 valid_from: 2026-05-19
@@ -23,46 +23,46 @@ valid_from: 2026-05-19
 
 ## 1. Definition
 
-A **Great Idea** is a broad idea that guides personal development and activity over years, decades, or a lifetime.
+A **great idea** is a big idea that sets the direction for personal development and activity over years, decades, or a lifetime.
 
-A Great Idea:
-- Sets a direction without specifying the route
-- Requires agency to put into practice
+A great idea:
+- Sets the direction without specifying the route
+- Requires agency to put it into practice
 - Brings together overarching goals, family, worldview, and life trajectory
 
 ## 2. Distinctions
 
 | What it is | What it is not |
-|-----|--------|
-| A Great Idea sets a direction for development | ≠ a specific goal (a goal is a destination; the idea sets a direction) |
-| A Great Idea takes a long-term view | ≠ a plan (a plan spells out the details; the idea inspires) |
-| A Great Idea requires resources and Mastery | ≠ a dream (a dream has no path to realization) |
-| A Great Idea can evolve | ≠ a dogma (a fixed belief) |
+|------------|----------------|
+| A great idea sets the direction for development | ≠ a specific goal (a goal is a destination; an idea sets a direction) |
+| A great idea is long-term | ≠ a plan (a plan spells out the details; an idea inspires) |
+| A great idea requires resources and mastery | ≠ a dream (a dream has no path to realization) |
+| A great idea can evolve | ≠ a dogma (a fixed belief) |
 
 ## 3. Components
 
-A Great Idea intersects with:
-- **Overarching Goal** — a specific, large-scale outcome that follows from the idea
+A great idea connects with:
+- **Overarching goal** — a specific, large-scale outcome that follows from the idea
 - **Family** — a context in which you can put the idea into practice
-- **Worldview** — the frame you use to interpret the idea
-- **Life Trajectory** — the path you follow to put the idea into practice
+- **Worldview** — the frame through which you interpret the idea
+- **Life trajectory** — the path along which you put the idea into practice
 - **Agency** — the ability to act in line with the idea
-- **Life Mastery** — the foundation for sustained progress
+- **Life mastery** — the foundation for making steady progress
 
-## 4. Relationships
+## 4. Links
 
-- **Happiness** (PD.FORM.115) — a Great Idea provides a lasting sense of meaning and happiness
-- **Agency** (PD.FORM.113) — without agency, the idea remains unrealized
-- **Strategizing** (PD.METHOD.008) — the Method for turning a Great Idea into concrete Steps
-- **Learner Stages** (PD.FORM.003) — at the Proactive stage, the learner makes the Great Idea explicit and can manage it
-- **Personal Caliber** (PD.CHR.007) — a person's caliber limits the scale of their idea
+- **Happiness** (PD.FORM.115) — a great idea provides a lasting source of meaning and happiness
+- **Agency** (PD.FORM.113) — without agency, the idea never becomes reality
+- **Strategizing** (PD.METHOD.008) — the method for turning a great idea into concrete steps
+- **Learner stages** (PD.FORM.003) — at the Proactive stage, you make your great idea explicit and can manage it
+- **Personal caliber** (PD.CHR.007) — your personal caliber limits the scale of the idea
 
 ## 5. Formation
 
-To form a Great Idea:
-1. Identify sources of Dissatisfaction (what is wrong in the world or in yourself)
-2. Envision a possible future (what things could be like)
-3. Check whether the idea aligns with your values and worldview
-4. Turn the idea into concrete Steps through Strategizing (PD.METHOD.008)
-5. Revise the idea as your Mastery grows and you gain resources
+To form a great idea:
+1. Recognize your dissatisfactions: what is wrong in the world or in yourself?
+2. Envision a possible future: what could be different?
+3. Check whether the idea aligns with your values and worldview.
+4. Turn the idea into concrete steps through strategizing (PD.METHOD.008).
+5. Refine the idea as your mastery grows and your resources increase.
 

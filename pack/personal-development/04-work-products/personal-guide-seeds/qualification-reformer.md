@@ -8,16 +8,16 @@ related:
   - PD.FORM.087
   - PD.FORM.089
 status: active
-summary: 'Draft guide for the Reformer qualification level (PD.QUAL.001 L7): transforming
+summary: 'Guide draft for the Reformer qualification degree (PD.QUAL.001 L7): transforming
   contexts, creating new approaches, and influencing the community. Use the qualification
-  level, not the learning stage, as the benchmark.'
+  degree as the reference point, not the learning stage.'
 type: work-product-seed
 valid_from: 2026-06-28
 ---
 
 # Draft: Reformer (L7 qualification, PD.QUAL.001)
 
-> **Use the qualification level, not the learning stage, as the benchmark.** A Reformer is no longer a “Learner who is finding a rhythm.” Reformers earn their qualification through results: the systems they create, the new approaches they develop, and their influence on the community. The main work at this level is **transforming contexts**: changing the system in which others work, not making improvements within it.
+> **Use the qualification degree as the reference point, not the learning stage.** A Reformer is no longer a "learner building a rhythm." Reformers earn the qualification by delivering results: creating systems, developing new approaches, and influencing the community. The main work at this level is **transforming contexts**: changing the system other people work in, not making improvements within it.
 
 ---
 
@@ -25,19 +25,19 @@ valid_from: 2026-06-28
 
 ### Qualification profile
 
-- **Level:** Reformer (PD.QUAL.001, L7 on the European Qualifications Framework, EQF). Only Public Figure (L8) ranks higher.
-- **Autonomy at this level:** Transform contexts. Make decisions that change the rules for entire communities or fields of practice, not just for your own projects.
-- **Evidence of qualification:** New approaches and Methods that others use, and influence on the community through talks, schools, or changes in practice.
-- **Learning stage (secondary signal):** `{learner-stage}` helps you spot a gap in the Learner Role (see “Connection to Personal Development” below). It is not the main benchmark.
+- **Degree:** Reformer (PD.QUAL.001, L7 in the European Qualifications Framework, EQF). Only Public Figure (L8) ranks higher.
+- **Autonomy at this level:** Transform contexts. Make decisions that change the rules for entire communities or fields, not just for your own projects.
+- **Evidence for this level:** New approaches and methods that others use, and influence on the community through talks, schools, or changes to established practices.
+- **Learning stage (secondary signal):** `{learner-stage}` helps you spot gaps in how you perform the learner role (see "Link to Personal Development" below). Do not use it as your primary reference point.
 
 ### Target rhythm
 
-- Time is no longer the main lever. The Reformer's lever is **choosing which context to transform**: one well-chosen context matters more than a dozen improvements.
-- Sustain your rhythm with a portfolio of initiatives that influence the community, not by counting Pomodoros.
+- Time is no longer the main lever. Your leverage as a Reformer comes from **choosing which context to transform**: one well-chosen context matters more than a dozen improvements.
+- Sustain your rhythm with a portfolio of initiatives that influence the community, not by counting pomodoros.
 
 ### Quarterly success metric
 
-Measure **a shift in context**, not hours or output volume. Has a new practice, approach, or norm emerged that others now use? The test: can you name specific people or teams that work differently because of what you did?
+Measure **a shift in context**, not hours or volume. Does a new practice, approach, or norm exist that others adopt? The test: can you name specific people or teams who now work differently because of your efforts?
 
 ---
 
@@ -45,21 +45,21 @@ Measure **a shift in context**, not hours or output volume. Has a new practice, 
 
 ### Perspective at this level
 
-**“I do not change a system. I change the context in which systems operate.”**
+**"I do not change the system. I change the context in which systems operate."**
 
-A Reformer sees that the existing rules limit what improvements can achieve. The next move is to work one level up and reshape the context: the Domain Ontology, accepted Methods, or the community's quality criteria.
+A Reformer sees that the existing rules limit what can improve within them. The next move is to go up a level and reshape the context: the domain ontology, the accepted methods of work, and the community's quality criteria.
 
-**What to reinforce:**
-- “I measure results not by projects, but by changes in how others work.”
-- “Transforming a context takes allies: a reform does not stick if I do it alone.”
-- “A new approach that the community does not adopt is a personal hobby, not a reform.”
+**Ideas to reinforce:**
+- "I measure results by changes in how others work, not by projects."
+- "Transforming a context takes allies: a reform does not stick if I work alone."
+- "A new approach that the community does not adopt is a personal hobby, not a reform."
 
-**A common thought pattern to question at this level:**
-- *“I already know the right way. I just need to do it.”* Being right is not the test of reform. The test is whether **the context in which other people work actually changes**. Without checking whether others adopt the approach, Reformers can mistake their own clarity for a change in the world.
+**Typical meme to challenge at this level:**
+- *"I already know what is right. I just need to do it."* Being right does not make it a reform. What matters is whether **the context other people work in actually changes**. If you do not check whether others adopt the approach, you can mistake your own clarity for a change in the world.
 
-### Connection to Personal Development (light, secondary)
+### Link to Personal Development (gentle, secondary)
 
-A high qualification does not remove the Learner Role. If there is a real setback in your learning, such as dwindling energy or a broken rhythm, it can make reform harder to sustain. In that case, the guide **gently** suggests one Personal Development Method for the current bottleneck: `cp.rhy`, `cp.skl`, `cp.wld`, or `cp.int`. It does so only when evidence confirms that bottleneck, not by default.
+An advanced qualification does not remove the learner role. If you see a real setback in your learning, such as depleted resources or a breakdown in rhythm, it weakens your ability to sustain a reform over time. In that case, the guide **gently** suggests one Personal Development (LR) method for the current bottleneck: `cp.rhy`, `cp.skl`, `cp.wld`, or `cp.int`. It makes a suggestion only if you confirm the bottleneck. It does not pick one by default.
 
 ---
 
@@ -67,50 +67,50 @@ A high qualification does not remove the Learner Role. If there is a real setbac
 
 ### Levers at the Reformer level
 
-1. **Choosing a context to transform** — the main Method. Of all the contexts where you can act, choose the one whose transformation offers the greatest leverage for the community. Here, Strategizing (METHOD.008) asks “Which community practice should I change?” rather than “Which of my projects should I move forward?”
-2. **Creating a transferable approach** — document or package a new Method so someone else can use it without you, for example as a guide, a school, a tool, or a Pack. Apply Thinking Through Writing and Verbalization (METHOD.004/005) at the level of Mastery.
-3. **Building a coalition for change** — people make reform stick. Shaping Your Environment (METHOD.007) now applies at the community level: decide whom to involve so people can repeat the new practice without you.
+1. **Choosing a context to transform** is the main method. Of all the contexts you can act in, choose the one where a shift gives the community the greatest leverage. Strategizing (METHOD.008) asks, "Which practice in the community should I change?" not "Which of my projects should I move forward?"
+2. **Creating a transferable approach.** Document or package the new method so someone else can use it without you. Use a guide, a school, a tool, or a pack. Apply Thinking in Writing and Thinking by Speaking (METHOD.004/005) at your mastery degree.
+3. **Building a coalition for change.** People make the reform stick. Apply Environment Formation (conscious shaping of one's social surroundings) (METHOD.007) at the community level: who needs to get involved so the practice continues without you?
 
-### Assignment with a Mentor (IWE)
+### Assignment with a mentor (IWE)
 
-> Use `_assignment-form.md`. At the Reformer level, the assignment is not about “identifying a system,” which is a basic skill. It is about **checking whether you are transforming the context rather than making improvements within the old one**.
+> Use `_assignment-form.md`. At the Reformer level, the assignment is not about "identifying a system." That is a baseline skill. The assignment **checks whether you are transforming the context rather than making improvements within the old one**.
 
-1. **Describe what you are doing.** Describe the context you are changing now: what practice, norm, or Ontology the community used before your intervention and what it is becoming. Name the people who work in this context and explain exactly what changes for them.
-2. **Work with your Mentor.** Ask your IWE: “Here is the context I am changing, and here is what I think the transformation is. Check whether I am changing the context itself by creating new rules for others, or making improvements within the existing rules. Where do I mistake one for the other?”
-3. **Record it privately** — always save a before-and-after description of the context in `history/`.
-4. **Check.** Ask your Mentor to find the weak point: “Where will my reform fail to stick without me? What have I missed in helping the community adopt it?” With FPF, the Mentor can distinguish your own clarity from an actual shift in context.
-5. **Share it publicly (optional, if it is not confidential).** Share a public v0.1 draft of the approach with your club or community and note that “v0.2 is coming.” For a Reformer, this also tests whether others pick up the approach. If the reform is confidential, keep working privately with your Mentor.
+1. **Describe what you are doing.** Describe the context you are changing. What practice, norm, or ontology did the community use before you intervened, and what is it becoming? Name the people who work in that context and say exactly what is changing for them.
+2. **Work with your mentor.** Ask your IWE: "Here is the context I am changing, and here is what I think counts as a transformation. Check whether I am changing the context itself by introducing new rules for others, or improving something within the existing rules. Where am I mistaking one for the other?"
+3. **Record it privately.** Always save a before-and-after description of the context in `history/`.
+4. **Check your assumptions.** Ask your mentor to find the weak point: "Where will my reform fail to stick without me? What step toward adoption in the community have I missed?" A mentor supported by FPF can distinguish your own clarity from a real shift in context.
+5. **Share it publicly (optional, if it is not confidential).** Post a public v0.1 draft of your approach in a club or community, with a note that v0.2 is coming. For a Reformer, this also tests whether others pick up the approach. If the reform is confidential, keep working on it privately with your mentor.
 
 ---
 
 ## Block → weekly/<year-week>.md (first week)
 
-### Weekly hypothesis
+### Hypothesis for the week
 
-“Of all the contexts in which I act, context X offers the greatest leverage for the community. This week's hypothesis: if I put my approach to X into a form others can use and involve one or two allies, I will see the first sign that the practice can continue without me. The test: someone uses the approach in their own work, and I can show it.”
+"Of all the contexts I work in, context X gives the community the greatest leverage. My hypothesis for the week: if I document a transferable approach to X and involve one or two allies, I will see the first sign that others can use the practice without me. The test: someone applies the approach in their own work, and I can show it."
 
 ### Expected homework
 
-- A before-and-after description of the context (assignment with a Mentor).
-- One Artifact that others can use: a guide, a tool, or a Pack entry.
-- The name of at least one ally helping others adopt the approach.
+- A before-and-after description of the context (the assignment with your mentor).
+- One transferable artifact ready for others to use (a guide, a tool, or a pack entry).
+- The name of at least one ally who is helping others adopt the approach.
 
 ---
 
 ## Block → daily/<date>.md (first day)
 
-### Daily tactics
+### Tactics for the day
 
-- Set aside one slot for the main lever: choose a context or put a transferable approach into a form others can use. Do not spread your attention across current projects.
-- Make a daily entry in `history/`: what context shifted today, even slightly, and who took part?
+- Set aside one slot for the main lever: choosing the context or documenting a transferable approach. Do not spread your attention across current projects.
+- Write a daily entry in `history/`: Which context shifted today, even slightly, and who took part?
 
 ### End-of-day chat question
 
-“Did today's action change the context for others, or did it improve my own work within the old rules? If it only improved my own work, what one move tomorrow would let me act at the level of the context?”
+"Did today's action change the context for others, or did it just improve my own work within the old rules? If it was the latter, what one move tomorrow could change the context itself?"
 
 ---
 
 ## Transition to Public Figure (L8)
 
-You are ready for L8 when the reform sustains itself without you and influences the culture of the field, not just one community. The benchmark then shifts from “transforming contexts” to “innovation and authority in the field” (PD.QUAL.001 L8).
+You are ready for L8 when the reform holds without you and influences the culture of the field, not just one community. The focus then shifts from "transforming contexts" to "innovation and authority in the field" (PD.QUAL.001 L8).
 

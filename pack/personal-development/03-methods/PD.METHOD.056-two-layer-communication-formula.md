@@ -8,10 +8,9 @@ name_en: Two-Layer Communication Formula
 related:
   context:
   - PD.METHOD.057
-  see_also: []
-summary: 'Three explicit layers: (1) deep layer — precision for internal consistency;
-  (2) communication hook — broad audience reach; (3) guardrail — required protection
-  against misreading, placed next to the hook.'
+summary: '''Three explicit layers: (1) the underlying layer ensures precision for
+  internal consistency; (2) the communication hook reaches a broad audience; (3) the
+  mandatory guardrail sits next to the hook and prevents misinterpretation.'''
 trust: high
 type: method
 valid_from: 2026-06-29
@@ -21,54 +20,54 @@ valid_from: 2026-06-29
 
 ## 1. Purpose
 
-Achieve both precision and reach. Keep the message internally consistent and clear to readers who know the subject, while using a vivid hook to reach a broad audience. Preserve the meaning and prevent misreading.
+Achieve both precision (internal consistency and clarity for informed readers) and reach (a memorable hook for a broad audience) without losing meaning or inviting misinterpretation.
 
 ## Forces
 
-_(Optional) The competing pressures this method balances._
+_(Optional) The competing pressures the method balances._
 
 | Force | Tension |
 |-------|---------|
-| Precision (Layer 1) ↔ reach (Layer 2) | The method aims for both precision and reach without losing meaning. The two layers compete. The method keeps both explicit rather than eliminating the tension. |
-| Vividness of the hook ↔ risk of misreading | Layer 2 is vivid, memorable, and potentially imprecise. The more vivid the hook, the greater the risk of misreading and the more work Layer 3 (the guardrail) has to do. |
-| Brevity ↔ required guardrail | Layer 3 is a required part of the formula. Every use of the hook needs an extra sentence, even when the message needs to be brief. |
+| Precision (Layer 1) ↔ reach (Layer 2) | The method aims for both precision and reach without losing meaning. These goals compete directly. The method keeps both layers explicit rather than eliminating the tension. |
+| Appeal of the hook ↔ risk of misinterpretation | Layer 2 is vivid and memorable but can be imprecise. The catchier the hook, the greater the risk that Layer 3 (the guardrail) must address. Strengthening one layer places more demands on the other. |
+| Brevity ↔ mandatory guardrail | Layer 3 is part of the formula, not an option. Every use of the hook requires an extra sentence. The need for brevity competes with the requirement to include the guardrail every time. |
 
-## 2. When to Use
+## 2. When to use it
 
-- The Concept is precise, but the wording is too dry to catch the reader's attention.
-- A vivid hook exists, but it invites a common misreading.
-- The positioning needs protection against a specific misreading.
+- The concept is precise, but dry wording does not catch the reader's attention.
+- You have a memorable hook, but readers can easily misinterpret it in a predictable way.
+- The positioning needs protection against a specific misinterpretation.
 
 ## 3. Pattern
 
-Three explicit layers, not two:
+Use three explicit layers, not two:
 
-**Layer 1 — Deep layer (source of truth).** A precise formulation that keeps the message internally consistent and provides a basis for decisions. It is not for a broad audience. Use it as the source of truth when interpretations conflict.
+**Layer 1 — Underlying layer (source of truth).** Use precise wording to maintain internal consistency and explain decisions. This layer is not for a broad audience. Refer to it when interpretations conflict.
 
-**Layer 2 — Communication hook.** A simplified formulation that reaches a broad audience. It is vivid, memorable, and potentially imprecise. Always pair it with Layer 3.
+**Layer 2 — Communication hook.** Use simplified wording to reach a broad audience. The hook is vivid and memorable, but it can be imprecise. Always pair it with Layer 3.
 
-**Layer 3 — Guardrail (required).** One sentence next to the hook that rules out a common misreading. It is a required part of the formula. Without it, readers can take the hook to mean the opposite of what the positioning intends.
+**Layer 3 — Guardrail (mandatory).** Put one sentence next to the hook to rule out a predictable misinterpretation. It is part of the formula, not an option. Without the guardrail, readers can take the hook to mean the opposite of the intended positioning.
 
 Example:
-- Layer 1: "One work leaves a structural trace of the Method in the Environment AND produces a Reflection on the Method"
-- Layer 2: "One Session, two results"
-- Layer 3: "Not multitasking, but a double output from one work"
+- Layer 1: “One instance of work leaves a structural trace of the method in the environment AND produces a reflection on the method.”
+- Layer 2: “One session, two results.”
+- Layer 3: “This is not multitasking. It is the double output of one instance of work.”
 
 ## Bias-Annotation
 
-_(Optional) Where the Practitioner's attention tends to drift. This does not duplicate "Failure Modes": that section describes what goes wrong; this one describes where attention drifts._
+_(Optional) Where the practitioner's attention tends to drift. This section does not repeat “Failure Modes”: that section describes what can go wrong, while this one describes where attention goes._
 
 | Bias | Direction of distortion |
 |------|--------------------------|
-| The hook gets too much weight and the guardrail too little | The writer focuses on polishing Layer 2 (the hook) because it is the most visible and persuasive layer. The writer treats Layer 3 (the guardrail) as optional even though the method explicitly requires it. |
-| The deep layer gets put off | While drafting, the writer gives too little weight to Layer 1 (the source of truth) and too much weight to the hook's immediate appeal. When interpretations conflict, the writer delays or skips consulting Layer 1, even though that is what it is for. |
+| The hook gets too much attention and the guardrail too little | The writer focuses on polishing Layer 2 (the hook) because it is the most visible and persuasive layer. The writer then treats Layer 3 (the guardrail) as optional, even though the method explicitly requires it. |
+| The underlying layer gets put off | While drafting, the writer prioritizes the hook's immediate appeal over Layer 1 (the source of truth). When interpretations conflict, the writer delays consulting Layer 1 or skips it entirely, even though that is what it is for. |
 
-## 4. Related Material
+## 4. Related entries
 
-- PD.METHOD.057 — Personal-vs-Product Brand Boundary Test (the guardrail must not make claims about the product)
-- distinctions.md: "Source of truth ≠ derived information"
+- PD.METHOD.057 — Personal-vs-Product Brand Boundary Test (the guardrail must not cross into product positioning)
+- distinctions.md: “Source of truth ≠ derived artifact”
 
 ---
 
-> 23 July 2026 — The card moved to an expanded format (Forces + Bias-Annotation). Format template: `pack/_template/03-methods/_method-card-template.md`.
+> On 23 July 2026, the card moved to the expanded format (Forces + Bias-Annotation). Format reference: `pack/_template/03-methods/_method-card-template.md`.
 

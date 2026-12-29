@@ -14,7 +14,7 @@ type: domain-entity
 
 ## 1. Definition
 
-Memetics is the discipline that studies cultural transmission through units of culture (memes). It is distinct from sociology and propaganda. Parent concept: U.Episteme.
+Memetics is the discipline that studies how culture spreads through units called memes. Memetics ≠ sociology, ≠ propaganda. Parent concept: U.Episteme.
 
 ## 2. Related Documents
 

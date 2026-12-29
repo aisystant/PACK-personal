@@ -13,9 +13,8 @@ related:
   - PD.D.099
 severity: major
 status: active
-summary: Framing development as sacrifice and giving up pleasure is an unproductive
-  meme. It discourages people from getting started and creates the false expectation
-  that development involves suffering.
+summary: Framing development as a sacrifice that means giving up pleasure is an unproductive
+  meme. It discourages people from getting started and makes them expect to suffer.
 type: meme-error
 ---
 
@@ -25,7 +24,7 @@ type: meme-error
 
 ## Definition
 
-An unproductive meme that frames development as sacrifice: "giving up pleasure," "no weekends," or "choosing suffering over enjoyment." It creates a false choice: either you enjoy life or you develop. Development as a lifestyle does not require giving up pleasure. It is itself a source of creative pleasure (D.096). This is one of the first unproductive memes to correct.
+This unproductive meme frames development as a sacrifice: "giving up pleasure," "having no weekends," or "choosing suffering over enjoyment." It presents a false choice: either you enjoy life or you develop. In fact, making development part of daily life does not mean giving up pleasure. Development is itself a source of creative pleasure (D.096). This is one of the first unproductive memes to correct.
 
 ---
 
@@ -37,33 +36,33 @@ An unproductive meme that frames development as sacrifice: "giving up pleasure,"
 
 ## Detection Test
 
-**How this error appears in speech and writing:**
+**How this error appears in speech or writing:**
 
 | Symptom | Example |
 |---------|---------|
-| Sacrifice language | "I gave up my weekends to study." |
-| Heroism framing | "You have to be disciplined and suffer through it." |
+| Sacrifice language | "I gave up my weekends to study" |
+| Heroism framing | "You have to be disciplined and suffer through it" |
 | Binary choice | "Should I enjoy life or develop?" |
-| Weekend exemption | "I study five days a week and take weekends off from development." |
-| Guilt about enjoyment | "I should be studying instead of relaxing." |
-| Admiration of suffering | "Real learners never rest." |
+| Weekend exemption | "I study five days a week and take weekends off from development" |
+| Guilt about enjoyment | "I should be studying instead of relaxing" |
+| Admiration of suffering | "Real learners never rest" |
 
-**Test question**: Does the person describe development as something to endure or as part of how they live? If they describe it as something to endure, this failure mode is active.
+**Test question**: Does the person describe development as something to endure or as part of everyday life? If they describe it as something to endure, this failure mode is present.
 
 ---
 
 ## Why This Is an Error
 
-| Aspect | Development-as-Sacrifice | Development-as-Lifestyle |
-|--------|--------------------------|--------------------------|
-| **Framing** | "Giving up pleasure" | "Gaining creative pleasure" |
-| **Schedule** | 2 hours × 5 days, weekends "off" | Daily attention, about 10 hours per week across all seven days |
-| **Sustainability** | Leads to burnout within weeks or months | Sustainable for years |
+| Aspect | Development as Sacrifice | Development as a Lifestyle |
+|--------|--------------------------|----------------------------|
+| **Framing** | "Giving up pleasure" | "Finding creative pleasure" |
+| **Schedule** | 2 hours × 5 days, with weekends off | About 10 hours a week, spread across all 7 days |
+| **Sustainability** | Leads to burnout within weeks or months | Can last for years |
 | **Entry barrier** | High ("I need to make sacrifices") | Low ("I just need to give it some attention each day") |
 | **Emotional tone** | Guilt, obligation | Interest, curiosity |
-| **Source of pleasure** | Treats pleasure as separate from development | Development itself provides creative pleasure (D.096) |
+| **Source of pleasure** | Treats development and pleasure as incompatible | Development itself is a source of pleasure (D.096) |
 
-The key correction is to spread about 10 hours of development across all seven days of the week rather than study for two hours on each weekday and treat the weekend as time off. The daily commitment is small. Development is a way of life, not a heroic feat. Framing it as sacrifice is unproductive. Framing it as a way of life that takes modest resources is productive.
+The key correction is to spread about 10 hours of development across **all 7 days** rather than devote two hours a day to it on weekdays and view weekends in terms of what you must give up. A modest daily investment makes development part of everyday life, not a heroic feat. The productive framing treats development as a lifestyle that does not demand extensive resources.
 
 ---
 
@@ -72,9 +71,9 @@ The key correction is to spread about 10 hours of development across all seven d
 | Cause | Description |
 |-------|-------------|
 | Cultural meme | Applying "no pain, no gain" to cognitive development |
-| School trauma | Associating learning with compulsion and boredom |
-| Five-day workweek framing | Treating development as "work" that stops on weekends |
-| Unfamiliarity with creative pleasure | Never experiencing the deep satisfaction of growing in Mastery |
+| Negative school experiences | Associating learning with compulsion and boredom |
+| Five-day workweek framing | Treating development as work that stops on weekends |
+| Unfamiliarity with creative pleasure | Not having experienced the deep satisfaction of growing in mastery |
 | Heroism culture | Admiring people who "sacrifice everything for success" |
 
 ---
@@ -83,21 +82,22 @@ The key correction is to spread about 10 hours of development across all seven d
 
 | Risk | Description |
 |------|-------------|
-| **Failure to start** | The person never begins because the perceived cost is too high |
-| **Early dropout** | The person starts with heroic effort and burns out in two to four weeks |
+| **Failure to start** | People never begin because they expect the cost to be too high |
+| **Early dropout** | People start with an unsustainable effort and burn out within 2–4 weeks |
 | **Weekend gap** | A two-day break each week disrupts continuity and makes it harder to resume |
-| **Guilt cycle** | Enjoying the weekend → feeling guilty about not developing → resenting development |
-| **Wrong recruitment** | The framing attracts people who equate suffering with progress and puts others off |
+| **Guilt cycle** | People enjoy their weekends, feel guilty about not developing, and begin to resent development |
+| **Recruiting for the wrong reasons** | The framing attracts people who equate suffering with progress and puts others off |
 
 ---
 
 ## Correction
 
-Frame development as a **daily lifestyle practice** that takes about 10 hours per week across all seven days:
-- It does not require giving up pleasure.
-- It does not require large resources or heroic effort.
-- It provides creative pleasure, which is deeper and more lasting than quick pleasure.
-- Like hygiene, it takes a small daily investment. It is not a project.
+Treat development as a **daily lifestyle practice**: about 10 hours a week, spread across all 7 days. It:
+
+- Does not require giving up pleasure
+- Does not demand extensive resources or heroic effort
+- Offers creative pleasure that runs deeper and lasts longer than quick pleasure
+- Works like hygiene: it takes a small daily investment rather than a separate project
 
 This is one of the **first unproductive memes to correct** in personal development programs.
 
@@ -109,9 +109,9 @@ This is one of the **first unproductive memes to correct** in personal developme
 |------|------|-------------|
 | Distinction | [PD.D.100](../01-domain-contract/01B-distinctions.md#d100) | Development as Lifestyle vs Course — the positive framing |
 | Distinction | [PD.D.096](../01-domain-contract/01B-distinctions.md#d096) | Quick Pleasure vs Creative Pleasure — development produces creative pleasure |
-| Distinction | [PD.D.099](../01-domain-contract/01B-distinctions.md#d099) | "Boring Life" vs Boredom — low-entropy lifestyle ≠ boring |
-| Distinction | [PD.D.092](../01-domain-contract/01B-distinctions.md#d092) | Productive Meme vs Unproductive Meme — this is a classic unproductive meme |
-| Formalization | [PD.FORM.001](../02-domain-entities/formalizations/PD.FORM.001-development-programs.md) | §4.1 describes the seven-day practice |
+| Distinction | [PD.D.099](../01-domain-contract/01B-distinctions.md#d099) | "Boring Life" vs Boredom — a low-entropy lifestyle is not necessarily boring |
+| Distinction | [PD.D.092](../01-domain-contract/01B-distinctions.md#d092) | Productive Meme vs Unproductive Meme — framing development as sacrifice is a classic unproductive meme |
+| Formalization | [PD.FORM.001](../02-domain-entities/formalizations/PD.FORM.001-development-programs.md) | §4.1 describes development as a seven-day practice |
 
 ---
 
@@ -119,9 +119,9 @@ This is one of the **first unproductive memes to correct** in personal developme
 
 | Method | When to Apply |
 |--------|---------------|
-| Language audit | During Onboarding: Does the person use sacrifice language? |
-| Meme check | In the first session: "What do you expect development to feel like?" |
-| Weekend pattern | After two weeks: Does the person take two-day breaks? |
+| Language audit | During onboarding: does the person describe development as a sacrifice? |
+| Meme check | In the first session, ask: "What do you expect development to feel like?" |
+| Weekend pattern | After two weeks, check whether the person takes two-day breaks |
 
 ---
 

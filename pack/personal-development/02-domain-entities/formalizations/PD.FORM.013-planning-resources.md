@@ -8,8 +8,8 @@ related:
   uses:
   - PD.METHOD.001
 status: active
-summary: 'Formalization of six types of Planning Resources: time, finances, state,
-  qualification, technologies, and other resources'
+summary: 'Formalization of six types of planning resources: time, finances, state,
+  qualification, technology, and other resources'
 type: domain-entity
 ---
 
@@ -17,30 +17,30 @@ type: domain-entity
 
 ## 1. Definition
 
-**Planning Resources** formalizes six types of resources to account for when planning work. Time is the primary resource and is central to the practice of investing time.
+**Planning Resources** formalizes six types of resources to consider when planning work. Time is the primary resource and is central to the practice of investing time.
 
-## 2. Six Resource Types
+## 2. Six Types of Resources
 
-| # | Resource | Description | How to Measure It |
+| # | Resource | Description | How to measure it |
 |---|----------|-------------|-------------------|
 | 1 | **Time** | Hours available for work | Time Accounting (PD.METHOD.001) |
 | 2 | **Finances** | Funds available for the project | Budget |
 | 3 | **Physical/Emotional State** | Energy, health, and mood | Subjective assessment |
-| 4 | **Qualification/Mastery** | Existing Competencies | Mastery Degrees (PD.FORM.006) |
-| 5 | **Technologies/Tools** | Available tools for automation and other work | Available or unavailable |
+| 4 | **Qualification/Mastery** | Existing competencies | Mastery degrees (PD.FORM.006) |
+| 5 | **Technology/Tools** | Tools available for automation and other work | Whether they are available |
 | 6 | **Other** | Information, people, and connections | Depends on the context |
 
 ## 3. Resource Hierarchy
 
 > **Time is the most important resource** because:
-> - You cannot replenish it, unlike money.
-> - You have only 24 hours in a day.
+> - Unlike money, you cannot replenish it.
+> - It is limited to 24 hours a day.
 > - You can measure it through Time Accounting.
-> - You need time to turn any other resource into results.
+> - Converting any other resource takes time.
 
 ## 4. Relationship to Work Formulation
 
-In Work Formulation (PD.FORM.014), the "Resources" Component includes at least time and finances. Consider the other resources when assessing whether the plan is realistic.
+In Work Formulation (PD.FORM.014), the "Resources" component includes at least time and finances. Consider the other resources when assessing whether the plan is realistic.
 
 ## 5. Related Documents
 

@@ -8,14 +8,16 @@ template: lifework-close-circle-covenant
 uses: PD.FORM.090
 ---
 
-# Close Circle Covenant — Template (Level 2: Close Circle)
+# Family Way of Life — Template (Level 2: Close Circle)
 
-> **Scope level:** 2 (Close Circle). Size: 1–15 people (in Dunbar's model, about 5 people in the closest layer and about 15 in the trusted circle).
-> **Audience:** Spouse, parents, children, and closest friends — 1–10 people.
-> **Review cycle:** Annual.
-> **When to advance to this level:** Your Personal Charter has worked for at least 6 months, and you have a real Close Circle: at least one person with whom you share your life over time.
+> Document card — [PD.WP.057](../PD.WP.057-family-way-of-life.md). The pack author renamed it from “Agreement with Loved Ones” on 28 December 2026.
 
-> **⚠️ This template draws on one author's practice.** The idea of writing down a Close Circle Covenant is a **hypothesis** that needs external validation. Many Creators manage their Close Circle through verbal agreements rather than a formal document. That is a valid option at Level 2. See the [templates README](README.md). The core structure (explicit exclusions, an attention budget, and promises) is relatively stable. The document format is a **starting point**.
+> **Scope level:** 2 (Close Circle). Size: 1–15 people (Dunbar’s layers: about 5 close ties and about 15 trusted ties).
+> **Audience:** spouse, parents, children, and closest friends — 1–10 people.
+> **Review cycle:** one year.
+> **Conditions for moving up:** Your personal charter has worked for at least 6 months, and you have an actual close circle (at least one person with whom you share your life over the long term).
+
+> **⚠️ This template reflects one person’s experience.** The idea that the Family Way of Life should be an explicit document is a **hypothesis** that needs external validation. Many creators manage their close circle through verbal agreements rather than a formal document. This is a valid option at level 2. See the [template README](README.md). The basic structure (explicit decisions about what not to do, an attention budget, and promises) is relatively stable. The document format is a **starting point**.
 
 ---
 
@@ -31,8 +33,8 @@ created: YYYY-MM-DD
 updated: YYYY-MM-DD
 author: <name>
 audience:
-  - <name of close circle member 1>
-  - <name of close circle member 2>
+  - <close circle member 1 name>
+  - <close circle member 2 name>
 scope: lifework
 review_cycle: year
 ---
@@ -42,64 +44,64 @@ review_cycle: year
 
 ### 0. What this is and why it matters
 
-In a few lines, explain how you and the people close to you share your lives. The covenant is not a family constitution or a budget. It sets out how you interact so that you know what to expect from one another when making decisions.
+Write a few lines about how you and the people close to you live together. This is not a family constitution or a budget. It sets out how you interact so that you can anticipate one another’s decisions.
 
-### I. Who is in the Close Circle
+### I. Who is in the close circle
 
-List the 1–10 people in the Close Circle and describe your relationship with each person. Do not rank people by closeness. Record who is in the circle now.
+List the members of the close circle (1–10 people) and note the nature of each relationship. Do not rank people by closeness. Record who is in the circle now.
 
-### II. What we rule out (explicit exclusions)
+### II. What we will NOT do (explicit refusals)
 
-Look at what you actually did over the past year. Which choices do you rule out without debate?
-- What we do not do to one another or allow ourselves to do as a circle
-- What we do not do when dealing with third parties on behalf of the circle
-- What boundaries we protect, including privacy and commitments to one another
+Look at what happened over the past year. Which options did you rule out without hesitation?
+- What we do not do to one another or allow ourselves to do as a group
+- What we do not allow ourselves to do when dealing with others on behalf of the circle
+- Which boundaries we protect, including privacy and commitments to one another
 
 ### III. How we make decisions
 
 - Which decisions we make individually and which we make together
-- Who consults whom and when, for example on budgets, moves, or major commitments
-- What discussion must take place before we make a decision that affects the circle
+- Who consults whom and when (budgets, moves, major commitments)
+- How much discussion we require before making a decision that affects the circle
 
 ### IV. Attention budget
 
-- How much time each of us sets aside for other members of the circle
-- Which practices keep us connected, such as shared dinners, weekly get-togethers, trips, and conversations
+- How much time each of us sets aside for the other members of the circle
+- Which practices help us stay connected (shared dinners, weekly get-togethers, trips, conversations)
 - Where we fall short, if anywhere, and what we plan to do about it
 
 ### V. What we promise one another
 
-- Which commitments to one another we treat as non-negotiable
-- What counts as breaking the covenant and how we respond
-- Which changes to the covenant require everyone's consent
+- Which commitments to one another we consider non-negotiable
+- What counts as breaking an agreement and how we respond
+- Which changes to the Family Way of Life require everyone’s consent
 
-### VI. How this connects to Level 1
+### VI. Connection to level 1
 
-- How the covenant incorporates each member's Personal Charter
-- Which standing rules in the Personal Charters affect the circle, for example: one member works in the mornings, and the circle respects that
-
----
-
-## Readiness checklist (Phase 5 of Composing a Scope-Level Document, PD.METHOD.018)
-
-- [ ] Base the covenant on at least 6 months of shared life, not on how you wish things worked.
-- [ ] Include at least 5 explicit exclusions from actual practice in §II.
-- [ ] Test §III against 3–5 real decisions from the past year. The section explains how you made each one.
-- [ ] Have **every Close Circle member** listed in §I read the covenant, not just the author. Obtain explicit consent or identify objections to address in a revision.
-- [ ] Set a date for the next review one year from now, with all circle members taking part.
+- How each member’s personal charter fits into the Family Way of Life
+- Which fixed commitments in those charters affect life in the circle (for example, one member works in the mornings, and the others respect that)
 
 ---
 
-## Common mistakes
+## Readiness checklist (phase 5 of PD.METHOD.018)
 
-- **One person writes the covenant for everyone.** That makes it a declaration, not a covenant. The people it applies to must read it and agree to it (Phase 4 of the method).
-- **Promises are too abstract.** “We love each other” does not specify what people do. Instead, write: “We call each other every day and spend at least four evenings a week together.”
-- **The covenant describes ideals but rules nothing out.** Without the explicit exclusions in §II, the covenant is a statement of intent, not a working framework. Spell out what you will not do.
-- **The covenant ignores members' Personal Charters.** §VI matters. Without it, the covenant can ask individual members to do things they cannot do.
+- [ ] Base the document on at least 6 months of actual shared life, not on how you wish you lived.
+- [ ] Include at least 5 explicit refusals from experience in §II.
+- [ ] Test §III against 3–5 real decisions from the past year. The section explains each decision.
+- [ ] Make sure **every close circle member** listed in §I reads the document, not just the person who wrote it. Get explicit consent or identify objections to address in the next revision.
+- [ ] Set a date for the next review in one year and include every member of the circle.
 
 ---
 
-## Example (from the pack author's practice)
+## Antipatterns to avoid
 
-In the pack author's family, the Close Circle Covenant is not written down. The family relies on trust and verbal agreements. This shows that **a formal document is not always necessary at this level**. But everyone in the circle still needs to understand what they rule out, how they budget their attention, and who makes which decisions. Moving to Level 3 without that shared understanding is risky. The lack of a written document is not what makes it risky.
+- **One person writes the document for everyone.** That is a declaration, not a Family Way of Life. Everyone in the circle needs to read it and agree to it (phase 4 of the method).
+- **Promises are too abstract.** “We love one another” does not say what anyone will do. Instead: “We call each other daily and spend at least 4 evenings a week together.”
+- **An idealized picture with no explicit refusals.** Without §II, the document only states intentions. Saying what you will not do makes it usable.
+- **Ignoring members’ personal charters.** §VI matters. Without it, the Family Way of Life can demand things that some members cannot do.
+
+---
+
+## Example
+
+In the pack author’s family, trust and verbal agreements take the place of a written Family Way of Life. This shows that **a formal document is not always necessary at this level**. Everyone in the circle still needs to understand what they rule out, how they allocate attention, and who makes which decisions. Moving to level 3 without that shared understanding is risky, whether or not you create a file.
 

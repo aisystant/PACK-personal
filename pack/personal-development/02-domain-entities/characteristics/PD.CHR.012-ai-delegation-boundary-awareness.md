@@ -11,9 +11,9 @@ related:
   - PD.FAIL.072
 status: draft
 subtype: characteristic
-summary: AI Delegation Boundary Awareness is the Creator’s ability to maintain clear,
-  justified boundaries between what AI can enhance and what remains solely a matter
-  of personal Competency and authorial responsibility.
+summary: 'AI Delegation Boundary Awareness: the creator''s ability to maintain clear,
+  well-founded boundaries between what AI can help them do and what remains solely
+  a matter of their own competence and responsibility as the author'
 trust: 3
 type: domain-entity
 valid_from: 2026-05-18
@@ -23,59 +23,59 @@ valid_from: 2026-05-18
 
 ## 1. Definition
 
-AI Delegation Boundary Awareness is a stable characteristic of a Creator. It shows in the ability to (1) deliberately distinguish what they can delegate to an AI assistant from what they cannot, (2) maintain those boundaries when crossing them would be convenient, and (3) justify them with a principle rather than fear or whim.
+AI Delegation Boundary Awareness is a stable characteristic of a creator. It shows in the ability to (1) deliberately distinguish what they can delegate to an AI assistant from what they must do themselves, (2) hold those boundaries even when crossing them is more convenient, and (3) justify them by a principle rather than by fear or whim.
 
-This is neither “digital asceticism” nor “technophobia.” It is a practical measure: the Creator understands the reasoning behind each boundary and can explain it. Where the Creator sets a boundary, it holds. Where the Creator chooses to delegate, the goal is to expand what they can do without eroding their Competency.
+This is neither "digital asceticism" nor "technophobia." It is a practical measure: the creator understands the reasoning behind each boundary and can explain it. Where the creator sets a boundary, it holds. Where the creator chooses to delegate, doing so expands their capabilities without letting their competence atrophy.
 
-Related characteristic: [Thinking Quality (PD.CHR.011)](PD.CHR.011-thinking-quality.md) assesses what a person brings to AI. Boundary Awareness assesses what they keep **out** of AI’s hands and why.
+Related characteristic: [Thinking Quality (PD.CHR.011)](PD.CHR.011-thinking-quality.md) assesses what a person brings to AI. Boundary awareness assesses what they **do not** hand over to AI and why.
 
-## 2. CSLC Description (FPF A.18)
+## 2. CSLC description (FPF A.18)
 
 | Component | Value |
 |-----------|-------|
 | **Characteristic** | AI Delegation Boundary Awareness |
 | **Scale** | Ordinal |
 | **Levels** | 1-5 |
-| **Coordinates** | 1: “No deliberate boundaries: delegates everything or fears delegating anything” — 5: “Clear, justified boundaries that hold even when crossing them is convenient and that the Creator can explain in terms of a principle” |
+| **Coordinates** | 1: "No deliberate boundaries: delegates everything or is afraid to delegate anything." — 5: "Clear, principled boundaries that hold even when crossing them is more convenient." |
 
 | Level | Description | Observable sign at work |
 |-------|-------------|-------------------------|
-| 1 | Has no deliberate boundaries: either delegates everything or fears delegating anything | Says “Let AI decide” or “I do not trust AI” without considering the type of task |
-| 2 | Has intuitive limits but does not articulate them or apply them consistently | Makes a decision without AI today but says “Let AI choose” tomorrow. It depends on mood and fatigue |
-| 3 | States boundaries in broad terms but has not worked through the reasoning behind them | Says “I do not delegate financial decisions” but cannot explain why and crosses the boundary when convenient |
-| 4 | Sets clear, justified boundaries that hold under ordinary conditions | Can explain the reasoning behind each boundary and maintains it under ordinary conditions, but sometimes lets it slide for convenience |
-| 5 | Sets consistent boundaries based on preserving Competency and authorial responsibility. They hold even when crossing them is convenient | States the principle: “I do not delegate X because I need to maintain my own Competency or retain authorial responsibility in this area.” Periodically uses the Exoskeleton Test |
+| 1 | Sets no deliberate boundaries: either delegates everything or is afraid to delegate anything | Says "Let AI decide" or "I do not trust AI" without distinguishing between types of tasks |
+| 2 | Sets limits by intuition but does not state them explicitly or apply them consistently | Makes the decision today but says "Let AI choose" tomorrow. The choice depends on mood and fatigue. |
+| 3 | States boundaries in broad terms but has not worked through the reasoning | Says "I do not delegate financial decisions" but cannot explain why. Crosses the boundary when it is convenient. |
+| 4 | Sets clear, well-founded boundaries that hold under ordinary conditions | Can explain the reasoning behind each boundary and holds it under ordinary conditions. Sometimes relaxes a boundary for convenience. |
+| 5 | Applies a consistent principle: preserve personal competence and responsibility as the author. Holds boundaries even when crossing them is more convenient. | States the principle: "I do not delegate X because I need to maintain my own competence or take responsibility as the author in this area." Periodically uses the exoskeleton test. |
 
-## 3. Three Signs of Weak Boundary Awareness
+## 3. Three signs of weak boundary awareness
 
-| Sign | What the Creator says or does | What is actually happening |
-|------|-------------------------------|----------------------------|
-| **Drifting boundary** | Says “Let AI choose. It is usually right,” and relies on it a little more each time | Decision-making ability erodes over time. First AI chooses a café, then business partners, then life priorities: “AI knows better” |
-| **No check that they can still work without AI** | Does not ask “Could I do this without AI?” | Without a periodic check, the Creator misses the shift from Exoskeleton mode to autopilot mode. The decline is hard to notice because each step seems reasonable |
-| **A boundary based on fear, not principle** | Says “I do not let AI handle my finances because it scares me” | The boundary is unstable. It disappears when crossing it first becomes convenient or when the Creator switches providers. A principled boundary sounds like this: “Because I want to preserve my own Competency in this area” |
+| Sign | What the creator says or does | What is actually happening |
+|------|------------------------------|----------------------------|
+| **Shifting boundary** | "Let AI choose. It is usually right." Each time, the creator hands over more decisions. | Decision-making ability gradually atrophies. AI first chooses a cafe, then business partners, then life priorities: "AI knows better." |
+| **No check that they can still do it** | Does not ask, "Could I do this without AI?" | Without a periodic check, the creator misses the shift from exoskeleton to autopilot. Each step seems reasonable, so the loss of competence goes unnoticed. |
+| **A boundary based on fear, not principle** | "I do not let AI handle my finances because it scares me." | The boundary does not hold: the creator drops it at the first convenient opportunity or when they switch providers. A principled boundary sounds different: "I want to maintain my own competence in this area." |
 
-## 4. Exoskeleton Test (Diagnostic)
+## 4. Exoskeleton test (diagnostic)
 
-Periodically, once a month or whenever you suspect drift, ask this question for each area of work:
+Once a month, or whenever you suspect a boundary is shifting, ask this question for each area of your work:
 
-> **“Could I still do this on my own, even if it took longer and the result was not as good?”**
+> **"Could I still do this on my own, even if it took longer and the result was worse?"**
 
-- “Yes. It would take longer and the result would not be as good, but I could do it” → Exoskeleton mode. This is normal.
-- “No. I no longer remember how to do it” → autopilot mode. This is a signal to resume independent Practice right away.
+- "Yes. It would take longer and the result would be worse, but I could do it." → Exoskeleton mode. No action needed.
+- "No. I no longer remember how to do it." → Autopilot mode. Resume practicing without AI right away.
 
-The test does not require you to stop using AI. It requires an honest answer.
+The test does not require you to stop using AI altogether. It requires an honest answer.
 
-## 5. Relationship to Creator Indicators
+## 5. Relation to other creator measures
 
-Boundary Awareness is a separate dimension from:
+Boundary awareness is distinct from:
 
-- **Extent of delegation** (what and how much the Creator delegates to AI): a Creator can delegate a great deal and still show strong Boundary Awareness if they set their boundaries deliberately.
-- **Step-by-Step Delegation of a Task to AI** (PD.METHOD.043): the Method describes how to assign and accept work. The characteristic describes what not to delegate and why.
-- **Thinking Quality** (PD.CHR.011): this is a deeper characteristic, but without Boundary Awareness it can decline unnoticed.
+- **Amount of delegation** (what and how much the creator hands over to AI): a creator can delegate a great deal and still show high boundary awareness if they set boundaries deliberately.
+- **Step-by-Step Delegation of a Task to AI** (PD.METHOD.043): the method explains how to assign a task and accept the result. The characteristic describes what the creator does not delegate and why.
+- **Thinking Quality** (PD.CHR.011): this is a deeper characteristic, but without boundary awareness, it can decline unnoticed.
 
 ## 6. Formal boundary model
 
-A separate document formalizes four classes of AI delegation boundaries: [PD.FORM.110 — Four AI Delegation Boundaries](../formalizations/PD.FORM.110-four-ai-delegation-boundaries.md).
+A separate formalization defines four classes of AI delegation boundaries: [PD.FORM.110 — Four AI Delegation Boundaries](../formalizations/PD.FORM.110-four-ai-delegation-boundaries.md).
 
-A common failure mode associated with weak Boundary Awareness: [PD.FAIL.072 — AI Thinking Atrophy](../../05-failure-modes/PD.FAIL.072-ai-thinking-atrophy.md).
+Typical failure mode: [PD.FAIL.072 — AI Thinking Atrophy](../../05-failure-modes/PD.FAIL.072-ai-thinking-atrophy.md).
 

@@ -1,64 +1,66 @@
 ---
-created: 2026-07-11
 id: PD.WP.020
-last_updated: 2026-07-11
-name: Personal Guide Documents by Time Horizon
+name: Personal Guide Planning Horizon Documents
+aliases:
+- Personal Guide Horizon Documents
+status: active
+summary: 'The personal guide draws on three documents with different planning horizons:
+  Global (quarter), Strategic (month), and Tactical (week). This entry specifies the
+  inputs (data types 2.1–2.4), update frequency, rebuild triggers, approval process,
+  and weight in daily guide generation for each document.'
+created: 2026-07-11
+last_updated: 2026-12-28
 related:
   uses:
   - PD.FORM.089
   - PD.FORM.090
   - PD.QUAL.001
-status: active
-summary: 'The personal guide draws on three documents with different time horizons:
-  Global (quarterly), Strategic (monthly), and Tactical (weekly). This specification
-  defines each document''s inputs (data types 2.1–2.4), cadence, rebuild triggers,
-  approval process, and weight in daily guide generation.'
 ---
 
-# [PD.WP.020] Personal Guide Documents by Time Horizon
+# [PD.WP.020] Personal Guide Planning Horizon Documents
 
-The personal guide draws on three documents with different time horizons, not on a flat set of overnight data. The pipeline creates each document once per period and updates it once per period OR when a specified event occurs. The documents live in the `horizons/` directory of the user's personal guide repository. The user can see them, and any file edit by the user becomes a new approved version.
+The personal guide draws on three documents with different planning horizons instead of a flat set of overnight data. The pipeline creates each document once in its own period and updates it once per period or when a trigger occurs. The documents are in the `horizons/` directory of the user's personal guide repository. The user can view them, and any edit the user makes becomes the new approved version.
 
-Data types 2.1–2.4 follow the IWE data residency model (`FMT-exocortex-template/docs/DATA-RESIDENCY.md`): 2.1 — stable facts about the user (profile, goals, qualification); 2.2 — operational event stream (activity, health, work time); 2.3 — formalized personal knowledge (personal Pack, Lifework documents); 2.4 — personal practice that cannot be formalized (decision log, reflections).
+Data types 2.1–2.4 follow the IWE data residency model (`FMT-exocortex-template/docs/DATA-RESIDENCY.md`): 2.1 — stable facts about the user (profile, goals, qualification); 2.2 — operational event stream (activity, health, work time); 2.3 — formalized personal knowledge (personal Pack, Lifework documents); 2.4 — personal practice that cannot be formalized (a record of decisions and reflections).
 
 ## 1. Global Document
 
-| Attribute | Value |
+| Characteristic | Value |
 |---|---|
-| Time horizon | Quarterly (or less often) |
-| Rebuild triggers | The user attains the Strategist qualification level, which also activates the Global layer. The pipeline does not build this document before then. The user can also request a rebuild. |
-| Inputs | Personal characteristics from the digital twin (2.1); a summary of formalized Lifework documents (personal charter, mission, principles) (2.3); the personal Pack, if one exists (2.3); the practice log for background (2.4) |
-| Content | Who the person is and where they are going: values, Constraints, long-term goals, and personal characteristics. Includes a summary tailored to the guide, not the full Lifework text. |
-| Approval | The user approves the document. If the user does not respond before the deadline, the pipeline accepts it automatically. The approval window is longer than for shorter horizons. |
-| Weight in daily guide generation | Background (~0.1): informs tone, values, and Constraints, but does not supply topics. |
+| Horizon | Quarter (or less often) |
+| Rebuild triggers | The user earns the Strategist qualification degree. This also enables the global layer: the pipeline does not build the document before then. The user can also choose to rebuild it. |
+| Inputs | Personal characteristics from the digital twin (2.1); a summary of formalized Lifework documents: personal charter, mission, and principles (2.3); the personal Pack, if available (2.3); the practice record as background (2.4) |
+| Content | “Who this person is and where they are going”: values, constraints, long-term goals, and characteristics. A summary for the guide, not the full Lifework text. |
+| Approval | The user approves the document. If the user does not respond, the pipeline accepts it automatically after a timeout. The response window is longer than for shorter horizons. |
+| Weight in daily generation | Background (~0.1): informs tone, values, and constraints but does not supply topics. |
 
 ## 2. Strategic Document
 
-| Attribute | Value |
+| Characteristic | Value |
 |---|---|
-| Time horizon | Monthly |
-| Rebuild triggers | A change in qualification level, a change in Learner stage, or a user decision |
-| Inputs | The approved Global Document (optional: until it exists, the pipeline builds without the Global layer and explicitly notes its absence); current qualification or stage and monthly goals from the digital twin and strategic context (2.1); the **qualification seed** — Platform Knowledge on how to work with the current qualification (Pack, `personal-guide-seeds/qualification-*.md`), which the pipeline uses once, only at this step; Dissatisfactions and the practice log (2.4); carry-over from the previous Strategic Document |
-| Content | Direction for the month: how the user progresses in their qualification, how their worldview develops, what the programs emphasize, and what counts as Progress for the month |
+| Horizon | Month |
+| Rebuild triggers | A change in qualification degree, a change in learner stage, or a decision by the user |
+| Inputs | The approved Global Document, if available. Until it exists, the pipeline builds the Strategic Document without the global layer and explicitly marks it as missing. Other inputs are the current qualification degree and stage and the month's goals from the digital twin and strategic context (2.1); the **qualification seed** — platform knowledge about how to work at this qualification degree (Pack, `personal-guide-seeds/qualification-*.md`), used once and only at this step; dissatisfactions and the practice record (2.4); and the previous Strategic Document (carry-over). |
+| Content | Direction for the month: how the user advances in their qualification, how their worldview develops, what the programs emphasize, and what counts as progress that month. |
 | Approval | The user approves the document. If the user does not respond within N days, the pipeline accepts it automatically. |
-| Weight in daily guide generation | Direction (~0.3): sets priorities, links topics to monthly goals, and guides qualification progression. |
+| Weight in daily generation | Direction (~0.3): sets priorities, links topics to monthly goals, and guides qualification progress. |
 
 ## 3. Tactical Document
 
-| Attribute | Value |
+| Characteristic | Value |
 |---|---|
-| Time horizon | Weekly |
-| Rebuild triggers | A user correction |
-| Inputs | The approved Strategic Document (direction for the month); weekly inputs: activity, reflections, and guide history (2.2, 2.4); the revised structure from the previous week (carry-over) |
-| Content | Weekly STRUCTURE, not prose: a theme for the week plus 7 daily slots (topic, leverage point, and source program) that target the bottleneck |
-| Approval | The user approves the document. If the user does not respond before the deadline, the pipeline accepts it automatically. The approval step does not block delivery. |
-| Weight in daily guide generation | Required framework (1.0): sets the topic and leverage point for each day. |
+| Horizon | Week |
+| Rebuild triggers | An adjustment by the user |
+| Inputs | The approved Strategic Document (direction for the month); the week's activity, reflections, and guide history (2.2, 2.4); and the previous week's structure, with adjustments (carry-over) |
+| Content | Weekly STRUCTURE, not prose: a weekly topic and 7 daily slots (topic, lever, source program) that target the bottleneck. |
+| Approval | The user approves the document. If the user does not respond, the pipeline accepts it automatically after a timeout. This does not block delivery. |
+| Weight in daily generation | Framework (1.0): required; sets the topic and lever for each day. |
 
 ## Invariants
 
-- Each document has one time horizon and one creation cadence. The pipeline rebuilds it outside the schedule only when a specified event occurs or the user decides to rebuild it.
-- A lack of response from the user does not block the pipeline. It automatically accepts each document when its approval window expires. Longer horizons have longer windows.
-- The qualification seed is Platform Knowledge from the Pack. It stays in the Strategic Document and does not feed directly into overnight generation.
-- The daily guide header shows the freshness of each document (ok / stale / missing). A stale document does not block delivery, but the header clearly marks it as stale.
-- Weights are tunable pipeline parameters, not Knowledge constants. The pipeline specification in the DS repository holds their current values. This document defines only their roles: framework, direction, and background.
+- Each document has one horizon and one creation period. The pipeline rebuilds it outside the schedule only when a specified trigger occurs or the user decides to rebuild it.
+- A lack of response does not block the pipeline. The pipeline automatically accepts each document after its horizon-specific timeout. Longer horizons have longer response windows.
+- The qualification seed is platform knowledge from the Pack. The overnight generation process does not use it directly. It is part of the Strategic Document.
+- The daily guide header shows each document's freshness (ok / stale / missing). A stale document does not block delivery, but the header marks it as stale.
+- Weights are tunable pipeline parameters, not fixed values in the knowledge base. The pipeline specification in the DS repository holds the current values. This document describes only their roles (framework / direction / background).
 

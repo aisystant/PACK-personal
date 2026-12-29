@@ -1,12 +1,22 @@
 ---
-catalog_code: none
-created: 2026-12-17
-domain: personal-development
-epistemic_stage: hypothesis
 id: PD.METHOD.096
-last_updated: 2026-12-17
+type: method
+domain: personal-development
+status: active
+epistemic_stage: hypothesis
+created: 2026-12-17
+valid_from: 2026-12-17
+last_updated: 2026-12-26
 name: Systems Leadership of Yourself
 name_en: Systems Leadership Toward Oneself
+summary: When a person needs to take on a project role but does not, they apply the
+  three stages of systems leadership from the Systemic Self-Development guide to themselves.
+  They identify the dissatisfaction that performing the role will resolve. They calm
+  themselves by explaining what is happening and finding a way forward, giving future
+  dissatisfactions more weight than current ones. They take on the role willingly
+  and overcome the negative utility of labor by considering why the work matters,
+  what mastery they can use, and how they can enjoy the process.
+catalog_code: none
 related:
   precedes:
   - PD.METHOD.090
@@ -20,122 +30,121 @@ related:
   - PD.METHOD.106
   uses:
   - DP.METHOD.053
-status: active
-summary: 'When a person needs to take on a project role but does not, they apply three
-  stages of systems leadership from the guide “Systems Self-Development.” They identify
-  the dissatisfaction that performing the role will address. They calm themselves
-  by explaining what is happening and finding a way forward, giving future dissatisfactions
-  more weight than current ones. Then they take on the role willingly by addressing
-  three factors that help overcome the disutility of work: why do it, what mastery
-  to draw on, and what makes the work itself enjoyable.'
-tags: []
-type: method
-valid_from: 2026-12-17
+tags:
+- role
+- leadership
+- dissatisfaction
+- disutility of labor
+- composure
 ---
 
 # PD.METHOD.096 — Systems Leadership of Yourself
 
 ## Definition
 
-Systems Leadership of Yourself is a method for getting yourself to take on a project role when you are not stepping into it. You apply the same three stages that the guide describes for a systems leader helping someone else: identify the dissatisfactions, help the person calm down, and help them step into the role and enjoy performing it.
+Systems Leadership of Yourself is a method for taking on a project role when you are not stepping into it. You apply the same three stages to yourself that the Systemic Self-Development (SSD) guide describes for a systems leader helping another person: identify dissatisfactions, help the person calm down, and help them take on the role and enjoy performing it.
 
-The author writes: “A person needs to be their own leader because they often need to put themselves in particular roles” (SS, 08/09). “Everyone needs to manage and lead their own life. From the leader role, a person systematically puts themselves in the role of a learner or, for example, a gym-goer” (SS, 05/05).
+The author writes: “A person must be a leader to themselves because they often need to put themselves in particular roles” (SSD, 08/09). “Everyone must be a manager and a leader in their own life. In the role of leader, a person systematically puts themselves in the role of a learner or, for example, a gym member” (SSD, 05/05).
 
 Systems Leadership of Yourself is NOT:
-- Choosing which projects and roles to take on. That is Strategizing (PD.METHOD.008).
-- Breaking down vague worry into a problem, dissatisfaction, and emotion. That is DP.METHOD.053. Use it as input to stage 1 when the dissatisfaction is not clear.
-- A technique for stepping into a role before a work slot. That is Role Entry Ritual (PD.METHOD.090), which comes after this method.
+- choosing which projects and roles to take on (that is Strategizing, PD.METHOD.008);
+- breaking down vague worry into a problem, a dissatisfaction, and an emotion (that is DP.METHOD.053; its result serves as an input to stage 1 when the dissatisfaction is not clear);
+- a technique for entering a role before a work period (that is Role Entry Ritual, PD.METHOD.090; it follows this method).
 
 ## Purpose
 
-The author writes: “Systems leadership helps a person … perform the assigned role willingly and effectively and gain satisfaction from it” (SS, 06/09). When applying it to yourself, “you need to find your own mix of intrinsic and extrinsic motivation to perform your project roles in work and personal systems” (ibid.).
+The author writes: “Systems leadership helps a person … perform the prescribed role willingly and effectively and gain satisfaction from doing so” (SSD, 06/09). Applied to yourself: “You must find your own blend of intrinsic and extrinsic motivation to perform your project roles in work and personal systems” (same section).
 
-The author gives this rationale: “Behaving as the role requires makes it more likely that the person will resolve their dissatisfaction … The way forward is through action, not through brooding” (SS, 05/01). Whether this works for a given person remains a hypothesis. No trial data are available.
+The author’s rationale: “Acting appropriately in the role makes it more likely that the person will resolve their dissatisfaction … In other words, the way forward is through action, not navel-gazing” (SSD, 05/01). Whether this works for a given person is a hypothesis. No trial data are available.
 
-## Method Steps
+## Method steps
 
-Follow the three stages in order. The guide allows for cases where only one stage is needed: the leader “helps someone else go through all three stages (or just one of them)” (SS, 08/09).
+The three stages run in order. The guide allows for cases where only one is needed: the leader “helps another person through all three stages, or through a single stage” (SSD, 08/09).
 
-1. **Identify the dissatisfaction that performing the role will address** (agent interpretation: the author describes what a leader does for someone else; the agent applies it to oneself). Name the role you are not stepping into and the dissatisfaction that performing it will address. The author lists the main dissatisfactions: “security (money), power (recognition), socialization (interaction), and spiritual and aesthetic concerns (self-development)” (SS, 08/09). If you feel only vague worry and cannot identify the dissatisfaction, start with DP.METHOD.053.
-2. **Calm yourself** (agent interpretation: the author describes what a leader does for someone else and addresses self-application only in footnote 7, quoted below). Write down what is happening and identify a way forward: which future dissatisfaction matters more to you than the current one? This writing step is the agent’s interpretation. The stage is complete when you have that record. On helping someone else, the author writes: “The leader explains what is actually happening, shows a way forward, and helps the person pull themselves together (exercise mastery of composure). Usually, the way forward is for the person to recognize that their future preferences (dissatisfactions, needs) matter more than their current ones” (SS, 08/09). On applying this to yourself: “With a high degree of mastery of composure, a person can prepare themselves to perform a role” (ibid., footnote 7).
-3. **Step into the role and enjoy performing it.** The author says this requires overcoming the disutility of work (SS, 08/09, footnote 8 refers to section 2). Work through the three factors in section 2 (SS, 02/09):
-   - Why do it: Ask yourself, “Why should I do this?” and “What result (Work Product or System of Interest) will I produce, and how will it address my main dissatisfactions?” The author suggests: “Instead of trying to motivate yourself to take a big step right away, you can motivate yourself to run a test or make small improvements over a short period.”
-   - What mastery to draw on: Identify “which mastery you already use in your life can help you achieve the result.”
-   - What makes the work enjoyable: Look for satisfaction in the work itself, or, in Csikszentmihalyi’s terms, for a state of “flow.”
+1. **Identify the dissatisfaction that performing the role will resolve.** (Agent interpretation: the author describes what a leader does for another person. The agent formulates the step for applying it to yourself.) Name the role you are not taking on and the dissatisfaction that performing it will resolve. The author lists the main dissatisfactions: “security (money), power (recognition), socialization (interaction), and spiritual and aesthetic concerns (self-development)” (SSD, 08/09). If you feel only vague worry and cannot identify the dissatisfaction, first use DP.METHOD.053.
+2. **Calm yourself.** (Agent interpretation: the author describes what a leader does for another person. Only footnote 7, quoted below, addresses how this applies to yourself.) Write down what is happening and identify a way forward: which future dissatisfaction matters more to you than the current one? (Agent interpretation.) This stage is complete when you have that written record. On helping another person, the author writes: “The leader literally explains what is happening, shows a way forward, and helps the person regain their composure (exercise mastery of composure). The way forward usually lies in recognizing that future preferences (dissatisfactions, needs) matter more than current ones” (SSD, 08/09). On applying this to yourself: “A person with excellent mastery of composure can prepare themselves to perform a role” (same section, footnote 7).
+3. **Take on the role and enjoy performing it.** The author says this requires overcoming the negative utility of labor (SSD, 08/09, footnote 8, which points to section 2). Consider the three factors from section 2 (SSD, 02/09):
+   - why: ask yourself, “Why should I do this?” and “What result (work product or system of interest) will I get, and how will it resolve my main dissatisfactions?” The author writes: “You can motivate yourself to run a test or make small improvements over a short period instead of taking on something big right away.”
+   - what mastery to use: identify “which of your own life skills you can use to achieve the result”;
+   - enjoyment of the process: look for satisfaction in the work itself. Aim to be “in flow,” in Csikszentmihalyi’s sense.
 
-   Then do the work in the role and, as the author suggests, take feedback “from your feelings and sensations” (SS, 05/01).
+   Then do the work in the role. The author says you get feedback “from your feelings and sensations” (SSD, 05/01).
 
-The guide does not explain how to combine intrinsic and extrinsic motivation (SS, 06/09). For a detailed account of the method, the author refers readers to another guide, titled “Systems Management and Strategizing” in 06/09 and “Systems Management” in 08/09, footnote 10. This method includes no step for extrinsic motivation.
+The guide does not explain how to combine intrinsic and extrinsic motivation (SSD, 06/09). The author refers readers to another guide for a detailed description of systems leadership. Section 06/09 calls it *Systems Management and Strategizing*. Section 08/09, footnote 10, calls it *Systems Management*. This method does not include a step for extrinsic motivation.
 
-## When to Use
+## When to use it
 
-- You have chosen the role and taken on the project, but you put the role off, do something else, or perform a role from another project instead. The author’s example is a son who “does not want to step into the learner role” (SS, 08/09). Here, apply that example to yourself.
-- You need to step into the same role regularly, such as a learner or a gym-goer (the author’s examples, SS, 05/05).
-- The method is for people who already have projects and roles (agent interpretation).
-- The method belongs to the Personal Development Program. On 17 December 2026, the author deferred its placement within the Learner stage and its program topic to the next review of the program map.
+- You have chosen a role and taken on the project, but you do not step into the role. You put it off, do something else, or perform a role in another project. The author gives the example of a son who “does not want to take on the role of learner” (SSD, 08/09). Here, apply that example to yourself.
+- You need to put yourself in the same role regularly, such as learner or gym member (the author’s examples, SSD, 05/05).
+- Who uses it: someone who already has their own projects and roles (agent interpretation).
+- This is a method in the Personal Development (LR) program. The program author decided on 17 December 2026 to identify the learner stage and program topic at the next review of the program map.
 
-## When Not to Use
+## When not to use it
 
-- You are unsure whether to take on the role or project at all. Use Strategizing (PD.METHOD.008).
+- You are unsure about the role or project itself. Use Strategizing (PD.METHOD.008) rather than trying to put yourself in the role.
 - An anxious thought is looping right now. Use Stop Cycle for Anxious Thoughts (PD.METHOD.042).
 - You want to perform the role but forget at the right moment. Use Physical Cue for a New Practice (PD.METHOD.026).
-- Your state is below the level you need to work. Use State Management (PD.METHOD.022).
-- You are in acute distress or in crisis. This method does not replace help from a psychologist or doctor.
+- Your state is below the functional level (below 3). Use State Management (PD.METHOD.022).
+- You are in an acute condition or crisis. This method does not replace help from a doctor.
 
 ## Inputs
 
 | Input | Description | Required? |
 |---|---|---|
-| Role | A project role in your work or personal system that you are not stepping into | Yes |
-| Dissatisfaction | A dissatisfaction that performing the role will address. If it is not clear, use DP.METHOD.053 | Yes (identified in stage 1) |
-| Work in the role | The next task to perform in the role, with its Work Product | Yes |
+| Role | A project role in a work or personal system that you are not taking on | Yes |
+| Dissatisfaction | A dissatisfaction that performing the role will resolve. If you cannot identify it, use DP.METHOD.053 | Yes (identified in stage 1) |
+| Work in the role | The next piece of work to do in the role, with its intended work product | Yes |
 
-## Result and How to Check It
+## Result and how to check it
 
 | Output | Description |
 |---|---|
-| Record of the three stages (agent interpretation) | The role; the dissatisfaction it will address; a written explanation of what is happening and a way forward; answers about why to do the work, what mastery to draw on, and what might make the work enjoyable |
-| Role performed | You complete the work in the role and produce a Work Product |
+| Record of the three stages (agent interpretation) | The role; the dissatisfaction it will resolve; a written explanation of what is happening and a way forward; answers about why the work matters, what mastery to use, and what could make the work enjoyable |
+| Role performed | You do the work in the role and produce a work product |
 
-**How to check the result:** Look for a record of all three stages and a Work Product from work in the role, produced after you make the record. Feeling better does not count as a result.
+**How to check the result:** You have a record of the three stages and a work product you produce in the role after making the record. Feeling better does not count as a result.
 
-**Sign of first use.** Your notes name a role you were not stepping into, identify the dissatisfaction, and address all three factors. You produce a Work Product in that role on the same day or the next day.
+**Sign of first use.** Your notes identify one role you were not taking on, name the dissatisfaction, and address all three factors. You produce a work product in that role on the same day or the next day.
 
-## Related Methods
+## Related methods
 
 | Method | Relation |
 |---|---|
-| DP.METHOD.053 DEP Extraction Method (PACK-digital-platform, LMS.M.026) | Use in stage 1 when the dissatisfaction is not clear. DP.METHOD.053 starts with Worry and produces a table of Problem, Dissatisfaction, Emotion, and Intensity, plus one action. Systems Leadership of Yourself starts with a role you are not stepping into and ends with you performing it. |
-| PD.METHOD.090 Role Entry Ritual | Use afterward. Once you are ready to step into the role, use the ritual before a work slot: name the role, method, and Work Product, and set a timer. The ritual does not address “I do not want to”; Systems Leadership of Yourself does. |
-| PD.METHOD.008 Strategizing | Use instead when the question is which project or role to choose, not how to perform the role. |
-| PD.METHOD.069 Style Change | Use afterward if the same trigger repeatedly keeps you from stepping into the same role. |
-| PD.METHOD.042 Stop Cycle for Anxious Thoughts | Use instead when an anxious thought is looping right now. |
-| PD.METHOD.026 Physical Cue for a New Practice | Use instead when you forget, rather than when you do not want to act. |
-| PD.METHOD.073 Daily Development Slot Protection | A related method that makes time for the learner role. Systems Leadership of Yourself helps you get ready to step into the role during that time. |
+| DP.METHOD.053 DEP Extraction Method (PACK-digital-platform, LMS.M.026) | Use this in stage 1 if you cannot identify the dissatisfaction. DP.METHOD.053 starts with worry and produces a table of problem, dissatisfaction, emotion, and intensity, plus one action. Systems Leadership of Yourself starts with a role you are not taking on and ends with you performing it. |
+| PD.METHOD.090 Role Entry Ritual | Use this afterward. Once you are ready to take on the role, use the ritual to enter it before a work period: role, method, work product, timer. The ritual does not address “I do not want to.” Systems Leadership of Yourself does. |
+| PD.METHOD.008 Strategizing | Use this instead if the issue is which project and role to choose, not whether you are performing the role. |
+| PD.METHOD.069 Style Change | Use this afterward if you repeatedly fail to take on the same role in response to the same trigger. Use Style Change to address the recurring failure. |
+| PD.METHOD.042 Stop Cycle for Anxious Thoughts | Use this instead if an anxious thought is looping right now. |
+| PD.METHOD.026 Physical Cue for a New Practice | Use this instead if you forget, rather than lack the desire to act. |
+| PD.METHOD.073 Daily Development Slot Protection | This related method makes time for the learner role. Systems Leadership of Yourself helps you get ready to take on the role during that time. |
 
-## Key Distinctions
+## Key distinctions
 
-- A person’s dissatisfaction ≠ a role interest: the dissatisfaction belongs to the person, while the interest belongs to the role, which “any suitable person can perform.” The leader “uses the role performer’s dissatisfactions to put that person in a particular role” (SS, 05/03, footnote 2).
-- Leading yourself ≠ brooding: “The way forward is through action, not through brooding” (SS, 05/01).
-- Systems leadership ≠ traditional leadership: according to the author, traditional leadership “assumes one leader who leads everyone else” (SS, 08/09, footnote 9). In systems leadership, everyone helps others and themselves step into roles (SS, 08/09).
+- A person’s dissatisfaction ≠ a role interest: the dissatisfaction belongs to the person. The role interest belongs to the role, which “any suitable person can perform.” The leader “uses the role performer’s dissatisfactions to put that person in a particular role” (SSD, 05/03, footnote 2).
+- Leadership of yourself ≠ navel-gazing: “The way forward is through action, not navel-gazing” (SSD, 05/01).
+- Systems leadership ≠ traditional leadership: the author says traditional leadership “implies one leader who leads everyone else” (SSD, 08/09, footnote 9). In systems leadership, everyone helps others and themselves take on roles (SSD, 08/09).
 
-## Common Failures
+## Typical failures
 
-- You complete stages 1 and 2 but skip stage 3. You write down and explain everything but do not do the work in the role.
-- You name a broad dissatisfaction (“I want to develop”) without connecting it to this role.
-- You take a big step right away instead of trying something small. The author suggests: “Instead of trying to motivate yourself to take a big step right away, you can motivate yourself to run a test or make small improvements over a short period” (SS, 02/09).
+- You complete stages 1 and 2 but not stage 3. You write everything down and explain it, but you do not do the work in the role.
+- You name a broad dissatisfaction (“I want to develop”) without linking it to the role.
+- You try to do something big right away instead of running a test. The author writes: “You can motivate yourself to run a test or make small improvements over a short period instead of taking on something big right away” (SSD, 02/09).
 
-## Basis in the Principles
+## Basis in the principles
 
-No one has checked the method against FPF patterns.
+No review against FPF patterns is available.
 
 ## Status
 
-**Status:** `hypothesis`, active. The author confirmed this status on 17 December 2026.
+**Status:** `hypothesis`, active. The author confirmed it on 17 December 2026.
 
-**Basis:** The author describes the three stages of systems leadership and says to apply them to yourself (SS, sections 6 and 8). Stage 3 draws on the three factors for overcoming the disutility of work (SS, section 2, as cited by the author in footnote 8).
+**Basis:** The author describes the three stages of systems leadership and says to apply them to yourself (SSD, sections 6 and 8). Stage 3 draws on the three factors for overcoming the negative utility of labor (SSD, section 2, as referenced in footnote 8).
 
-**What is missing:** The guide describes the stages as abilities of a leader, not as a sequence of actions to apply to yourself. It does not explain how to combine intrinsic and extrinsic motivation. It gives no other techniques for calming yourself beyond explaining a way forward and exercising composure. No trial data are available. The author refers readers to “Systems Management and Strategizing” (06/09), also called “Systems Management” (08/09, footnote 10), for the systems leadership method. No one has checked this description against that guide.
+**What is missing:** The guide describes the stages as abilities of a leader, not as a sequence of actions to apply to yourself. It does not explain how to combine intrinsic and extrinsic motivation. It gives no techniques for calming yourself beyond explaining the way forward and regaining composure. No trial data are available. The author refers readers to *Systems Management and Strategizing* (06/09), also called *Systems Management* (08/09, footnote 10), for the systems leadership method. No review against that guide is available.
 
-**Author’s decision on 17 December 2026:** The method addresses intrinsic motivation only. The Professional Development Program covers extrinsic motivation in the “Systems Management” guide.
+**Author’s decision on 17 December 2026:** This method addresses only intrinsic motivation. The Work Development (RR) program covers extrinsic motivation in the *Systems Management* guide.
+
+> History: 17 December 2026 — the description drew on the author’s text in *Systemic Self-Development* and *Self-Development Methods*. An independent reviewer checked it, and the author confirmed it on the same day.
+
+> 26 December 2026 — the author decided to remove “psychologist” from the guidance on when not to use the method. The guidance still refers to help from a doctor.
 

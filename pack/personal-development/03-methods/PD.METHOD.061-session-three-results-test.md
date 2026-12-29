@@ -3,7 +3,8 @@ id: PD.METHOD.061
 name_en: Session Three-Results Test (Project / Person / Environment)
 name: Session Three-Results Test
 title: Session Three-Results Test
-aliases: []
+aliases:
+- 'Three session outcomes: testing the stated outcome (project / person / environment)'
 type: method
 pack: PACK-personal
 domain: personal-development / reflective-practice
@@ -17,14 +18,13 @@ trust:
   G: domain
   R: 0.3
 epistemic_stage: emerging
-summary: 'At the end of a work Session, the person lists the claimed results and assigns each
-  to one of three categories: project (a Work Product), person (a Distinction, rule, or Skill),
-  or Environment (a change that takes effect in future Sessions without conscious effort).
-  A claim counts only if there is something to show for it: a file, a record, a revised
-  rule or Template, or a documented agreement. A claim without evidence is an impression.
-  The person adds evidence now, turns the claim into a task for the next Session, or drops it.
-  The pack author proposes the three results. The test adds an evidence requirement and
-  extends the Environment category to include agreements with people and workplace changes.'
+summary: 'When closing a work session, the person lists what they got from it and
+  assigns each claim to one of three categories: project (a work product), person
+  (a distinction, rule, or ability), or environment (a change that keeps working in
+  later sessions without deliberate effort). A claim counts only if the person can
+  point to evidence: a file, a record, a changed rule or template, or a documented
+  agreement. A claim without evidence is an impression. The person records evidence
+  now, turns the claim into a task for the next session, or crosses it out.'
 related:
   component_of:
   - PD.METHOD.012
@@ -51,145 +51,151 @@ related:
   - PD.WP.002
   - PD.FORM.079
   - PD.FORM.137
-tags: []
+tags:
+- reflection
+- session closure
+- outcome
+- work product
+- environment
+- productivity illusion
 ---
 
 # Session Three-Results Test (PD.METHOD.061)
 
 ## What is the Session Three-Results Test?
 
-The Session Three-Results Test closes a work Session with a list of results rather than a sense that something got done. At the end of the Session, the person lists what they accomplished and assigns each claim to exactly one of three categories:
+The Session Three-Results Test helps you close a work session with a list of results rather than a feeling that you achieved something. When you close the session, write down what you got from it and assign each claim to exactly one of three categories:
 
-- **project** — the work item's Work Product changed;
-- **person** — the person gained a new Distinction, rule, or Skill;
-- **Environment** — something changed and will take effect in future Sessions without conscious effort. Examples include Knowledge, a rule, instructions, a Template, or a way of working saved in the AI Environment; an agreement with other people; or a workplace change.
+- **Project** — the task's work product changes.
+- **Person** — you develop a new distinction, rule, or ability.
+- **Environment** — something changes that will keep working in later sessions without deliberate effort: knowledge, a rule, an instruction, a template, or a way of working saved in your AI environment; a documented agreement with others; or a change to your workplace.
 
-A claim counts as a result only if there is something to show for it: a file, a record, a revised rule or Template, or a documented agreement. A claim without evidence is an impression. Add evidence now, turn the claim into a task for the next Session, or drop it.
+A claim counts as a result only if you can show evidence: a file, a record, a changed rule or template, or a documented agreement. A claim without evidence is an impression. Record evidence for it now, turn it into a task for the next session, or cross it out.
 
-The three results come from the pack author's post, “One Session, Three Results”: “A single well-run Session yields three results at once”: “the project moves forward,” “the person grows,” and “the Environment improves.” The Personal Development Program states the same objective: “Every work Session has three results: the world changes (you make a Work Product), the person grows (you gain Mastery or learn a Method), and the AI Environment improves (you build up Experience and improve Methods and tools).” The test adds a requirement for evidence and treats claims without evidence as impressions (see “Basis and status”).
+The pack author makes the case for three session results in the post "One Session, Three Results": "One well-run session yields three results at once." The project moves forward, the person grows, and the environment improves. The goal of Personal Development (LR) makes the same point: "Every work session yields three results: the world changes (you create a work product), you grow (you develop mastery or master a method), and your AI environment improves (you capture experience and improve methods and tools)." The test adds an evidence requirement: no evidence means the claim remains an impression (see "Basis and status").
 
 The Session Three-Results Test is NOT:
-- a requirement to fill all three categories in every Session: a category can be empty. The test checks claims, not completeness;
-- the process for starting and ending a Session: [PD.METHOD.012](PD.METHOD.012-day-rhythm.md) (Day Rhythm) defines that process. This test provides a way to carry out its instruction to record the Session result;
-- [PD.METHOD.001](PD.METHOD.001-time-accounting.md) (Time Accounting): that Method records time spent; this one records results achieved;
-- [PD.METHOD.010](PD.METHOD.010-daily-reflective-review.md) (Daily Reflective Role-Product Review): that Method reviews who acted in which Role and what kind of Work Product they produced over a whole day. This test asks where change occurred in one Session.
+- A requirement to fill all three categories in every session. An empty category is a valid outcome. The test checks claims, not completeness.
+- A method for opening and closing a session. [Day Rhythm (PD.METHOD.012)](PD.METHOD.012-day-rhythm.md) defines how to close a session. This test helps you carry out its instruction to record the session result.
+- [Time Accounting (PD.METHOD.001)](PD.METHOD.001-time-accounting.md). Time accounting records the time spent; this test records what changed.
+- [Daily Reflective Role-Product Review (PD.METHOD.010)](PD.METHOD.010-daily-reflective-review.md). That review asks who acted and what kind of work product they produced over the whole day. This test asks where change took place in one session.
 
 ## When to use it
 
-- At stage S1 of the program, in Topic 3, “Entry and Attention.” For one week, start and end each Session with AI. Use the test when ending the Session.
-- You are ending a Session and want to say “It was useful” or “We made progress,” but cannot name what came out of it.
-- The Session produces no external Work Product, and you are not sure whether it produced any results at all.
-- You work with an AI Environment and want to keep what you discover in the Session after you close the window.
+- In phase S1 of the program, in topic 3, "Getting Started and Attention." For one week, you open and close each session with AI. Use this test to close each session.
+- You are closing a session and want to say "it was useful" or "we made progress," but cannot name what came out of it.
+- The session ended without an external work product, and you cannot tell whether it yielded anything.
+- You work with an AI environment and want to keep what you discovered in the session after you close the window.
 
 ## When not to use it
 
-- A short task (under 15 minutes) that you do not treat as a Session (see [PD.METHOD.012](PD.METHOD.012-day-rhythm.md)).
-- A rest day with no work Sessions.
-- You need to review Roles and Work Products for the entire day. Use [PD.METHOD.010](PD.METHOD.010-daily-reflective-review.md) (Daily Reflective Role-Product Review).
-- Ending a Session already feels burdensome and takes more than a few minutes. Simplify it first using [PD.METHOD.012](PD.METHOD.012-day-rhythm.md). Do not add the test yet.
+- The task takes less than 15 minutes and is not set up as a session (see [PD.METHOD.012](PD.METHOD.012-day-rhythm.md)).
+- It is a rest day with no work sessions.
+- You need to review roles and work products for the whole day. Use the [Daily Reflective Role-Product Review (PD.METHOD.010)](PD.METHOD.010-daily-reflective-review.md).
+- Closing already takes more than a few minutes. Simplify it first using PD.METHOD.012. Do not add the test yet.
 
 ## Inputs
 
 | Input | Description | Required? |
 |---|---|---|
-| Claims about Session results | What the person says they accomplished. The AI Environment can suggest claims based on the Session records. | Yes |
-| Session records | Files, decision records, revised Templates and rules, and log entries | Yes |
-| Intended Session result stated at the start | The result planned at the start of the Session ([PD.METHOD.012](PD.METHOD.012-day-rhythm.md)) and the Work Product named for the work item ([PD.METHOD.072](PD.METHOD.072-work-product-per-task.md)) | No |
+| Claims about the session results | What you got from the session, in your own words. Your AI environment can suggest claims based on the session traces. | Yes |
+| Session traces | Files, decision records, changed templates and rules, and journal entries | Yes |
+| Result named at the start of the session | What you plan to achieve when you open the session ([PD.METHOD.012](PD.METHOD.012-day-rhythm.md)) and the work product you name for the task ([PD.METHOD.072](PD.METHOD.072-work-product-per-task.md)) | No |
 
 ## Steps
 
-| Step | What the person does | How to tell the Step is complete |
+| Step | What you do | Completion criterion |
 |---|---|---|
-| 1. List what you accomplished | At the end of the Session, write claims in your own words: “The result is X.” | You have a list of one or more claims. |
-| 2. Assign each claim to a category | Use the questions below to assign each claim to project, person, or Environment. Split a claim like “We got a lot done” into separate claims until each fits in one category. | Each claim belongs to exactly one category. |
-| 3. Link to evidence | Link to the evidence for each claim rather than describing it: a file, a record, a revised rule or Template, or a documented agreement. | Each claim has an evidence link or a “no evidence” label. |
-| 4. Decide what to do with impressions | For each claim without evidence, add evidence now (write down the Distinction or save the Template), turn it into a task for the next Session, or drop it. | No claims with a “no evidence” label remain. |
-| 5. Record three lines | In the Session closing record, write one line each for project, person, and Environment. Link to the evidence or write “empty.” | The Session closing record contains three lines. |
+| 1. List what you got from the session | At session closing, write down your claims in your own words: "The session yielded X." | You have a list of claims. One claim is enough. |
+| 2. Assign each claim to a category | Assign each claim to one category: project, person, or environment. Use the questions below. Split a claim such as "We did a lot" into separate claims until each fits one category. | Each claim belongs to exactly one category. |
+| 3. Point to evidence | Link to the evidence for each claim rather than describing it: a file, a record, a changed rule or template, or a documented agreement. | Each claim has a link to evidence or a "no evidence" label. |
+| 4. Resolve unsupported impressions | For each claim without evidence, record evidence now (write down the distinction or save the template), turn it into a task for the next session, or cross it out. | No claims marked "no evidence" remain. |
+| 5. Record three lines | In the session closing record, write one line each for project, person, and environment. Link to the evidence or write "empty." | The session closing record has three lines. |
 
 ### Questions for the three categories
 
-| Category | Question | Counts as a result if | Is an impression if |
+| Category | Question | Counts as a result if | Remains an impression if |
 |---|---|---|---|
-| **Project** | What changed in the work item's Work Product? | There is something you can hand over without explanation that remains after the Session (Work Product ≠ description, [D.005](../01-domain-contract/01B-distinctions.md#d005-work-product-vs-description)): a file, a version of a draft, or a recorded decision. | “We made progress,” “We discussed it,” or “We know where to go next” leaves nothing to show. |
-| **Person** | What changed in me? | You state and record a new Distinction, rule, or Skill in a worldview shifts log, a Reflection entry, or a rule in the AI Environment. | “It was useful,” “I understand now,” or “I got better” does not say what changed or leave a record. |
-| **Environment** | What changed around me that will take effect in future Sessions without effort on my part? | The change is in place and continues to work: Knowledge, a rule, instructions, a Template, or a way of working saved in the AI Environment; an agreement with other people; or a workplace change (physical and social Environment, [D.036](../01-domain-contract/01B-distinctions.md#d036-physical-environment-vs-social-environment)). | “We should set that up” or “We more or less agreed” has no evidence. |
+| **Project** | What changed in the task's work product? | You can hand over something that needs no verbal explanation and lasts beyond the session, such as a file, a version of a draft, or a recorded decision (work product ≠ description, [D.005](../01-domain-contract/01B-distinctions.md#d005-work-product-vs-description)). | You say "We made progress," "We discussed it," or "We know where to go next," but leave no trace. |
+| **Person** | What changed in me? | You put a new distinction, rule, or ability into words and record it, for example in your worldview shift journal, in a reflection, or as a rule in your AI environment. | You say "It was useful," "I got it," or "I improved," but cannot point to a written formulation. |
+| **Environment** | What changed around me that will keep working in later sessions without my effort? | The change is in place and keeps working: knowledge, a rule, an instruction, a template, or a way of working saved in your AI environment; a documented agreement with others; or a change to your workplace (physical and social environment, [D.036](../01-domain-contract/01B-distinctions.md#d036-physical-environment-vs-social-environment)). | You say "I should set that up" or "We more or less agreed," but have no evidence. |
 
-The pack author's post limits Environment results to what is “saved in IWE.” On 16 December 2026, the pack author approved extending the category to agreements with other people and workplace changes. The Method marks this as an extension.
+The pack author's post describes environment changes as things that "are saved in IWE." On 16 December 2026, the pack author approved and explicitly marked the addition of agreements with others and workplace changes as an extension.
 
 ## Result and how to check it
 
-**Result:** The Session closing record has three lines: project, person, and Environment. Each line links to evidence or says “empty.” The person adds evidence for each impression, turns it into a task for the next Session, or drops it. Keep the Session record in the day's entry in the [Daily Routine](../04-work-products/PD.WP.014-daily-routine.md) (PD.WP.014). The week's “person” lines provide material for weekly Reflection and the worldview shifts log ([PD.WP.002](../04-work-products/PD.WP.002-learner-works.md), sections 2.3–2.4).
+**Result:** The session closing record has three lines (project, person, environment). Each line links to evidence or says "empty." For each impression, you either recorded evidence, created a task for the next session, or crossed it out. Keep the session record in the day record ([Daily Routine (PD.WP.014)](../04-work-products/PD.WP.014-daily-routine.md)). Use the week's "person" lines for weekly reflection and the worldview shift journal ([PD.WP.002](../04-work-products/PD.WP.002-learner-works.md), sections 2.3–2.4).
 
-**How to check the result:** For every line not marked “empty,” you can open the linked evidence. No claim in the result list lacks evidence.
+**Result check:** Every evidence link opens, and the list of results contains no unsupported claims.
 
-**First-use indicator.** The Session closing record contains three lines — project, person, and Environment — each with evidence or marked “empty.” The person drops at least one claim or turns it into a task.
+**Sign of first use.** The session closing record has three lines (project, person, environment), each with evidence or marked "empty." You drop at least one claim or turn it into a task.
 
-## The person and the AI Environment
+## The person and the AI environment
 
-The person makes the claims and decides which count. The AI Environment stores closing records. On request, it uses the Session records to suggest which category each claim belongs in, based on what changed and what the person recorded. It does not decide which claims count. A week's closing records show how many Sessions changed the person or the Environment, not just the project. The Method works without a Mentor or an AI Environment: you can write the three lines on paper.
+You make the claims and decide which ones count. Your AI environment stores session closing records. If you ask, it suggests how to sort the claims into the three categories based on what changed and what the session recorded. It does not decide which results count. A week's closing records show how many sessions changed the person or the environment, not just the project. The method works without a mentor or an AI environment. You can write the three lines on paper.
 
 ## Place in the program
 
-The Learner ([PD.ROLE.001](../02-domain-entities/roles/PD.ROLE.001-learner.md)) uses this Method at stage S1, in Topic 3, “Entry and Attention.” The Learner spends a week starting and ending work slots with AI, checks the claimed results in the three categories, and keeps the closing records in the AI Environment. At the kickoff meeting, the program introduces the three Session results but does not ask participants to test for them. The program does not teach the Method at S0: participants do not yet have their own AI Environment, so the Environment category is almost always empty. Before using this Method, learn to end a Session with [PD.METHOD.012](PD.METHOD.012-day-rhythm.md) (Day Rhythm) and name a Work Product for a task with [PD.METHOD.072](PD.METHOD.072-work-product-per-task.md) (Work Product per Task).
+The [learner (PD.ROLE.001)](../02-domain-entities/roles/PD.ROLE.001-learner.md) uses the method in phase S1, topic 3, "Getting Started and Attention." The assignment is to open and close each session for one week. You use the method to check the claimed results across the three categories. You open and close sessions with AI and store the closing records in your AI environment. The kickoff meeting introduces the program's claim that a session yields three results, but does not introduce the test. S0 does not teach the method because participants do not yet have their own AI environment, so the environment category is almost always empty. Before using the method, learn to close a session with [Day Rhythm (PD.METHOD.012)](PD.METHOD.012-day-rhythm.md) and to name a work product with [Work Product per Task (PD.METHOD.072)](PD.METHOD.072-work-product-per-task.md).
 
-## Related Methods
+## Related methods
 
 | Method | Relationship |
 |---|---|
-| [PD.METHOD.012](PD.METHOD.012-day-rhythm.md) Day Rhythm | Includes this test as a way to record the result at the end of a Session. The three lines go into the day's record. |
-| [PD.METHOD.072](PD.METHOD.072-work-product-per-task.md) Work Product per Task | Prerequisite: name the Work Product for the work item, then use it to check the project category. |
-| [PD.METHOD.010](PD.METHOD.010-daily-reflective-review.md) Daily Reflective Role-Product Review | Use this instead when reviewing a whole day rather than one Session. The two Methods detect the productivity illusion from different angles. |
-| [PD.METHOD.001](PD.METHOD.001-time-accounting.md) Time Accounting | Covers the same period of work but records time spent rather than results achieved. |
-| [PD.METHOD.007](PD.METHOD.007-environment-formation.md) Environment Formation | Helps determine what counts as a change in the social Environment. |
-| [PD.METHOD.085](PD.METHOD.085-minimal-workplace-setup.md) Minimal Workplace Setup | Helps determine what counts as a workplace change in the Environment category. |
-| [PD.METHOD.035](PD.METHOD.035-description-of-what.md) Anchor Question "Description of What?" | Makes the same move from a description to what actually changed. |
-| [DP.METHOD.263](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/03-methods/DP.METHOD.263-session-review-by-information-functions.md) Reviewing a completed session by information-to-work relations | Also reviews a Session, but looks at how information relates to the work rather than at the three results. |
+| [PD.METHOD.012](PD.METHOD.012-day-rhythm.md) Day Rhythm | Contains this test. Use the test to record the result at session closing. The three lines go in the day record. |
+| [PD.METHOD.072](PD.METHOD.072-work-product-per-task.md) Work Product per Task | Prerequisite. Compare the project result with the work product you name for the task. |
+| [PD.METHOD.010](PD.METHOD.010-daily-reflective-review.md) Daily Reflective Role-Product Review | Use this instead to review the whole day rather than one session. The two methods detect the productivity illusion in different ways. |
+| [PD.METHOD.001](PD.METHOD.001-time-accounting.md) Time Accounting | Covers the same period of work. Time accounting records the time spent; this test records what changed. |
+| [PD.METHOD.007](PD.METHOD.007-environment-formation.md) Environment Formation | Helps you decide what counts as a change in your social environment. |
+| [PD.METHOD.085](PD.METHOD.085-minimal-workplace-setup.md) Minimal Workplace Setup | Helps you assess workplace changes in the environment category. |
+| [PD.METHOD.035](PD.METHOD.035-description-of-what.md) Anchor Question "Description of What?" | Uses the same move: look past the description to see what changed. |
+| [DP.METHOD.263](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/03-methods/DP.METHOD.263-session-review-by-information-functions.md) Reviewing a completed session by information-to-work relations | Also reviews a session, but looks at how information relates to the work rather than checking the three results. |
 
-The Method helps prevent [PD.FAIL.033](../05-failure-modes/PD.FAIL.033-no-external-work-products.md) No External Work Products (Productivity Illusion) and [PD.FAIL.006](../05-failure-modes/PD.FAIL.006-work-product-is-description.md) Work Product Confused with Description. The same three areas appear across Mastery stages in [PD.FORM.079](../02-domain-entities/formalizations/PD.FORM.079-three-attention-objects-beginner.md), Three Objects of Attention for Beginners. For the Environment as a level of program results, see [PD.FORM.137](../02-domain-entities/formalizations/PD.FORM.137-narrative-4-levels.md), Four-Level Narrative.
+The method addresses [No External Work Products (Productivity Illusion) (PD.FAIL.033)](../05-failure-modes/PD.FAIL.033-no-external-work-products.md) and [Work Product Confused with Description (PD.FAIL.006)](../05-failure-modes/PD.FAIL.006-work-product-is-description.md). Across stages, the same three areas appear in [Three Attention Objects for a Beginner (PD.FORM.079)](../02-domain-entities/formalizations/PD.FORM.079-three-attention-objects-beginner.md). The [Four-Level Narrative (PD.FORM.137)](../02-domain-entities/formalizations/PD.FORM.137-narrative-4-levels.md) describes the environment as a level of program results.
 
-## Key Distinctions
+## Key distinctions
 
-| Distinction | Why it matters for the Method |
+| Distinction | How the method uses it |
 |---|---|
-| [D.005 Work Product ≠ description](../01-domain-contract/01B-distinctions.md#d005-work-product-vs-description) | For “project,” the evidence is the Work Product, not an account of it. For “person” and “Environment,” a record, revised Template, or revised rule can serve as evidence. |
-| [D.077 Analytical work ≠ engineering work](../01-domain-contract/01B-distinctions.md#d077-analytical-work-vs-engineering-work-agents-daily-split) | An analytical Session with no external Work Product can still produce a result in the “person” category. The test makes that result visible. |
-| [D.036 Physical Environment ≠ social Environment](../01-domain-contract/01B-distinctions.md#d036-physical-environment-vs-social-environment) | Both belong in the “Environment” category: workplace changes and agreements with other people extend the scope of the pack author's post. |
-| [D.160 Product ≠ Work Product](../01-domain-contract/01B-distinctions.md#d160-product-vs-work-product) | The “project” category records the Session's Work Product, not the product of the entire project. |
-| Result ≠ intention | A claim without evidence is an intention or impression, not a result. |
+| [D.005 Work product ≠ description](../01-domain-contract/01B-distinctions.md#d005-work-product-vs-description) | Evidence for the project category is the work product, not a description of it. Evidence for the person and environment categories can be a record or a changed template or rule. |
+| [D.077 Analytical work ≠ engineering work](../01-domain-contract/01B-distinctions.md#d077-analytical-work-vs-engineering-work-agents-daily-split) | An analytical session without an external work product can still yield a result in the person category. The test makes that result visible. |
+| [D.036 Physical environment ≠ social environment](../01-domain-contract/01B-distinctions.md#d036-physical-environment-vs-social-environment) | The environment category covers both workplace changes and agreements with others. This extends the scope of the pack author's post. |
+| [D.160 Product ≠ work product](../01-domain-contract/01B-distinctions.md#d160-product-vs-work-product) | The project category records the work product of the session, not the product of the whole project. |
+| Result ≠ intention | A claim without evidence is an intention or an impression, not a result. |
 
-## Strengths
+## Forces
 
-| Strength | Tension |
+| Force | Tension |
 |---|---|
-| A short closing process ↔ three questions | Ending a Session should take only a few minutes. The test adds three questions and an evidence check. After several Sessions in one day, fatigue can turn it into an empty ritual. |
-| Evidence required ↔ change not yet recorded | A person often changes before they write it down. The test encourages them to record the change before counting it, rather than dismiss it. |
-| The “Environment” category ↔ working alone | In a solo Session with no changes to the AI Environment and no agreements with other people, the “Environment” category is almost always empty. That is a valid outcome, not an error. |
+| Quick closing ↔ three questions | Closing should take only a few minutes, but the test adds three questions and asks for evidence. On days with many sessions, the extra effort can turn closing into an empty ritual. |
+| Evidence required ↔ change not yet recorded | A person often changes before writing down what changed. The test says to record the change before counting it, not to dismiss it. |
+| Environment category ↔ working alone | In a solo session with no involvement from others and no changes to the AI environment, the environment category is almost always empty. An empty category is a valid outcome, not an error. |
 
-## Common failure modes
+## Typical failures
 
-| Failure mode | Description |
+| Failure | Description |
 |---|---|
-| Counting an impression as a result | A claim without evidence makes the result list. This is a case of [PD.FAIL.006](../05-failure-modes/PD.FAIL.006-work-product-is-description.md) Work Product Confused with Description. |
-| Filling the “person” category without a record | “I understand how to do it now” does not provide evidence unless the person states and records the Distinction or rule. |
-| Forcing a result into all three categories | The person invents claims to avoid empty categories. The test checks claims, not completeness. |
-| Skipping the test because ending the Session is too burdensome | The test adds three questions to an already overloaded process (see the “Burdensome Ritual” failure mode in [PD.METHOD.012](PD.METHOD.012-day-rhythm.md)). |
+| Counting an impression as a result | An unsupported claim makes it onto the results list. This is a case of [Work Product Confused with Description (PD.FAIL.006)](../05-failure-modes/PD.FAIL.006-work-product-is-description.md). |
+| Filling the person category with a vague phrase | "I figured out how to do it" is not evidence unless you write down the distinction or rule. |
+| Forcing a result into every category | You invent claims to avoid empty categories. The test checks claims, not completeness. |
+| Skipping the test because closing takes too much effort | You add three questions to a closing routine that already asks too much (see the "Burdensome Ritual" failure in [PD.METHOD.012](PD.METHOD.012-day-rhythm.md)). |
 
 ## Basis and status
 
-**Status:** `active`. The pack author confirmed the text on 16 December 2026.
+**Status:** The method is `active`. The pack author confirmed the text on 16 December 2026.
 
 **Basis:**
-- The pack author's post No. 229, “One Session, Three Results” (published on 10 September 2026): “A single well-run Session yields three results at once.” “A useful Session result should not disappear when you close the window. Save new Knowledge, rules, instructions, Templates, and ways of working in IWE.”
-- The objective of the Personal Development Program (program concept, pilot decision of 11 December 2026): “Every work Session has three results: the world changes (you make a Work Product), the person grows (you gain Mastery or learn a Method), and the AI Environment improves (you build up Experience and improve Methods and tools).”
-- On 16 December 2026, the pack author approved a separate Method for ending a Session in stage S1, Topic 3, and approved marking the broader Environment category as an extension of the post.
+- The pack author's post no. 229, "One Session, Three Results" (published on 10 September 2026): "One well-run session yields three results at once." "A useful session result should not disappear when you close the window. IWE preserves new knowledge, rules, instructions, templates, and ways of working."
+- The goal of Personal Development, which the pilot adopted on 11 December 2026: "Every work session yields three results: the world changes (you create a work product), you grow (you develop mastery or master a method), and your AI environment improves (you capture experience and improve methods and tools)."
+- On 16 December 2026, the pack author approved the evidence check as a separate method within session closing, placed it in S1, topic 3, and approved the explicitly marked extension of the environment category.
 
 **Differences from the pack author's post:**
-1. The post describes what a Session **yields**. This Method **tests** claims and rejects those without evidence. The pack author approved the rule “no evidence means it is an impression” on 16 December 2026, but the wording does not come from the post.
-2. The post says “I understood the subject better.” The Method is stricter: the person must write down what they understood.
-3. The post limits the Environment to what the person saves in IWE. The Method includes agreements with other people and workplace changes.
+1. The post describes what a session **yields**. This method provides a **test** that filters out unsupported claims. The pack author approved the rule "no evidence means it is an impression" on 16 December 2026. The rule does not appear in the post.
+2. The pack author writes about "understanding the subject better." The method sets a stricter requirement: write down what you understand.
+3. The post limits the environment to what you save in IWE. The method also includes documented agreements with others and workplace changes.
 
-The pack author's guides (LMS version) do not include the Session Three-Results Test.
+The pack author's guides (LMS edition) do not include the Session Three-Results Test.
 
-**Observations of use:** No observations from Session closings are available yet.
+**Observed use:** No observations of the method in session closings are available yet.
 
-**Review criterion:** To qualify as active, the Method calls for use in at least 10 Session closings. At least once, the person must add evidence for an impression or turn it into a task. Every claim must fit one of the three categories. Review the Method if a fourth category is needed three or more times, or if Daily Reflective Role-Product Review (PD.METHOD.010) meets the same Need in practice and the test adds no distinct signal.
+**Review criterion:** The criterion for moving the method to `active` is use in at least 10 session closings. In at least one of those closings, an impression must gain evidence or become a task, and every claim across those closings must fit one of the three categories. Revisit the method if you need a fourth category on three or more occasions, or if the Daily Reflective Role-Product Review (PD.METHOD.010) meets the same need in practice and the test adds no distinct signal.

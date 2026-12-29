@@ -8,8 +8,8 @@ related:
   - PD.FORM.004
 status: active
 subtype: formalization
-summary: 'Art as a method for transforming perception: the artist designs an environment
-  for perception (a Work Product) to change the viewer''s state of consciousness'
+summary: Art as a method for transforming perception. The artist designs a perceptual
+  environment (the work product) to change the viewer's state of consciousness.
 type: domain-entity
 ---
 
@@ -17,32 +17,32 @@ type: domain-entity
 
 ## 1. Definition
 
-Art is a Method (U.MethodDescription) for transforming another agent's perception. The artist designs an environment for perception (the artwork) to bring about a new state of consciousness in the viewer.
+Art is a method (U.MethodDescription) for transforming another agent's perception. The artist designs a perceptual environment (the artwork) to bring about a new state of consciousness in the viewer.
 
 ## 2. FPF Analysis
 
-| FPF Concept | Counterpart in Art |
+| FPF concept | Application to art |
 |-------------|--------------------|
-| Method (U.MethodDescription) | Art as an activity: a set of creative Practices |
-| Work Product (U.WorkProduct) | Artwork: a painting, text, piece of music, or film |
+| Method (U.MethodDescription) | Art as an activity: a set of practices for creating artwork |
+| Work product (U.WorkProduct) | Artwork: a painting, a text, a piece of music, or a film |
 | Agent (performer) | Artist |
 | Target audience | Viewer / listener / reader |
 | Change | Transformation of the viewer's perception |
 
-An artwork is NOT a System: it has no parts with invariants and a lifecycle. It is the Work Product of the Method.
+An artwork is NOT a system: it has no parts with invariants and a lifecycle. It is the method's work product.
 
 ## 3. Analogy: The Artist as Engineer
 
-The artist works like an engineer. The artist designs a structure (the artwork) that produces an intended effect when someone “uses” it by perceiving it. The engineer changes the physical world, while the artist changes the agent's inner world.
+The artist works like an engineer: they design something (the artwork) that produces an intended effect when someone "uses" it by experiencing it. The difference is that the engineer changes the physical world, while the artist changes the agent's inner world.
 
 | Aspect | Engineer | Artist |
 |--------|----------|--------|
-| System of Interest | Physical object | Viewer's perception |
-| Work Product | Engineered product | Artwork |
+| System of interest | Physical object | Viewer's perception |
+| Work product | Engineered product | Artwork |
 | Success criterion | Functionality | Transformation of perception |
 
 ## 4. Related Documents
 
-- [D.015](../../01-domain-contract/01B-distinctions.md#d015-worldview-vs-description) — worldview versus description (the artist encodes a worldview in the artwork, which serves as a description)
-- [PD.FORM.004](./PD.FORM.004-agent-cognitive-layers.md) — agent cognitive layers (art acts on the worldview layer)
+- [D.015](../../01-domain-contract/01B-distinctions.md#d015-worldview-vs-description) -- Worldview versus description (the artist encodes a worldview in an artwork that serves as a description)
+- [PD.FORM.004](./PD.FORM.004-agent-cognitive-layers.md) -- Agent cognitive layers (art affects the worldview layer)
 

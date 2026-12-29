@@ -1,15 +1,16 @@
 ---
-created: 2026-02-19
 id: PD.WP.016
-last_updated: 2026-12-18
 name: Selection Criteria
+aliases:
+- Selection Criteria
+status: active
+summary: Personal criteria for choosing priority projects based on values and resources
+created: 2026-02-19
+last_updated: 2026-12-28
 related:
   produced_by:
   - PD.METHOD.008
   - PD.METHOD.105
-status: active
-summary: Personal criteria that reflect your values and resources and help you choose
-  priority projects
 ---
 
 # [PD.WP.016] Selection Criteria
@@ -18,13 +19,13 @@ summary: Personal criteria that reflect your values and resources and help you c
 
 ## Definition
 
-**Selection Criteria** are personal criteria for selecting priority projects and making strategic decisions. They reflect your values, resources, and interests. Use a qualitative scale (Excellent/Good/Satisfactory/Unsatisfactory), not numeric weights. Include what you refuse to do ("anti-criteria"). Review and refine the criteria during Strategizing sessions. Selection Criteria connect your values (who you are) to your projects (what you do).
+**Selection Criteria** are personal criteria for choosing priority projects and making strategic decisions. They reflect the agent's values, resources, and interests. They use a qualitative scale (Excellent/Good/Satisfactory/Unsatisfactory), not numeric weights. They include "anti-criteria" that state what the agent refuses to do. The agent reviews and updates them during strategizing sessions. Selection criteria connect values (who I am) to projects (what I do).
 
-Selection Criteria are NOT:
-- A values list (which names values in the abstract; criteria show how to apply them to decisions)
-- A numeric scoring rubric (which assigns numeric weights; Selection Criteria use a qualitative scale)
-- Goals (which describe desired outcomes; criteria filter options)
-- Preferences (which depend on the situation; criteria remain stable across Strategizing sessions)
+Selection criteria are NOT:
+- A values list (a values list names values in the abstract; criteria turn them into tests for decisions)
+- A scoring rubric (a scoring rubric assigns numeric weights; these criteria use a qualitative scale)
+- Goals (goals describe desired outcomes; criteria filter options)
+- Preferences (preferences depend on the situation; criteria remain stable across strategizing sessions)
 
 ---
 
@@ -32,11 +33,11 @@ Selection Criteria are NOT:
 
 | Function | Description |
 |----------|-------------|
-| **Decision quality** | Replaces selection based on intuition alone with explicit criteria |
-| **Consistency** | Applying the same criteria across Strategizing sessions prevents shifts driven by mood |
-| **Values alignment** | Helps you choose projects that serve your values, not just external demands |
-| **Downside protection** | Anti-criteria rule out choices whose potential harm exceeds what you can accept |
-| **Transparency** | Makes the reasons for a choice easy to review and revise |
+| **Decision quality** | Replaces intuition-based selection with explicit criteria |
+| **Consistency** | Uses the same criteria across strategizing sessions to prevent mood-driven shifts |
+| **Values alignment** | Ensures that projects serve personal values, not just external demands |
+| **Downside protection** | Uses anti-criteria to rule out projects whose potential harm exceeds an acceptable limit |
+| **Transparency** | Makes the reasoning behind choices easy to review and revise |
 
 ---
 
@@ -44,7 +45,7 @@ Selection Criteria are NOT:
 
 | Method | Notes |
 |--------|-------|
-| [PD.METHOD.008 Strategizing](../03-methods/PD.METHOD.008-strategizing.md) | Create and refine the criteria during Strategizing sessions |
+| [PD.METHOD.008 Strategizing](../03-methods/PD.METHOD.008-strategizing.md) | The agent creates and refines the criteria during strategizing sessions |
 
 ---
 
@@ -53,7 +54,7 @@ Selection Criteria are NOT:
 | Consumer | How Used |
 |----------|----------|
 | [PD.METHOD.008 Strategizing](../03-methods/PD.METHOD.008-strategizing.md) | Apply the criteria to candidate projects to select priorities |
-| [Learner](../02-domain-entities/02A-roles.md#learner) | Refers to the criteria when making strategic decisions between sessions |
+| [Learner](../02-domain-entities/02A-roles.md#learner) | Consults the criteria when making strategic decisions between sessions |
 
 ---
 
@@ -61,13 +62,13 @@ Selection Criteria are NOT:
 
 | Criterion | Test |
 |-----------|------|
-| **Written list** | Write the criteria in a document rather than keeping them "in your head" |
-| **Positive criteria** | Start with 2–3 criteria that describe what makes a project worth pursuing. Add more only as needed. The guide says, “Choose 2–3 to start and gradually add more if needed” and “2–3 core criteria are enough.” |
-| **Negative criteria** | Include at least one anti-criterion that describes what you refuse to do |
-| **Qualitative scale** | Use Excellent/Good/Satisfactory/Unsatisfactory rather than numbers |
-| **Updated at Strategizing** | Review and refine the criteria during Strategizing sessions. The guide sets no fixed review schedule. |
+| **Written list** | The criteria appear in a document, not just "in my head" |
+| **Positive criteria** | Start with 2–3 criteria that describe what makes a project worth pursuing. Add more only as needed. The author's guide advises, "Start with 2–3 and gradually add more if needed" and "2–3 core working criteria are enough" |
+| **Negative criteria** | At least one anti-criterion describes what the agent refuses to do |
+| **Qualitative scale** | The criteria use Excellent/Good/Satisfactory/Unsatisfactory, not numeric ratings |
+| **Review during strategizing** | The agent rereads and refines the criteria during strategizing sessions. The author's guide sets no fixed review frequency |
 
-**Existence check**: Can someone else read the criteria, apply them to a candidate project, and justify accepting or rejecting it?
+**Existence check**: Can another person read these criteria, apply them to a candidate project, and justify a decision to accept or reject it?
 
 ---
 
@@ -75,12 +76,13 @@ Selection Criteria are NOT:
 
 | Criterion | Description | How to Verify |
 |-----------|-------------|---------------|
-| **Discriminating** | The criteria distinguish between projects rather than saying only that a project "must be good" | Apply the criteria to three projects. Do the results differ? |
-| **Values-rooted** | Each criterion reflects a personal value or resource Constraint | Check that each criterion names the value or Constraint it reflects |
-| **Anti-criteria present** | Anti-criteria set limits on the downside you are willing to accept | Check for at least one anti-criterion |
+| **Discriminating** | The criteria distinguish between projects rather than saying something vague like "must be good" | Apply the criteria to three projects. Do they produce different results? |
+| **Values-rooted** | Each criterion reflects a personal value or resource constraint | Check that each criterion states the connection explicitly |
+| **Anti-criteria present** | Anti-criteria set a limit on acceptable harm | Check for at least one anti-criterion |
 | **Qualitative scale** | The criteria use no numeric weights or formulas | Check that the scale is Excellent/Good/Satisfactory/Unsatisfactory |
-| **Stable but evolving** | The core criteria stay the same, but you refine the details during Strategizing sessions | Compare the criteria across sessions |
-| **Actually used** | You use the criteria to select priority projects | Check that the reasons for selecting projects refer to the criteria |
+| **Effect on other systems** | When relevant, a criterion covers how a project affects the agent's other roles and systems and whether it lets the agent act at a wider scope | Check that the agent includes such a criterion or deliberately omits it |
+| **Stable but evolving** | The core criteria stay the same, but the agent refines the details during strategizing sessions | Compare the criteria across sessions |
+| **Actually used** | The agent uses the criteria to select priority projects | Check that the selection rationale references the criteria |
 
 ---
 
@@ -88,9 +90,9 @@ Selection Criteria are NOT:
 
 | Form | Description |
 |------|-------------|
-| **Criteria list** | Named criteria with descriptions and definitions for each rating |
+| **Criteria list** | Named criteria with descriptions and definitions for each rating on the qualitative scale |
 | **Evaluation table** | Rows: candidate projects. Columns: criteria. Cells: qualitative ratings |
-| **Exocortex note** | A structured note with sections for positive and negative criteria |
+| **Exocortex note** | A structured note with separate sections for positive and negative criteria |
 
 ### Minimal Structure
 
@@ -112,12 +114,12 @@ Selection Criteria are NOT:
 
 | Anti-Pattern | Why Problematic |
 |--------------|-----------------|
-| Numeric weights | Create an illusion of precision: "7.3 vs 7.1" is noise, not signal |
-| No anti-criteria | Without explicit limits, you risk taking on projects with unacceptable downsides |
-| Too many criteria | The guide advises, “Do not start with too many criteria.” Too many make the session bureaucratic; 2–3 working criteria are enough. |
-| Criteria never applied | You write the criteria once but still select projects by intuition |
-| Borrowed criteria | You use someone else's criteria without adapting them to your values and resources |
-| Only positive criteria | "What I want" without "what I refuse" leaves the downside unchecked |
+| Numeric weights | They create a false sense of precision: "7.3 vs 7.1" is noise, not signal |
+| No anti-criteria | Without clear limits, the agent can take on projects with catastrophic downsides |
+| Too many criteria | The author's guide advises, "Do not get bogged down in too many criteria at the start." Too many criteria make the session bureaucratic. Two or three working criteria are enough |
+| Criteria never applied | The agent writes the criteria once but still selects projects by intuition |
+| Borrowed criteria | The agent uses someone else's criteria without adapting them |
+| Only positive criteria | "What I want" without "what I refuse" offers no protection against downside risks |
 
 ---
 
@@ -125,8 +127,8 @@ Selection Criteria are NOT:
 
 | Work Product | Relationship |
 |--------------|--------------|
-| [PD.WP.007 Priority Projects List](./PD.WP.007-priority-projects-list.md) | Lists the projects you select using these criteria |
-| [PD.WP.005 Dissatisfaction List](./PD.WP.005-dissatisfaction-list.md) | Helps you decide which criteria to include |
+| [PD.WP.007 Priority Projects List](./PD.WP.007-priority-projects-list.md) | Lists the projects the agent selects using these criteria |
+| [PD.WP.005 Dissatisfaction List](./PD.WP.005-dissatisfaction-list.md) | The dissatisfactions help the agent decide which criteria to include |
 | [PD.WP.006 Strategy (Document)](./PD.WP.006-strategy.md) | Provides context for formulating the criteria |
 
 ---
@@ -145,7 +147,9 @@ Selection Criteria are NOT:
 - Produced by: [PD.METHOD.008 Strategizing](../03-methods/PD.METHOD.008-strategizing.md); [PD.METHOD.105 Choosing Priorities With Criteria and a Rating Scale](../03-methods/PD.METHOD.105-priority-selection-by-criteria-scale.md)
 - Map: [PD.MAP.001 Pack Navigation Map](../07-map/PD.MAP.001.md)
 
-> 18 December 2026 — Section 8 of *Self-Development Methods* recommends starting with 2–3 criteria. This replaced the previous recommendations of “at least 3” and “3–7.” The quarterly review requirement was removed because the guide sets no review schedule. PD.METHOD.105 was added to the list of methods that produce Selection Criteria.
+> 18 December 2026 — The recommendation changed from "at least 3" and "3–7" criteria to "start with 2–3," in line with section 8 of *Self-Development Methods*. The quarterly review requirement was removed because the guide sets no fixed frequency. PD.METHOD.105 was added to `produced_by`.
 
-> 18 December 2026 — The author confirmed these revisions.
+> 18 December 2026 — The author confirmed these changes.
+
+> 28 December 2026 — The quality criteria were expanded to cover a project's effect on other systems and whether it lets the agent act at a wider scope. The author confirmed the change that day.
 

@@ -1,10 +1,15 @@
 ---
-catalog_code: LMS.M.023
-created: 2026-02-11
 id: PD.METHOD.003
-last_updated: 2026-12-16
 name: Systematic Slow Reading
 name_en: Systematic Slow Reading
+status: active
+summary: Read preselected material daily. Pause where new ideas conflict with or build
+  on your prior understanding. At each pause, write a short note in your own words
+  with a reference to the passage.
+catalog_code: LMS.M.023
+sota: current
+created: 2026-02-11
+last_updated: 2026-12-26
 related:
   fails_with:
   - PD.FAIL.008
@@ -25,150 +30,150 @@ related:
   - PD.D.016
   - PD.D.023
   - PD.D.030
-sota: current
-status: active
-summary: Read preselected material every day. Pause where new ideas challenge or build
-  on your prior understanding, and write a short note in your own words with a reference
-  to the passage.
-tags: []
+tags:
+- reading
+- notes
+- exocortex
+- Creative Pipeline
 ---
 
 # PD.METHOD.003 — Systematic Slow Reading
 
-> The catalog of methods for life and work in the AI era lists this same method as **LMS.M.023**, “Systematic Slow Reading.” The catalog, not this card, records the cadence, requirement, and dependency graph.
+> Code in the catalog of methods for lifestyle and work in the AI era: **LMS.M.023** “Systematic Slow Reading.” This card describes the same method as the catalog entry. The catalog, not this card, records the cadence, requirement, and dependency graph.
 
 ## Definition
 
-Systematic Slow Reading is a method for reading preselected, high-quality material in a scheduled daily slot and pausing to write short notes. “Slow” refers to the pauses, not to reading speed. You pause when a new idea challenges or builds on your prior understanding and write a note in your own words.
+Systematic Slow Reading is a method for reading preselected, high-quality material on a daily schedule and pausing to take short notes. “Slow” refers to the pauses, not the reading speed. When a new idea conflicts with or builds on your prior understanding, pause and write a note in your own words.
 
 Systematic Slow Reading is NOT:
-- speed reading (a different Practice for different purposes, D.030);
+- speed reading (a different practice for different purposes, D.030);
 - skimming a feed or reading for entertainment (D.023);
-- reading without notes (that is just reading);
-- working out an idea in writing: if you cannot capture a thought in a short note at a pause, develop it in a separate [Thinking in Writing](PD.METHOD.004-thinking-in-writing.md) session after reading (PD.METHOD.004).
+- reading without notes (that is simply reading);
+- developing an idea in writing: if you cannot capture the idea in a short note at a pause, develop it after reading in a separate Thinking in Writing session ([PD.METHOD.004](PD.METHOD.004-thinking-in-writing.md)).
 
 ## Purpose
 
-| Function | Benefit |
+| Function | What it provides |
 |---|---|
-| Planned intake of Knowledge | You gain high-quality Knowledge every day from material you choose in advance, not from whatever turns up in your Environment |
-| Comparing new ideas with prior Understanding | Pauses mark where new Knowledge challenges or builds on your prior Understanding |
-| Raw material for the Creative Pipeline | Reading notes feed into the review stage of the [Creative Pipeline](PD.METHOD.019-creative-pipeline.md) (PD.METHOD.019) |
-| Updating your worldview | Over time, more up-to-date ideas replace earlier ones |
+| Planned intake of knowledge | You gain high-quality knowledge every day from material you choose in advance, rather than from whatever your environment puts in front of you. |
+| Comparing new knowledge with prior understanding | Each pause marks a passage where new knowledge conflicts with or builds on what you understood before. |
+| Raw material for the Creative Pipeline | Reading notes go into the Creative Pipeline review ([PD.METHOD.019](PD.METHOD.019-creative-pipeline.md)). |
+| Updating your worldview | Over time, you replace older ideas with more up-to-date ones. |
 
-## Method Steps
+## Method components
 
-The Method has five parts within a single reading slot. Taking a note at a pause is part of reading, not a separate Method.
+The method has five parts within one reading slot. Taking a note at a pause is part of reading, not a separate method.
 
-| Part | What happens | How you know it is done |
+| Part | What happens | Completion indicator |
 |---|---|---|
-| Start the slot | Start the scheduled slot and pick material from the list you prepared in advance. | You start the slot with material from the list, not from a feed. |
-| Read until you have a reason to pause | Read until a new idea challenges or builds on your prior Understanding. | You identify a passage worth pausing at. |
-| Write a note | Write one or two lines in your own words. Include a reference to the passage and explain what it challenges or adds to your Understanding. | The note uses your own words, and the reference takes you to the passage. |
-| Continue reading | Resume reading until the next pause or the end of the slot. If you cannot capture a thought in a short note, mark it “think through later” and take it into Thinking in Writing after reading. | You resume reading and flag unfinished thoughts instead of developing them during the slot. |
-| End the slot | Record where you stop and which notes go to [Thinking in Writing](PD.METHOD.004-thinking-in-writing.md) (PD.METHOD.004) or to the review stage of the [Creative Pipeline](PD.METHOD.019-creative-pipeline.md) (PD.METHOD.019). | You record where you stop and what happens next with the notes. |
+| Open the slot | Start the scheduled slot and pick material from a list you prepared in advance. | You start the slot and pick material from the list, not from a feed. |
+| Read until you need to pause | Read until a new idea conflicts with or builds on your prior understanding. | You identify a passage that calls for a pause. |
+| Write a note | In one or two lines, reference the passage and explain in your own words what conflicts with or builds on your prior understanding. | You write the note in your own words, and the reference takes you back to the passage. |
+| Resume reading | Read until the next pause or the end of the slot. If the idea does not fit into a short note, mark it “develop later” and take it into Thinking in Writing after reading. | You resume reading and flag unfinished thoughts rather than working them out during the slot. |
+| Close the slot | Record where you stopped and which notes go into Thinking in Writing ([PD.METHOD.004](PD.METHOD.004-thinking-in-writing.md)) or the Creative Pipeline review ([PD.METHOD.019](PD.METHOD.019-creative-pipeline.md)). | You record where you stopped and what happens next with the notes. |
 
-**Person and AI Environment.** You read the material and write the notes yourself. Your AI Environment can help you build a reading list during Strategizing, store notes, and remind you of the slot. It can answer a question about an unclear passage after you write your note. Using an AI retelling or summary instead of reading the material yourself is not this Method.
+**Physical cues to pause.** A physical reaction often tells you when to pause. Friction (discomfort or irritation) can signal that a new idea conflicts with your prior understanding. Resonance (joy or inspiration) can signal that it builds on your prior understanding. The author recommends taking a note in response to either cue (*Self-Development Methods*, section 4, “Additional Materials”). [PD.METHOD.016](PD.METHOD.016-self-diagnostics.md) describes all three cues.
 
-## When to Use
+**The person and the AI environment.** You do the reading and write the notes. The AI environment can help compile a reading list during Strategizing, store notes, and remind you about the slot. It can answer questions about a confusing passage after you write your note. An AI retelling or summary does not replace your own reading in this method.
 
-- You are learning a new theory or exploring a new Domain.
-- You need to update your Understanding of a subject with more recent Knowledge.
-- Dissatisfactions point to gaps in your Knowledge.
+## When to use
 
-## When Not to Use
+- You are studying a new theory or domain.
+- You need to update your understanding of a subject with more recent knowledge.
+- Your dissatisfactions point to gaps in your knowledge.
 
-- You read for pleasure, such as reading fiction to unwind.
+## When not to use
+
+- You are reading for pleasure, such as fiction for relaxation.
 - You already know the material well and have no reason to pause.
-- You already have the Knowledge and want to check your Understanding rather than acquire new Knowledge. Use [Thinking by Speaking](PD.METHOD.005-thinking-by-speaking.md) (PD.METHOD.005) instead.
+- You already have the knowledge and need to check your understanding rather than gain new knowledge. Use Thinking by Speaking ([PD.METHOD.005](PD.METHOD.005-thinking-by-speaking.md)) instead.
 
 ## Inputs
 
 | Input | Description | Required? |
 |---|---|---|
-| Preselected material | Books, textbooks, courses, or articles you select during Strategizing | Yes |
-| List of Dissatisfactions | Gaps in Knowledge you identify and use to select the material | Yes |
+| Preselected material | Books, textbooks, courses, and articles you choose during Strategizing | Yes |
+| Dissatisfaction List | Gaps in your knowledge that guide your choice of material | Yes |
 | Time slot | A scheduled daily slot of at least 25 minutes | Yes |
-| Place for notes | One place to keep the notes you take as you read | Yes |
-| Workspace | The author recommends a desk and a large screen, or two screens for the text and notes, rather than a bed and a smartphone. The reported effect on note quality reflects the author's Experience and has not been verified. | No |
-| Existing Knowledge | The prior Understanding that you compare with new ideas | No |
-| Reading question | One line on what you want to understand from the text. It does not limit where you pause: pause wherever a new idea challenges or builds on your prior Understanding. | No |
+| Place for notes | Keep all the notes you take as you read in one place. | Yes |
+| Workspace | The author recommends a desk and a large screen (or two screens, one for the text and one for notes), rather than a bed and a smartphone. The effect on note quality comes from the author's experience and has not been verified. | No |
+| Existing knowledge | Your prior understanding, which you compare with new ideas | No |
+| Reading question | In one line, write what you want to understand in this text. Do not limit your pauses to that question. Pause wherever a new idea conflicts with or builds on your prior understanding. | No |
 
-## Output and How to Check It
+## Result and how to check it
 
 | Output | Link | Description |
 |---|---|---|
-| Educational Notes | [PD.WP.003](../04-work-products/PD.WP.003-educational-notes.md) | Short notes you write at pauses. Each note references a passage and explains in your own words what it challenges or adds to your Understanding. |
+| Educational Notes | [PD.WP.003](../04-work-products/PD.WP.003-educational-notes.md) | Short notes you write at each pause. Each note references a passage and states in your own words what conflicts with or builds on your prior understanding. |
 
-**Output check:** Each note references a passage and uses your own words rather than quoting the text. At the end of the slot, record where you stop.
+**Result check:** Each note references a passage and uses your own words rather than copying from the text. At the end of the slot, you record where you stopped reading.
 
-**First-use indicator (LMS.M.023).** You read preselected material during the slot and write at least one note that references a passage.
+**First-use indicator (LMS.M.023).** During the slot, you read preselected material and write at least one note with a reference to a passage.
 
-## Related Methods
+## Related methods
 
 | Method | Relationship |
 |---|---|
-| [PD.METHOD.008](PD.METHOD.008-strategizing.md) Strategizing | Before reading: decide what to read |
-| [PD.METHOD.073](PD.METHOD.073-daily-development-slot-protection.md) Daily Development Slot Protection; [PD.METHOD.082](PD.METHOD.082-attention-control.md) Attention Control; [PD.METHOD.022](PD.METHOD.022-state-management.md) State Management | Before the slot: protect the time with PD.METHOD.073, manage notifications and your phone with PD.METHOD.082, and manage your state with PD.METHOD.022 |
-| LMS.M.026 Dissatisfaction Review ([DP.METHOD.053](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/03-methods/DP.METHOD.053-nep-extraction.md)) | Support: produce the list of Dissatisfactions you use to select material |
-| [PD.METHOD.004](PD.METHOD.004-thinking-in-writing.md) Thinking in Writing | After reading: use a separate writing session to develop thoughts you could not capture in short notes |
-| [PD.METHOD.019](PD.METHOD.019-creative-pipeline.md) Creative Pipeline | After reading: send reading notes to the review stage of the Creative Pipeline |
-| [PD.METHOD.005](PD.METHOD.005-thinking-by-speaking.md) Thinking by Speaking | After reading: use the notes as material for Thinking by Speaking. Use it instead of reading when you already have the Knowledge and want to check your Understanding. |
+| [PD.METHOD.008](PD.METHOD.008-strategizing.md) Strategizing | Before reading: decide what to read. |
+| [PD.METHOD.073](PD.METHOD.073-daily-development-slot-protection.md) Daily Development Slot Protection; [PD.METHOD.082](PD.METHOD.082-attention-control.md) Attention Control; [PD.METHOD.022](PD.METHOD.022-state-management.md) State Management | Before the slot: protect the slot with PD.METHOD.073, manage notifications and your phone with PD.METHOD.082, and manage your state with PD.METHOD.022. |
+| LMS.M.026 DEP Extraction Method ([DP.METHOD.053](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/03-methods/DP.METHOD.053-nep-extraction.md)) | Support: produces the Dissatisfaction List that guides your choice of material. |
+| [PD.METHOD.004](PD.METHOD.004-thinking-in-writing.md) Thinking in Writing | After reading: develop unfinished thoughts from your notes in a separate writing session. |
+| [PD.METHOD.019](PD.METHOD.019-creative-pipeline.md) Creative Pipeline | After reading: bring your reading notes into the pipeline review. |
+| [PD.METHOD.005](PD.METHOD.005-thinking-by-speaking.md) Thinking by Speaking | After reading: use your notes as material to think through aloud. Use this method instead of reading when you already have the knowledge and need to check your understanding. |
 
-## Key Distinctions
+## Key distinctions
 
 - [D.016](../01-domain-contract/01B-distinctions.md#d016-invested-time-vs-spent-time) Invested time ≠ spent time: reading preselected material is an investment; scrolling through a feed is spending time.
 - [D.023](../01-domain-contract/01B-distinctions.md#d023-information-consumption-vs-systematic-slow-reading) Information consumption ≠ Systematic Slow Reading.
 - [D.030](../01-domain-contract/01B-distinctions.md#d030-slow-reading-vs-speed-reading) Slow reading ≠ speed reading: slow reading requires pauses for notes.
 
-## Strengths
+## Forces
 
-| Strength | Tension |
+| Force | Tension |
 |---|---|
-| Depth of reflection at pauses ↔ amount read | “Slow” refers to the pauses, not reading speed. Even so, a 25-minute slot creates pressure to cover material. If you pause too often, you leave yourself too little text to respond to. |
-| Preselected material ↔ pull of the Environment | The Method brings in Knowledge as planned, but the Environment constantly competes for that reading time. You can end up choosing material from a feed. |
-| Short note ↔ urge to work out the thought immediately | A pause calls for a note, but working out the thought on the spot eats up the slot. Save that work for Thinking in Writing after reading. |
+| Depth of reflection at each pause ↔ amount of material read | “Slow” refers to the pauses, not the speed. But a 25-minute slot creates pressure to cover material. If you pause too often, you spend too little of the slot reading new material to respond to. |
+| Preselected material ↔ pull of the environment | The method gives you a planned intake of knowledge, but your environment keeps competing for the slot. You can end up choosing what to read from a feed. |
+| Short notes ↔ urge to develop the idea immediately | A pause calls for a note, but developing the idea on the spot can take up the whole slot. Use Thinking in Writing after reading instead. |
 
 ## Distortions
 
-| Distortion | How it develops |
+| Distortion | How it shifts your focus |
 |---|---|
-| Volume as a sign of Progress | Consistency matters more than volume, but attention shifts to the number of pages or chapters you finish, and “I read more” becomes the sign of a good day. |
-| Taking notes to check a box | As the slot ends, you focus on writing anything so you can finish, instead of checking whether the text actually challenges your prior Understanding. |
+| Volume as a sign of progress | Consistency matters more than volume, but you start counting pages and chapters and judging a day by how much you read. |
+| Taking a note to tick a box | As the slot ends, you focus on writing something down so you can close it, rather than checking whether the new idea really conflicts with your prior understanding. |
 
-## Typical Failure Modes
+## Typical failure modes
 
 | Failure mode | Description |
 |---|---|
-| Reading without notes | Reading becomes passive consumption and produces no raw material for the Creative Pipeline |
-| Reading irregularly | You lose the cumulative effect |
-| Speed reading a new theory | Speed reading does not suit material that requires close study |
-| Skipping a pause | You pass a point where a new idea challenges your prior Understanding without writing a note |
-| Choosing from a feed | You read whatever appears in the feed instead of the material you selected in advance |
-| Using a retelling instead of reading | AI retells or summarizes the text, and you read that instead. You produce no notes in your own words. |
-| Developing a thought during the slot | A note expands into a writing session, and the reading slot ends without further reading |
+| Reading without notes | Reading becomes passive consumption and yields no raw material for the Creative Pipeline. |
+| Reading irregularly | You lose the cumulative benefit. |
+| Speed reading a new theory | Speed reading does not suit material that requires careful study. |
+| Skipping a pause | You read past a passage that conflicts with your prior understanding without taking a note. |
+| Choosing from a feed | You read whatever appears in the feed instead of the material you chose in advance. |
+| Reading a retelling instead of the text | AI retells or summarizes the text. You read that version and take no notes in your own words. |
+| Developing an idea during the slot | A short note turns into a writing session, and the slot ends without any further reading. |
 
-Related role failure mode: [PD.FAIL.008 Learner-Client Role Confusion](../05-failure-modes/PD.FAIL.008-learner-client-role-confusion.md).
+Related role failure mode: [PD.FAIL.008](../05-failure-modes/PD.FAIL.008-learner-client-role-confusion.md).
 
-## Basis and Status
+## Basis and status
 
 **Status:** `current`.
 
-**Basis:** The program author's Practice (Aisystant methodology). Reading with notes is widespread, but the description cites no specific publication. Whether the Practice transfers to program participants remains a hypothesis. Check their notes for references to passages and wording of their own. The catalog identifies no supporting principle.
+**Basis:** The method comes from the program author's practice (Aisystant methodology). Reading with notes is widespread, but the method description does not cite a specific publication. Whether participants can apply the method is a hypothesis. Check their notes for references to passages and wording of their own. The catalog lists no link to the Intelligence Development Ecosystem Principles.
 
-**Revisit criterion:** Revisit the Method if evidence shows that reading without notes leads to the same level of learning or that reading with AI removes the need to write your own notes.
+**Revisit criterion:** Revisit the method if evidence shows that reading without notes produces the same learning outcomes, or that reading with AI makes your own notes unnecessary.
 
 ## Links
 
-- Work Product: [PD.WP.003 Educational Notes](../04-work-products/PD.WP.003-educational-notes.md)
-- Map: [PD.MAP.001 Pack Navigation Map](../07-map/PD.MAP.001.md)
+- Work product: [PD.WP.003 Educational Notes](../04-work-products/PD.WP.003-educational-notes.md)
+- Map: [PD.MAP.001](../07-map/PD.MAP.001.md)
 
 ---
 
-> On 23 July 2026, the card gained sections on strengths and distortions. On 11 December 2026, a revision clarified the Method Steps, the boundary with Thinking in Writing, the roles of the person and the AI Environment, and the first-use indicator.
+> 15 December 2026 — the author confirmed the text.
 
-> On 15 December 2026, the author confirmed the text.
+> 16 December 2026 — after PD.METHOD.013 was removed, the author confirmed the addition of the optional reading question and the links to the methods for preparing the slot.
 
-> On 16 December 2026, when PD.METHOD.013 was retired, the card gained the optional reading question and links to the methods for preparing the slot.
-> On 16 December 2026, the author confirmed the revised text.
+> 26 December 2026 — the pilot decided to add the physical cues to pause from *Self-Development Methods*. The author confirmed the addition after an independent check.
 

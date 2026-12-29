@@ -8,14 +8,14 @@ template: lifework-professional-position
 uses: PD.FORM.090
 ---
 
-# Professional Position — Template (Level 3: Far Circle)
+# Professional Position — Template (Level 3: Outer Circle)
 
-> **Scope level:** 3 (Far Circle). Size: 15–150 people (Dunbar's layers of about 50 good acquaintances and about 150 people in the wider circle of acquaintances).
-> **Audience:** team members, colleagues, clients, and friends in the profession.
-> **Review cycle:** annual.
-> **Requirement for moving up:** The Agreement with Close Ones has been in effect for at least 6 months and works in practice. You have an established professional circle of at least 15 regular work contacts.
+> **Scope level:** 3 (Outer Circle). Size: 15–150 people (Dunbar's layers: about 50 good acquaintances and a wider community of about 150).
+> **Audience:** Your team, colleagues, clients, and friends in your profession.
+> **Review cycle:** One year.
+> **When to move up:** Your Family Way of Life has worked for at least six months, and you have an established professional circle of at least 15 regular work contacts.
 
-> **⚠️ This template comes from a single-author Pack.** The pairing of a Professional Position with a Strategy (Document) across three horizons reflects the author's practice. The sections may differ for freelancers without a team, early-stage startup founders, or civil servants. See the [template README](README.md). Collins's three-circle Hedgehog test is a well-founded state-of-the-art (SoTA) tool. The template sections are a **starting point**.
+> **⚠️ This template reflects the pack author's practice.** In that practice, the professional position and the personal strategy cover three planning horizons together. You may need different sections if you are a freelancer without a team, an early-stage startup founder, or a civil servant. See the [template README](README.md). Collins's three-circle Hedgehog test is an established state-of-the-art tool. Treat the sections below as **a starting point**.
 
 ---
 
@@ -36,74 +36,74 @@ review_cycle: year
 ---
 ```
 
-## Document structure
+## Document Structure
 
-### 0. What this is and why it matters
+### 0. What This Is and Why It Matters
 
-In a few lines, state who you are as a professional, what you offer, and what standards you uphold. This is not a CV, which changes over time, or a marketing statement. It gives you a framework for evaluating offers and making decisions about work.
+In a few lines, explain who you are as a professional, what you offer, and what standards you uphold. This is not a CV, which changes over time, or a marketing statement. It is a framework you use to assess offers and make decisions about work.
 
-### I. Professional identity
+### I. Professional Identity
 
-- Who am I as a professional? State my key Role in the System I work in, in one sentence.
-- Which Domain have I mastered at the SoTA level? Name it.
-- In which adjacent Domains do I **not** claim professional Mastery?
+- Who I am as a professional, in one sentence: my key role in the system I work in
+- The specific domain in which my practice meets the state of the art
+- The related domains in which I **do not** claim professional mastery
 
 ### II. Niche
 
-> Hedgehog Concept test (Collins): Find the intersection of three circles — what I love doing / what I can be best at / what people will pay for.
+> Collins's Hedgehog Concept test: Find the overlap between three circles — what I love doing / what I can be best at / what I can earn money from.
 
-- What task do I handle better than most people in my circle?
-- What kinds of problems draw me in, and why?
-- What projects do I turn down because they are not for me, even if they pay?
+- What kind of task I handle better than most people in my circle
+- What kinds of problems I am drawn to and why
+- What projects I turn down because they are not a fit, even when they pay
 
 ### III. Standards
 
-- What minimum standard of work quality do I guarantee?
-- What professional practices do I always follow for confidentiality, transparency, and deadlines?
-- Which project decisions require my approval, and which do I delegate?
+- The minimum standard of quality I guarantee
+- The professional practices I uphold without exception: confidentiality, transparency, and meeting deadlines
+- Which project decisions require my approval and which I delegate
 
-### IV. What I do NOT do
+### IV. What I Do NOT Do
 
-- What tasks, clients, or ways of working do I turn down on principle?
-- What compromises do I refuse to make for pay or convenience?
+- What tasks, clients, or work arrangements I turn down on principle
+- What compromises I refuse to make for pay or convenience
 
-### V. Strategy (Document) across three horizons
+### V. Personal Strategy (Three Horizons)
 
-> Link to the Strategy (Document) (PD.WP.006). Use a separate document or section.
+> Link this section to Strategy (Document) (PD.WP.006). Use a separate document or a dedicated section.
 
 - Operational horizon (one month): R-results and focus
 - Medium-term horizon (one year): main goals
-- Long-term horizon (5–10+ years): professional Development Trajectory
+- Long-term horizon (5–10 years or more): how I plan to develop in my profession
 
 ### VI. Link to Level 2 (Inner Circle)
 
-- How do I fit my professional workload around the Agreement with Close Ones?
-- Which commitments to my Inner Circle set limits on my professional work?
-- How do I explain to those close to me why I do this work?
+- How my professional workload fits with my Family Way of Life
+- Which non-negotiables in my inner circle set limits on my professional work
+- How I explain to those close to me why I do this work
 
 ---
 
-## Readiness checklist (Phase 5 of Composing a Scope-Level Document, PD.METHOD.018)
+## Readiness Checklist (Phase 5 of Composing a Scope-Level Document, PD.METHOD.018)
 
-- [ ] The document draws on at least one year of actual practice, not on how I wish to be seen.
-- [ ] §II, “Niche,” passes the Hedgehog test: the three circles overlap in practice.
-- [ ] §IV, “What I do NOT do,” lists at least three things I explicitly turned down in the past year.
-- [ ] §V, “Strategy (Document) across three horizons,” is a separate document or section and connects to operational Strategizing.
-- [ ] Two or three people from the intended audience (team members, clients, or colleagues) have read the document, and I have addressed their questions and objections.
+- [ ] I base the document on at least one year of actual practice, not on how I wish to position myself.
+- [ ] §II, “Niche,” passes the Hedgehog test: the three circles genuinely overlap.
+- [ ] §IV, “What I Do NOT Do,” lists at least three things I explicitly turned down in the past year.
+- [ ] §V covers strategy in a separate document or a dedicated section and links it to operational strategizing.
+- [ ] Two or three readers from the intended audience (team members, clients, or colleagues) have read the document. I have addressed their questions and objections.
 - [ ] I have set the next review date for one year from now.
 
 ---
 
-## Common mistakes when filling out the template
+## Common Mistakes When Filling Out the Template
 
-- **Marketing language instead of a position.** “I am an innovation leader” says nothing specific. Instead: “I design systems for developing intelligence in the age of AI. I am better than most people in my circle at turning educational products into environments that support development.”
-- **A niche with no overlap.** If you cannot name the intersection of the three Hedgehog circles in §II, the position is not ready to publish.
-- **No explicit refusals.** A Professional Position without §IV is a CV that says “I work on everything.” It is not a position.
-- **Unfounded claims about SoTA.** “I know everything in my Domain” is almost always false. Instead: “I can apply what I learned from [specific SoTA sources]. I do not claim SoTA expertise in [adjacent Domains].”
+- **Marketing language instead of a position.** “I am an innovation leader” says nothing. Instead: “I design intelligence development systems in the AI era. I am better than most people in my circle at turning educational products into environments for development.”
+- **A niche with no overlap.** If you cannot name where the three Hedgehog circles overlap in §II, your position is not clear enough to publish.
+- **Nothing you turn down.** A professional position without §IV is a CV that says, “I work on everything.” It is not a position.
+- **Overstating your mastery.** “I know everything in my domain” is almost always false. Instead: “I can apply what I learned from [specific state-of-the-art sources]. I do not claim state-of-the-art mastery in [related domains].”
 
 ---
 
-## Example (from the Pack author's practice)
+## Example (from the Pack Author's Practice)
 
-The Pack author's Strategy (Document) covers the three horizons, and IWE Uniqueness covers the niche. Together they express the author's Professional Position and form the Pack's Level 3 document. A level's required document can span multiple documents as long as they cover all six sections together.
+The pack author states their professional position in two documents: their personal strategy (three horizons) and IWE Uniqueness (niche). Together, these form the pack's Level 3 document. You can use more than one document at this level, as long as the documents together cover all six sections.
 

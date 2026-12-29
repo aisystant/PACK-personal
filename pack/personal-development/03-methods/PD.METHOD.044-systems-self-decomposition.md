@@ -14,67 +14,69 @@ related:
   - PD.METHOD.001
 status: deprecated
 subtype: method
-summary: 'Applies the four-question method to the self as a System: why (purpose and
-  objective), what (components: Roles, resources, and Environment), how (processes
-  and rhythms), and when or under what conditions (context). The output is a System
-  map, not an introspective narrative.'
+summary: 'Applies the four-question method to the self as a system: why (purpose or
+  goal), what (components: roles, resources, environment), how (processes and rhythms),
+  and when or under what conditions (context). The result is a system map, not an
+  introspective narrative.'
 type: domain-entity
 ---
 
-# Method: System Analysis of the Self
+# Method: Systemic Analysis of the Self
 
-> **The author withdrew this Method on 16 December 2026. The description has no Steps. The four questions and the System map of the self appear only in the AI-written revision of the guide, not in the author's work. The answers do not align with the concept of System Analysis in the Pack's concept reference. No other Method incorporates this content. The concept of System Analysis remains in the reference.** The text below remains unchanged as a historical record.
+> **The author withdrew this method on 16 December 2026. The description contains no steps. The four questions and the “system map of the self” appear only in the new AI-written edition of the guide, not in the author's version. The answers cover different elements from those in the pack's definition of “Systemic Analysis.” The content does not transfer to other methods. The concept of “Systemic Analysis” remains in the pack's concept reference.** The text below remains unchanged as a historical record.
 
 ## 1. Definition
 
-This Method applies the four-question method to the self as a System: why (purpose and objective), what (components: Roles, resources, and Environment), how (processes, rhythms, and Streams), and when or under what conditions (context). It shifts attention from the symptom ("What is wrong with me?") to the System Architecture ("How does the System fit together?").
+Apply the four-question method to the self as a system: why (purpose or goal), what (components: roles, resources, environment), how (processes, rhythms, streams), and when or under what conditions (context). This shifts attention from the symptom (“What is wrong with me?”) to the system architecture (“How is the system organized?”).
 
 ## Forces
 
-_(Optional) The competing pressures that the Method balances._
+_(Optional) The competing pressures the method balances._
 
 | Force | Tension |
 |-------|---------|
-| Structural map ↔ introspective narrative | The Method requires a structural output, not a story about yourself (§2, "≠ self-analysis"). When you get stuck, it is natural to tell a story rather than draw an Architecture diagram. |
-| Initial map ↔ TOC bottleneck optimization | The Method produces an initial Architecture map (§2, "≠ PD.METHOD.023"). The temptation to optimize the bottleneck right away competes with the need to map the whole System first. |
-| Answering all four questions ↔ getting unstuck quickly | When you get stuck for no apparent reason (§4), you feel pressure to find an answer quickly. But skipping even one question, such as "when," leaves the map unable to account for context. |
+| Structural map ↔ introspective narrative | The method requires a structural result, not a story about oneself (§2 “≠ self-analysis”). When people feel stuck, they naturally think in stories rather than in architecture diagrams. |
+| Initial map ↔ TOC bottleneck optimization | The method produces an initial architecture map (§2 “≠ PD.METHOD.023”). The temptation to optimize the bottleneck right away competes with the need to map the whole system first. |
+| Answering all four questions ↔ getting unstuck quickly | When someone feels stuck for no apparent reason (§4), there is pressure to find an answer quickly. Skipping a question, such as “when,” leaves the map unable to account for context. |
 
-## 2. Distinctions from related approaches
+## 2. Distinctions from Related Approaches
 
-- **≠ self-analysis**: self-analysis produces an introspective narrative; System Analysis produces a structural output (a System map).
-- **≠ diagnosis**: diagnosis identifies a Problem; System Analysis describes how the System fits together.
-- **≠ [PD.METHOD.023](PD.METHOD.023-flow-management.md) (Weekly Identification and Removal of a Stream Bottleneck)**: that Method uses the Theory of Constraints (TOC) to identify and remove one Stream bottleneck each week. This Method produces an initial Architecture map.
+- **≠ self-analysis**: self-analysis produces an introspective narrative; systemic analysis produces a structural result (a system map)
+- **≠ diagnosis**: diagnosis identifies a problem; systemic analysis describes how the system is organized
+- **≠ [PD.METHOD.023](PD.METHOD.023-flow-management.md) (Weekly Identification and Removal of a Stream Bottleneck)**: that method uses the theory of constraints to identify and remove one bottleneck in the streams each week; this method produces an initial architecture map
 
-## 3. Four questions
+## 3. Four Questions
 
-| Question | Focus | Example answer |
-|--------|--------|---------------|
-| Why | Objective and purpose | "To create and share Knowledge" |
-| What | Components: Roles, resources, and Environment | "Master Role + IWE + Pack Repository" |
-| How | Processes and rhythms | "Fractal ORZ cycle, strategy Sessions" |
-| When | Context and conditions | "When I get stuck or when Priorities change" |
+| Question | Focus | Example Answer |
+|----------|-------|----------------|
+| Why | Goal and purpose | “To create and share knowledge” |
+| What | Components: roles, resources, environment | “Master role + IWE + pack repository” |
+| How | Processes and rhythms | “Fractal ORZ cycle, strategy sessions” |
+| When | Context and conditions | “When I feel stuck or when priorities change” |
 
-## 4. Applicability
+## 4. When to Use It
 
-- **Getting stuck for no apparent reason** — a System map shows what is blocked.
-- **Moving to a new Mastery stage** — before the transition, map the System against the new stage's Requirements.
-- **Entry point for Guide 4 §9.07** — the Method gives structure to the discussion of your personal System.
+- **Feeling stuck for no apparent reason** — the system map shows what is blocked
+- **Moving to a new stage** — map the system against the new level of requirements before moving to the next stage
+- **Entry point for Guide 4 §9.07** — gives structure to a conversation about one's personal system
 
 ## Bias-Annotation
 
-_(Optional) Where a Practitioner's attention tends to drift. This section does not duplicate "Failure Modes": that section asks what can go wrong; this one asks where attention drifts._
+_(Optional) Where the practitioner's attention tends to drift. This section does not duplicate “Failure Modes.” That section asks what can go wrong; this one asks where attention drifts._
 
 | Bias | Direction of distortion |
 |------|--------------------------|
-| Overemphasis on "what," too little attention to "when" | Context (§3, "When") is harder to pin down than "what" (Roles and resources). As a result, Practitioners answer the earlier questions in detail but leave the context vague. |
-| Reading the map as a diagnosis | Instead of describing the structure (§2, "≠ diagnosis"), Practitioners start asking, "What is wrong with me?" This turns mapping back into the symptom analysis the Method is meant to replace. |
+| Overemphasizing “what” and underemphasizing “when” | Context (§3 “When”) is harder to specify than roles and resources (“What”). Practitioners tend to answer the first questions in detail while leaving the context vague. |
+| Reading the map as a diagnosis | Instead of mapping the system (§2 “≠ diagnosis”), the practitioner starts asking, “What is wrong with me?” This brings back the focus on symptoms that the method is meant to replace. |
 
 ## 5. Relationships
 
-- **uses:** PD.METHOD.001 (Time Accounting)
-- **see_also:** PD.FORM.003, [PD.METHOD.023](PD.METHOD.023-flow-management.md) (Weekly Identification and Removal of a Stream Bottleneck) — a related Method
+- **uses:** PD.METHOD.001
+- **see_also:** PD.FORM.003, [PD.METHOD.023](PD.METHOD.023-flow-management.md) — related method
 
 ---
 
-> 16 December 2026 — The author withdrew the Method by decision of the pilot.
+> 23 July 2026 — The card moved to the expanded format (Forces + Bias-Annotation). Format reference: `pack/_template/03-methods/_method-card-template.md`.  
+> 16 December 2026 — The link to PD.METHOD.023 was updated to reflect its new working title, “Weekly Identification and Removal of a Stream Bottleneck,” and its relationship as a related method. The agent's text still awaited the author's confirmation.  
+> 16 December 2026 — The author withdrew the method.
 

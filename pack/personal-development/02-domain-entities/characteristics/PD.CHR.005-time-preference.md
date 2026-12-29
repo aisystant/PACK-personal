@@ -9,8 +9,8 @@ related:
   - PD.METHOD.001
 status: active
 subtype: characteristic
-summary: Time Preference is an agent's tendency to favor present or future benefits.
-  Culture shapes this characteristic, which determines the agent's investment horizon.
+summary: Time preference is an agent's tendency to favor immediate or future benefits.
+  Culture can shape this characteristic, which determines the agent's investment horizon.
 type: domain-entity
 ---
 
@@ -18,36 +18,36 @@ type: domain-entity
 
 ## 1. Definition
 
-Time Preference is an agent's tendency to favor present or future benefits. It is a cultural variable that can change, not a fixed trait. Low Time Preference (a focus on the future) correlates with investment in education, health, and Strategizing. High Time Preference (a focus on the present) correlates with procrastination and instant gratification.
+Time preference is an agent's tendency to favor immediate or future benefits. It is not fixed: culture can shape it. Low time preference (a focus on the future) correlates with investment in education, health, and strategizing. High time preference (a focus on the present) correlates with procrastination and instant gratification.
 
 ## 2. CSLC Description (FPF A.18)
 
 | Component | Value |
-|-----------|----------|
-| **Characteristic** | Time Preference |
+|-----------|-------|
+| **Characteristic** | Time preference |
 | **Scale** | Ordinal |
 | **Levels** | 1-5 |
-| **Coordinates** | 1: "Acts for immediate benefit" -- 5: "Systematically invests in long-term outcomes" |
+| **Coordinates** | 1: "Acts for immediate benefits" — 5: "Systematically invests in long-term outcomes" |
 
 | Level | Description | Horizon |
-|---------|----------|----------|
-| 1 | Acts for immediate benefit and sees waiting as a loss | Hours to days |
-| 2 | Can delay gratification, but only if the payoff is clear and comes soon | Weeks |
-| 3 | Plans months ahead and invests time in learning, but inconsistently | Months |
-| 4 | Consistently allocates resources to both current and long-term tasks | Quarters to a year |
-| 5 | Systematically invests in projects that take years to pay off. Low Time Preference is the norm | Years |
+|-------|-------------|---------|
+| 1 | Acts for immediate benefits and sees any delay as a loss | Hours to days |
+| 2 | Can delay gratification, but only when the payoff is clear and close at hand | Weeks |
+| 3 | Plans months ahead and invests time in learning, but does so inconsistently | Months |
+| 4 | Consistently allocates resources to both immediate and long-term tasks | Quarters to a year |
+| 5 | Systematically invests in projects that take years to pay off. Low time preference is the norm. | Years |
 
 ## 3. Indicators
 
 | Indicator | What it measures |
-|------------|-------------|
-| Ratio of time invested to time spent | Time devoted to development (learning and Strategizing) relative to time spent on day-to-day work |
-| Planning horizon | The longest time frame over which the agent plans and acts |
-| Ratio of practice hours logged to completion boxes checked | Depth of investment in Mastery versus merely completing requirements |
+|-----------|------------------|
+| Ratio of time invested to time spent | Time devoted to development (learning and strategizing) relative to time spent on operational work |
+| Planning horizon | How far ahead the agent plans and acts on those plans |
+| Ratio of practice hours logged to items checked off | Depth of investment in mastery relative to completion on paper |
 
 ## 4. Related Documents
 
 - [PD.D.016](../distinctions/PD.D.016.md)
 - [PD.D.119](../distinctions/PD.D.119.md)
-- [Time Accounting (PD.METHOD.001)](../../03-methods/PD.METHOD.001-time-accounting.md)
+- [PD.METHOD.001](../../03-methods/PD.METHOD.001-time-accounting.md)
 

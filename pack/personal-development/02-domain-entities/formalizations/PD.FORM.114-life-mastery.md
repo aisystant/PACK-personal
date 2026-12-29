@@ -24,40 +24,40 @@ valid_from: 2026-05-19
 
 ## 1. Definition
 
-**Life Mastery** is a set of methods and practices for managing your life effectively as a system: health, attention, time, relationships, and Productive State.
+**Life mastery** is a set of methods and practices for managing your life effectively as a system: health, attention, time, relationships, and productive state.
 
-Life Mastery is the foundation that sustains professional mastery and Agency.
+Life mastery provides the foundation that sustains professional mastery and agency.
 
 ## 2. Components
 
 | Component | What it manages | Key practices |
 |-----------|-----------------|---------------|
-| **State Management** | Productive State, emotions, stress | 0–5 State Scale, Bounce-Back Protocol |
-| **Attention Management** | Focus, concentration, distraction control | Meditation, exocortex, Pomodoro |
-| **Time Management** | Investing time versus spending it | Time Accounting, time budgeting, protected time slots |
-| **Relationship Management** | Social circle, communication | Social Circle Audit, Social Circle Map |
-| **Health Management** | Daily routine, sleep, movement, nutrition | Method Ladder, Recovery Loop |
+| **State management** | Productive state, emotions, stress | 0–5 state scale, roly-poly protocol |
+| **Attention management** | Focus, concentration, filtering out distractions | Meditation, exocortex, Pomodoro |
+| **Time management** | Investing versus spending time | Time Accounting, Time Budget, protected slots |
+| **Relationship management** | Social surroundings, communication | Audit of social surroundings, Environment Map |
+| **Health management** | Daily routine, sleep, movement, nutrition | Method ladder, recovery loop |
 
 ## 3. Distinctions
 
 | What it is | What it is not |
 |------------|----------------|
-| Life Mastery = managing yourself as a system | ≠ professional mastery (mastery in a field of activity) |
-| Life Mastery = the foundation for everything else | ≠ an end in itself (the aim is not to live the “right” way but to live in a way that helps you create) |
-| Life Mastery = a set of methods | ≠ innate temperament |
+| Life mastery = managing yourself as a system | ≠ professional mastery (mastery in a field of activity) |
+| Life mastery = a foundation for everything else | ≠ an end in itself (the point is not to "live right" but to "live effectively so you can create") |
+| Life mastery = a set of methods | ≠ innate temperament |
 
-## 4. Links
+## 4. Related Concepts
 
-- **Agency** (PD.FORM.113) — without Life Mastery, a person cannot sustain Agency and risks burnout
-- **Elite** (PD.FORM.112) — members of the Elite rely on a high level of Life Mastery
-- **Development Stage** (PD.FORM.003) — people build Life Mastery at stages 1–2
-- **Productive State** — one component of Life Mastery, supported by State Management (PD.METHOD.022)
-- **Bounce-Back Protocol** — a procedure for recovering after a setback
+- **Agency** (PD.FORM.113) — without life mastery, people burn out and lose agency
+- **Elite** (PD.FORM.112) — members of the elite rely on a high degree of life mastery as a foundation
+- **Development stage** (PD.FORM.003) — people build life mastery in stages 1–2
+- **State Management** (PD.METHOD.022) — helps maintain a productive state, one component of life mastery
+- **Roly-poly protocol** — a procedure for recovering from a setback
 
 ## 5. Metrics
 
-Measure Life Mastery using concrete indicators:
-- Stability of the routine (number of days without disruption)
-- Recovery after a setback (time it takes to return to a state in which you can work)
+Measure life mastery using concrete indicators:
+- Stability of your rhythm (days without disruption)
+- Recovery after a setback (time to return to a state in which you can work)
 - Balance of time invested across areas of life
 

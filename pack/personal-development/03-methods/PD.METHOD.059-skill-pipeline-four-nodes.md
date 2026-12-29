@@ -27,61 +27,57 @@ valid_from: 2026-07-07
 
 ## Definition
 
-This diagnostic Method identifies where Skill development stalls. It models a Skill as a System of four sequential nodes. A failure at each node has distinct symptoms and calls for a specific Fix.
+This diagnostic method identifies where skill development stalls. It describes skill development as a system of four sequential nodes. A failure at each node produces distinct symptoms and calls for a specific fix.
 
 ## Forces
 
-_(Optional) The competing pressures the Method must balance._
+_(Optional) The competing pressures the method accounts for._
 
 | Force | Tension |
 |-------|---------|
-| Self-blame (node 1) ↔ identifying where the failure actually occurs | The key insight names this tension directly: the first thought is always about node 1 ("I lack discipline"), but the evidence on ego depletion (PD.SOTA.010, Ego Depletion Replication Failure) suggests that failures occur more often at node 3. The Method keeps that discrepancy in view. |
-| Sequential diagnosis ↔ multiple simultaneous failures | The Application section looks for the first node with a "no" answer. But Skill development can stall at several nodes at once, such as Environment and Growth. The sequential test finds only the first and misses the rest. |
-| General four-node model ↔ specific failure mechanisms | The "Four nodes and their failure modes" table shows the overall structure. There are 13 specific ways Skill development can stall, and the four-node model does not show how to tell them apart within a node. |
+| Self-blame (node 1) ↔ finding where the failure actually occurs | The key insight addresses this tension directly: the first thought is always about node 1 ("I lack discipline"), but the evidence on ego depletion (PD.SOTA.010) points to node 3 more often. The method keeps this distinction in view. |
+| Sequential diagnosis ↔ multiple simultaneous failures | The Application section looks for the first node with a "no" answer, but skill development can stall at several nodes at once, such as environment and growth. The sequential test finds only the first and can miss the others. |
+| A general model (four nodes) ↔ specific failure mechanisms | The Four Nodes and Their Failures table lays out the overall structure, but there are 13 specific ways skill development can stall. The four-node model does not show how to tell which failure mechanism is at work within a node. |
 
-## Four nodes and their failure modes
+## Four Nodes and Their Failures
 
-| Node | Question | Failure modes |
-|------|----------|---------------|
-| **1. Intent** | Do I want this at all? | Misaligned motivation; conflicting values; acting on someone else's expectations ("I have to," not "I want to") |
-| **2. Initiation** | Do I turn that desire into action today? | No implementation intention (Gollwitzer); doing too much too fast; no specific trigger |
-| **3. Environment** | Can I keep doing it without having to push myself every day? | No habit stacking; the reward comes too late; no reduction in friction; the Environment demands constant willpower |
-| **4. Growth** | Does my Skill improve rather than just become more regular? | No feedback loop; no structure for deliberate practice; a plateau with no deliberate increase in difficulty |
+| Node | Question | Failures |
+|------|----------|----------|
+| **1. Intent** | Do I actually want to develop this skill? | Misaligned motivation; conflicting values; someone else's expectations ("I should," not "I want to") |
+| **2. Initiation** | Do I turn that intention into action today? | No implementation intention (Gollwitzer); doing too much too soon; no specific trigger |
+| **3. Environment** | Can I keep up the action without having to push myself every day? | No habit stacking; the reward comes too late; no reduction in friction; the environment constantly demands willpower |
+| **4. Growth** | Am I getting better at the skill, not just practicing it more regularly? | No feedback loop; no structure for deliberate practice; a plateau because the difficulty does not increase deliberately |
 
 ## IPO
 
-- **Input:** a Skill that is not taking hold (practice has stopped, never stuck, or stopped improving)
-- **Process:** ask the four diagnostic questions in order and find the first node with a "no" answer
-- **Output:** the node where Skill development stalls and the specific failure mechanism, selected from 14 possibilities
+- **Input:** A skill that is not progressing: practice stops, never takes hold, or stops producing improvement.
+- **Process:** Ask the four diagnostic questions in order. Find the first node with a "no" answer.
+- **Output:** The node where the failure occurs, plus the specific cause from among the 14 failure mechanisms the method covers.
 
-## Key insight
+## Key Insight
 
-"We blame the wrong node." When Skill development stalls, the first thought is "I lack discipline" (Intent). But the failure is more often in Environment (no habit stacking or too much friction) or Initiation (no trigger). Blaming yourself for a lack of willpower keeps you from finding where the failure actually occurs.
+"We blame the wrong node." When skill development stalls, the first thought is that we lack discipline (the intent node). More often, the failure is in the environment (no habit stacking or too much friction) or in initiation (no trigger). Blaming a lack of willpower gets in the way of finding where the failure actually occurs.
 
 ## Application
 
-Test: "I stopped doing it. Which node failed?"
+Test: "The action stopped. Which node failed?"
 
-1. Do I still want to develop this Skill? → No: address node 1 (reconsider your motivation).
-2. If I want to develop it, do I get started? → No: address node 2 (implementation intention, trigger).
-3. Once I start, do I keep at it regularly? → No: address node 3 (Environment, habit stacking).
-4. If I practice regularly, does my Skill improve? → No: address node 4 (deliberate practice, feedback).
+1. Do I still want to develop this skill? → No: address node 1 (revisit your motivation).
+2. Do I turn that intention into action? → No: address node 2 (form an implementation intention and choose a trigger).
+3. Can I keep up the action regularly once I start? → No: address node 3 (adjust the environment and use habit stacking).
+4. Does regular practice improve my skill? → No: address node 4 (use deliberate practice and feedback).
 
 ## Bias-Annotation
 
-_(Optional) Where the Practitioner's attention tends to drift. This section does not duplicate "Failure Modes": that section covers what can go wrong, while this one covers where attention drifts._
+_(Optional) Where the practitioner's attention tends to drift. This section does not duplicate Failure Modes: that section covers what goes wrong, while this one covers where attention goes._
 
 | Bias | Direction of distortion |
 |------|--------------------------|
-| Drift toward node 1 | The person diagnosing the failure tends to look first at node 1 (Intent and discipline). The key insight describes this as a common bias, not an individual mistake. |
-| Stopping at the first node found | Once the person finds the first node with a "no" answer, they treat the diagnosis as complete and underestimate the chance that a later node is failing too. |
+| Drift toward node 1 | The person diagnosing the problem tends to look first at node 1 (intent or discipline). The key insight describes this as a common bias, not one person's mistake. |
+| Stopping at the first node found | After finding the first node with a "no" answer, the person focuses on that node and underestimates the chance that later nodes are also failing. They treat the diagnosis as complete after finding the first failure. |
 
 ## Related
 
-- PD.SOTA.009 — Geographical Distance and Cognitive Mode Activation (the Environment affects cognitive mode)
-- PD.SOTA.010 — Ego Depletion Replication Failure (willpower is not a reliable resource, so Environment design matters more at node 3)
-
----
-
-> On 23 July 2026, this card moved to the expanded format (Forces + Bias-Annotation). Format reference: `pack/_template/03-methods/_method-card-template.md`.
+- PD.SOTA.009 — Geographical Distance and Cognitive Mode Activation (the environment affects cognitive mode)
+- PD.SOTA.010 — Ego Depletion Replication Failure (willpower is not a reliable resource, so environment design matters more at node 3)
 

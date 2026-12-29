@@ -6,8 +6,8 @@ related:
   component_of:
   - PD.METHOD.008
 status: active
-summary: Formalization of the six stages of the Strategizing cycle, from monitoring
-  state to analyzing hypotheses
+summary: Formalization of the six stages of the strategizing cycle, from state monitoring
+  to hypothesis analysis
 type: domain-entity
 ---
 
@@ -15,46 +15,46 @@ type: domain-entity
 
 ## 1. Definition
 
-The **Order of Strategizing** formalizes the six-stage cycle a learner follows to develop and implement a personal strategy. Stages 1 and 6 run continuously in the background. The learner carries out stages 2–5 during Strategizing sessions.
+The **Order of Strategizing** formalizes the six-stage cycle a learner follows to develop and implement a personal strategy. Stages 1 and 6 run continuously in the background. Stages 2–5 take place during strategizing sessions.
 
-These six stages describe how the learner develops and refines a personal strategy, from observation to feedback. The seven-stage operational cycle in [PD.METHOD.008](../../03-methods/PD.METHOD.008-strategizing.md) operates at a different scale. It covers receiving signals, running the session, opening the day, carrying out the plan, and closing periods. The learner can carry out stages 2–5 of this formalization during the operational cycle's **Strategizing Session** stage. In stage 6, the learner draws on the results of carrying out the plan and explicitly discusses the hypotheses in Strategizing sessions. The stage numbers in the two models do not correspond one to one. The Method used in each session determines its agenda steps. Those steps are not additional stages of this formalization.
+These six stages describe how a personal strategy evolves from observation to feedback. The seven-stage operational cycle in [PD.METHOD.008](../../03-methods/PD.METHOD.008-strategizing.md) describes work at a different scale: receiving signals, holding a session, opening the day, executing the plan, and closing periods. The Strategizing Session stage of that cycle can include stages 2–5 of this formalization. Results from execution inform the hypothesis analysis in stage 6, and the learner discusses that analysis explicitly during sessions. The stage numbers in the two models do not map one to one. The method used in a session determines its agenda steps. These steps do not add stages to this formalization.
 
 ## 2. Six Stages
 
 | # | Stage | Description | Mode |
 |---|-------|-------------|------|
-| 1 | **Monitor State** | Record instances of Dissatisfaction in Fleeting notes | Continuous (daily) |
-| 2 | **Dissatisfaction → Strategy** | Describe Methods as hypotheses for addressing Dissatisfaction | During the session |
-| 3 | **Compose Project List** | List all projects | During the session |
-| 4 | **Determine Priorities** | Select no more than two or three projects, including investment projects | During the session |
-| 5 | **Allocate Resources** | Set time budgets and define the expected Work Products | During the session |
-| 6 | **Analyze Hypothesis Effectiveness** | Review what worked and what did not, and decide whether to pivot | Continuous (reviewed at each session) |
+| 1 | **State Monitoring** (Monitor State) | Record dissatisfactions in fleeting notes | Continuous (daily) |
+| 2 | **From Dissatisfaction to Strategy** (Dissatisfaction → Strategy) | Describe methods as hypotheses for resolving dissatisfactions | In session |
+| 3 | **Project List Preparation** (Compose Project List) | Compile a complete list of projects | In session |
+| 4 | **Priority Project Selection** (Determine Priorities) | Select no more than two or three projects, including investment projects | In session |
+| 5 | **Resource Allocation and Expected Outcomes** (Allocate Resources) | Set time budgets and define expected work products | In session |
+| 6 | **Hypothesis Effectiveness Analysis** (Analyze Hypothesis Effectiveness) | Review what works and what does not, and decide whether to pivot | Continuous (reviewed at every session) |
 
 ## 3. Cycle
 
 ```
-[1] Monitor State (continuous)
-    ↓ Fleeting notes
-[2] Dissatisfaction → Strategy (session)
+[1] State Monitoring (continuous)
+    ↓ fleeting notes
+[2] Dissatisfaction → strategy (in session)
     ↓ hypotheses
-[3] Compose Project List (session)
+[3] Project list (in session)
     ↓ projects
-[4] Determine Priorities (session)
+[4] Priority projects (in session)
     ↓ 2–3 priorities
-[5] Allocate Resources (session)
+[5] Resources and outcomes (in session)
     ↓ plan
-[6] Analyze Hypothesis Effectiveness (continuous)
+[6] Hypothesis analysis (continuous)
     ↓ feedback → [1]
 ```
 
 ## 4. Rules
 
-- **Stage 4**: Aim for two or three priority projects. Include at least one investment project (a project that does not produce immediate results).
-- **Stages 1 and 6** run in the background and do not require a separate time slot.
-- **Stages 2–5** take place during the weekly Strategizing session.
+- **Stage 4**: Aim for two or three priority projects. Include at least one investment project that does not produce immediate results.
+- **Stages 1 and 6** run in the background and do not require separate time slots.
+- **Stages 2–5** take place during the weekly strategizing session.
 
 ## 5. Related Documents
 
 - [PD.METHOD.008 Strategizing](../../03-methods/PD.METHOD.008-strategizing.md)
-- [PD.FORM.012 Project Implementation Stages](PD.FORM.012-project-realization-stages.md)
+- [PD.FORM.012 Stages of Project Implementation](PD.FORM.012-project-realization-stages.md)
 

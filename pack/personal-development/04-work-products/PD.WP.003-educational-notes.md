@@ -1,15 +1,18 @@
 ---
-created: 2026-02-11
 id: PD.WP.003
-last_updated: 2026-02-11
 name: Educational Notes
+aliases:
+- Educational Notes
+name_en: Educational Notes
+status: active
+summary: Notes that capture cognitive resonance, when new information collides with
+  existing world models during reading or speaking
+created: 2026-02-11
+last_updated: 2026-12-28
 related:
   produced_by:
   - PD.METHOD.003
   - PD.METHOD.005
-status: active
-summary: Notes you create when new information meets your existing mental models and
-  triggers cognitive resonance as you read or think aloud
 ---
 
 # [PD.WP.003] Educational Notes
@@ -18,13 +21,13 @@ summary: Notes you create when new information meets your existing mental models
 
 ## Definition
 
-**Educational Notes** are notes created during Systematic Slow Reading or Thinking by Speaking when cognitive resonance occurs — the moment when new information collides with existing mental models. Unlike fleeting notes (spontaneous ideas during the day), educational notes emerge specifically from engagement with study materials and capture the agent's thinking at the point of collision.
+**Educational Notes** are one of the two kinds of vanishing notes ([PD.WP.010](./PD.WP.010-fleeting-notes.md)); the other kind is fleeting notes. Learners create educational notes during Systematic Slow Reading or Thinking by Speaking when they experience cognitive resonance: the moment when new information collides with existing world models. Fleeting notes capture ideas that arise spontaneously during the day. Educational notes arise from engagement with study materials and capture what the learner thinks at the moment of collision.
 
-Educational notes are NOT:
-- Highlights or bookmarks (those mark text, not thought)
-- Summaries of what was read (those reproduce source, not generate thought)
-- Fleeting notes (those arise spontaneously, not from study)
-- Drafts (educational notes are raw input for the draft creation stage)
+Educational notes are not:
+- Highlights or bookmarks (these mark text, not thoughts)
+- Summaries of what the learner reads (these restate the source rather than capture the learner's own thinking)
+- Fleeting notes (the other kind of vanishing notes, which arise spontaneously rather than from study)
+- Drafts (educational notes are raw material for drafting)
 
 ---
 
@@ -32,10 +35,10 @@ Educational notes are NOT:
 
 | Function | Description |
 |----------|-------------|
-| **Thought capture** | Records the moment of cognitive resonance before it fades |
+| **Thought capture** | Captures what the learner thinks at the moment of cognitive resonance, before the thought fades |
 | **Pipeline input** | Feeds the creative pipeline (notes → drafts → publications) |
-| **Neural pathway evidence** | Each note represents a new connection being formed in the agent's neural network |
-| **Knowledge base seed** | Over time, accumulates into personal knowledge base in exocortex |
+| **Neural pathway evidence** | Each note represents a new connection forming in the learner's neural network |
+| **Knowledge base seed** | The notes build up the learner's personal knowledge base in the exocortex over time |
 
 ---
 
@@ -43,8 +46,8 @@ Educational notes are NOT:
 
 | Method | Notes |
 |--------|-------|
-| [PD.METHOD.003 Systematic Slow Reading](../03-methods/PD.METHOD.003-systematic-slow-reading.md) | Primary source — notes created during reading pauses |
-| [PD.METHOD.005 Thinking by Speaking](../03-methods/PD.METHOD.005-thinking-by-speaking.md) | Secondary source — notes written after verbal articulation |
+| [PD.METHOD.003 Systematic Slow Reading](../03-methods/PD.METHOD.003-systematic-slow-reading.md) | Primary source: the learner takes notes during pauses in reading |
+| [PD.METHOD.005 Thinking by Speaking](../03-methods/PD.METHOD.005-thinking-by-speaking.md) | Secondary source: the learner writes a note after expressing a thought aloud |
 
 ---
 
@@ -52,7 +55,7 @@ Educational notes are NOT:
 
 | Consumer | How Used |
 |----------|----------|
-| [PD.METHOD.004 Thinking in Writing](../03-methods/PD.METHOD.004-thinking-in-writing.md) | As raw material for draft sorting and development |
+| [PD.METHOD.004 Thinking in Writing](../03-methods/PD.METHOD.004-thinking-in-writing.md) | Uses the notes as raw material to sort and develop into drafts |
 | [Learner](../02-domain-entities/02A-roles.md#learner) | Reviews notes to identify patterns and priority topics |
 
 ---
@@ -61,13 +64,13 @@ Educational notes are NOT:
 
 | Criterion | Test |
 |-----------|------|
-| **Written artifact** | Can be pointed to, opened, and read by another person |
-| **Originated from study** | Created during engagement with pre-selected study materials, not spontaneously |
-| **Contains agent's thought** | Captures the agent's own thinking, not a copy of the source text |
-| **Timestamped** | Recorded close to the moment of cognitive resonance |
-| **Linked to source** | References the material that triggered the resonance |
+| **Written artifact** | Another person can find, open, and read the note |
+| **Comes from study** | The learner creates the note while engaging with study materials they select in advance |
+| **Contains the learner's own thought** | The note captures the learner's thinking rather than copying the source text |
+| **Has a timestamp** | The timestamp is close to the moment of cognitive resonance |
+| **References the source** | The note identifies the material that triggers the resonance |
 
-**Existence check**: Can another person read this note and understand what thought the agent had in response to what material?
+**Existence check**: Can another person read the note and tell what the learner thought and which material prompted that thought?
 
 ---
 
@@ -75,10 +78,10 @@ Educational notes are NOT:
 
 | Criterion | Description | How to Verify |
 |-----------|-------------|---------------|
-| **Concept engagement** | Note engages with specific concepts, not vague impressions | Contains named concepts or principles |
-| **Resonance visible** | Clear what existing model was challenged or extended | Shows collision between new and old |
-| **Actionable** | Can be developed into a draft during note sorting | Contains enough substance for elaboration |
-| **Timely** | Created during or immediately after reading/speaking | Timestamp within session window |
+| **Engages with concepts** | The note addresses specific concepts rather than recording vague impressions | Check that it names concepts or principles |
+| **Shows the resonance** | The note makes clear which existing model the new information challenges or extends | Check that it shows how the new information and the existing model interact |
+| **Supports drafting** | The learner can develop the note into a draft when sorting notes | Check that it contains enough detail to develop the idea |
+| **Timely** | The learner creates the note during or immediately after reading or speaking | Check that the timestamp falls within the session |
 
 ---
 
@@ -86,28 +89,29 @@ Educational notes are NOT:
 
 | Form | Description |
 |------|-------------|
-| **Inline note** | Written alongside reading in split-screen setup |
-| **Margin annotation** | Digital annotation in reading application |
-| **Separate note** | Created in note-taking app with link to source |
-| **Voice memo transcript** | Recorded during thinking by speaking, then transcribed |
+| **Inline note** | The learner writes beside the source text in a split-screen view |
+| **Margin annotation** | The learner adds a digital annotation in the reading app |
+| **Separate note** | The learner creates a note in a note-taking app and links to the source |
+| **Voice memo transcript** | The learner records a voice memo during Thinking by Speaking and then transcribes it |
 
 ---
 
 ## Anti-Patterns
 
-| Anti-Pattern | Why Problematic |
-|--------------|-----------------|
-| Copy-paste from source | No cognitive resonance — just reproduction |
-| "Interesting" without elaboration | No thought captured — just emotional reaction |
-| Summary of chapter | Reproduces source structure, not agent's thinking |
-| Notes without source reference | Cannot trace what triggered the resonance |
-| Notes accumulated but never sorted | Pipeline blocked at stage 1; notes lose value over time |
+| Anti-Pattern | Why It Is a Problem |
+|--------------|---------------------|
+| Copying and pasting from the source | Reproduces the source without capturing cognitive resonance |
+| Writing "interesting" without elaborating | Records an emotional reaction without capturing a thought |
+| Summarizing a chapter | Reproduces the source's structure rather than capturing the learner's thinking |
+| Taking notes without source references | Makes it impossible to trace what triggered the resonance |
+| Accumulating notes without sorting them | Blocks the pipeline at the first stage, and the notes lose value over time |
 
 ---
 
 ## References
 
 - Produced by: [PD.METHOD.003](../03-methods/PD.METHOD.003-systematic-slow-reading.md), [PD.METHOD.005](../03-methods/PD.METHOD.005-thinking-by-speaking.md)
+- Kind of: [PD.WP.010 Vanishing Notes](./PD.WP.010-fleeting-notes.md)
 - Consumed by: [PD.METHOD.004](../03-methods/PD.METHOD.004-thinking-in-writing.md)
 - Map: [PD.MAP.001](../07-map/PD.MAP.001.md)
 

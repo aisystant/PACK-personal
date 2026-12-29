@@ -3,7 +3,7 @@ created: 2026-04-25
 epistemic_stage: formed
 evidence_base: empirical-anchors-plus-single-author-applicability
 id: PD.FORM.090
-last_updated: 2026-12-16
+last_updated: 2026-12-22
 related:
   informs:
   - PD.METHOD.018
@@ -20,17 +20,17 @@ related:
   - PD.FORM.093
 status: active
 subtype: formalization
-summary: 'Six Creator Activity Scope Levels and an intermediate level, 1A: Self →
-  Iron Human (1A, me and my AI Environment) → Inner Circle → Outer Circle → Community
-  → Society → Humanity and Generations. This framework adapts System levels (PD.FORM.027)
-  to the settings in which a Creator acts and connects them to the Creator Role Trajectory
-  Model (PD.FORM.087). The framework''s structure—the number of levels, Dunbar''s
-  group sizes, and Bronfenbrenner''s nested systems—has an empirical basis and does
-  not depend on one person''s biography. The mapping from each scope level to an invariant
-  Lifework document comes from the pack owner''s own set of documents and needs external
-  validation (PD.METHOD.018).'
+summary: Six levels of creator activity scope, from the self to humanity and future
+  generations. At scope level 1, the acting system is either the person alone or the
+  person and their AI environment working together (the Iron Human, labeled 1A). This
+  framework specializes the system levels (PD.FORM.027) for situations in which the
+  creator acts and connects them to the Creator Role Trajectory Model (PD.FORM.087).
+  The number of levels, Dunbar's group sizes, and Bronfenbrenner's nested systems
+  provide an empirical basis for the framework that does not depend on a single biography.
+  The proposed mapping from scope levels to invariant Lifework documents comes from
+  the pack author's own set of documents and still needs external validation (PD.METHOD.018).
 type: domain-entity
-updated: 2026-12-16
+updated: 2026-12-22
 valid_from: 2026-11-09
 ---
 
@@ -38,133 +38,133 @@ valid_from: 2026-11-09
 
 ## 1. Definition
 
-A **Scope Level** is the scale of the System in which a Creator acts and for which they take responsibility. Six levels and the intermediate level 1A form a **growth arc**: from Self (one person) through Iron Human (the person and their AI Environment) to Humanity and Generations (billions of people plus their descendants). Each level has its own audience, scope size, document that records its invariants, and conditions for moving up.
+A **scope level** describes the scale of the system in which a creator acts and for which they take responsibility. The growth trajectory spans six levels, from the person alone to humanity and future generations. At scope level 1, the assessment covers either the person alone or the person and their AI environment working together. Each level specifies an audience, a group size, documents, and conditions for moving up. The two acting systems at scope level 1 have different documents.
 
-Scope Levels are NOT:
-- The full set of 10 System levels (PD.FORM.027): Scope Levels start at the agent level and extend to the anthroposphere. This formalization does not treat physical systems (substances, cyber-physical systems, organisms) or cosmic systems (the universe, the metaverse) as objects of the Creator's activity.
-- Life stages (childhood → old age): A Scope Level depends on how firmly the pattern is established in the person's life, not on their age.
-- Learner stages (PD.FORM.003): A Learner can work at different Scope Levels while at the same Learner stage.
-- The Creator Role Trajectory Model (PD.FORM.087): Roles describe how the intellect works. Scope Levels describe what the activity covers. These are independent axes.
-- The four levels at which the Development Ecosystem Charter examines development (individual, team, community, society): Those levels describe where the ecosystem observes development, not the scope of one Creator's activity. The mapping is: individual ≈ 1 and 1A (three systems: the person, the AI Environment, and the Iron Human), team ≈ 2–3, community = 4, society ≈ 5–6.
+Scope levels are NOT:
+- The full set of 10 system levels (PD.FORM.027): scope levels start at the agent level and go up to the anthroposphere. In this formalization, physical systems (substances, cyber-physical systems, organisms) and cosmic systems (the universe, the metaverse) fall outside the scope of the creator's activity.
+- Life stages (childhood → old age): scope depends on how established the way of life is at that level, not on age.
+- Learner stages (PD.FORM.003): a learner at any given stage can work at different scope levels.
+- The Creator Role Trajectory Model (PD.FORM.087): roles describe how intelligence operates, while levels describe what the activity encompasses. The two axes are independent.
+- The four levels at which the Development Ecosystem Charter considers the ecosystem (individual, team, community, society): these are the levels at which the ecosystem observes development, not the scope of one creator's activity. The mapping is: individual ≈ scope level 1 (the person or the Iron Human), team ≈ 2–3, community = 4, society ≈ 5–6.
 
 ---
 
-## 2. Scope Levels
+## 2. Scope levels
 
-| # | Level | Scope size (Dunbar 1992) | Object of attention at this level | Invariant document |
+| Scope level | Acting system or area of activity | Group size (Dunbar 1992) | Attention object | Invariant document |
 |---|---------|------------------------------|----------------------------|------------------------|
-| 1 | **Self** | 1 | Body, time, resources, Methods, memes, rhythm | Personal Charter |
-| 1A | **Iron Human** | 1 person + their AI Environment | The AI Environment (assistants, models, the Knowledge they can access, Memory, tools, and rules of interaction), its budget (money for models and Services), and how the person and the Environment work together | Iron Human Charter |
-| 2 | **Inner Circle** | 1–15 | Family, partner, children, parents: the people I rely on over the long term | Agreement with Loved Ones |
-| 3 | **Outer Circle** | 15–150 | Team, colleagues, clients, friends: the people I work with professionally | Professional Position |
-| 4 | **Community** | 150–1,500 | A community of like-minded people, a professional movement, or a school of practice | Movement Manifesto |
-| 5 | **Society** | Millions to tens of millions | Country, culture, a generation of contemporaries | Mission |
-| 6 | **Humanity and Generations** | Billions + descendants | Civilization and the generations after me | Lifework Constitution |
+| 1 | **Self** | 1 | Body, time, resources, methods, memes, rhythm | Personal Charter |
+| 1 | **Iron Human (1A)** | 1 person | The AI environment (assistants, models, knowledge available to them, memory, tools, and rules for interaction), its budget (spending on models and services), and how the person and the environment work together | Iron Human Charter |
+| 2 | **Inner circle** | 1–15 | Family, partner, children, parents: who supports me over the long term | [Family Way of Life (PD.WP.057)](../../04-work-products/PD.WP.057-family-way-of-life.md) |
+| 3 | **Outer circle** | 15–150 | Team, colleagues, clients, friends: who I work with professionally | Professional Position |
+| 4 | **Community** | 150–1,500 | A community of like-minded people, a professional field, or a school of practice | Field Manifesto |
+| 5 | **Society** | Millions to tens of millions | Country, culture, the generation I live alongside | Mission |
+| 6 | **Humanity and future generations** | Billions plus descendants | Civilization and the generations that come after me | Lifework Constitution |
 
 ---
 
-## 3. Relationship to System levels (PD.FORM.027)
+## 3. Relationship to system levels (PD.FORM.027)
 
-Creator Activity Scope Levels adapt System levels (PD.FORM.027) to the settings in which a Creator acts. Not every System level is an object of the Creator's activity. Physical systems (1–3) and cosmic systems (9–10) are outside the scope of this framework.
+The creator's scope levels specialize the system levels (PD.FORM.027) for contexts in which the creator acts. Not all system levels are objects of the creator's activity. Physical levels (1–3) and cosmic levels (9–10) fall outside this framework.
 
-| Scope Level (FORM.090) | System level (FORM.027) | Notes |
+| Scope level and acting system (FORM.090) | System level (FORM.027) | Comment |
 |---------------------------|------------------------------|-------------|
-| 1. Self | 4. Agent | Direct match |
-| 1A. Iron Human | 4. Agent | An agent that consists of a person and their AI Environment. It is a Supersystem of Self. FORM.090 distinguishes it as a separate level; FORM.027 does not. |
-| 2. Inner Circle | Between 4 (Agent) and 5 (Organization) | The family as a **micro-organization** (Bronfenbrenner's microsystem). FORM.090 distinguishes it as a separate level; FORM.027 does not. |
-| 3. Outer Circle | 5. Organization | A team, project, or department at the organizational level |
-| 4. Community | 6. Community | Direct match |
-| 5. Society | 7. Society | Direct match |
-| 6. Humanity and Generations | 8. Anthroposphere | Direct match, with generations adding a time dimension |
+| 1. Self | 4. Agent | Direct correspondence |
+| 1. Iron Human (1A) | 4. Agent | The person and their AI environment together form a supersystem of the self. |
+| 2. Inner circle | Between 4 (Agent) and 5 (Organization) | The family as a **micro-organization** (Bronfenbrenner's microsystem) has its own level in FORM.090 but not in FORM.027. |
+| 3. Outer circle | 5. Organization | A team, project, or department operates at the organizational level. |
+| 4. Community | 6. Community | Direct correspondence |
+| 5. Society | 7. Society | Direct correspondence |
+| 6. Humanity and future generations | 8. Anthroposphere | Direct correspondence, with an added time dimension: generations. |
 
-> **Recording a Scope Level (the pilot accepted this convention on 20 November 2026).** Record the scope as an integer from 1 to 6 (`scope_level`). Iron Human is the measurement subject, meaning who or what is measured. Record it in a separate "measurement subject" field, not as a fractional Scope Level. Throughout this document (in the summary, the levels table, the roles, and the document sets), "1A" means scope 1 with the person and their AI Environment as the measurement subject. This notation separates two questions: what changes (the scope) and who or what is measured (the measurement subject).
+> **Recording the scope and the acting system (the pilot decided on 20 November 2026, item 7a; clarified on 21 November 2026 and recorded on 22 December 2026).** The `scope_level` field contains an integer from 1 to 6. At scope level 1, record the acting system separately. For the self, the acting system is the person. For the Iron Human, it is the person and their AI environment together. The label “1A” identifies this pair at scope level 1. The method, templates, and documents in the Lifework pack use “1A” in the same way to identify documents for the pair.
 
-**Level 1A, Iron Human,** is the System formed by a person and their personal AI Environment working together. Anyone who works with AI already acts at this level. Level 1A includes Self as a Subsystem but has a different object of attention. Changing something about your body is level 1 work. Dealing with an insufficient AI budget, poor Memory in the Environment, or ineffective rules for its assistants is level 1A work. The Iron Human has its own characteristics and indicators. A person's productivity and an Iron Human's productivity require different measures (Development Ecosystem Charter). The scope size remains one person, so the label is 1A rather than the next number. Dunbar's scale for levels 2–4 stays the same. FORM.027 does not distinguish the person and AI Environment as a separate level: together they form an agent (level 4), a Supersystem of Self.
+**Iron Human at scope level 1.** The person and their personal AI environment act together. The self is part of this system, and the pair has its own characteristics and indicators. For example, a change in sleep habits concerns the person. A change in the rules for dividing work between the person and the assistants concerns the pair. Both changes are at scope level 1. In FORM.027, the pair belongs to the agent system level (level 4).
 
-Dunbar and Bronfenbrenner support treating the Inner Circle as a separate level. Dunbar identifies a cognitive limit of 5–15 close ties that differ in kind from other relationships. Bronfenbrenner distinguishes the microsystem from the mesosystem as the primary setting of influence.
+Dunbar and Bronfenbrenner provide grounds for treating the inner circle as a separate level. Dunbar identifies a cognitive limit of 5–15 close ties whose nature differs from that of other relationships. Bronfenbrenner distinguishes the microsystem, the primary environment of influence, from the mesosystem.
 
 ---
 
 ## 4. Relationship to the Creator Role Trajectory Model (PD.FORM.087)
 
-Scope Level and Role Mastery are independent axes. Each Role has a **minimum required Scope Level**. Without it, the person performs the Role erratically or only imitates it.
+Scope level and role mastery are independent axes. Each role requires a **minimum scope level**. Below that level, role performance becomes erratic or amounts to imitation.
 
-| Role (FORM.087) | How the intellect works | Minimum required Scope Level |
+| Role (FORM.087) | How intelligence operates | Minimum scope and required acting systems |
 |-----------------|---------------------------|----------------------------------------|
-| Learner | Applies Methods and habits to themselves | 1 (Self) |
-| Intellectual | Thinks rigorously and sees the world as a System. Needs a partner to check their thinking. | 1 + 1A + 2 (Inner Circle) |
-| Professional | Uses the state of the art in the Domain and works productively in the Environment. Needs a team and clients. | 1 + 1A + 2 + 3 (Outer Circle) |
-| Researcher | Creates new theories. Needs a Community to challenge and peer-review the work. | 1 + 1A + 2 + 3 + 4 (Community) |
-| Public Educator | Drives change at the scale of civilization. Needs to reach Society and future generations. | 1 + 1A + 2 + 3 + 4 + 5 + 6 |
+| Learner | Applies methods and habits to oneself. | 1 (self) |
+| Intellectual | Thinks well and sees the world as a system. Needs a partner to check their thinking. | 1 (person and Iron Human) + 2 (inner circle) |
+| Professional | Applies the domain's state of the art and works productively in their environment. Needs a team and clients. | 1 (person and Iron Human) + 2 + 3 (outer circle) |
+| Researcher | Creates new theories. Needs a community to challenge the work and provide peer review. | 1 (person and Iron Human) + 2 + 3 + 4 (community) |
+| Educator | Brings about change at the scale of civilization. Needs to engage society and future generations. | 1 (person and Iron Human) + 2 + 3 + 4 + 5 + 6 |
 
-**Principle:** The Creator Role Trajectory Model is not linear (PD.FORM.087, §1), but a Creator cannot skip Scope Levels. A person can take on the Professional Role right away, but without a stable Inner Circle (level 2), they burn out. Without stability at Self (level 1), no Role works. Level 1A sits between 1 and 2 and cannot be skipped either: Roles beyond Learner rely on an effective working relationship with the AI Environment.
+**Principle:** The role trajectory is not linear (PD.FORM.087, section 1), but creators cannot skip scope levels. A person can become a professional right away, but without a stable inner circle (level 2), they burn out. Without a well-ordered personal life (level 1), no role works. Roles beyond the learner depend on the person and their AI environment working effectively together at scope level 1.
 
 ---
 
-## 5. Relationship to Learner stages (PD.FORM.003)
+## 5. Relationship to learner stages (PD.FORM.003)
 
-The core Personal Development material applies at Scope Level 1. Stage 4 is the standard completion outcome for Personal Development. For stage 5, changing oneself is not enough. The composite gate in PD.FORM.089/.093 requires at least one recent, verified Change at Scope Level 2 or higher. A level 1A Change (reorganizing one's own AI Environment) does not meet this requirement: the scope remains one person. This is the minimum evidence that the person's activity extends beyond Self. It does not show that the person has mastered all of level 2 or completed its invariant document. Stage 5 can serve as an advanced completion outcome for Personal Development. Readiness for the Professional Development Program and the actual start are recorded separately.
+The core material in Personal Development (LR) applies at scope level 1. Stage 4 is the standard completion outcome for LR. At stage 5, changing oneself is not enough. The combined gate in PD.FORM.089 and PD.FORM.093 requires at least one recent, verified change at scope level 2 or higher. Reorganizing one's AI environment provides evidence of a change at scope level 1 for the pair. The transition requires scope level 2 or higher. This is the minimum evidence that the action extends beyond the self. It does not establish mastery of all of level 2 or completion of its invariant document. Stage 5 can be an advanced completion outcome for LR. Readiness for Work Development (RR) and the actual start of RR are recorded separately.
 
-| Learner stage (FORM.003) | What happens at level 1 | Relationship to level 2+ |
+| Learner stage (FORM.003) | What happens at scope level 1 | Relationship to scope level 2 or higher |
 |-----------------------------|------------------------------|---------------------|
-| 1. Sporadic | Chaos, no System | — |
-| 2. Practitioner | First Methods, first time slots, and building blocks for the Personal Charter | — |
-| 3. Systematic | All Methods work, and the rhythm is part of daily life. Personal Charter v0.1 → v1.0 | — |
-| 4. Disciplined | Level 1 is stable. A Personal Charter in use for at least six months can support a finding that the Lifework pattern at this level is mature, but it is not a condition for attaining the stage. This is the standard completion outcome for Personal Development. | Sketch of level 2: conversations with loved ones, not a formal document |
-| 5. Proactive | Level 1 is stable, and the person has made a verified Change at Scope Level 2 or higher. This is an advanced completion outcome for Personal Development. | Meeting the minimum gate does not mean mastering all of level 2. Readiness for the Professional Development Program requires confirmation, and the start is recorded separately. |
+| 1. Sporadic | Chaos, with no system in place. | — |
+| 2. Practitioner | First methods, first development slots, and building blocks for the Personal Charter. | — |
+| 3. Systematic | All methods work and the rhythm is part of daily life. Personal Charter v0.1 → v1.0. | — |
+| 4. Disciplined | Scope level 1 is stable. Using the Personal Charter for at least 6 months can support a finding that the local Lifework pattern is mature, but it is not a requirement for awarding the stage. Standard LR completion outcome. | An outline of scope level 2: conversations with close contacts, not a formal document. |
+| 5. Proactive | Scope level 1 is stable, and the learner has made a verified change at scope level 2 or higher. Advanced LR completion outcome. | Meeting the minimum gate does not establish mastery of all of scope level 2. Confirm readiness for RR and record the start separately. |
 
 ---
 
-## 6. Principles for moving through Scope Levels
+## 6. Principles for moving through scope levels
 
-> These conditions govern how a person assembles their own Lifework document set under PD.METHOD.018. They do not govern transitions between Learner stages or add conditions to PD.FORM.089/.093.
+> The conditions in this section govern how a person assembles their own Lifework pack using PD.METHOD.018. They do not govern transitions between learner stages or add conditions to PD.FORM.089 or PD.FORM.093.
 
-| Principle | What it means |
+| Principle | Description |
 |---------|------------|
-| **Moving up requires a trial period** | Use the lower-level document for the required period: six months for each transition in 1 → 1A → 2 → 3, one year for 3 → 4 and 4 → 5, and three years for 5 → 6 (§6.1). Entry to level 1 requires at least three months of Practice. During the trial period, check concrete decisions against the lower-level invariants. |
-| **The document records an established pattern** | Live the pattern first, then document it. Without a real pattern at that level, the document describes a fantasy. |
-| **A problem higher up points to a gap below** | You cannot lead a Community without a reputation, and that reputation suffers if Self is not in order. When something breaks, look for the gap at a lower level. |
-| **Minimum complete document set for level N** | It contains the invariant documents for levels 1 through N. Every set for level 2 or higher includes level 1A. Level 4 without a Personal Charter is a house of cards. |
-| **Each level requires a shift in perspective** | At level 1A, see yourself as the pilot of the Iron Human, not as a passenger (see Mission). In Kegan's terms, level 2 means seeing yourself through the eyes of loved ones, level 3 through the eyes of a client, and level 6 through the eyes of a descendant. A new document is not enough: you need to be able to hold a different perspective. |
-| **The document for a Lifework that outlasts its founder belongs at level 6** | A person has a Lifework from the start, and it can change (*Systems Self-Development*, §9). The term "Lifework" applies at any level. The Lifework Constitution (level 6) defines what must outlast the founder, continue under successors, and belong to the Community. |
-| **The review cycle gets longer at higher levels** | Personal Charter and Iron Human Charter: quarterly. Agreement with Loved Ones and Professional Position: annually. Movement Manifesto: every 2–3 years. Mission: every 5–10 years. Lifework Constitution: every 10–30 years. |
-| **Moving up has an ethical basis** | Expanding the circle of moral concern (Singer's expanding circle) reflects maturity, not ambition. Anyone can stop at any level where they have done the work honestly. |
+| **Moving up requires a trial period** | The document at the lower level must be in use for a set period. Allow 6 months for each of these transitions: from the Personal Charter to work on the Iron Human Charter at scope level 1, from working under the Iron Human Charter to scope level 2, and from scope level 2 to scope level 3. Allow 1 year each for 3 → 4 and 4 → 5, and 3 years for 5 → 6 (§6.1). Entry to level 1 requires at least 3 months of practice. During each period, check specific decisions against the lower-level invariants. |
+| **The document captures an established pattern** | Live that way first, then document it. Without an established pattern at that level, the document describes an imagined way of life. |
+| **A breakdown above points to a gap below** | You cannot lead a community without a reputation, and your reputation suffers if your personal life is not in order. When something breaks, look for the gap at a lower level. |
+| **Minimum complete pack for level N** | The pack contains the invariant documents for levels 1 through N. At level 2 and above, it also contains the Iron Human Charter. Level 4 without a Personal Charter is a house of cards. |
+| **Each level requires a shift in perspective** | Working with an AI environment requires keeping the pilot role (Mission). In Kegan's terms, level 2 requires seeing yourself through the eyes of those close to you, level 3 through a client's eyes, and level 6 through a descendant's eyes. Moving up means changing how you hold a perspective, not just writing a new document. |
+| **A Lifework that outlasts its founder has its document at level 6** | A person has a Lifework from the start, and it can change (see section 9 of *Systemic Self-Development*). The term “Lifework” applies at any level. The Lifework Constitution (level 6) sets down what must outlast the founder, pass to successors, and belong to the community. |
+| **Documents last longer at higher levels** | Personal Charter and Iron Human Charter: one quarter. Family Way of Life: one year. Professional Position: one year. Field Manifesto: 2–3 years. Mission: 5–10 years. Lifework Constitution: 10–30 years. |
+| **Moving up has an ethical basis** | Expanding the circle of moral concern (Singer's expanding circle) reflects maturity, not ambition. You can stop at any level if you have done the work honestly. |
 
-### 6.1. Scope Level framework: structure, entry and advancement conditions, and document set
+### 6.1. Scope-Level Framework: structure, entry and advancement conditions, and pack contents
 
-> On 16 December 2026, the pack owner decided to move this framework from the previous description of PD.METHOD.018. It describes the Scope Levels, not the Steps of the Method. These conditions do not award or lower a Learner stage. Only PD.FORM.089 and PD.FORM.093 confirm the stage.
+> On 16 December 2026, the pack author decided to move this framework from the previous description of PD.METHOD.018. The framework describes the levels, not the steps of the method. These conditions neither award nor lower a learner stage. Only PD.FORM.089 and PD.FORM.093 confirm the stage.
 
-**Level structure.** Use the same structure to describe each Scope Level: scope size (how many people or systems, based on Dunbar for levels 2–4); object of attention; invariant (what must remain intact when moving up: the lower level serves as an invariant for the higher one); the document that records the invariant (one primary document per level); its audience (who it is for, who reads it, and who can object to a Change); review cycle; and conditions for entry or advancement.
+**Level structure.** For each scope level, specify the size of the scope (how many people or systems, using Dunbar's group sizes for levels 2–4), the attention object, the invariant, the main document, its audience, its review cycle, and the conditions for entry or advancement. At scope level 1, the main document depends on the acting system: the person alone or the person and their AI environment together.
 
 **Entry and advancement conditions.**
 
 | Transition | Condition |
 |---|---|
-| Enter level 1 | The person keeps up one Practice for at least three months (time tracking, a daily time slot, or a weekly Session) and can name at least three decisions they make because of it. |
-| 1 → 1A | The person uses the Personal Charter for at least six months and checks decisions against its invariants during that time: what to decline, what to choose, and what to prioritize. The person works regularly with their AI Environment instead of using AI only occasionally. |
-| 1A → 2 | The person uses the Iron Human Charter for at least six months and checks decisions about the working relationship against its invariants: resources for AI, rules for assistants, and what to delegate. The person has a real Inner Circle: at least one person they share their life with over the long term. |
-| 2 → 3 | The person uses the Agreement with Loved Ones for at least six months. They have a real professional circle: a team, clients, and colleagues, with roughly 15 or more people they work with regularly. The Professional Position grows out of Practice, not ambition. |
-| 3 → 4 | The person uses the Professional Position for at least one year. A real Community forms around the movement, with roughly 150 or more people who share its framework. Its way of working is established enough to describe as a school of practice or a movement. |
-| 4 → 5 | The Community uses the Movement Manifesto for at least one year. The Community is stable, has successors, and reaches beyond itself through media, legislation, or culture. |
-| 5 → 6 | The Mission guides the work for at least three years. The activity continues through changes in life stage, and there is a need to hand it over. The Lifework has successors and a structure that does not depend on one person. |
+| Entry to 1 | The person keeps up one practice for at least 3 months (time accounting, a daily development slot, or a weekly session) and can name at least three decisions they made because of it. |
+| Within scope level 1, from the Personal Charter to the Iron Human Charter | The person uses the Personal Charter for at least 6 months and checks decisions from that period against its invariants, including what to decline, what to choose, and what to prioritize. They work regularly with the AI environment rather than using AI only occasionally. |
+| From scope level 1 with the Iron Human Charter to scope level 2 | The person uses the Iron Human Charter for at least 6 months and checks decisions about working with the AI environment against its invariants. These decisions cover resources, rules for assistants, and what to delegate. They have an actual inner circle: at least one person with whom they share their life over the long term. |
+| 2 → 3 | The Family Way of Life is in use for at least 6 months. The person has an actual professional circle: around 15 or more people they work with regularly, including team members, clients, and colleagues. The Professional Position grows out of practice, not ambition. |
+| 3 → 4 | The Professional Position guides work for at least 1 year. An actual community exists around the field: about 150 or more people share the framework. An established way of working can be described as a school of practice or a distinct field. |
+| 4 → 5 | The Field Manifesto guides work for at least 1 year. The community is stable and has successors. Its activity extends beyond the community into areas such as media, legislation, or culture. |
+| 5 → 6 | The Mission guides work for at least 3 years. The activity continues through changes in life stage. The need for a handover is clear: there are successors and an organizational setup that does not depend on one person. |
 
-**Sign of imitation (at any transition):** The person cannot name concrete decisions they check against the lower-level document's invariants while using it. Moving up is premature. Return to the lower level and spend more time putting it into practice.
+**Sign of imitation at any transition:** The person cannot name specific decisions they made while the lower-level document was in use and checked against its invariants. Moving up is premature. Return to the lower level and spend more time living by the document.
 
-**Document set and review cycles.** Templates: [lifework-templates](../../04-work-products/lifework-templates/README.md).
+**Pack contents and review cycles.** See [lifework-templates](../../04-work-products/lifework-templates/README.md) for templates.
 
-| Level | Primary document | Optional documents | Review cycle |
+| Scope level and acting system | Main document | Optional documents | Review cycle |
 |---|---|---|---|
-| 1. Self | Personal Charter: rhythm, Methods, rules for preserving resources, and what I do not take on | — | Quarterly |
-| 1A. Iron Human (me and my AI Environment) | Iron Human Charter: assistants and their rules, Memory and Knowledge, tools, resources for AI, and what I decide myself or delegate to the Environment | — | Quarterly |
-| 2. Inner Circle | Agreement with Loved Ones: what we rule out, how we make decisions, our attention budget, and what we promise each other | Family Goal Map; a description of my Lifework for loved ones | Annually |
-| 3. Outer Circle | Professional Position: who I am professionally, what I offer, my niche, my standards, and what I do not do | Personal Strategy; price list; contact map | Annually |
-| 4. Community | Movement Manifesto: what we do together, who belongs, and the rules for joining and leaving | Community Charter; Community Program | 2–3 years |
-| 5. Society | Mission: a public, one-page statement of what I change in Society and what standard I uphold | Books, open letters, talks | 5–10 years |
-| 6. Humanity and Generations | Lifework Constitution: non-negotiable principles, signs of failure, and succession rules | Lifework Defense (when competing with AI providers); Ecosystem Charter (at organizational scale or above) | 10–30 years |
+| 1. Self | Personal Charter: rhythm, methods, resource invariants, and what I do not take on | — | Quarterly |
+| 1. Iron Human (1A) | Iron Human Charter: assistants and their rules, memory and knowledge, tools, AI budget, what I decide myself, and what I delegate to the environment | — | Quarterly |
+| 2. Inner circle | Family Way of Life: what we rule out, how we make decisions, how we budget attention, and what we promise each other | Family Goals Map; an account of my Lifework for those close to me | Yearly |
+| 3. Outer circle | Professional Position: who I am professionally, what I offer, my niche, my standards, and what I do not do | Personal strategy; price list; contact map | Yearly |
+| 4. Community | Field Manifesto: what we do together, who belongs, and the rules for joining and leaving | Community Charter; community program | Every 2–3 years |
+| 5. Society | Mission: a public one-page statement of what I change in society and what standard I uphold | Books, open letters, talks | Every 5–10 years |
+| 6. Humanity and future generations | Lifework Constitution: non-negotiable principles, signs of failure, and succession rules | Lifework Defense (when competing with AI providers); Ecosystem Charter (when the work reaches organizational scale or beyond) | Every 10–30 years |
 
-Add optional documents only when the situation calls for them. The minimum complete document set for level N contains the primary documents for levels 1 through N. At level 2 and above, it also includes the level 1A document. When the set contains three or more documents, keep a list that records each document's audience, review cycle, and links to the other documents.
+Add optional documents only when the situation calls for them. The minimum complete pack for level N contains the main documents for levels 1 through N. From level 2 onward, it also contains the Iron Human Charter. When the pack contains three or more documents, keep a list that records each document's audience, review cycle, and links to other documents.
 
-**Adaptation of the guide.** The *Systems Self-Development* guide describes a person's scale in terms of "their own life, the life of a family, a team, a community, a society, or humanity." It treats family and team as one level and does not include level 1A. The Pack framework uses Dunbar to distinguish the Inner Circle (up to 15 people) from the Outer Circle (up to 150) and adds level 1A. The pack owner adopted this adaptation on 16 December 2026. It is not part of the guide.
+**Adaptation of the guide.** The *Systemic Self-Development* guide describes personal caliber in terms of the scope of one's own life or the life of a family, team, community, society, or humanity. It treats family and team as one level. The pack framework uses Dunbar's group sizes to distinguish the inner circle (up to 15 people) from the outer circle (up to 150). It also describes the Iron Human as an acting system at scope level 1. The pack author adopted this adaptation on 16 December 2026. It is not part of the guide itself.
 
 ---
 
@@ -172,11 +172,11 @@ Add optional documents only when the situation calls for them. The minimum compl
 
 | Antipattern | Description | Consequence |
 |-------------|----------|-----------|
-| **Skipping a level** | Trying to write the Lifework Constitution at level 1–3 without going through the levels in between | The person claims a scope they do not have, and the document is for show rather than use. |
-| **Focusing on the Role and ignoring the level** | "I am a Professional," without a stable Self (level 1) or a functioning Inner Circle (level 2) | Burnout or an identity crisis forces a return to lower levels. |
-| **Focusing on the level and ignoring the Role** | Operating at a large scale (leading a Community of 500 or more) without the Role maturity to match (working as a skilled Professional rather than as a Researcher) | The person reproduces other people's frameworks without advancing the Domain. |
-| **Treating one formulation of the Lifework as permanent** | Refusing to rethink the Lifework when life changes because "it is already in the Constitution" | A crisis opens a gap between the person's life and the documented framework. |
-| **No successors at level 6** | The Lifework Constitution exists, but the bus factor is 1. | The Lifework falls apart if the founder can no longer lead it. |
+| **Skipping a level** | Trying to write a Lifework Constitution at scope levels 1–3 without going through the intervening levels. | The person claims a scope they do not yet have. The document is for show and does not guide decisions. |
+| **Claiming a role without the necessary scope** | Saying “I am a professional” without a well-ordered personal life (level 1) or a functioning inner circle (level 2). | Burnout, identity crisis, and a disruptive return to lower levels. |
+| **Expanding scope without developing the role** | Leading a community of 500 or more without the corresponding role mastery, for example as a skilled professional rather than as a researcher. | The person reproduces other people's frameworks without contributing to the development of the domain. |
+| **Getting locked into one definition of the Lifework** | Refusing to rethink the Lifework at a new life stage because “it is already written into the constitution.” | A crisis and a growing gap between the person's life and the documented framework. |
+| **Having no successors at level 6** | The Lifework Constitution exists, but the bus factor is 1. | The Lifework falls apart when the founder can no longer lead it. |
 
 ---
 
@@ -184,13 +184,13 @@ Add optional documents only when the situation calls for them. The minimum compl
 
 | Source | Contribution to the formalization | Strength of evidence |
 |----------|------------------------|----------------------|
-| **Robin Dunbar — social brain hypothesis** (1992–2020) | Numerical thresholds for levels 2–4: approximately 5/15/50/150/500/1,500 | Strong (neurobiology, cross-cultural validation) |
-| **Pack owner decision of 9 November 2026; Development Ecosystem Charter** | Level 1A: the Iron Human as a distinct System that can be developed and has its own characteristics | No external validation (the pack owner's position) |
-| **Peter Singer — expanding circle of moral concern** (1981) | Ethical framework for expanding scope | Moderate (philosophical theory with updates from Effective Altruism) |
-| **Urie Bronfenbrenner — bioecological systems theory** (1979) | How levels nest within one another | Strong (developmental psychology) |
+| **Robin Dunbar — social brain hypothesis** (1992–2020) | Numerical thresholds for scope levels 2–4: approximately 5, 15, 50, 150, 500, and 1,500 | Strong (neurobiology and cross-cultural validation) |
+| **Pack author's decision of 9 November 2026; Development Ecosystem Charter** | Establishes the Iron Human as a distinct system that can develop and has its own characteristics | No external validation (the pack author's position) |
+| **Peter Singer — expanding circle of moral concern** (1981) | Ethical framework for expanding scope | Moderate (philosophical theory with updates from effective altruism) |
+| **Urie Bronfenbrenner — bioecological systems theory** (1979) | How the system levels nest | Strong (developmental psychology) |
 | **Robert Kegan — orders of mind** (1982) | Explains advancement as a shift in perspective | Moderate (constructive-developmental psychology) |
 
-For a full review of the supporting Methods, see [PD.SOTA.005 Lifework Design Methods Across Scope Levels](../../06-sota/PD.SOTA.005-lifework-design-methods.md).
+For a full review of the supporting methods, see [PD.SOTA.005 Lifework Design Methods Across Scope Levels](../../06-sota/PD.SOTA.005-lifework-design-methods.md).
 
 ---
 
@@ -198,13 +198,15 @@ For a full review of the supporting Methods, see [PD.SOTA.005 Lifework Design Me
 
 | Where it applies | How it applies |
 |------------------|------------------|
-| **PD.METHOD.018 Composing a Scope-Level Document** | This framework defines the levels, entry and advancement conditions, and document sets (§2, §6.1) that people use to compose a document for their own level. |
-| **PD.FORM.087 Creator Role Trajectory Model** | The model adds a "Minimum required Scope Level" column for each Role. |
-| **PD.FORM.001 Development Programs** | Personal Development Program → level 1; level 1A has no separate program; Partnership Development Program (does not exist) → level 2; Professional Development Program → level 3; Research Development Program → level 4; Public Education Program (does not exist) → levels 5–6. |
-| **Creator Self-Diagnostics** ([PD.METHOD.016 Self-Observation in the Moment](../../03-methods/PD.METHOD.016-self-diagnostics.md)) | Identify the current Scope Level as part of diagnosing the bottleneck. |
-| **Strategizing** ([PD.METHOD.008](../../03-methods/PD.METHOD.008-strategizing.md)) | Dissatisfactions at different Scope Levels call for different strategies: personal Methods at levels 1, 1A, and 2; organizational Methods at levels 3–4; societal or long-term Methods at levels 5–6. |
+| **PD.METHOD.018 Composing a Scope-Level Document** | This framework specifies the levels, entry and advancement conditions, and pack contents (§2, §6.1) that a person uses to compose a document for their scope level. |
+| **PD.FORM.087 Creator Role Trajectory Model** | Adds a column that gives the minimum required scope level for each role. |
+| **PD.FORM.001 Development Programs** | Personal Development → scope level 1 (the person and the person–AI environment pair); Partnership Development (does not exist) → level 2; Work Development → level 3; Research Development (IR) → level 4; Educator Program (does not exist) → levels 5–6. |
+| **Creator self-diagnostics** ([PD.METHOD.016 Self-Observation in the Moment](../../03-methods/PD.METHOD.016-self-diagnostics.md)) | Identify the current scope level as part of diagnosing the bottleneck. |
+| **[Strategizing (PD.METHOD.008)](../../03-methods/PD.METHOD.008-strategizing.md)** | Dissatisfactions at different scope levels call for different strategies: personal methods at levels 1 (both acting systems) and 2, organizational methods at levels 3–4, and societal or long-term methods at levels 5–6. |
 
 ---
 
-> 16 December 2026 — The revision added §6.1, "Scope Level framework." It moved the level structure, entry and advancement conditions, sign of imitation, document sets, and review cycles from PD.METHOD.018. It added a three-month Practice requirement for entry to level 1, aligned the thresholds in §6, replaced the rule that Lifework in the strong sense begins at levels 4–5 with the guide's account, and documented how the framework adapts the guide. The wording awaits confirmation from the pack owner.
+> 16 December 2026 — Added §6.1, “Scope-Level Framework.” Moved the level structure, entry and advancement conditions, sign of imitation, pack contents, and review cycles from PD.METHOD.018. The entry conditions now include 3 months of practice for level 1. Aligned the thresholds in §6, replaced the rule that Lifework in the strong sense begins at levels 4–5 with the guide's framing, and documented how the framework adapts the guide.
+
+> 22 December 2026 — At the pilot's direction, the scope recording format was aligned with the rule of 20–21 November 2026. Both six-month requirements for work on and under the Iron Human Charter remained in place, as did the separate stage 5 requirement for evidence of a change at scope level 2 or higher.
 

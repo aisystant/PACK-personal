@@ -11,19 +11,19 @@ uses: PD.FORM.090
 
 # Lifework Constitution — Template (Level 6: Humanity and Generations)
 
-> **Agent note: Should the author publish** this template alongside the method? It draws on the author's personal documents. Publish it only after the author confirms that it contains no personal information.
+> **Agent note: The author needs to decide whether to publish** this template alongside the method. It draws on the author's personal documents. Publish it only after the author checks that it contains no personal material.
 
-> **Scope level:** 6 (Humanity and Generations). Scale: billions of people and their descendants.
-> **Audience:** future generations, successors, and the Lifework Council (if one exists). Do not publish this document. The Mission (Level 5) is the short public version.
-> **Review cycle:** 10–30 years, with a Change Protocol.
-> **Conditions for moving to this level:** The Mission has guided the work for at least three years. The work continues across changes in the Creator's life stage. A handover is necessary, potential successors exist, and a structure is in place to reduce dependence on any one person.
+> **Scope level:** 6 (Humanity and Generations). Scale: billions of people, plus future generations.
+> **Audience:** future generations, successors, and the Lifework Council, if one exists. This document is not for publication. Its shorter public version is the Mission (level 5).
+> **Review cycle:** 10–30 years, with a formal amendment procedure.
+> **When to move up:** The Mission has been in use for at least 3 years, the activity continues through changes in the creator's life stages, and a handover is now needed. Potential successors and a structure that addresses the bus factor are in place.
 
-> **⚠️ This template is highly domain-specific and originates with one author.** The structure of the Lifework Constitution reflects the author's context: 11 years of work in Systemic Creation in the AI Era, with an ecosystem that spans several organizations. Several sections and design choices **are specific to the author's domain** and do not apply everywhere:
-> - **§VI “Lifework Protection” (optional)** — essential for cognitive infrastructure in the AI era. Medicine, art, and politics may call for a different protection document or none at all.
-> - **§VII “Ecosystem Charter” (optional)** — needed only when the work involves at least one organization. A solo Creator or an independent researcher does not need it.
-> - **Two-track structure** (long-term framework and annual tactics) — the author's practice. Other Creators may not need this separation.
+> **⚠️ This template is highly domain-specific and comes from a single author.** The Lifework Constitution reflects the author's context: 11 years of work in the domain of Systems Creation in the Age of AI, in an ecosystem that includes several organizations. Several sections **are specific to the author's domain** and do not apply universally:
+> - **§VI “Lifework Defense” (optional)** — required for cognitive infrastructure in the age of AI. In medicine, art, or politics, a different document may serve this purpose, or none may be needed.
+> - **§VII “Ecosystem Charter” (optional)** — needed only when the lifework involves at least one organization. A solo creator or researcher does not need it.
+> - **Separation of the long-term framework from annual tactics** — the author uses this practice, but other creators may not need it.
 >
-> The core structure (Purpose, Principles, Failure Criteria, Succession, and Change Protocol) draws on Founder's Documents (Bezos, Buffett) and the Bus Factor concept from open-source practice. This structure is relatively stable. See the [template README](README.md) and [PD.SOTA.005 §7](../../06-sota/PD.SOTA.005-lifework-design-methods.md).
+> The core structure (Purpose, Principles, Signs of Failure, Succession, Amendment Procedure) draws on the Founder's Documents genre (Bezos, Buffett) and the bus factor concept from open-source practice. This structure is relatively stable. See the [template README](README.md) and [PD.SOTA.005 §7](../../06-sota/PD.SOTA.005-lifework-design-methods.md).
 
 ---
 
@@ -39,10 +39,10 @@ created: YYYY-MM-DD
 updated: YYYY-MM-DD
 author: <name>
 audience:
-  - <author name> in 5, 10, or 30 years
-  - collaborators who join from point N onward
+  - <author's name> in 5/10/30 years
+  - collaborators who joined at time N
   - successors
-  - the team that takes over the Lifework
+  - the team that will take over the lifework
 scope: lifework
 review_cycle: 10-30-years
 visibility: not-for-publication
@@ -54,109 +54,109 @@ public-version: Mission (PD.WP.NNN-lifework-mission)
 
 ### 0. What This Document Is and Why It Exists
 
-In a few lines, explain that the document is an agreement with your future self, your collaborators, and your successors. It is not marketing, a strategy, or a business plan. It is the document you return to when things get difficult or someone suggests changing course.
+In a few lines, explain that this document is an agreement with your future self, your collaborators, and your successors. It is not marketing, a strategy, or a business plan. Return to it when things get difficult or someone asks you to change course.
 
 ### I. Purpose of the Lifework
 
 - What we do, in one statement without marketing language
 - What changes at the scale of civilization we support
-- How the Lifework differs from a company, project, or startup
+- How the lifework differs from a company, project, or startup
 
 ### II. Non-Negotiable Principles
 
-List 5–9 principles that you never violate, even under pressure or when an opportunity looks profitable. Each principle:
-- Is concrete rather than abstract
-- Says what you “never” do and what you “always” do
-- Specifies a concrete check: “How do I know if I violate this principle?”
+List 5–9 principles that I never violate, even under pressure or when a lucrative opportunity arises. Each principle:
+- Is concrete, not abstract
+- Includes “never” (what we do not do) and “always” (what we do)
+- Has a concrete test (“How do I know I have violated it?”)
 
-### III. Failure Criteria
+### III. Signs of Failure
 
-List 7–15 signs that the Lifework has failed, even if it still formally continues:
+List 7–15 signs that the lifework has failed, even if it formally continues:
 - Which changes in practice count as failure
 - Which compromises count as failure
 - Which deals count as failure
 
-This section is essential. Without it, failure becomes a matter of interpretation.
+This section is critical. Without it, failure is a matter of subjective interpretation.
 
 ### IV. Temptations and Responses
 
-List the temptations you expect to face and record your responses in advance:
-- The temptation to sell when someone offers to buy, absorb, or take over the Lifework
-- The temptation to simplify for scale or marketing
-- The temptation to compromise on ethics or quality
+List the temptations that arise along the way and record your responses in advance:
+- The temptation to “sell” (buy, absorb, or take over)
+- The temptation to “simplify” (to scale or to make marketing easier)
+- The temptation to “compromise” (on ethics or quality)
 
 Record a response to each temptation in advance: “When someone offers me X, I will do Y.”
 
 ### V. Succession
 
-> Addressing the Bus Factor is an essential part of the Constitution.
+> The bus factor is a critical part of the Lifework Constitution.
 
-- Who the successors are (at least three people or Roles)
-- What successors need to know and be able to do before taking over the Lifework
-- How the handover works (trial handover of part of the work, checks, and final handover)
-- Which documents pass to successors with the Lifework
-- Which decisions successors can make independently and which require approval from the Lifework Council
+- Identify the successors (at least 3 people or roles).
+- Specify what successors need to know and be able to do to take over the lifework.
+- Describe the handover procedure: a trial handover of part of the lifework, a review, and the final handover.
+- List the documents that accompany the lifework at handover.
+- Specify which decisions successors can make independently and which require approval from the Lifework Council.
 
-### VI. Lifework Protection (optional)
+### VI. Lifework Defense (optional)
 
-If the Lifework competes with vendors at the platform layer, such as a platform provider or a company with an equivalent product, document the structural safeguards in “Lifework Protection.” Use either a section of the Constitution or a separate file.
+If the lifework competes with a vendor at the platform layer or with a corporation that offers an equivalent product, describe the structural protections in “Lifework Defense.” Include it as a section of the Lifework Constitution or as a separate file.
 
 ### VII. Ecosystem Charter (optional)
 
-If the Lifework spans several organizations, such as a foundation, an educational organization, and a community, create a separate Ecosystem Charter with a RACI matrix and a governance structure. This document is optional. Create it when the Lifework reaches that scale.
+If the lifework spans several organizations, such as a foundation, an educational organization, and a community, create a separate “Ecosystem Charter” with a RACI matrix and a governance structure. Add it only when the lifework reaches that scale.
 
-### VIII. Constitution Change Protocol
+### VIII. Procedure for Amending the Lifework Constitution
 
-> Do not change the Constitution on a whim. The Change Protocol is essential. The document is not ready without it.
+> Do not amend the Lifework Constitution on a whim. The amendment procedure is critical. Without it, the document is not ready.
 
-- Who can propose a change (the founder alone, the founder and the Council, or others)
-- Which sections can change and which cannot (for example, the Purpose of the Lifework never changes, and Succession changes only with the successors' approval)
-- The minimum period for discussing a proposed change
-- Who has veto power
+- Who can propose an amendment (the founder alone, the founder and the Lifework Council, or others)
+- Which sections can change and which cannot (for example, never change the purpose of the lifework, and amend succession provisions only with the successors' approval)
+- How long an amendment must be open for discussion
+- Who can veto an amendment
 
 ### IX. Link to Level 5 (Mission)
 
-- What goes into the Mission, the one-page public version of the Constitution
-- Which parts of the Constitution stay private (Temptations and Responses, Failure Criteria, and the Change Protocol)
-- How to keep the Mission and Constitution aligned when either changes
+- What the public, one-page version of the Lifework Constitution says: this is the Mission.
+- Which sections remain private (temptations, signs of failure, and the amendment procedure)
+- How to keep the Mission and the Lifework Constitution in sync when either changes
 
 ---
 
-## Readiness Checklist (Phase 5 of PD.METHOD.018, Composing a Scope-Level Document)
+## Readiness Checklist (Phase 5 of Composing a Scope-Level Document, PD.METHOD.018)
 
-- [ ] §II “Non-Negotiable Principles” contains 5–9 principles, each with “never” and “always”
-- [ ] §III “Failure Criteria” contains at least seven criteria you can check
-- [ ] §IV “Temptations and Responses” contains at least three responses recorded in advance
-- [ ] §V “Succession” identifies at least three successors and describes a trial handover
-- [ ] §VIII “Constitution Change Protocol” specifies what can change, who can change it, and when
-- [ ] At least one potential successor and one longtime collaborator have read the document, and it addresses their questions and objections
-- [ ] The Constitution links to the Mission (Level 5), and the public version is agreed
-- [ ] The document sets the next review for a date 10–30 years away or specifies a change in life stage as the trigger
-
----
-
-## Antipatterns to Avoid
-
-- **A Constitution instead of a Mission.** If you write the document for publication, it is a Mission, not a Constitution. The Constitution contains private material: temptations, failure criteria, and difficult responses.
-- **A Constitution without successors.** If §V is empty, the Lifework does not outlast the founder, and the Constitution is useless as a handover document.
-- **A Constitution without Failure Criteria.** If §III is empty, failure becomes subjective: “This is not a failure because I say so.” Failure Criteria provide a fixed standard independent of personal judgment.
-- **A Constitution without a Change Protocol.** If §VIII is empty, the Constitution changes on a whim and no longer serves as a fixed reference.
-- **A Constitution without Temptations and Responses.** If §IV is empty, there is no protection from pressure to sell, simplify, or compromise. The Lifework remains vulnerable wherever no response is agreed in advance.
-- **A Purpose statement that sounds like marketing.** “We make the world a better place” says nothing. State which Systems change, what changes in them, what mechanism produces the change, and what standard you use to check it.
-- **Treating optional sections (VI–VII) as required without a reason.** Lifework Protection is necessary only when the Lifework competes at the platform layer. An Ecosystem Charter is necessary only when the Lifework involves at least one organization.
+- [ ] §II “Non-Negotiable Principles” contains 5–9 principles, each with “never” and “always”.
+- [ ] §III “Signs of Failure” contains at least 7 verifiable signs.
+- [ ] §IV “Temptations and Responses” contains at least 3 responses recorded in advance.
+- [ ] §V “Succession” identifies at least 3 successors and describes a trial handover.
+- [ ] §VIII “Procedure for Amending the Lifework Constitution” specifies what can change, who can change it, and when.
+- [ ] At least 1 potential successor and 1 longtime collaborator have read the document. The document addresses their questions and objections.
+- [ ] The document links to the Mission (level 5) and agrees with that public version.
+- [ ] The document sets the next review for 10–30 years from now or for a change in life stage.
 
 ---
 
-## Example (from the Pack author's practice)
+## Antipatterns When Filling Out the Template
 
-The author's Creators' Lifework Constitution (draft v0.2) contains seven Non-Negotiable Principles, Failure Criteria, responses to temptations involving sale, price, and legacy, Succession rules, and a Change Protocol. It has three companion documents:
-- Public Mission (Level 5)
-- Creators' Lifework Protection (§VI, on competition with AI vendors)
-- Development Ecosystem Charter (§VII, covering the Community of Engineer-Managers, Aisystant, and ShSM)
-
-The three companion documents are separate files. Their existence reflects the maturity of the author's Level 6 work: the Enlightener stage in the Systemic Creation Domain, with 11 years of work.
+- **A Lifework Constitution instead of a Mission.** If you write the document for publication, it is a Mission, not a Lifework Constitution. The Lifework Constitution includes private material: temptations, signs of failure, and difficult responses.
+- **A Lifework Constitution without successors.** If you leave §V blank, the lifework does not outlast the founder, and the document cannot guide a handover.
+- **A Lifework Constitution without signs of failure.** If you leave §III blank, failure becomes subjective: “It is not a failure because I say so.” The signs of failure provide a fixed standard independent of your judgment.
+- **A Lifework Constitution without an amendment procedure.** If you leave §VIII blank, the document can change on a whim and no longer serves as a fixed standard.
+- **A Lifework Constitution without temptations.** If you leave §IV blank, nothing prepares you for pressure to sell, simplify, or compromise. Without responses recorded in advance, the lifework is vulnerable to that pressure.
+- **A purpose statement that reads like marketing.** “We make the world a better place” says nothing concrete. Make the purpose verifiable: what changes, in which systems, by what mechanism, and to what standard?
+- **Making optional sections (VI–VII) mandatory without a reason.** Include Lifework Defense only if the lifework competes with the platform layer. Include the Ecosystem Charter only if the lifework involves at least one organization.
 
 ---
 
-> 16 December 2026 — A note was added asking the author whether to publish the template.
+## Example (from the Pack Author's Practice)
+
+The pack author's Creators' Lifework Constitution (draft v0.2) contains 7 non-negotiable principles, signs of failure, responses to temptations involving a sale, pricing, or legacy commitments, succession rules, and an amendment procedure. Three documents accompany it:
+- The public Mission (level 5)
+- The Creators' Lifework Defense (§VI, competition with AI vendors)
+- The Development Ecosystem Charter (§VII, covering the Community of Engineer-Managers, Aisystant, and the School of Systems Management (ShSM))
+
+The pack author keeps all three as separate documents. Their existence reflects the author's maturity at scope level 6: the Enlightener stage, with 11 years of work in Systems Creation.
+
+---
+
+> 16 December 2026 — The note asking the author whether to publish was added.
 

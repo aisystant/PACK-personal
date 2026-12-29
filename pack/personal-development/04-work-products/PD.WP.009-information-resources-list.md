@@ -8,7 +8,7 @@ related:
   - PD.METHOD.003
   - PD.METHOD.008
 status: active
-summary: Curated list of information resources for Systematic Slow Reading, linked
+summary: A curated list of information resources for systematic slow reading, linked
   to priority projects
 ---
 
@@ -18,13 +18,13 @@ summary: Curated list of information resources for Systematic Slow Reading, link
 
 ## Definition
 
-The **Information Resources List** is a curated list of information resources (books, courses, articles, podcasts) for Systematic Slow Reading. It links resources to priority projects from Strategizing. It groups resources by project or theme and records their priority and reading status. The list connects strategic priorities to daily reading practice. It helps the agent read what serves current projects rather than what the environment suggests.
+**Information Resources List** is a curated list of information resources (books, courses, articles, and podcasts) for systematic slow reading. It links resources to priority projects identified through strategizing, groups them by project or theme, and records their priority and reading status. The list connects strategic priorities to daily reading practice. It helps the learner read what serves current projects rather than what their surroundings happen to suggest.
 
-An information resources list is NOT:
+An information resources list is not:
 - A "to-read" list that grows without limits or priorities
-- A bibliography that catalogs sources after the fact rather than for active use
+- A bibliography that records sources after use rather than guiding what to read next
 - A bookmarks folder that accumulates resources without curation or links to projects
-- A recommendation list that reflects other people's priorities rather than the agent's
+- A list of recommendations from others that reflects their priorities rather than the learner's
 
 ---
 
@@ -32,10 +32,10 @@ An information resources list is NOT:
 
 | Function | Description |
 |----------|-------------|
-| **Strategic alignment** | Ensures reading serves priority projects rather than passing interests |
-| **Curation** | Limits information intake to a manageable set of relevant sources |
-| **Avoiding feed-driven reading** | Keeps reading choices from drifting toward whatever a feed or algorithm suggests |
-| **Progress tracking** | Makes reading status visible (not started, in progress, completed) |
+| **Strategic alignment** | Keeps reading focused on priority projects rather than passing interests |
+| **Curation** | Limits reading to a manageable set of relevant sources |
+| **Protection against Environment-Driven Reading** | Keeps a feed or recommendation algorithm from setting reading priorities |
+| **Progress tracking** | Shows the reading status of each resource: not started, in progress, or completed |
 
 ---
 
@@ -43,8 +43,8 @@ An information resources list is NOT:
 
 | Method | Notes |
 |--------|-------|
-| [PD.METHOD.003 Systematic Slow Reading](../03-methods/PD.METHOD.003-systematic-slow-reading.md) | The learner selects and curates resources during reading practice |
-| [PD.METHOD.008 Strategizing](../03-methods/PD.METHOD.008-strategizing.md) | Priority projects determine which resources take precedence |
+| [PD.METHOD.003 Systematic Slow Reading](../03-methods/PD.METHOD.003-systematic-slow-reading.md) | The learner selects and reviews resources during reading practice. |
+| [PD.METHOD.008 Strategizing](../03-methods/PD.METHOD.008-strategizing.md) | Priority projects determine which resources take precedence. |
 
 ---
 
@@ -52,8 +52,8 @@ An information resources list is NOT:
 
 | Consumer | How Used |
 |----------|----------|
-| [PD.METHOD.003 Systematic Slow Reading](../03-methods/PD.METHOD.003-systematic-slow-reading.md) | Daily reading sessions draw from this list |
-| [Learner](../02-domain-entities/02A-roles.md#learner) | Selects the next resource to read based on current project priorities |
+| [PD.METHOD.003 Systematic Slow Reading](../03-methods/PD.METHOD.003-systematic-slow-reading.md) | The learner draws from this list during daily reading sessions. |
+| [Learner](../02-domain-entities/02A-roles.md#learner) | Selects the next resource to read based on current project priorities. |
 
 ---
 
@@ -61,14 +61,14 @@ An information resources list is NOT:
 
 | Criterion | Test |
 |-----------|------|
-| **Written artifact** | Another person can open and inspect the list |
-| **Connected to projects** | The list links resources to priority projects from Strategizing |
-| **Contains at least 5 resources** | The list contains enough resources to show active curation |
-| **Priority marking** | Resources have explicit priority levels |
-| **Reading status** | Each resource has a status (not started / in progress / completed) |
-| **Updated during Strategizing** | The learner reviews and updates the list during Strategizing sessions |
+| **Written artifact** | Another person can open and inspect the list. |
+| **Connected to projects** | The list links resources to priority projects identified through strategizing. |
+| **Contains at least 5 resources** | The list has at least five entries, enough to show active curation. |
+| **Priority marking** | Each resource has an explicit priority level. |
+| **Reading status** | Each resource has a status: not started / in progress / completed. |
+| **Updated during strategizing** | The learner reviews and updates the list during strategizing sessions. |
 
-**Existence check**: Can another person inspect this list and tell what the agent is reading, which project it serves, and how far the agent has progressed?
+**Existence check**: Can another person inspect the list and tell what the learner is reading, which project it serves, and how far the learner has progressed?
 
 ---
 
@@ -76,11 +76,11 @@ An information resources list is NOT:
 
 | Criterion | Description | How to Verify |
 |-----------|-------------|---------------|
-| **Project linkage** | Every resource links to a priority project | Check each resource for a project link |
-| **Bounded size** | The active list is manageable and does not contain 200 unread items | Count active resources |
-| **Diverse types** | The list includes books, courses, and articles rather than a single format | Check for multiple formats |
-| **Freshness** | The learner moves completed resources off the active list and adds new ones during Strategizing | Check the date of the last update |
-| **No orphans** | The learner links each resource to a project or removes it | Check for unlinked items |
+| **Project linkage** | Every resource links to a priority project. | Check the project link for each resource. |
+| **Bounded size** | The active list stays manageable. It does not contain 200 unread items. | Count active resources. |
+| **Diverse types** | The list includes multiple formats, such as books, courses, and articles. | Check that the list contains more than one format. |
+| **Freshness** | The learner moves completed resources out of the active list and adds new ones during strategizing. | Check the date of the last update. |
+| **No orphans** | The learner links each resource to a project or removes it. | Check for unlinked items. |
 
 ---
 
@@ -89,8 +89,8 @@ An information resources list is NOT:
 | Form | Description |
 |------|-------------|
 | **Table** | Columns: resource, type, project, priority, status, notes |
-| **Exocortex note** | Structured note with a section for each project and its resources |
-| **Spreadsheet** | Filterable by project, status, and priority |
+| **Exocortex note** | One section per project, with resources listed under each |
+| **Spreadsheet** | Filters for project, status, and priority |
 
 ### Minimal Structure
 
@@ -107,11 +107,11 @@ An information resources list is NOT:
 
 | Anti-Pattern | Why Problematic |
 |--------------|-----------------|
-| Unbounded "to-read" list | The list grows to hundreds of entries, creates guilt, and receives no curation |
-| Environment-driven selection | The learner reads what appears in the feed instead of what serves current projects |
-| No project linkage | Resources lack a clear connection to strategic priorities |
-| Never pruned | Completed and irrelevant items accumulate and obscure active ones |
-| Only books | The list omits faster sources, such as articles and podcasts, for immediate needs |
+| Unbounded "to-read" list | Hundreds of entries pile up, create guilt, and go unreviewed. |
+| Environment-driven selection | The learner reads what appears in the feed instead of what serves priority projects. |
+| No project linkage | The learner cannot tell which priority a resource serves. |
+| Never pruned | Completed and irrelevant items make active resources harder to find. |
+| Only books | The list omits faster sources, such as articles and podcasts, for immediate project needs. |
 
 ---
 
@@ -119,9 +119,9 @@ An information resources list is NOT:
 
 | Work Product | Relationship |
 |--------------|--------------|
-| [PD.WP.007 Priority Projects List](./PD.WP.007-priority-projects-list.md) | Determines which projects drive resource selection |
-| [PD.WP.003 Educational Notes](./PD.WP.003-educational-notes.md) | Result from reading resources on this list |
-| [PD.WP.010 Fleeting Notes](./PD.WP.010-fleeting-notes.md) | Capture thoughts during reading sessions that draw on this list |
+| [PD.WP.007 Priority Projects List](./PD.WP.007-priority-projects-list.md) | Identifies which projects guide resource selection. |
+| [PD.WP.003 Educational Notes](./PD.WP.003-educational-notes.md) | The learner produces these notes while reading resources from the list. |
+| [PD.WP.010 Vanishing Notes](./PD.WP.010-fleeting-notes.md) | The learner captures these notes during reading sessions that draw on the list. |
 
 ---
 
@@ -136,6 +136,6 @@ An information resources list is NOT:
 ## References
 
 - Produced by: [PD.METHOD.003](../03-methods/PD.METHOD.003-systematic-slow-reading.md), [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md)
-- Distinction: PD.D.023 (Information Consumption vs SSR)
-- Map: [PD.MAP.001](../07-map/PD.MAP.001.md)
+- Distinction: PD.D.023 (Information Consumption vs. Systematic Slow Reading)
+- Map: [PD.MAP.001 Pack Navigation Map](../07-map/PD.MAP.001.md)
 

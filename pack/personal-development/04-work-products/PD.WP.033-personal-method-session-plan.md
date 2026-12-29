@@ -10,9 +10,8 @@ related:
   - PD.FORM.139
 source: LR.WPP.08
 status: draft
-summary: A Lesson Plan for a session in which another person tries the author's Method
-  and presents the result. This card clarifies the Requirements for a session on your
-  own Method.
+summary: A lesson plan in which another person tries the author's method and presents
+  the result. The card clarifies the requirements for a lesson on your own method.
 type: work-product
 ---
 
@@ -20,21 +19,21 @@ type: work-product
 
 ## Definition
 
-A Lesson Plan for a session in which another person tries the author's Method and presents the result. This card clarifies the Requirements for a session on your own Method.
+A lesson plan in which another person tries the author's method and presents the result. The card clarifies the requirements for a lesson on your own method.
 
-## How to Create and Use It
+## How to create and use it
 
-Related Method: [Work Product Formulation (PD.METHOD.070)](../03-methods/PD.METHOD.070-work-product-formulation.md). Use the Description of the Target Mastery for Teaching Others (PD.WP.032) to identify the observable outcome of the session.
+Related method: [Work Product Formulation (PD.METHOD.070)](../03-methods/PD.METHOD.070-work-product-formulation.md). Use the Target Mastery Card for Teaching Others (PD.WP.032) to define the observable outcome of the lesson.
 
-The person presents the result during a Mastery assessment under the Personal Development Program model. This card defines the readiness criteria for the Work Product. The criteria for awarding a Mastery stage are separate.
+The participant presents the result during a mastery assessment that follows the Personal Development (LR) program model. The card specifies how to tell whether the work product is ready. The requirements for awarding a stage appear separately.
 
-## Readiness Criteria
+## Readiness criteria
 
-- The plan refers to the author's way of working and the expected Mastery. It states what the participant does independently.
-- The plan specifies the material the participant applies the Method to and the result they present.
-- The plan includes criteria for assessing the result and a way to give feedback. Another facilitator can use the plan to run the session.
+- The plan refers to the author's method and the expected mastery. It states what the participant does independently.
+- The plan specifies what material the participant uses to apply the method and what result they present.
+- The plan includes criteria for assessing the result and a way to give feedback. Another facilitator can use the plan to run the lesson.
 
-## Related Descriptions
+## Related descriptions
 
-- MIM.WP.006 describes the general Lesson Plan format.
+- MIM.WP.006 describes the general lesson plan format.
 

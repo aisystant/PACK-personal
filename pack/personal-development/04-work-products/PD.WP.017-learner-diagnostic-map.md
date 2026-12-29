@@ -15,10 +15,10 @@ related:
   - PD.METHOD.087
   - PD.WP.002
 status: active
-summary: 'Learner Diagnostic Map: an assessment of where a person stands across five
-  dimensions (states, beliefs, habits, environment, and characteristics). It records
-  friction points and names one primary constraint. PD.METHOD.074 produces the map
-  and updates the dated version monthly and when a trigger event occurs.'
+summary: 'Learner Diagnostic Map: an assessment of a person''s current position across
+  five dimensions (states, beliefs, habits, environment, and characteristics), with
+  friction points and one named primary constraint. PD.METHOD.074 produces the map
+  and updates the dated version monthly and when a trigger occurs.'
 ---
 
 # [PD.WP.017] Learner Diagnostic Map
@@ -27,22 +27,22 @@ summary: 'Learner Diagnostic Map: an assessment of where a person stands across 
 
 ## Definition
 
-The **Learner Diagnostic Map** is a written assessment of where a person stands across five dimensions of development: states, beliefs, habits, environment, and characteristics. It names the current primary constraint, a concept from Goldratt's Theory of Constraints (TOC). This is the constraint that most limits the person's progress toward becoming a professional learner.
+The **Learner Diagnostic Map** is a written assessment of where a person stands across several dimensions of development: states, beliefs, habits, environment, and characteristics. It names the current primary constraint, a concept from Goldratt's Theory of Constraints. This is the factor that most limits the person's progress toward becoming a professional learner.
 
-[Self-Diagnostics by Map (PD.METHOD.074)](../03-methods/PD.METHOD.074-self-diagnostics-by-map.md) produces the map. [Daily Reflective Role-Product Review (PD.METHOD.010)](../03-methods/PD.METHOD.010-daily-reflective-review.md) and the Learner Work from the [Learner Method (PD.METHOD.002)](../03-methods/PD.METHOD.002-learner-method.md) provide observations but do not update the map. Each version has a date. Comparing consecutive versions shows whether the primary constraint has shifted.
+[Self-Diagnostics by Map (PD.METHOD.074)](../03-methods/PD.METHOD.074-self-diagnostics-by-map.md) produces the map. [Daily Reflective Role-Product Review (PD.METHOD.010)](../03-methods/PD.METHOD.010-daily-reflective-review.md) and [Learner Training (PD.METHOD.002)](../03-methods/PD.METHOD.002-learner-method.md) supply observations from the learner's work but do not update the map. Each version has a date. Comparing consecutive versions shows whether the primary constraint has shifted.
 
 **Map concepts** (defined in PD.METHOD.074):
-- **Dimension** — one of five aspects of a person's current position: states, beliefs, habits, environment, or characteristics. A complete map assesses all five.
-- **Minimal map** — a dated map with at least one assessed dimension and one named primary constraint. A minimal map is enough to start the correction cycle. The map becomes more detailed as the learner practices within the cycle.
-- **Friction point** — a recurring point where work or development stalls, visible in records from the period. Each friction point has a recorded cause: an internal skill gap, an external constraint (method, tool, access, or workload), or "not yet distinguished — more observation needed."
-- **Primary constraint** — the one friction point that most limits development right now. It belongs to one dimension, and the map records a condition for revisiting the conclusion.
+- **Dimension** — one of five aspects of the person's current position: states, beliefs, habits, environment, and characteristics. A complete map assesses all five.
+- **Minimal map** — a dated map with at least one assessed dimension and one named primary constraint. A minimal map is enough to start the correction cycle. The learner adds detail to the map through practice during the cycle.
+- **Friction point** — a recurring obstacle to work or development that shows up in records from a period. For each friction point, record the cause: an internal gap in ability, an external constraint (method, tool, access, or workload), or "not yet determined — more observation needed."
+- **Primary constraint** — the friction point that most limits development right now. It belongs to one dimension. The map records the condition for reassessing it.
 
 The Learner Diagnostic Map is NOT:
-- A test score (a test measures knowledge; the map assesses where the learner stands in their development)
-- A learning plan (a plan prescribes what to do; the map diagnoses where the learner stands)
+- A test score (a test measures knowledge; the map assesses where the person stands in their development)
+- A learning plan (a plan prescribes what to do; the map diagnoses where the person stands)
 - A progress tracker (a tracker measures completion; the map identifies the primary constraint)
 - A personality profile (a profile describes traits as fixed; the map identifies constraints that can shift)
-- A mastery profile from a diagnostician (an external assessment of the Mastery stage is a separate product; self-assessment does not determine the stage, [D.156](../01-domain-contract/01B-distinctions.md#d156-stage-as-behavior-mode))
+- A mastery profile from an Assessor (an external stage assessment is a separate work product; self-assessment does not determine the stage, see [D.156](../01-domain-contract/01B-distinctions.md#d156-stage-as-behavior-mode))
 
 ---
 
@@ -50,28 +50,28 @@ The Learner Diagnostic Map is NOT:
 
 | Function | Description |
 |----------|-------------|
-| **Identifying the primary constraint** | Finds the one factor that most limits development right now |
-| **Prioritization** | Focuses effort on the constraint that offers the most leverage instead of trying to address everything at once |
-| **Designing the Development Trajectory** | Uses the learner's current position and gaps as the basis for an individual Development Trajectory |
-| **Self-awareness** | Makes hidden constraints (beliefs, memes, states) visible and names them |
-| **Observation over time** | Shows how the primary constraint shifts as the learner develops, provided the map is updated regularly |
+| **Identify the primary constraint** | Find the one factor that most limits development right now |
+| **Set priorities** | Focus effort on the constraint where it can make the most difference, rather than trying to address everything at once |
+| **Design a development trajectory** | Use the person's current position and gaps as the basis for an individual development trajectory |
+| **Build self-awareness** | Identify and name constraints that are otherwise hard to see, such as beliefs, memes, and states |
+| **Observe changes over time** | Update the map regularly to see how the primary constraint shifts as the person develops |
 
 ---
 
 ## Produced By
 
-| Method | Note |
-|--------|------|
-| [PD.METHOD.074 Self-Diagnostics by Map](../03-methods/PD.METHOD.074-self-diagnostics-by-map.md) | Creates a minimal map and updates it monthly or when work continues without a change in the learner's position |
+| Method | Notes |
+|--------|-------|
+| [PD.METHOD.074 Self-Diagnostics by Map](../03-methods/PD.METHOD.074-self-diagnostics-by-map.md) | Creates the minimal map and updates it monthly and whenever work continues but the learner's position does not change |
 
-### Observation Sources
+### Sources of Observations
 
-These methods do not create or update the map. Their records serve as input to the "Gather records and list friction points" step of PD.METHOD.074.
+These methods do not create or update the map. Their records serve as input to the "Gather records and list friction points" action in PD.METHOD.074.
 
-| Method or product | What it provides |
-|-------------------|------------------|
+| Method or work product | What it supplies |
+|------------------------|------------------|
 | [PD.METHOD.010 Daily Reflective Role-Product Review](../03-methods/PD.METHOD.010-daily-reflective-review.md) | Records of what limited progress during the day |
-| [PD.METHOD.002 Learner Method](../03-methods/PD.METHOD.002-learner-method.md), [PD.WP.002 Learner Work](./PD.WP.002-learner-works.md) | Learner Work, including entries from [Self-Observation in the Moment (PD.METHOD.016)](../03-methods/PD.METHOD.016-self-diagnostics.md) |
+| [PD.METHOD.002 Learner Training](../03-methods/PD.METHOD.002-learner-method.md), [PD.WP.002 Learner Works](./PD.WP.002-learner-works.md) | Learner Works, including entries from [Self-Observation in the Moment (PD.METHOD.016)](../03-methods/PD.METHOD.016-self-diagnostics.md) |
 | [PD.METHOD.012 Day Rhythm](../03-methods/PD.METHOD.012-day-rhythm.md) | Day Close and Week Close records |
 
 ---
@@ -80,11 +80,11 @@ These methods do not create or update the map. Their records serve as input to t
 
 | Consumer | How it uses the map |
 |----------|---------------------|
-| [PD.METHOD.008 Strategizing](../03-methods/PD.METHOD.008-strategizing.md) | Uses the primary constraint to choose development actions for the week |
-| [PD.METHOD.074 Self-Diagnostics by Map](../03-methods/PD.METHOD.074-self-diagnostics-by-map.md) | Uses the previous version as input for the next update and compares versions to see whether the constraint has shifted |
-| Follow-up methods for the primary constraint: correction cycle (LMS.M.045), [PD.METHOD.069 Style Change](../03-methods/PD.METHOD.069-style-change.md), [PD.METHOD.022 State Management](../03-methods/PD.METHOD.022-state-management.md) | Use the named constraint and the next step. Build the missing skill, change the environment to address an external constraint, or use State Work to address a state-related constraint. |
-| Mentor / Master | Uses the map to give the learner targeted feedback |
-| Digital Twin (planned) | Uses structured data from the map for AI-assisted personalization |
+| [PD.METHOD.008 Strategizing](../03-methods/PD.METHOD.008-strategizing.md) | Uses the primary constraint to select development actions for the week |
+| [PD.METHOD.074 Self-Diagnostics by Map](../03-methods/PD.METHOD.074-self-diagnostics-by-map.md) | Uses the previous map as input to the next update and compares versions to see whether the constraint has shifted |
+| Follow-up methods for the primary constraint: the correction cycle (LMS.M.045), [PD.METHOD.069 Style Change](../03-methods/PD.METHOD.069-style-change.md), [PD.METHOD.022 State Management](../03-methods/PD.METHOD.022-state-management.md) | Take the named constraint and the next step as inputs. Build the missing ability, change the environment to address an external constraint, or use State Management for a constraint related to the person's state |
+| Mentor or master | Uses the map to give the learner targeted feedback |
+| Digital twin (planned) | Uses structured data for AI-assisted personalization |
 
 ---
 
@@ -94,42 +94,42 @@ These methods do not create or update the map. Their records serve as input to t
 |-----------|-------|
 | **Written document** | The map exists as a file, not just in the learner's head |
 | **Version date** | The map version has a date |
-| **At least one assessed dimension** | The minimal map contains an assessment for at least one dimension |
+| **At least one assessed dimension** | The minimal map contains at least one assessed dimension |
 | **Named primary constraint** | The map explicitly names one current primary constraint |
-| **Subjective rating** | The map marks each assessed dimension as satisfactory or unsatisfactory |
+| **Subjective rating** | The map rates each assessed dimension as satisfactory or unsatisfactory |
 
-The existence criteria match the minimal map in PD.METHOD.074: a date, at least one assessed dimension, and one named primary constraint. An example from a record, friction points with recorded causes, and a next step are quality criteria for the version after the first cycle.
+The existence criteria match the minimal map in PD.METHOD.074: a date, at least one assessed dimension, and one named primary constraint. An example from a record, friction points with their causes marked, and a next step are quality criteria for the version produced after the first cycle.
 
-**Existence check**: After reading the map, can a Mentor tell (1) where the learner stands now and (2) what limits them most?
+**Existence check**: Can a mentor read the map and understand (1) where the learner stands now and (2) what limits them most?
 
 ---
 
 ## Quality Criteria
 
-The quality criteria apply to the version after the first cycle. A minimal map does not need to meet them.
+These criteria apply to the version produced after the first cycle. A minimal map does not need to meet them to count as a map.
 
 | Criterion | Description | How to check |
 |-----------|-------------|--------------|
-| **Hierarchical order** | Check lower-level constraints before higher-level ones | The map assesses states before characteristics |
-| **Grounded in observations** | Ratings refer to observable data (behavior or artifacts), not an abstract self-image | Each rating has a concrete example from a record, such as a self-observation entry or a Day Close or Week Close record |
-| **One primary constraint** | Name one primary constraint instead of listing everything that needs work | The "Primary constraint" section names exactly one constraint |
-| **Constraint selected from friction points** | Choose the primary constraint from the listed friction points | The primary constraint appears in the list of friction points, and the map assigns it to a dimension |
-| **Recorded cause** | Record a cause for every friction point | The cause is a skill gap, an external constraint, or "not yet distinguished" |
-| **Next step** | Specify at least one method or action for the named primary constraint | A Mentor can tell from the map what action the learner proposes next |
-| **Revisit condition** | Record what would prompt a reassessment of the primary constraint | The primary constraint has a revisit condition |
-| **Completeness** | Assess all five dimensions: states, beliefs, habits, environment, and characteristics | Each dimension has at least one assessment. Completeness is not required to start the cycle. |
-| **Regular updates** | Update the version monthly and when a trigger event occurs | The map has a version no more than one month old |
-| **Honesty** | Include uncomfortable truths, such as unproductive memes and harmful habits | Some items have an "unsatisfactory" rating |
+| **Lower levels first** | Check constraints at lower levels before constraints at higher levels | The map assesses states before characteristics |
+| **Grounded in observations** | Ratings refer to observable evidence, such as behavior or artifacts, rather than an abstract self-image | Each rating includes a concrete example from a record, such as a self-observation entry or a Day Close or Week Close record |
+| **One primary constraint** | Name one primary constraint instead of listing everything that needs work | The "Primary Constraint" section names exactly one constraint |
+| **Constraint drawn from friction points** | Choose the primary constraint from the listed friction points | The map lists the primary constraint as a friction point and assigns it to a dimension |
+| **Cause marked** | Record the cause of each friction point | Each cause is marked as a gap in ability, an external constraint, or "not yet determined" |
+| **Next step specified** | Name at least one method or action for addressing the primary constraint | A mentor can tell what action the map proposes next |
+| **Reassessment condition** | Record what would prompt a reassessment of the primary constraint | The map gives a reassessment condition for the primary constraint |
+| **Completeness** | Assess all five dimensions: states, beliefs, habits, environment, and characteristics | Each dimension has at least one rating. The map does not need to be complete to start the cycle |
+| **Regular updates** | Update the map monthly and when a trigger occurs | The latest version is no more than a month old |
+| **Honesty** | Include uncomfortable truths, such as unproductive memes or harmful habits | Some items receive an "unsatisfactory" rating |
 
 ---
 
-## Typical Form
+## Typical Forms
 
 | Form | Description |
 |------|-------------|
-| **Hierarchical table** | Five rows (states, beliefs, habits, environment, and characteristics) with ratings and a marker for the primary constraint |
-| **Structured Markdown** | One section per dimension with a rating, an example from a record, and a recommended action |
-| **Exocortex note** | A regularly updated note in the personal strategy Repository |
+| **Hierarchical table** | Five rows (states, beliefs, habits, environment, and characteristics) with ratings and an indication of the primary constraint |
+| **Structured Markdown** | Sections by dimension, each with a rating, an example from a record, and a recommended action |
+| **Exocortex note** | A note in a personal strategy repository that the learner updates periodically |
 
 ### Minimal Structure
 
@@ -140,15 +140,15 @@ Version date: ...
 ### [Dimension: states / beliefs / habits / environment / characteristics]
 Rating: [satisfactory / unsatisfactory]
 Example from a record: ...
-(minimal map: at least one dimension; complete map: all five)
+(Minimal map: at least one dimension. Complete map: all five.)
 
-## Friction points
-- [Friction point] — records: ... — cause: [skill gap / external constraint / not yet distinguished]
+## Friction Points
+- [Friction point] — records: ... — cause: [gap in ability / external constraint / not yet determined]
 
-## Primary constraint
+## Primary Constraint
 Constraint: [friction point] (dimension: ...)
 Why: ...
-Revisit condition: ...
+Reassessment condition: ...
 Next step: ...
 ```
 
@@ -158,56 +158,56 @@ Next step: ...
 
 | Antipattern | Why it is a problem |
 |-------------|---------------------|
-| Everything is unsatisfactory | Without priorities, the learner spreads their effort across all dimensions |
-| No primary constraint | The map becomes a passive description and does not focus action |
-| Only positive ratings | Self-deception hides real constraints |
-| One update and no further review | The primary constraint shifts over time, so a stale map misleads the learner |
-| Template copied without personal details | Generic assessments miss individual constraints |
-| Lower levels skipped | Working on characteristics while states are unstable wastes effort |
-| Constraint without a next step | The map names the constraint but does not lead to action or change |
+| Everything is unsatisfactory | Without priorities, the learner spreads their efforts across all dimensions |
+| No primary constraint | The map becomes a passive description that gives the learner nothing to focus on |
+| Positive ratings only | Self-deception makes real constraints harder to identify |
+| One update and no further review | The primary constraint shifts over time, so an outdated map misleads the learner |
+| Template copied without personal details | Generic ratings do not reveal the learner's own constraints |
+| Lower levels skipped | Working on characteristics while states remain unstable wastes effort |
+| Constraint without a next step | The map names the constraint but does not guide action or lead to change |
 
 ---
 
 ## Related Work Products
 
-| Work Product | Relationship |
+| Work product | Relationship |
 |--------------|--------------|
 | [PD.WP.005 Dissatisfaction List](./PD.WP.005-dissatisfaction-list.md) | Dissatisfactions can indicate which dimension contains the primary constraint |
-| [PD.WP.006 Strategy (Document)](./PD.WP.006-strategy.md) | Makes the primary constraint the main focus of development |
-| [PD.WP.008 Self-Development Mastery Progress](./PD.WP.008-mastery-progress.md) | Provides Mastery progress data for assessing the characteristics dimension |
-| [PD.WP.002 Learner Work](./PD.WP.002-learner-works.md) | Provides records from the period, including entries from Self-Observation in the Moment, as input to the map update |
+| [PD.WP.006 Strategy (Document)](./PD.WP.006-strategy.md) | The strategy makes the primary constraint the main focus of development |
+| [PD.WP.008 Self-Development Mastery Progress](./PD.WP.008-mastery-progress.md) | Mastery progress data informs the assessment of characteristics |
+| [PD.WP.002 Learner Works](./PD.WP.002-learner-works.md) | Records from the period, including entries from Self-Observation in the Moment, serve as input to the next map update |
 
 ---
 
 ## Failure Modes
 
-| Failure mode | Link |
-|--------------|------|
+| Failure mode | Reference |
+|--------------|-----------|
 | Work Product Confused with Description | [PD.FAIL.006](../05-failure-modes/PD.FAIL.006-work-product-is-description.md) |
 | High Agency Without Mastery: optimizing something that is not the constraint | PD.FAIL.023 |
 
 ---
 
-## Removed Wording Pending Author Review
+## Removed During Revision, Placement Undecided (for the Author)
 
-- Previous wording in the "Produced By" table:
+- Earlier rows in the "Produced By" table:
   - "[PD.METHOD.002 Learner Method] — Created as part of systematic learning practice; self-diagnosis"
-  - "[PD.METHOD.010 Daily Reflective Role-Product Review] — Updated through daily reflection on what constrained progress"
-  - "[PD.METHOD.074 Self-Diagnostics by Map] — Monthly map update" (the current row also specifies an event trigger)
-- Previous "References" entry: "Produced by: PD.METHOD.002, PD.METHOD.010."
+  - "[PD.METHOD.010 Daily Reflective Review] — Updated through daily reflection on what constrained progress"
+  - "[PD.METHOD.074 Self-Diagnostics by Map] — Monthly map update" (the current row specifies monthly updates and updates when a trigger occurs)
+- Earlier line in "References": "Produced by: PD.METHOD.002, PD.METHOD.010".
 
-- Existence criterion "**Five dimensions assessed** — States, beliefs, habits, environment, characteristics -- each has at least one assessment." This is now the "Completeness" quality criterion.
+- Earlier existence criterion: "**Five dimensions assessed** — States, beliefs, habits, environment, characteristics -- each has at least one assessment".
 
-- Existence criterion "**Bottleneck named** — One dimension is explicitly identified as current primary constraint" (now "Named primary constraint": the map names one constraint, not necessarily an entire dimension).
-- Existence criterion "**Subjective rating** — Each dimension rated as satisfactory or unsatisfactory" (now applies only to assessed dimensions; one is enough for the minimal map).
-- Existence criterion "**Actionable** — For the named bottleneck, at least one method or action is specified" (now the "Next step" quality criterion).
-- Existence check "Can a mentor read this map and understand (1) where the learner is now, (2) what constrains them most, and (3) what the proposed next action is?" (item (3) is now part of the "Next step" quality criterion).
-- Quality criterion "**Evidence-based** … — Each rating has concrete example" (now specifies which records count as examples).
-- Quality criterion "**Single bottleneck** … — Bottleneck section names exactly one dimension" (the current criterion requires exactly one named constraint).
+- Earlier existence criterion: "**Bottleneck named** — One dimension is explicitly identified as current primary constraint" (the current criterion, "Named primary constraint," calls for one constraint, not necessarily an entire dimension).
+- Earlier existence criterion: "**Subjective rating** — Each dimension rated as satisfactory or unsatisfactory" (the current criterion applies only to assessed dimensions; one is enough for a minimal map).
+- Earlier existence criterion: "**Actionable** — For the named bottleneck, at least one method or action is specified" (now the "Next step specified" quality criterion).
+- Earlier existence check: "Can a mentor read this map and understand (1) where the learner is now, (2) what constrains them most, and (3) what the proposed next action is?" (item (3) is now part of the "Next step specified" quality criterion).
+- Earlier quality criterion: "**Evidence-based** … — Each rating has concrete example" (the current criterion specifies which records can supply examples).
+- Earlier quality criterion: "**Single bottleneck** … — Bottleneck section names exactly one dimension" (the current criterion calls for exactly one constraint).
 
-- Quality criterion "**Updated periodically** — Reviewed at least at strategizing sessions — Timestamp of last update present."
+- Earlier quality criterion: "**Updated periodically** — Reviewed at least at strategizing sessions — Timestamp of last update present".
 
-- Previous minimal structure:
+- Earlier minimal structure:
 
 ```
 ## 1. States
@@ -241,16 +241,16 @@ Why: ...
 Next action: ...
 ```
 
-The previous structure treats the primary constraint as an entire dimension ("Primary constraint: [dimension name]"). In PD.METHOD.074, the primary constraint is a friction point assigned to a dimension. The author decides which wording is correct.
+The earlier structure treats an entire dimension as the primary constraint ("Primary constraint: [dimension name]"). PD.METHOD.074 treats the primary constraint as a friction point within a dimension. The pack author decides which wording to use.
 
 ---
 
 ## References
 
-- Produced by: [PD.METHOD.074 Self-Diagnostics by Map](../03-methods/PD.METHOD.074-self-diagnostics-by-map.md); observation sources: [PD.METHOD.010 Daily Reflective Role-Product Review](../03-methods/PD.METHOD.010-daily-reflective-review.md), [PD.METHOD.002 Learner Method](../03-methods/PD.METHOD.002-learner-method.md)
+- Produced by: [PD.METHOD.074](../03-methods/PD.METHOD.074-self-diagnostics-by-map.md); sources of observations: [PD.METHOD.010](../03-methods/PD.METHOD.010-daily-reflective-review.md), [PD.METHOD.002](../03-methods/PD.METHOD.002-learner-method.md)
 - Source: [Learner Diagnostic Map](https://systemsworld.club/t/karta-diagnostiki-uchenika/26015)
 - [PD.MAP.001 Pack Navigation Map](../07-map/PD.MAP.001.md)
 
-> On 11 December 2026, the pilot decided that only PD.METHOD.074 produces the map and that PD.METHOD.010 and PD.METHOD.002 provide observations. The map adopted the method's concepts of dimension, minimal map, friction point, and primary constraint. The existence criteria were reduced to the minimal map requirements: a date, one assessed dimension, and one named primary constraint. An example from a record, a recorded cause, a next step, and a revisit condition became quality criteria. The minimal structure was updated to match the method. Earlier wording appears under "Removed Wording Pending Author Review".
-> On 17 December 2026, the author confirmed the text, including the monthly update schedule.
+> 11 December 2026 — The document was aligned with PD.METHOD.074. PD.METHOD.074 became the sole producer, and PD.METHOD.010 and PD.METHOD.002 became sources of observations. The revision introduced four concepts: dimension, minimal map, friction point, and primary constraint. It limited the existence criteria to the requirements for a minimal map: a date, one assessed dimension, and one primary constraint. Examples from records, causes, the next step, and the reassessment condition moved to the quality criteria. The minimal structure was updated to match the method. Earlier wording appears in "Removed During Revision, Placement Undecided (for the Author)."
+> 17 December 2026 — The pack author approved the text.
 

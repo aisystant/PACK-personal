@@ -10,10 +10,11 @@ related:
   supports:
   - PD.METHOD.006
 revision_criterion: Replication studies find an effect in the opposite direction,
-  or a meta-analysis finds a pooled effect size of zero.
+  or a meta-analysis reports a pooled effect size of zero.
 status: current
-summary: 'Physical and psychological distance activate an abstract cognitive mode:
-  empirical evidence from Maddux and Galinsky (2009) and Jia, Hirt, and Karpen (2009).'
+summary: Physical and psychological distance activate an abstract cognitive mode.
+  Empirical evidence comes from Maddux and Galinsky (2009) and Jia, Hirt, and Karpen
+  (2009).
 tags:
 - cognitive-mode
 - spatial-distance
@@ -29,39 +30,39 @@ tags:
 
 ## 1. Key Studies
 
-### 1.1 Maddux & Galinsky (2009) — Living Abroad
+### 1.1 Maddux & Galinsky 2009 — Living Abroad
 
-**Study:** William Maddux & Adam Galinsky, "Cultural Borders and Mental Barriers: The Relationship Between Living Abroad and Creativity," *Journal of Personality and Social Psychology*, 2009.
+**Study:** William Maddux & Adam Galinsky, “Cultural Borders and Mental Barriers: The Relationship Between Living Abroad and Creativity,” *Journal of Personality and Social Psychology*, 2009.
 
-**Finding:** Living abroad and making an effort to adapt to the local culture correlates with greater creativity. A tourist trip alone does not have the same effect. The key variable is the **depth of cultural immersion**, not the length of the stay.
+**Finding:** Living abroad and trying to adapt to the local culture, rather than simply visiting as a tourist, correlates with greater creativity. The key variable is the **degree of cultural immersion**, not the length of the stay.
 
-**Mechanism:** Encountering unfamiliar cultural patterns prompts people to look for analogies and unusual connections. The brain has to build new mental models rather than rely on existing ones.
+**Mechanism:** Encountering unfamiliar cultural patterns prompts people to look for analogies and unexpected connections. The brain has to build new mental models rather than rely on existing ones.
 
-### 1.2 Jia, Hirt & Karpen (2009) — Psychological Distance Without Travel
+### 1.2 Jia, Hirt & Karpen 2009 — Psychological Distance Without Physical Travel
 
-**Study:** Lile Jia, Edward R. Hirt & Samuel C. Karpen, "Lessons from a Faraway Land: The Effect of Spatial Distance on Creative Cognition," *Journal of Experimental Social Psychology*, 2009.
+**Study:** Lile Jia, Edward R. Hirt & Samuel C. Karpen, “Lessons from a Faraway Land: The Effect of Spatial Distance on Creative Cognition,” *Journal of Experimental Social Psychology*, 2009.
 
-**Finding:** When participants **believe** that a task comes from a distant country, they approach it more abstractly and creatively. They do not need to travel. Imagined distance is enough.
+**Finding:** When participants **believe** a task comes from a distant country, they approach it more abstractly and solve it more creatively. Imagined distance is enough; no travel is necessary.
 
-**Mechanism:** According to Construal Level Theory (Trope & Liberman), psychological distance can be spatial, temporal, social, or hypothetical. It shifts thinking from a concrete mode (what is close, the details) to an abstract mode (what is distant, the gist and patterns).
+**Mechanism:** According to Construal Level Theory (Trope & Liberman), psychological distance (spatial, temporal, social, or hypothetical) shifts thinking from a concrete mode (proximal, focused on details) to an abstract mode (distal, focused on the gist and underlying patterns).
 
 ## 2. Practical Implications
 
 | Principle | Application |
 |---------|-----------|
-| A change of setting is not the same as rest | Moving to a different setting can activate a new cognitive mode (PD.METHOD.006 — Leisure Organization). |
-| Depth of immersion matters more than duration | Prefer a work retreat in an unfamiliar setting to a short tourist trip. |
-| Distance can be imagined | Frame a task as coming "from a distant country" or as being "for someone in another city" to get the effect without traveling. |
-| A retreat is not a vacation | The cognitive effect depends on actively engaging with the setting rather than passively observing it. |
+| A change of setting ≠ rest | Moving to a different setting is a method for activating a new cognitive mode (PD.METHOD.006). |
+| Depth of immersion matters more than duration | A working retreat in an unfamiliar setting is more effective than a short tourist trip. |
+| Distance can be imagined | Framing a task as “from a distant country” or “for someone in another city” produces the effect without travel. |
+| A retreat ≠ a vacation | The cognitive effect requires actively engaging with the surroundings, not passively observing them. |
 
 ## 3. Limitations and Caveats
 
-- The studies date to 2009. The sources reviewed do not report any preregistered replications as of 2026.
-- The effect concerns **abstract thinking and creativity**, not stamina or processing speed.
-- A tourist trip without an effort to engage with the local culture has no effect on creativity (Maddux & Galinsky, 2009).
+- The studies date from 2009. As of 2026, the sources reviewed do not document any preregistered replications.
+- The effect concerns **abstract thinking and creativity**, not endurance or processing speed.
+- A tourist trip without an attempt to engage with the local culture has no effect (Maddux & Galinsky, 2009).
 
 ## Related
 
-- PD.METHOD.006 — Leisure Organization (a change of setting as a leisure practice; the studies above provide empirical support)
-- PD.SOTA.003 — Cognitive Patterns of Multitasking and Parallel Orchestration (cognitive load and cognitive modes)
+- PD.METHOD.006 — Leisure Organization (a change of setting as a leisure practice; this review provides empirical support)
+- PD.SOTA.003 — Cognitive Patterns of Multitasking and Parallel Orchestration (cognitive load and modes of thinking; a related area)
 

@@ -10,8 +10,7 @@ related:
 status: active
 subtype: formalization
 summary: 'Formalization of Csikszentmihalyi''s three groups of flow conditions that
-  agents can shape through Role Mastery: Complexity-Mastery Match, In-the-Moment Concentration,
-  and Post-Action Feedback'
+  role mastery helps shape: challenge–mastery balance, concentration, and feedback'
 type: domain-entity
 ---
 
@@ -19,18 +18,18 @@ type: domain-entity
 
 ## 1. Definition
 
-Flow is an optimal state of activity that Csikszentmihalyi describes. The agent becomes fully absorbed in the task, loses track of time, and performs at their best. Agents can deliberately create three groups of flow conditions through Role Mastery practices (PD.FORM.031).
+Flow is an optimal state of activity that Csikszentmihalyi describes. In flow, an agent becomes fully immersed in the task, loses track of time, and performs at their best. Practices for role mastery help an agent deliberately create three groups of conditions for flow (PD.FORM.031).
 
 ## 2. Three Groups of Conditions
 
 ### 2.1. Complexity-Mastery Match
 
 | Aspect | Description |
-|--------|-------------|
-| **Condition** | The task's complexity roughly matches the agent's level of Mastery |
+|--------|----------|
+| **Condition** | The task's complexity roughly matches the agent's level of mastery |
 | **Too easy** | Boredom, loss of interest, autopilot |
-| **Too difficult** | Anxiety, frustration, freezing up |
-| **Managing the condition through Role Mastery** | Identify the Role: choose a task that matches your current level, or break a difficult task into smaller parts |
+| **Too hard** | Anxiety, frustration, freezing up |
+| **Managing the condition through role mastery** | Identify the role. Choose a task that matches your current level, or break a complex task into smaller parts |
 
 ```
 Anxiety     |         /
@@ -45,38 +44,38 @@ Boredom     |   /
 ### 2.2. In-the-Moment Concentration
 
 | Aspect | Description |
-|--------|-------------|
-| **Condition** | The agent gives their full attention to the current action and works deliberately (S2) with conceptual attention |
-| **Obstacles** | Six Attention Loss Types (PD.FORM.025) |
-| **Managing the condition through Role Mastery** | Use self-control: pause at key moments, manage the Environment, follow an entry ritual, and remove distractions |
+|--------|----------|
+| **Condition** | The agent gives the current action their full attention and works deliberately (S2), with conceptual attention |
+| **Obstacles** | Six types of attention loss (PD.FORM.025) |
+| **Managing the condition through role mastery** | Exercise self-control: pause at checkpoints, manage your environment, perform the role-entry ritual, and remove distractions |
 
-Concentration in flow comes from the right conditions, not from willpower: an interesting task at the right level of difficulty, an Environment protected from distractions, and a conceptual rather than emotional focus.
+Concentration in flow does not come from willpower. It comes from an interesting task at the right level of difficulty, an environment protected from distractions, and a focus on concepts rather than emotions.
 
 ### 2.3. Post-Action Feedback
 
 | Aspect | Description |
-|--------|-------------|
+|--------|----------|
 | **Condition** | The agent receives clear feedback on the results of their actions |
-| **Without feedback** | The agent cannot assess Progress and loses their sense of purpose |
-| **Managing the condition through Role Mastery** | Use Role entry and exit practices. At the end, record the result, follow a closing ritual, and compare the result with the plan |
+| **Without feedback** | The agent cannot assess progress and loses their sense of purpose |
+| **Managing the condition through role mastery** | Enter and exit the role. At the end, record the result, perform the closing ritual, and compare the result with the plan |
 
 ## 3. Flow and Composure
 
 | Composure (PD.FORM.024) | Flow |
-|------------------------|------|
-| Deliberate actions to manage attention | Result: a state of full absorption |
-| Effort to stay focused | Focus holds on its own once the conditions are in place |
-| Multi-Scale attention | Attention narrows to a single scale: the present moment |
+|---------------------------|-------|
+| Deliberate actions to manage attention | Result: a state of full immersion |
+| Maintaining focus takes effort | Focus comes naturally once the conditions are in place |
+| Attention spans multiple scales | Attention narrows to one scale: the present moment |
 
 Composure is a precondition for flow. A composed person creates the conditions for flow to arise naturally.
 
 ## 4. Practical Recommendations
 
-| Group of conditions | What to check before you start |
+| Group of conditions | What to check before starting |
 |---------------------|-------------------------------|
-| Complexity-Mastery Match | Is the task neither too easy nor too difficult? Can I break it down? |
-| Concentration | Is my Environment free from distractions? Is my phone put away? Have I completed the entry ritual? |
-| Feedback | How will I know whether I have made Progress? Do I have a completion criterion? |
+| Challenge–mastery balance | Is this task too easy or too hard? Can I break it into smaller parts? |
+| Concentration | Is my environment protected from distractions? Have I put my phone away and completed the role-entry ritual? |
+| Feedback | How will I know I have made progress? Is there a completion criterion? |
 
 ## 5. Related Documents
 

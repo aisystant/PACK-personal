@@ -9,9 +9,9 @@ related:
   - PD.D.080
 status: active
 subtype: characteristic
-summary: '"Bodily Self-Regulation: the ability to voluntarily adjust effort in the
-  body, from local tissue volumes to continuous ribbons. It is measured by range,
-  step size, and number of mastery levels."'
+summary: '"Bodily self-regulation: the ability to voluntarily adjust effort in the
+  body, from local tissue volumes to continuous bands. Three parameters measure it:
+  range, step size, and number of levels."'
 type: domain-entity
 ---
 
@@ -19,64 +19,64 @@ type: domain-entity
 
 ## 1. Definition
 
-Bodily Self-Regulation is the ability to voluntarily adjust effort in the body, from local tissue volumes to continuous ribbons along chains of vertebrae. It includes both consciously decreasing or increasing effort and integrating voluntary and involuntary control.
+Bodily self-regulation is the ability to voluntarily adjust effort in the body, from local tissue volumes to continuous bands along chains of vertebrae. It includes both consciously increasing or decreasing effort and integrating voluntary and involuntary control.
 
-Three parameters measure this ability:
-- **Range**: the lower and upper limits of controlled effort
-- **Step size**: the smallest change in effort (a smaller step allows finer control)
-- **Number of mastery levels**: how many levels of the hierarchy the person has mastered (1–5 in FORM.033)
+Three parameters measure it:
+- **Range**: the lower and upper limits of controllable effort
+- **Step size**: the smallest change in effort (a smaller step allows finer regulation)
+- **Number of levels**: the levels of control in the hierarchy (1–5 in FORM.033)
 
 ## 2. CSLC Description (FPF A.18)
 
 | Characteristic | Scale | Levels | Coordinates |
 |----------------|-------|--------|-------------|
-| Bodily Self-Regulation | Ordinal (1–5) | 5 mastery levels | Range × step size × hierarchy of tissue volumes |
+| Bodily self-regulation | Ordinal (1–5) | 5 levels of control | Range × step size × hierarchy of tissue volumes |
 
-## 3. Mastery Levels (1–5)
+## 3. Levels of Control (1–5)
 
 | Level | Name | Description |
-|-------|------|-------------|
-| 1 | Binary Control | The person can only turn a muscle on or off. There are no intermediate levels of effort. Range: 0% or 100%. Step size: the full range. |
-| 2 | Large-Volume Regulation | The person adjusts effort in large body regions such as an arm, a leg, or the shoulder girdle. Range: 0–100%. Step size: about 20–30%. |
-| 3 | Ensemble Regulation | The person adjusts effort in several volumes at once, such as those around three adjacent vertebrae. Range: 0–100%. Step size: about 10–15%. |
-| 4 | Ribbon Regulation | The person controls a ribbon: continuous effort along a chain of vertebrae in the cervical, thoracic, or lumbar spine. Range: 0–100%. Step size: about 5–10%. |
-| 5 | Integrated Regulation (Background Ribbon) | Voluntary and involuntary control work together. The body automatically maintains the minimum effort needed. The person intervenes consciously only to make corrections. Step size: <5%. |
+|---------|----------|----------|
+| 1 | Binary Control | You can only switch a muscle on or off, with no gradations in effort. Range: 0% or 100%. Step size: the full range. |
+| 2 | Large-Volume Regulation | You adjust effort in large tissue volumes, such as an arm, a leg, or the shoulder girdle. Range: 0–100%; step size: about 20–30%. |
+| 3 | Ensemble Regulation | You regulate several tissue volumes together, for example around three adjacent vertebrae. Range: 0–100%; step size: about 10–15%. |
+| 4 | Band Regulation | You control a continuous band of effort along a chain of vertebrae in the cervical, thoracic, or lumbar spine. Range: 0–100%; step size: about 5–10%. |
+| 5 | Integrated Regulation (Background Band) | Voluntary and involuntary regulation work together. Your body automatically maintains the minimum effort needed. You intervene consciously only to make corrections. Step size: less than 5%. |
 
 ## 4. Measurement Parameters
 
-| Parameter | What it measures | Example |
-|-----------|------------------|---------|
-| Range | Minimum and maximum controlled effort | “I can vary the effort in my shoulder from 10% to 90%.” |
-| Step size | Smallest perceptible change | “My step size is 15%: I can feel the difference between 30% and 45% effort.” |
-| Number of mastery levels | How many levels of the hierarchy the person has mastered | “Level 3: I can control ensembles, but I cannot yet sustain a ribbon.” |
+| Parameter | What It Measures | Example |
+|----------|--------------|--------|
+| Range | The minimum and maximum effort you can control | “I can adjust the effort in my shoulder from 10% to 90%.” |
+| Step size | The smallest change in effort you can detect | “My step size is 15%: I can feel the difference between 30% and 45% effort.” |
+| Number of levels | How many levels of control you master in the hierarchy | “I am at level 3: I can control ensembles, but I cannot yet sustain a band.” |
 
 ## 5. Effects on the System
 
 **Direct effects:**
-- Eliminates chronic tension by allowing the person to reduce effort instead of compensating
-- Maintains posture without fatigue by using only the effort needed
-- Helps prevent injury by using fine control to avoid overload
-- Sustains the ability to work for longer without residual tension building up
+- Relief from chronic tension (you can reduce effort instead of compensating)
+- Fatigue-free posture (you use only the effort needed to maintain it)
+- Injury prevention (fine control helps you avoid overload)
+- Sustained work capacity (you can work for longer without building up residual tension)
 
 **Links to other characteristics:**
-- Depends on Bodily Sensitivity (PD.CHR.003): without Feeling, there is no regulation
-- Develops through the Regulation Development Protocol (PD.D.080)
-- Uses the Regulation Level Mastery Table (PD.FORM.033) for measurement
+- It depends on bodily sensitivity (PD.CHR.003): you cannot regulate effort you cannot feel.
+- The Regulation Development Protocol (PD.D.080) helps develop it.
+- The Regulation Proficiency Table (PD.FORM.033) measures it.
 
 ## 6. Development
 
-Develop this ability in order. Do not skip levels:
+Develop control one level at a time. Do not skip levels:
 1. **Level 1→2**: Learn to use less effort (Exploratory Step, PD.D.082).
-2. **Level 2→3**: Coordinate effort across several volumes at once.
-3. **Level 3→4**: Sustain a continuous ribbon of effort along the spine (sustained holds, PD.D.081).
-4. **Level 4→5**: Integrate voluntary and involuntary control so the ribbon runs in the background.
+2. **Level 2→3**: Coordinate effort across several tissue volumes at once.
+3. **Level 3→4**: Sustain a continuous band of effort along the spine (prolonged holds, PD.D.081).
+4. **Level 4→5**: Integrate voluntary and involuntary control so the band runs in the background.
 
-**Key rule**: Keep every effort below the regulation threshold. Overarousal (PD.STATE.004) blocks development.
+**Key rule**: Keep each effort below the regulation threshold. Overarousal (PD.STATE.004) blocks development.
 
 ## 7. Related Documents
 
-- PD.CHR.003 — Bodily Sensitivity (prerequisite)
-- PD.FORM.033 — Regulation Level Mastery Table
+- PD.CHR.003 — Bodily Sensitivity (a prerequisite)
+- PD.FORM.033 — Regulation Proficiency Table
 - PD.D.080 — Regulation Development Protocol
 - PD.D.082 — Exploratory Step (finding a way to use less effort)
 - PD.STATE.004 — Overarousal (blocks regulation)

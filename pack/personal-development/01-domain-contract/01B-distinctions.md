@@ -1,6 +1,6 @@
 # Distinctions: Personal Development
 
-Core conceptual distinctions for the Personal Development domain.
+Core conceptual distinctions for the Personal Development (LR) domain.
 
 ---
 
@@ -25,7 +25,7 @@ Core conceptual distinctions for the Personal Development domain.
 | [D.015](#d015-worldview-vs-description) | Worldview vs. Description | current | FORM.004, FAIL.007 |
 | [D.016](#d016-invested-time-vs-spent-time) | Invested Time vs. Spent Time | current | METHOD.001, METHOD.003 |
 | [D.017](#d017-strategizing-vs-planning) | Strategizing vs. Planning | current | METHOD.008 |
-| [D.018](#d018-mastery-level-vs-learning-stage) | Mastery Level vs. Learning Stage | current | ROLE.001-005 |
+| [D.018](#d018-mastery-degree-vs-learning-stage) | Mastery Degree vs. Learning Stage | current | ROLE.001-005 |
 | [D.019](#d019-thinking-in-writing-vs-freewriting) | Thinking in Writing vs. Freewriting | current | METHOD.004 |
 | [D.020](#d020-leisure-vs-work) | Leisure vs. Work | current | METHOD.006 |
 | [D.021](#d021-professional-learner-vs-intuitive-learner) | Professional Learner vs. Intuitive Learner | current | ROLE.001, METHOD.073 |
@@ -99,7 +99,7 @@ Core conceptual distinctions for the Personal Development domain.
 | [D.128](#d128-click-resonance-vibration) | Click / Resonance / Vibration (Development Signals) | current | D.087, METHOD.003 |
 | [D.129](#d129-biological-vs-cyberhuman) | Biological Human vs. Cyberhuman | current | D.050, ARCH.001, CHR.006 |
 | [D.130](#d130-character-vs-cybercharacteristic) | Character (Psychology) vs. Cybercharacteristic (Engineering) | current | D.086, D.129, CHR.001 |
-| [D.131](#d131-collapse-human-vs-llm) | Collapse in Human vs. Collapse in LLM | hypothesis | D.088, METHOD.003 |
+| [D.131](#d131-collapse-human-vs-llm) | Collapse in a Human vs. Collapse in an LLM | hypothesis | D.088, METHOD.003 |
 | [D.132](#d132-coherence-purpose-significance) | Coherence / Purpose / Significance (Three Dimensions of Meaning) | current | D.115, D.053 |
 | [D.133](#d133-disappointment-telemetry-vs-dead-end) | Disappointment-as-Telemetry vs. Disappointment-as-Dead-End | current | D.008, STATE.006 |
 | [D.134](#d134-chaos-dead-end-pivot) | Chaos / Ceiling / Pivot (Diagnostic States) | current | STATE.006, FORM.020 |
@@ -112,61 +112,62 @@ Core conceptual distinctions for the Personal Development domain.
 | [D.141](#d141-system-vs-role) | System vs. Role | current | D.139, FORM.087 |
 | [D.142](#d142-self-development-methods-vs-work-culture-elements) | Self-Development Methods vs. Work Culture Elements | current | METHOD.001-008, FORM.082 |
 | [D.143](#d143-unified-style-vs-fragmented-style) | Unified Style vs. Fragmented Style | current | FORM.098, MIM.R.009 |
-| [D.144](#d144-false-opposition-chaos-clearing-vs-self-development) | False Opposition: "Clear Chaos First" vs. "Develop Yourself First" | current | FORM.098, D.143 |
+| [D.144](#d144-false-opposition-chaos-clearing-vs-self-development) | False Opposition: "Clear the Chaos First" vs. "Develop Yourself First" | current | FORM.098, D.143 |
 | [D.145](#d145-universal-guide-vs-personal-guide) | Universal Guide vs. Personal Guide | current | — |
-| [D.146](#d146-domain-activity-vs-marker-event) | Domain Activity vs. Marker Event (Activity in the Domain Indicates Practice; a Marker Event Does Not) | current | FORM.089 |
+| [D.146](#d146-domain-activity-vs-marker-event) | Domain Activity vs. Marker Event (Activity in the domain indicates practice; a marker event is not the activity itself.) | current | FORM.089 |
 | [D.147](#d147-four-natures-of-personal-ai) | Four Natures of Personal AI (Tool ≠ Partner ≠ Memory ≠ Mirror) | current | DP.D.046 |
-| [D.148](#d148-worldview-maturity-vs-worldview) | Worldview Maturity ≠ Worldview (the cp.wld Slice Measures Maturity, Not Whether a Worldview Exists) | current | FORM.089, FORM.097 |
-| [D.149](#d149-exocortex-vs-iwe-orz) | Exocortex ≠ IWE Operation (cp.exo and cp.iwe Are Distinct Information Slices) | current | FORM.089, DP.D.046 |
-| [D.150](#d150-lr-focus-vs-out-of-scope) | LR Focus vs. Out of Scope (the Personal Development Program Focuses on Four Nodes and Explicitly Excludes the Rest) | current | FORM.080, D.118, D.154 |
-| [D.151](#d151-slice-vs-slot) | Slice ≠ Legacy/Curricular Slot (a cp-Slice in the Current RCS Is Not a W/M1–M4 Curriculum Label) | current | FORM.089, D.152 |
+| [D.148](#d148-worldview-maturity-vs-worldview) | Worldview Maturity ≠ Worldview (The `cp.wld` slice measures how mature the worldview is, not whether it exists.) | current | FORM.089, FORM.097 |
+| [D.149](#d149-exocortex-vs-iwe-orz) | Exocortex ≠ IWE Operation (`cp.exo` and `cp.iwe` are distinct information slices.) | current | FORM.089, DP.D.046 |
+| [D.150](#d150-lr-focus-vs-out-of-scope) | LR Focus vs. Out of Scope (The program focuses on four nodes and explicitly excludes the others.) | current | FORM.080, D.118, D.154 |
+| [D.151](#d151-slice-vs-slot) | Slice ≠ Legacy/Curricular Slot (A cp slice of the current RCS is not a W/M1–M4 curriculum label.) | current | FORM.089, D.152 |
 | [D.152](#d152-node-axis-slice-characteristic) | Node / Axis / bh-Characteristic / cp-Slice / Graduate Characteristic | current | FORM.089, D.140 |
-| [D.153](#d153-agency-as-gate-vs-developmental-node) | Agency as Gate ≠ Developmental Node (Agency Is a Condition of the Special 4→5 Gate, Not a Developmental Node in Its Own Right) | current | FORM.089, FORM.093, CHR.001 |
-| [D.154](#d154-iwe-operation-vs-iwe-creation) | IWE Operation ≠ IWE Creation (Mastery of Operating IWE and Mastery of Creating IWE Are Separate Nodes) | current | FORM.089, D.142 |
-| [D.155](#d155-four-states-creator) | Four Creator States: Chaos / Ceiling / Pivot / Growth (Diagnosis Comes Before Action) | current | D.134, FORM.078 |
-| [D.156](#d156-stage-as-behavior-mode) | Stage = Verified Profile ≠ Self-Assessment (a Stage Combines bh and cp; Stage 5 Also Requires FORM.093) | current | FORM.089, MIM.R.009 |
-| [D.157](#d157-systemic-self-development-project-vs-course) | Systemic Self-Development Project ≠ Course with a Deadline (Ongoing Cycle vs. One-Time Task) | current | METHOD.008, MIM.R.007 |
-| [D.158](#d158-thinking-as-modeling) | Thinking as Modeling ≠ Memorization (Building Models vs. Memorizing Definitions) | current | FORM.102, FAIL.070, METHOD.035 |
-| [D.159](#d159-material-object-vs-description) | Material Object ≠ Description (a Foundation of 4D Ontology) | current | D.005, D.160, METHOD.035 |
-| [D.160](#d160-product-vs-work-product) | Product ≠ Work Product (What You Deliver to the Supersystem vs. an Artifact of the Work) | current | D.005, D.159 |
-| [D.161](#d161-pack-personal-vs-pack-digital-platform) | PACK-personal (Person) ≠ PACK-digital-platform (IWE): Two Components of the Creator | current | FORM.088, FORM.091 |
-| [D.162](#d162-qualification-vs-role) | Qualification ≠ Creator Role (Rank in a Mastery Scale vs. Functional Position) | current | FORM.087, FORM.105 (new) |
-| [D.163](#d163-culture-as-access-vs-mastery-as-result) | Culture (Entry Requirement) ≠ Mastery (Result): Basic Practices vs. Command of Methods | current | FORM.001 §3, FAIL.071 (new) |
-| [D.164](#d164-stage-of-learner-vs-qualification-level) | Learner Stage ≠ Qualification Level: Progress in the Learner Role vs. External Recognition of Mastery | current | FORM.003, FORM.105, FORM.106 |
-| [D.165](#d165-informational-vs-mandatory-indicator) | Informational ≠ Mandatory Indicator (Advisory Indicators Do Not Block the Gate; Core Slices Form `core_cp_floor`, and the 4→5 Gate Checks cp.agt Separately) | current | FORM.089 §5.2-§5.4 |
-| [D.166](#d166-narrative-vs-operational-stage) | Narrative Stage ≠ Operational Mastery Stage (the Operational Axis Takes Its Name from the Corresponding Narrative Stage) | current | FORM.089 §6.3, D.154 |
-| [D.167](#d167-two-gate-vs-three-gate-graduation) | Special Triple Gate for LR 4→5 ≠ Double Gate for the Professional Development Program Master (RCS + Profile + Change vs. Metrics + Defense) | current | FORM.089 §5.2, FORM.093 §7, FORM.109 §4 |
-| [D.168](#d168-prompt-vs-thought) | Prompt ≠ Thought (a Prompt Is an Artifact That Expresses Thought; Thinking Requires Asking Questions, Breaking Down Tasks, and Holding Context) | current | PD.CHR.011, PD.CHR.012, DP.D.046 |
-| [D.169](#d169-easy-life-trap-vs-genuine-fatigue) | The "Easier Life" Trap ≠ Genuine Exhaustion | current | D.148, DP.D.046 |
+| [D.153](#d153-agency-as-gate-vs-developmental-node) | Agency as Gate ≠ Developmental Node (Agency is a condition of the special 4→5 gate, not a separate development node.) | current | FORM.089, FORM.093, CHR.001 |
+| [D.154](#d154-iwe-operation-vs-iwe-creation) | IWE Operation ≠ IWE Creation (Mastery of operating IWE and mastery of creating IWE are two separate nodes.) | current | FORM.089, D.142 |
+| [D.155](#d155-four-states-creator) | Four States of the Creator: Chaos / Ceiling / Pivot / Growth (The guiding principle: diagnosis precedes action.) | current | D.134, FORM.078 |
+| [D.156](#d156-stage-as-behavior-mode) | Stage = Verified Profile ≠ Self-Assessment (A stage combines bh and cp. Stage 5 also requires FORM.093.) | current | FORM.089, MIM.R.009 |
+| [D.157](#d157-systemic-self-development-project-vs-course) | Systemic Self-Development Project ≠ Course with a Deadline (Continuous cycle vs. one-time task) | current | METHOD.008, MIM.R.007 |
+| [D.158](#d158-thinking-as-modeling) | Thinking as Modeling ≠ Memorizing Definitions | current | FORM.102, FAIL.070, METHOD.035 |
+| [D.159](#d159-material-object-vs-description) | Material Object ≠ Description (A fundamental distinction in 4D ontology.) | current | D.005, D.160, METHOD.035 |
+| [D.160](#d160-product-vs-work-product) | Product ≠ Work Product (What the supersystem receives vs. an artifact of the work) | current | D.005, D.159 |
+| [D.161](#d161-pack-personal-vs-pack-digital-platform) | PACK-personal (Human) ≠ PACK-digital-platform (IWE): Two Components of the Creator | current | FORM.088, FORM.091 |
+| [D.162](#d162-qualification-vs-role) | Qualification ≠ Creator Role (Ranked mastery stage vs. functional position) | current | FORM.087, FORM.105 (new) |
+| [D.163](#d163-culture-as-access-vs-mastery-as-result) | Culture (Admission) ≠ Mastery (Result): Basic Practices vs. Command of Methods | current | FORM.001 §3, FAIL.071 (new) |
+| [D.164](#d164-stage-of-learner-vs-qualification-level) | Learner Stage ≠ Qualification Degree (Two axes: progress in the learner role vs. external recognition of mastery.) | current | FORM.003, FORM.105, FORM.106 |
+| [D.165](#d165-informational-vs-mandatory-indicator) | Informational vs. Mandatory Indicator (An informational indicator does not block the gate. Core slices form `core_cp_floor`, and `cp.agt` gets a separate check for 4→5.) | current | FORM.089 §5.2-§5.4 |
+| [D.166](#d166-narrative-vs-operational-stage) | Narrative Stage ≠ Operational Mastery Stage (The name of the operational axis comes from the corresponding narrative description.) | current | FORM.089 §6.3, D.154 |
+| [D.167](#d167-two-gate-vs-three-gate-graduation) | Special Triple Gate for LR 4→5 ≠ Double Gate for Work Development (RR) Master (RCS + profile + change vs. metrics + defense) | current | FORM.089 §5.2, FORM.093 §7, FORM.109 §4 |
+| [D.168](#d168-prompt-vs-thought) | Prompt ≠ Thought (A prompt is an artifact that expresses a thought. Thinking requires the ability to ask a question, break it down, and keep the context in mind.) | current | PD.CHR.011, PD.CHR.012, DP.D.046 |
+| [D.169](#d169-easy-life-trap-vs-genuine-fatigue) | Easy Life Trap ≠ Genuine Exhaustion | current | D.148, DP.D.046 |
 | [D.170](#d170-forecast-vs-plan-vs-goal) | Forecast ≠ Plan ≠ Goal | current | D.171 |
 | [D.171](#d171-deviation-vs-failure) | Deviation ≠ Failure | current | D.170, D.133 |
 | [D.172](#d172-episteme-vs-method) | U.Episteme (Machine Code of Personality) ≠ U.Method (Thinking Tool) | current | D.148, D.170 |
 | [D.173](#d173-fleeting-note-vs-post) | Fleeting Note ≠ Post | current | D.026, PD.METHOD.004 |
-| [D.174](#d174-noise-interference-vs-attention-depletion) | Interference ≠ Attention Depletion (Two Mechanisms of Information Noise) | current | D.054, D.091 |
-| [D.175](#d175-stop-moment-as-awareness-vs-scheduled-pause) | Stop-Moment as Awareness ≠ Scheduled Pause (Noticing Yourself in the Act vs. Taking a Break at a Set Time) | current | D.054, FORM.078 |
-| [D.176](#d176-rest-vs-timely-rest) | Rest ≠ Timely Rest (Where to Intervene in the Overload → Burnout → Setback Cycle) | current | D.091, PD.METHOD.001 |
-| [D.177](#d177-motivating-context-vs-method-description) | Motivating Context ≠ Literal Wording of the Method (cp Semantics) | current | D.018, PD.METHOD.001 |
+| [D.174](#d174-noise-interference-vs-attention-depletion) | Interference ≠ Attention Depletion (Two mechanisms of information noise) | current | D.054, D.091 |
+| [D.175](#d175-stop-moment-as-awareness-vs-scheduled-pause) | Stop-Moment as Awareness ≠ Scheduled Pause (A stop-moment means noticing yourself in the act, not taking a planned break.) | current | D.054, FORM.078 |
+| [D.176](#d176-rest-vs-timely-rest) | Rest ≠ Timely Rest (When to intervene in the overload → burnout → regression cycle) | current | D.091, PD.METHOD.001 |
+| [D.177](#d177-motivating-context-vs-method-description) | Motivating Context ≠ Literal Wording of the Method (cp semantics) | current | D.018, PD.METHOD.001 |
 | [D.178](#d178-specific-self-praise) | Specific Self-Praise ≠ General Self-Praise | current | PD.METHOD.008, PD.METHOD.012, W-reflection |
-| [D.179](#d179-progress-as-trajectory) | Progress as a Trajectory ≠ Accumulation of Qualities | current | D.178, PD.FORM.089 |
-| [D.180](#d180-style-as-method-set) | Style = a Set of Methods for Comfort, Interest, or Convenience (a Definition, Not a Pair) | current | D.143, D.144, FORM.098, PD.METHOD.001-008 |
+| [D.179](#d179-progress-as-trajectory) | Progress as a Trajectory ≠ Accumulating Qualities | current | D.178, PD.FORM.089 |
+| [D.180](#d180-style-as-method-set) | Style = A Set of Methods for Comfort, Interest, and Convenience (A definition, not a contrast) | current | D.143, D.144, FORM.098, PD.METHOD.001-008 |
 | [D.181](#d181-experience-vs-professional) | Experience ≠ Command of a Method + SoTA | current | D.007, D.173 |
-| [D.182](#d182-personal-vs-work-vs-research-development) | Personal Development ≠ Professional Development ≠ Research Development | current | D.181, PD.FORM.087 |
-| [D.199](#d199-work-name-method-result-vs-method-process) | Work Name: "Method + Result" ≠ "Method + Process" | current | D.195 |
-| [D.200](#d200-low-completion-rate-vs-diagnosed-cause) | Low Completion Rate ≠ a Diagnosis of "Too Much Work in Progress" | current | PD.METHOD.008 |
-| [D.201](#d201-deviation-vs-absolute-value) | Deviation from a Personal Baseline ≠ Absolute Value of an Indicator | hypothesis | D.197, DP.M.503 |
-| [D.202](#d202-s1-sobrannost-vs-s2-agentnost-practicum-boundary) | S1 "Composure" Practicum ≠ S2 "Agency" Practicum: Different Learning Tasks | current | PD.FORM.089 |
-| [D.203](#d203-phenomenon-vs-regularity-vs-practice-instance) | Phenomenon, Regularity, and Instance of Practice | hypothesis | — |
-| [D.204](#d204-s0-task-vs-s1-project-object-of-work) | S0 "Rhythm" Practicum ≠ S1 "Composure" Practicum: Different Objects of Work (To-Do or Task vs. Project) | hypothesis | D.202 |
-| [D.205](#d205-work-on-pipeline-vs-pipeline-development) | Working in the Pipeline ≠ Developing the Pipeline | hypothesis | — |
-| [D.206](#d206-assisted-run-report-vs-independent-capability) | Using a Method with Support ≠ Mastery (a Report of Assisted Work vs. Capability Under Stated Conditions) | hypothesis | D.018, PD.CAT.003 |
-| [D.207](#d207-what-ai-equalizes-vs-what-it-does-not) | What AI Equalizes ≠ What AI Does Not Equalize (Access to Knowledge and Speed of Production vs. Quality of Thinking, Task Formulation, and Assessment of Results) | hypothesis | D.168, D.107, METHOD.024 |
-| [D.208](#d208-systemic-vs-methodological-mastery) | Systemic Mastery ≠ Methodological Mastery (Applying Systems Distinctions vs. Choosing a Method and Knowing Its Limits) | hypothesis | D.194, FORM.041, FORM.139 |
+| [D.182](#d182-personal-vs-work-vs-research-development) | Personal Development ≠ Work Development ≠ Research Development (IR) | current | D.181, PD.FORM.087 |
+| [D.199](#d199-work-name-method-result-vs-method-process) | Naming Work: "Method + Result" ≠ "Method + Process" | current | D.195 |
+| [D.200](#d200-low-completion-rate-vs-diagnosed-cause) | A Low Completion Rate ≠ a Diagnosis of "Too Much Work in Progress" | current | PD.METHOD.008 |
+| [D.201](#d201-deviation-vs-absolute-value) | Deviation from a Personal Baseline ≠ Absolute Indicator Value | hypothesis | D.197, DP.M.503 |
+| [D.202](#d202-s1-sobrannost-vs-s2-agentnost-practicum-boundary) | S1 "Composure" Practicum ≠ S2 "Agency" Practicum (Different learning tasks) | current | PD.FORM.089 |
+| [D.203](#d203-phenomenon-vs-regularity-vs-practice-instance) | Phenomenon, Recurring Pattern, and Specific Practice | hypothesis | — |
+| [D.204](#d204-s0-task-vs-s1-project-object-of-work) | S0 "Rhythmicity" Practicum ≠ S1 "Composure" Practicum (Different objects of work: a work item or task vs. a project) | hypothesis | D.202 |
+| [D.205](#d205-work-on-pipeline-vs-pipeline-development) | Working in a Pipeline ≠ Developing the Pipeline | hypothesis | — |
+| [D.206](#d206-assisted-run-report-vs-independent-capability) | Performing a Method with Support ≠ Mastery (A report on assisted work vs. capability under specified conditions) | hypothesis | D.018, PD.CAT.003 |
+| [D.207](#d207-what-ai-equalizes-vs-what-it-does-not) | What AI Equalizes ≠ What AI Does Not Equalize (Access to knowledge and production speed vs. quality of thinking, task formulation, and assessment of the result) | hypothesis | D.168, D.107, METHOD.024 |
+| [D.208](#d208-systemic-vs-methodological-mastery) | Systems Mastery ≠ Methodological Mastery (Applying systems distinctions vs. choosing a method and knowing its limits) | hypothesis | D.194, FORM.041, FORM.139 |
+| [D.209](#d209-observed-text-vs-author-work-mastery) | What the Text Shows ≠ What You Infer About the Author's Work and Mastery | current | D.008, PD.METHOD.005, PD.SOTA.013 |
 
 ---
 
 ## [D.001] Method vs. Tool
 
-**Definition**: A **method** is a repeatable way of acting that produces predictable outputs. A **tool** is a physical or digital artifact that enables or helps someone perform a method.
+**Definition**: A **method** is a repeatable way of acting that produces predictable outputs. A **tool** is a physical or digital artifact that enables or supports the method.
 
 **Distinction Test**:
 - Can you perform the method with a different tool? (Yes → method ≠ tool)
@@ -176,12 +177,12 @@ Core conceptual distinctions for the Personal Development domain.
 |--------|-----|------|
 | An agent performs it | | An agent possesses it |
 | Know-how | | Artifact |
-| Transfers only through teaching | | Transfers by handing it over |
-| You cannot buy it | | You can buy it |
+| Transfers only through teaching | | Transfers by giving it to someone |
+| Cannot be bought | | Can be bought |
 
-**Typical Confusion**: "I do Toggl" (using the tool name as the method name), "I switched from accounting to Clockify" (describing a tool change as a method change).
+**Typical Confusion**: "I do Toggl" (using a tool name for a method), "I switched from accounting to Clockify" (describing a tool change as a method change)
 
-**Why It Matters**: Confusing a tool with a method leads people to shop for tools instead of developing their practice. The method stays the same across tools.
+**Why It Matters**: Confusing a tool with a method leads to shopping for tools instead of developing a practice. The method stays the same across tools.
 
 **Related Items**:
 - Failure Mode: [PD.FAIL.005](05-failure-modes/PD.FAIL.005-tool-is-method.md)
@@ -189,13 +190,13 @@ Core conceptual distinctions for the Personal Development domain.
 - Tools Index: [02D](02-domain-entities/02D-tools-index.md)
 
 **SoTA**: `current` — FPF-derived distinction
-- Revision criterion: Evidence shows that tools and methods cannot be meaningfully separated.
+- Revision criterion: Revise if evidence shows no meaningful distinction between tools and methods.
 
 ---
 
 ## [D.002] Role vs. Person
 
-**Definition**: A **role** is a Functional Position with defined responsibilities, methods, and outputs. A **person** is an individual who can occupy multiple roles.
+**Definition**: A **role** is a functional position with defined responsibilities, methods, and outputs. A **person** is an individual who can occupy multiple roles.
 
 **Distinction Test**:
 - Can different people occupy the same role? (Yes → role ≠ person)
@@ -203,28 +204,28 @@ Core conceptual distinctions for the Personal Development domain.
 
 | Role | vs. | Person |
 |------|-----|--------|
-| Functional Position | | Individual |
-| Responsibilities define it | | Has a biography |
-| Can be vacant | | Exists as an individual |
-| Can have several occupants | | Unique |
+| Functional position | | Individual |
+| Responsibilities define it | | Has a life history |
+| Can be vacant | | Exists independently of a role |
+| Can have multiple occupants | | Unique |
 
-**Typical Confusion**: "John is our analyst" (person = role), "I am a developer" (identity = role).
+**Typical Confusion**: "John is our analyst" (person = role), "I am a developer" (identity = role)
 
-**Why It Matters**: Clear roles let you assign responsibilities. Conflating a person with a role makes accountability unclear.
+**Why It Matters**: Clear roles let you assign responsibilities. Confusing a person with a role makes accountability unclear.
 
-**Example of applying a role to yourself**: When you wash yourself, you act as the Creator (the one who washes) and your body is the System of Interest (the result is a clean body). This is the same kind of situation as a mother bathing a child, but one person is both the Creator and the product (a metaposition). The Learner role in self-development works the same way: one person teaches and learns. The role is a Functional Position, not the person who occupies it.
+**Example of Applying a Role to Oneself**: When someone washes themselves, the same person occupies two roles at once: the creator (the person doing the washing) and the system of interest (the clean body). This is the same kind of activity as a mother bathing her child, but the creator and the product are embodied in the same person (a meta-position). The learner role in self-development works the same way: the same person teaches and receives instruction. The role is the functional position, not the person who occupies it.
 
 **Related Items**:
 - Roles: [02A-roles.md](02-domain-entities/02A-roles.md)
 
 **SoTA**: `current` — FPF-derived distinction
-- Revision criterion: Roles cannot be meaningfully separated from people.
+- Revision criterion: Revise if there is no meaningful distinction between roles and people.
 
 ---
 
 ## [D.003] Accounting vs. Planning
 
-**Definition**: **Accounting** records what happens (past → present). **Planning** specifies what should happen (present → future).
+**Definition**: **Accounting** records what happened (past → present). **Planning** specifies what should happen (present → future).
 
 **Distinction Test**:
 - Does the activity record facts or set intentions? (Facts → accounting; intentions → planning)
@@ -232,39 +233,39 @@ Core conceptual distinctions for the Personal Development domain.
 
 | Accounting | vs. | Planning |
 |------------|-----|----------|
-| Looks to the past | | Looks to the future |
+| Looks back | | Looks ahead |
 | Descriptive | | Prescriptive |
 | Records facts | | Sets intentions |
-| "What was" | | "What should be" |
+| "What happened" | | "What should happen" |
 
-**Typical Confusion**: Recording intentions as facts or using planning data as accounting data.
+**Typical Confusion**: Recording intentions as facts or using planning data as accounting data
 
-**Why It Matters**: Confusing accounting and planning undermines both. Decisions suffer when planning data passes for accounting data.
+**Why It Matters**: Confusing the two undermines both. Using planning data as accounting data leads to poorly informed decisions.
 
 **Related Items**:
 - Method: [PD.METHOD.001](03-methods/PD.METHOD.001-time-accounting.md)
 - Failure Mode: [PD.FAIL.001](05-failure-modes/PD.FAIL.001-time-accounting-is-pomodoro.md)
 
 **SoTA**: `current`
-- Revision criterion: Temporal orientation proves irrelevant to method classification.
+- Revision criterion: Revise if the time orientation proves irrelevant to method classification.
 
 ---
 
 ## [D.004] Actual vs. Intended
 
-**Definition**: **Actual** refers to what happens in fact. **Intended** refers to what someone plans or wants to happen.
+**Definition**: **Actual** refers to what happened. **Intended** refers to what someone planned or wanted to happen.
 
 **Distinction Test**:
-- Can you observe it directly, or can you only infer it from commitments? (Observe → actual; infer from commitments → intended)
+- Can you observe it directly, or can you only infer it from commitments? (Observe → actual; infer → intended)
 
 | Actual | vs. | Intended |
 |--------|-----|----------|
 | Observed | | Stated |
-| Verifiable | | Promissory |
+| Verifiable | | Promised |
 | After the event | | Before the event |
 | "Did" | | "Would" |
 
-**Typical Confusion**: Reporting intentions as accomplishments or treating planning documents as accounting records.
+**Typical Confusion**: Reporting intentions as accomplishments or treating planning documents as accounting records
 
 **Why It Matters**: Treating intentions as facts creates phantom accomplishments and false feedback.
 
@@ -278,29 +279,29 @@ Core conceptual distinctions for the Personal Development domain.
 
 ## [D.005] Work Product vs. Description
 
-**Definition**: A **Work Product** is an observable artifact that exists independently. A **description** uses language to represent a potential or actual Work Product.
+**Definition**: A **work product** is an observable artifact that exists independently. A **description** represents a potential or actual work product in words.
 
 **Distinction Test**:
-- Can you hand it to someone without speaking? (Yes → Work Product; no → description)
-- Does it persist after the conversation? (Yes → Work Product; no → description)
+- Can you hand it to someone without speaking? (Yes → work product; no → description)
+- Does it persist after the conversation? (Yes → work product; no → description)
 
 | Work Product | vs. | Description |
 |--------------|-----|-------------|
 | Artifact | | Representation |
 | Inspectable | | Narrative |
-| Persists | | Disappears unless someone records it |
+| Persists | | Fades unless someone records it |
 | Has a format | | Uses words |
 
-**Typical Confusion**: "My time budget is that I work a lot" (a description, not a Work Product), "I have a strategy" (a verbal claim without an artifact).
+**Typical Confusion**: "My time budget is that I work a lot" (a description, not the work product), "I have a strategy" (a verbal claim without an artifact)
 
-**Why It Matters**: Descriptions cannot replace Work Products. If you mistake a description for the product, you may never produce it.
+**Why It Matters**: A description cannot replace the work product. If you think describing a result is the same as producing it, you may never create the artifact.
 
 **Related Items**:
 - Failure Mode: [PD.FAIL.006](05-failure-modes/PD.FAIL.006-work-product-is-description.md)
 - Work Product: [PD.WP.001](04-work-products/PD.WP.001-time-budget.md)
 
 **SoTA**: `current`
-- Revision criterion: Linguistic representations can fully replace artifacts.
+- Revision criterion: Revise if linguistic representations can fully replace artifacts.
 
 ---
 
@@ -310,7 +311,7 @@ Core conceptual distinctions for the Personal Development domain.
 
 **Distinction Test**:
 - Can there be more than one of these? (Yes → the instance belongs to a category)
-- Does this define a type or name a specific thing? (Type → category; specific thing → instance)
+- Does this define a type or name a particular thing? (Type → category; particular thing → instance)
 
 | Category | vs. | Instance |
 |----------|-----|----------|
@@ -320,9 +321,9 @@ Core conceptual distinctions for the Personal Development domain.
 | "Laptop" (class of things) | | "My laptop on the desk" (instance in space and time) |
 | Reusable | | Unique occurrence |
 
-**Typical Confusion**: Using instance names as categories (for example, "Zoom calls" instead of the type of activity).
+**Typical Confusion**: Naming categories after particular instances or tools, such as using "Zoom calls" instead of naming the type of activity
 
-**Why It Matters**: Stable categories let you compare records over time. If each instance becomes its own category, comparisons break down.
+**Why It Matters**: Stable categories let you compare activity over time. Using individual instances as categories makes those comparisons unreliable.
 
 **Related Items**:
 - Method: [PD.METHOD.001](03-methods/PD.METHOD.001-time-accounting.md) — requires stable categories
@@ -338,34 +339,34 @@ Core conceptual distinctions for the Personal Development domain.
 
 **Distinction Test**:
 - Is this something you do or something you have? (Do → method; have → skill)
-- Can you write it down in full? (Yes → method; no → it also requires skill)
+- Can you write it down completely? (Yes → method; no → it also requires skill)
 
 | Method | vs. | Skill |
 |--------|-----|-------|
 | Procedure | | Ability |
-| Transfers through description | | Develops through practice |
+| Passes on through description | | Develops through practice |
 | An agent can perform it poorly | | Improves performance |
-| In the world | | In the agent |
+| Exists outside the agent | | Exists in the agent |
 
-**Typical Confusion**: "I do not have the method" when you mean you lack the skill to perform it.
+**Typical Confusion**: "I do not have the method" (meaning: I lack the skill to perform it)
 
-**Why It Matters**: You can teach methods, but people develop skills through practice. If you mistake a skill gap for a method gap, you keep looking for new methods instead of practicing.
+**Why It Matters**: You can teach methods, but agents develop skills through practice. Treating a skill gap as a method gap leads to an endless search for methods instead of practice.
 
 **Related Items**:
 - Roles: [02A-roles.md](02-domain-entities/02A-roles.md)
 
 **SoTA**: `current`
-- Revision criterion: Methods cannot be separated from agents' abilities.
+- Revision criterion: Revise if there is no meaningful distinction between methods and agent abilities.
 
 ---
 
 ## [D.008] Observation vs. Judgment
 
-**Definition**: **Observation** records what is without evaluating it. **Judgment** evaluates what is against a standard.
+**Definition**: **Observation** records what is there without evaluating it. **Judgment** evaluates it against a standard.
 
 **Distinction Test**:
 - Can two people with different values agree on this? (Yes → observation; no → judgment)
-- Does it include words like "good," "bad," or "should"? (Yes → judgment; no → observation)
+- Does it contain "good," "bad," or "should"? (Yes → judgment; no → observation)
 
 | Observation | vs. | Judgment |
 |-------------|-----|----------|
@@ -374,15 +375,15 @@ Core conceptual distinctions for the Personal Development domain.
 | Descriptive | | Normative |
 | Fact | | Value |
 
-**Typical Confusion**: Using category names that express judgment ("wasted time") or treating evaluations as data.
+**Typical Confusion**: Using evaluative category names such as "wasted time" or treating evaluations as observations
 
-**Why It Matters**: Observation produces data. If you record judgments as observations, the information system can no longer distinguish what happens from how you assess it.
+**Why It Matters**: Observation produces data. If you record judgments as observations, the information system no longer distinguishes facts from evaluations.
 
 **Related Items**:
 - Failure Mode: [PD.FAIL.003](05-failure-modes/PD.FAIL.003-time-accounting-is-control.md)
 
 **SoTA**: `current`
-- Revision criterion: Value-neutral observation proves impossible.
+- Revision criterion: Revise if value-neutral observation is impossible.
 
 ---
 
@@ -392,7 +393,7 @@ Core conceptual distinctions for the Personal Development domain.
 
 **Distinction Test**:
 - Does this aim to change behavior or record it? (Change → intervention; record → registration)
-- Can a passive sensor do this? (Yes → registration; no → intervention)
+- Can a passive sensor do it? (Yes → registration; no → intervention)
 
 | Registration | vs. | Intervention |
 |--------------|-----|--------------|
@@ -401,53 +402,53 @@ Core conceptual distinctions for the Personal Development domain.
 | Information flow | | Action flow |
 | Sensor | | Actuator |
 
-**Typical Confusion**: Expecting registration to change behavior or accounting to create discipline.
+**Typical Confusion**: Expecting registration to change behavior or expecting accounting to create discipline
 
-**Why It Matters**: Registration informs interventions. It does not itself intervene. Expecting it to change behavior leads to disappointment.
+**Why It Matters**: Registration informs interventions, but it does not itself intervene. Do not expect registration alone to change behavior.
 
 **Related Items**:
 - Method: [PD.METHOD.001](03-methods/PD.METHOD.001-time-accounting.md) — registration, not intervention
 - Failure Mode: [PD.FAIL.002](05-failure-modes/PD.FAIL.002-time-accounting-is-discipline.md)
 
 **SoTA**: `current`
-- Revision criterion: Registration reliably and directly changes behavior.
+- Revision criterion: Revise if registration reliably changes behavior directly.
 
 ---
 
 ## [D.010] Infrastructure vs. Intervention
 
-**Definition**: **Infrastructure** builds capacity or makes information visible for future action. **Intervention** acts directly on current outcomes.
+**Definition**: **Infrastructure** builds capacity or visibility for future action. **Intervention** acts directly on current outcomes.
 
 **Distinction Test**:
 - Does this produce immediate results or enable future results? (Immediate results → intervention; future capacity → infrastructure)
-- Is this foundational or operational? (Foundational → infrastructure; operational → intervention)
+- Does this lay the groundwork or act on the outcome? (Groundwork → infrastructure; action → intervention)
 
 | Infrastructure | vs. | Intervention |
 |----------------|-----|--------------|
-| Enables action | | Acts |
+| Enables action | | Acts directly |
 | Foundational | | Operational |
-| Slow payoff | | Fast payoff |
+| Payoff comes later | | Payoff comes quickly |
 | Builds capacity | | Produces results |
 
-**Typical Confusion**: Expecting infrastructure work to produce immediate productivity gains.
+**Typical Confusion**: Expecting infrastructure work to produce immediate productivity gains
 
-**Why It Matters**: Infrastructure pays off over time. Evaluating it by immediate results leads to underinvestment.
+**Why It Matters**: Infrastructure investments pay off over time. Evaluating them by immediate results leads to underinvestment.
 
 **Related Items**:
 - Failure Mode: [PD.FAIL.004](05-failure-modes/PD.FAIL.004-time-accounting-is-productivity-hack.md)
 
 **SoTA**: `current`
-- Revision criterion: Infrastructure and intervention deliver results on the same time scale.
+- Revision criterion: Revise if infrastructure and intervention time frames converge.
 
 ---
 
 ## [D.011] Data vs. Insight
 
-**Definition**: **Data** consists of recorded observations. **Insight** is Understanding you gain from analyzing data.
+**Definition**: **Data** consists of recorded observations. **Insight** is the understanding you gain from analyzing data.
 
 **Distinction Test**:
-- Is this what you record or what you conclude? (Record → data; conclude → insight)
-- Can you export it directly from a system? (Yes → data; no → insight)
+- Does this report what someone recorded or what someone concluded? (Record → data; conclusion → insight)
+- Can you export this directly from the system that records it? (Yes → data; no → insight)
 
 | Data | vs. | Insight |
 |------|-----|---------|
@@ -456,15 +457,15 @@ Core conceptual distinctions for the Personal Development domain.
 | "168 hours" | | "Not enough time for X" |
 | Input | | Output of analysis |
 
-**Typical Confusion**: Treating insights as data or expecting data to interpret itself.
+**Typical Confusion**: Treating insights as data or expecting data to explain itself
 
-**Why It Matters**: Data does not speak for itself. Insight requires analysis. Confusing the two leads to accumulating data without gaining Understanding.
+**Why It Matters**: Insight requires analysis. Confusing data with insight leads to collecting data without understanding it.
 
 **Related Items**:
-- Work Product: [PD.WP.001](04-work-products/PD.WP.001-time-budget.md) — provides data but does not automatically yield insight
+- Work Product: [PD.WP.001](04-work-products/PD.WP.001-time-budget.md) — provides data, not automatic insight
 
 **SoTA**: `current`
-- Revision criterion: AI analysis makes the distinction irrelevant.
+- Revision criterion: Revise if AI analysis makes the distinction irrelevant.
 
 ---
 
@@ -474,65 +475,65 @@ Core conceptual distinctions for the Personal Development domain.
 
 **Distinction Test**:
 - Can you point to it after the activity ends? (Yes → artifact; no → process)
-- Does it have a definite end state? (Yes → artifact; no → ongoing process)
+- Is it the end result or the activity that produces it? (Result → artifact; activity → process)
 
 | Artifact | vs. | Process |
 |----------|-----|---------|
 | Product | | Activity |
 | Noun | | Verb |
 | Persists | | Unfolds |
-| Result | | Action |
+| Result | | Doing |
 
-**Typical Confusion**: Treating processes as things ("I have a practice" vs. "I am practicing").
+**Typical Confusion**: Treating processes as things ("I have a practice" vs. "I am practicing")
 
-**Why It Matters**: Methods produce artifacts through processes. Confusing artifacts with processes leads you to expect products without doing the work that produces them.
+**Why It Matters**: Methods produce artifacts through processes. Confusing the two leads to expecting products without doing the work that produces them.
 
 **Related Items**:
 - Method: [PD.METHOD.001](03-methods/PD.METHOD.001-time-accounting.md) — process
 - Work Product: [PD.WP.001](04-work-products/PD.WP.001-time-budget.md) — artifact
 
 **SoTA**: `current`
-- Revision criterion: The distinction between product and process proves philosophically untenable.
+- Revision criterion: Revise if the distinction between product and process proves philosophically untenable.
 
 ---
 
 ## [D.013] Description vs. Knowledge
 
-**Definition**: A **description** is an informational artifact expressed through signs, such as text, a formula, a diagram, or code. **Knowledge** is an agent's capability to achieve results reliably under given conditions.
+**Definition**: A **description** is an informational artifact expressed in signs, such as text, a formula, a diagram, or code. **Knowledge** is an agent's capability to achieve results reliably under given conditions.
 
 **Distinction Test**:
-- Can you copy and transfer it as a file? (Yes → description; no → Knowledge)
-- Do you verify it by assessing task performance rather than text quality? (Yes → Knowledge; no → description)
+- Can you copy and transfer it as a file? (Yes → description; no → knowledge)
+- Do you verify it by assessing task performance rather than text quality? (Yes → knowledge; no → description)
 
 | Description | vs. | Knowledge |
 |-------------|-----|-----------|
 | Artifact | | Agent capability |
-| You can copy it | | You cannot transfer it directly |
-| Exists in Repositories | | Exists in agents |
-| You verify it by reading | | You verify it by executing tasks |
-| FPF, SPF, and Packs are all descriptions | | Resides in a human or AI agent |
+| Can be copied | | Does not transfer directly |
+| Exists in repositories | | Exists in agents |
+| Check it by reading | | Check it through task execution |
+| FPF, SPF, and packs are descriptions | | Resides in a human or AI agent |
 
-**Typical Confusion**: "I read the Pack, so I know the domain" (reading ≠ capability), "The AI produced great text, so it knows the subject" (text quality ≠ competence).
+**Typical Confusion**: "I read the pack, so I know the domain" (reading ≠ capability), "The AI produced excellent text, so it knows the subject" (text quality ≠ competence)
 
-**Why It Matters**: Having an artifact does not mean having a capability. The same description "compiles" into different capabilities depending on the agent's worldview and Practice.
+**Why It Matters**: Having an artifact does not mean you have the capability. The same description "compiles" into different capabilities depending on the agent's worldview and practice.
 
 **Related Items**:
 - Formalization: [PD.FORM.004](../02-domain-entities/formalizations/PD.FORM.004-agent-cognitive-layers.md)
 - Failure Mode: [PD.FAIL.007](../05-failure-modes/PD.FAIL.007-description-is-knowledge.md)
-- Distinction: [D.005](#d005-work-product-vs-description) — D.005 contrasts artifact with narrative; D.013 contrasts artifact with agent capability
+- Distinction: [D.005](#d005-work-product-vs-description) — D.005 compares an artifact with a narrative; D.013 compares an artifact with an agent's capability.
 
 **SoTA**: `current`
-- Revision criterion: Evidence shows that descriptions reliably produce identical capabilities across all agents.
+- Revision criterion: Revise if descriptions reliably produce identical capabilities across all agents.
 
 ---
 
 ## [D.014] Knowledge vs. Skill
 
-**Definition**: **Knowledge** is an agent's broad capability, including models, criteria, strategies, and judgment. **Skill** is the procedural layer: a sequence of operations that the agent performs automatically in a given situation.
+**Definition**: **Knowledge** is an agent's broad capability, including models, criteria, strategies, and judgment. A **skill** is the procedural layer: an automated sequence of operations the agent performs in a given situation.
 
 **Distinction Test**:
-- Does it include strategic judgment and model selection? (Yes → Knowledge; no → Skill)
-- Does the agent perform it automatically in a given situation? (Yes → Skill; no → broader Knowledge)
+- Does it include strategic judgment and model selection? (Yes → knowledge; no → skill)
+- Does the agent do it automatically in the relevant situation? (Yes → skill; no → broader knowledge)
 
 | Knowledge | vs. | Skill |
 |-----------|-----|-------|
@@ -541,319 +542,319 @@ Core conceptual distinctions for the Personal Development domain.
 | Can be partly declarative | | Always procedural |
 | "Knows how to negotiate" | | "Asks probing questions automatically" |
 
-**Typical Confusion**: "He has the skill of Systems Thinking" (Systems Thinking is Knowledge, not a single procedure), "She knows the method" when you mean she can perform it fluently (Knowledge of a method ≠ Skill in performing it).
+**Typical Confusion**: "He has the skill of systems thinking" (systems thinking is knowledge, not a single procedure), "She knows the method" when the speaker means she can perform it fluently (knowledge of the method ≠ skill in performing it)
 
-**Why It Matters**: Knowledge includes choosing which procedure to apply. Skill means executing one procedure. Agents who train only Skills without developing Knowledge cannot adapt to new situations.
+**Why It Matters**: Knowledge includes choosing which procedure to apply. Skill is the ability to carry out one procedure. Training skills without developing the knowledge to choose among them leaves agents unable to adapt to new situations.
 
 **Related Items**:
-- Distinction: [D.007](#d007-method-vs-skill) — a method is an external description; Skill is the agent's ability to execute it
+- Distinction: [D.007](#d007-method-vs-skill) — a method is an external description; a skill is the agent's ability to carry it out.
 - Formalization: [PD.FORM.004](../02-domain-entities/formalizations/PD.FORM.004-agent-cognitive-layers.md)
 
 **SoTA**: `current`
-- Revision criterion: The distinction between procedural and declarative cognition proves untenable.
+- Revision criterion: Revise if the distinction between procedural and declarative cognition proves untenable.
 
 ---
 
 ## [D.015] Worldview vs. Description
 
-**Definition**: A **worldview** is the framework an agent uses to interpret information and make choices. It includes ontological commitments, epistemic norms, values, and admissible methods. A **description** is an informational artifact.
+**Definition**: A **worldview** is the framework an agent uses to interpret information and make choices. It includes ontological commitments, epistemic norms, values, and acceptable methods. A **description** is an informational artifact.
 
 **Distinction Test**:
-- Does it determine how to read, or what the text says? (How → worldview; what → description)
-- Does it reside in the agent or in a Repository? (Agent → worldview; Repository → description)
+- Does it determine how to read something, or is it what someone wrote? (How to read → worldview; what someone wrote → description)
+- Does it reside in the agent or in a repository? (Agent → worldview; repository → description)
 
 | Worldview | vs. | Description |
 |-----------|-----|-------------|
 | Framework for interpretation | | Informational artifact |
-| Resides in the agent | | Resides in a Repository |
+| Resides in the agent | | Resides in a repository |
 | Determines what counts as evidence | | Contains claims |
 | Determines what counts as valuable | | Contains content |
 | "Compiler" for descriptions | | "Source code" |
 
-**Typical Confusion**: "FPF is a worldview" (FPF is a description; the agent uses a worldview to interpret it), "Change the text to change the thinking" (changing a description ≠ changing a worldview).
+**Typical Confusion**: "FPF is a worldview" (FPF is a description; the worldview is what the agent uses to interpret FPF), "Change the text to change the thinking" (changing a description ≠ changing a worldview)
 
-**Why It Matters**: Agents with different worldviews develop different capabilities from the same description, such as FPF, SPF, or a Pack. The worldview acts as a "compiler" that turns descriptions into Skills and Knowledge. Differences in worldview are the main reason Knowledge transfer fails.
+**Why It Matters**: Agents with different worldviews develop different capabilities from the same description, whether it is FPF, SPF, or a pack. A worldview acts as a "compiler" that turns descriptions into skills and knowledge. Differences in worldview are the main reason knowledge transfer fails.
 
 **Related Items**:
 - Formalization: [PD.FORM.004](../02-domain-entities/formalizations/PD.FORM.004-agent-cognitive-layers.md)
 - Failure Mode: [PD.FAIL.007](../05-failure-modes/PD.FAIL.007-description-is-knowledge.md)
 
 **SoTA**: `current`
-- Revision criterion: Evidence shows that a description can express a worldview in full.
+- Revision criterion: Revise if a description can fully express a worldview.
 
 ---
 
 ## [D.016] Invested Time vs. Spent Time
 
-**Definition**: **Invested time** goes toward activities that produce future returns, such as building capabilities, learning, or developing Infrastructure. **Spent time** goes toward activities that provide value only in the moment, such as entertainment or passive consumption.
+**Definition**: **Invested time** goes to activities that produce future returns, such as learning, building capability, or developing infrastructure. **Spent time** goes to activities that provide value only in the moment, such as entertainment or passive consumption.
 
 **Distinction Test**:
-- Does the activity pay off beyond the current moment? (Yes → invested; no → spent)
-- Does the activity build future capability or only consume a current resource? (Builds capability → invested; only consumes a resource → spent)
+- Does the activity produce returns beyond the current moment? (Yes → invested; no → spent)
+- Does this use of time build future capability or consume a resource now? (Build → invested; consume → spent)
 
 | Invested Time | vs. | Spent Time |
 |---------------|-----|------------|
-| Future returns | | Value only in the moment |
-| Builds capability | | Consumes resources |
+| Future returns | | Value only in the present |
+| Capability building | | Consumption |
 | Planned and selected in advance | | Spontaneous and reactive |
 | Studying SoTA material | | Browsing social media |
 
-**Typical Confusion**: Treating all reading as investment (reading for entertainment is spending) or treating all work as investment (busywork that does not build capability is spending).
+**Typical Confusion**: Treating all reading or all work as an investment. Reading for entertainment is spending, as is busywork that does not build capability.
 
-**Why It Matters**: This distinction helps agents assess whether they use their time to build future capability. Time Accounting reveals the ratio of invested time to spent time.
+**Why It Matters**: The distinction lets agents assess whether their use of time builds future capability. Time accounting shows the ratio of invested time to spent time.
 
 **Related Items**:
-- Method: [PD.METHOD.001](../03-methods/PD.METHOD.001-time-accounting.md) — reveals the actual investment ratio
-- Method: [PD.METHOD.003](../03-methods/PD.METHOD.003-systematic-slow-reading.md) — a primary investment activity
+- Method: [PD.METHOD.001](../03-methods/PD.METHOD.001-time-accounting.md) — shows the actual investment ratio
+- Method: [PD.METHOD.003](../03-methods/PD.METHOD.003-systematic-slow-reading.md) — a primary way to invest time
 
 **SoTA**: `current`
-- Revision criterion: Evidence shows no correlation between planned time investment and capability growth.
+- Revision criterion: Revise if evidence shows no correlation between planned time investment and capability growth.
 
 ---
 
 ## [D.017] Strategizing vs. Planning
 
-**Definition**: **Strategizing** determines which projects to pursue and why. It selects priorities based on Dissatisfactions. **Planning** determines when and how to perform tasks within the selected projects. It schedules tasks and allocates resources.
+**Definition**: **Strategizing** uses dissatisfactions to determine which projects to pursue and why. **Planning** sets the schedule and allocates resources for tasks in the selected projects.
 
 **Distinction Test**:
-- Does this activity choose between projects? (Yes → Strategizing)
-- Does this activity schedule tasks within a chosen project? (Yes → Planning)
+- Does the activity choose between projects? (Yes → strategizing)
+- Does the activity schedule tasks within a chosen project? (Yes → planning)
 
 | Strategizing | vs. | Planning |
 |--------------|-----|----------|
 | Selects priorities | | Schedules execution |
 | Answers "what and why" | | Answers "when and how" |
 | Any horizon, from months to a lifetime | | Next stage only, from days to weeks |
-| Works with Dissatisfactions | | Works with tasks |
+| Works with dissatisfactions | | Works with tasks |
 | Produces hypotheses | | Produces schedules |
 | Can become outdated in days | | More stable within its horizon |
 
-**Typical Confusion**: "I will plan my life" (choices about life direction are Strategizing, not Planning), "My strategy is to do X this week" (scheduling weekly tasks is Planning).
+**Typical Confusion**: "I will plan my life" (life-level choices are strategizing, not planning), "My strategy is to do X this week" (scheduling weekly tasks is planning)
 
-**Why It Matters**: Planning without Strategizing can make you efficient at pursuing the wrong priorities. Strategizing without Planning can leave you with the right priorities but no action.
+**Why It Matters**: Planning without strategizing lets you work efficiently on the wrong priorities. Strategizing without planning lets you choose the right priorities without acting on them.
 
 **Related Items**:
 - Method: [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md)
 
 **SoTA**: `current`
-- Revision criterion: Evidence shows that one method can combine Strategizing and Planning without losing what either does.
+- Revision criterion: Revise if evidence shows that strategizing and planning can form a single method without losing either function.
 
 ---
 
-## [D.018] Mastery Level vs. Learning Stage
+## [D.018] Mastery Degree vs. Learning Stage
 
-**Definition**: **Mastery level** is the agent's current capability to perform a method. You measure it by the quality and reliability of the outputs. **Learning stage** identifies where the agent is in the learning process: explanation, Skill, or Mastery.
+**Definition**: A **mastery degree** reflects the agent's current capability to perform a method. The quality and reliability of the outputs provide the measure. A **learning stage** says where the agent is in the learning process: explanation, skill, or mastery.
 
 **Distinction Test**:
-- Is this about what the agent can do now? (Yes → mastery level)
-- Is this about where the agent is in the learning process? (Yes → learning stage)
+- Does this tell you what the agent can do now? (Yes → mastery degree)
+- Does this tell you where the agent is in the learning process? (Yes → learning stage)
 
-| Mastery Level | vs. | Learning Stage |
+| Mastery Degree | vs. | Learning Stage |
 |---------------|-----|----------------|
-| Capability (output quality) | | Phase of the process (input type) |
-| You measure it by results | | You identify it by learning activity |
-| Can regress | | Follows a sequence |
-| "How well" | | "Where in the process" |
+| Capability (output quality) | | Process phase (type of input) |
+| Assess it through results | | Identify it through learning activity |
+| Can decline | | Progresses in sequence |
+| "How well" | | "How far along" |
 
-**Typical Confusion**: Claiming Mastery after completing a learning stage ("I finished the course, so I am a Master") or equating completion with capability.
+**Typical Confusion**: "I finished the course, so I am a master" (treating completion of a learning stage as proof of capability)
 
-**Why It Matters**: Completing a learning stage does not guarantee Mastery. Mastery requires demonstrating capability in real situations, not just knowing the method.
+**Why It Matters**: Completing a learning stage does not guarantee mastery. Mastery requires demonstrating capability in real situations, not just knowing the method.
 
 **Related Items**:
-- Roles: [02A-roles.md](../02-domain-entities/02A-roles.md) — role trajectory from Learner to Educator
+- Roles: [02A-roles.md](../02-domain-entities/02A-roles.md) — role trajectory from learner to educator
 
 **SoTA**: `current`
-- Revision criterion: Learning stage reliably predicts capability without performance testing.
+- Revision criterion: Revise if a learning stage reliably predicts capability without a performance test.
 
 ---
 
 ## [D.019] Thinking in Writing vs. Freewriting
 
-**Definition**: **Thinking in Writing** develops thoughts through writing. It deliberately focuses on concepts, principles, and their connections. **Freewriting** puts words on paper without a quality criterion or a requirement to work with concepts.
+**Definition**: **Thinking in writing** develops thoughts through writing, with deliberate attention to concepts, principles, and their connections. **Freewriting** puts words on paper without a quality criterion or a requirement to work with concepts.
 
 **Distinction Test**:
-- Does the writing focus on specific concepts and their relationships? (Yes → Thinking in Writing)
-- Does the writer put words down without a conceptual criterion? (Yes → freewriting)
+- Does the writing focus on specific concepts and their relationships? (Yes → thinking in writing)
+- Does the writer simply put words down without a conceptual criterion? (Yes → freewriting)
 
 | Thinking in Writing | vs. | Freewriting |
 |---------------------|-----|-------------|
 | Focuses on concepts | | Unconstrained |
-| Works with SoTA theories | | No quality criterion |
+| Engages with SoTA theories | | No quality criterion |
 | Builds a knowledge base | | Produces a volume of text |
-| Trains the neural network to work with concepts | | Trains fluency alone |
+| Trains the neural network to connect concepts | | Trains fluency only |
 
-**Typical Confusion**: "I write every day" (without a focus on concepts, this is freewriting), or treating "morning pages" as Thinking in Writing (morning pages have no conceptual criterion).
+**Typical Confusion**: "I write every day" (without a focus on concepts, this is freewriting), using "morning pages" as thinking in writing (morning pages have no conceptual criterion)
 
-**Why It Matters**: Freewriting develops writing fluency but does not develop conceptual thinking. Thinking in Writing trains the neural network to connect concepts, producing Knowledge rather than opinion.
+**Why It Matters**: Freewriting develops writing fluency but not conceptual thinking. Thinking in writing trains the neural network to connect concepts, producing knowledge rather than opinion.
 
 **Related Items**:
 - Method: [PD.METHOD.004](../03-methods/PD.METHOD.004-thinking-in-writing.md)
 
 **SoTA**: `current`
-- Revision criterion: Evidence shows that freewriting develops conceptual thinking to the same degree.
+- Revision criterion: Revise if evidence shows that freewriting develops conceptual thinking to the same degree.
 
 ---
 
 ## [D.020] Leisure vs. Work
 
-**Definition**: **Leisure** is activity whose main benefit comes during the activity itself, such as enjoyment or positive experiences. **Work** is activity whose main benefit comes from the result, such as a Work Product or deliverable.
+**Definition**: **Leisure** is activity whose primary benefit comes from the experience itself, such as enjoyment or positive impressions. **Work** is activity whose primary benefit comes from the result, such as a work product or deliverable.
 
 **Distinction Test**:
-- Do you focus mainly on the process or the result? (Process → leisure; result → work)
-- Would you do this if it produced no deliverable? (Yes → leisure; no → work)
+- Does the main benefit come from the process or the result? (Process → leisure; result → work)
+- Would you do it if it produced no deliverable? (Yes → leisure; no → work)
 
 | Leisure | vs. | Work |
 |---------|-----|------|
-| Focuses on the process | | Focuses on the result |
+| Process-oriented | | Result-oriented |
 | Benefit during the activity | | Benefit from the deliverable |
-| Positive experiences | | Work Products |
+| Positive impressions | | Work products |
 | Recovery and enjoyment | | Production and achievement |
 
-**Typical Confusion**: "Working on my hobby" (it becomes work if the result matters more than the process), "Relaxing at the office" (if you are there to produce deliverables, it is work regardless of comfort).
+**Typical Confusion**: "Working on my hobby" (if the result matters more than the process, it has become work), "Relaxing at the office" (if you are there to produce deliverables, it is work even if you are comfortable)
 
-**Why It Matters**: Confusing leisure with work undermines both. Work disguised as leisure produces neither enjoyment nor quality output. Leisure disguised as work produces guilt rather than recovery.
+**Why It Matters**: Work disguised as leisure produces neither enjoyment nor quality output. Leisure disguised as work produces guilt without recovery.
 
 **Related Items**:
 - Method: [PD.METHOD.006](../03-methods/PD.METHOD.006-leisure-organization.md)
 
 **SoTA**: `current`
-- Revision criterion: Evidence shows that the distinction between process and result does not help people decide how to allocate time.
+- Revision criterion: Revise if the distinction between process and result does not help people decide how to allocate their time.
 
 ---
 
 ## [D.021] Professional Learner vs. Intuitive Learner
 
-**Definition**: A **professional learner** knows and deliberately applies effective learning practices such as Systematic Slow Reading and Thinking in Writing. This is like a professional swimmer mastering the front crawl. An **intuitive learner** learns without awareness of methods and relies on habits such as memorizing, copying notes, or speed reading.
+**Definition**: A **professional learner** knows and consciously applies effective learning practices, such as systematic slow reading and thinking in writing. A professional swimmer takes a similar approach to mastering the crawl. An **intuitive learner** learns without an explicit method and relies on habits such as memorizing, copying notes, or speed reading.
 
 **Distinction Test**:
-- Can the agent name the learning method they are using now? (Yes → professional; no → intuitive)
-- Can the agent extract concepts, principles, and Work Products from any theoretical material? (Yes → professional; no → intuitive)
+- Can the agent name the method they are using to learn right now? (Yes → professional; no → intuitive)
+- Can the agent extract concepts, principles, and work products from theoretical material? (Yes → professional; no → intuitive)
 
 | Professional Learner | vs. | Intuitive Learner |
 |----------------------|-----|-------------------|
-| Applies learning methods deliberately | | Learns by habit |
-| Extracts concepts, principles, and Work Products | | Memorizes or copies |
-| Treats learning as a Skill to develop | | Treats learning as a natural ability |
-| Produces Educational Notes | | Produces highlights or nothing |
+| Consciously applies learning methods | | Learns by habit |
+| Extracts concepts, principles, and work products | | Memorizes or copies |
+| Treats learning as a skill to develop | | Treats learning as a natural ability |
+| Produces educational notes | | Produces highlights or nothing |
 
-**Typical Confusion**: "I have been learning my whole life, so I know how to learn" (Experience ≠ Mastery of a method; dog paddling ≠ a professional front crawl).
+**Typical Confusion**: "I have been learning my whole life, so I know how to learn" (experience ≠ mastery of a method; dog paddling ≠ the professional crawl)
 
-**Why It Matters**: Intuitive learning produces unpredictable results. You cannot scale it or improve it systematically. Professional learning is a meta-skill that accelerates all other learning.
+**Why It Matters**: Intuitive learning produces unpredictable results and is difficult to scale or improve systematically. Professional learning is a skill that accelerates all other learning.
 
 **Related Items**:
 - Role: [PD.ROLE.001](../02-domain-entities/02A-roles.md#learner)
 - Formalization: PD.FORM.003 (Learner Maturity)
 
 **SoTA**: `current`
-- Revision criterion: Evidence shows that intuitive learning produces equivalent Mastery.
+- Revision criterion: Revise if intuitive learning produces equivalent mastery outcomes.
 
 ---
 
 ## [D.022] Learning as Training vs. Learning as Cinema
 
-**Definition**: **Learning as training** is an active process. It takes effort and Discipline, and it requires following a plan and trusting a Mentor, as in a gym workout. **Learning as cinema** means passively consuming content and expecting comfort and entertainment, as when watching a movie.
+**Definition**: **Learning as training** is active. Like a gym workout, it takes effort and discipline, and the learner follows a plan and trusts a mentor. **Learning as cinema** means passively consuming content and expecting comfort and entertainment, as when watching a movie.
 
 **Distinction Test**:
 - Does the agent expect effort and discomfort as part of the process? (Yes → training; no → cinema)
-- Does the agent follow structured instructions or browse freely? (Follows instructions → training; browses → cinema)
+- Does the agent follow structured instructions or browse freely? (Follows instructions → training; browses freely → cinema)
 
 | Training | vs. | Cinema |
 |----------|-----|--------|
-| Requires active effort | | Involves passive consumption |
-| The instructor sets the structure | | The learner browses freely |
-| The learner expects discomfort | | The learner expects comfort |
-| Forms new neural pathways | | Provides entertainment |
-| Requires trust in the Mentor | | Follows personal preference |
+| Requires active effort | | Relies on passive consumption |
+| The instructor structures the activity | | The viewer browses freely |
+| The learner expects discomfort | | The viewer expects comfort |
+| Develops new neural pathways | | Provides entertainment |
+| Requires trust in a mentor | | Follows personal preferences |
 
-**Typical Confusion**: "Make learning fun and easy" (learning designed around comfort cannot develop complex Skills), "I am paying for this course, so serve me" (client role ≠ Learner role).
+**Typical Confusion**: "Make learning fun and easy" (prioritizing comfort does not develop complex skills), "I am paying for this course, so serve me" (client role ≠ learner role)
 
-**Why It Matters**: Confusing the Learner and client roles leads to demands for comfort that conflict with mastering complex Knowledge. Agents who treat learning as cinema do not progress beyond surface familiarity.
+**Why It Matters**: Confusing the learner and client roles leads to demands for comfort that conflict with mastering complex knowledge. Treating learning as cinema leaves the agent with surface familiarity.
 
 **Related Items**:
 - Failure Mode: [PD.FAIL.008](../05-failure-modes/PD.FAIL.008-learner-client-role-confusion.md)
 - Role: [PD.ROLE.001](../02-domain-entities/02A-roles.md#learner)
 
 **SoTA**: `current`
-- Revision criterion: Evidence shows that passive consumption produces equivalent Mastery.
+- Revision criterion: Revise if evidence shows that passive consumption produces equivalent mastery.
 
 ---
 
 ## [D.023] Information Consumption vs. Systematic Slow Reading
 
-**Definition**: **Information consumption** is any intake of information, such as scrolling social media, watching videos, or reading casually. **Systematic Slow Reading (SSR)** is a deliberate daily Practice. You choose quality material in advance and pause to create Educational Notes.
+**Definition**: **Information consumption** means taking in information, for example by scrolling through social media, watching videos, or reading casually. **Systematic slow reading (SSR)** is a planned daily practice. The reader chooses high-quality material, reads deliberately, and pauses to take educational notes.
 
 **Distinction Test**:
 - Do you plan the reading in advance and connect it to a priority project? (Yes → SSR; no → consumption)
-- Do you create notes at moments of cognitive resonance? (Yes → SSR; no → consumption)
+- Do you take notes at moments of cognitive resonance? (Yes → SSR; no → consumption)
 
 | Information Consumption | vs. | Systematic Slow Reading |
 |------------------------|-----|------------------------|
-| Any intake of information | | Quality material selected in advance |
-| The Environment drives selection | | Strategy drives selection |
-| Does not require notes | | Uses notes at moments of resonance |
-| Sources vary in quality | | Curated sources |
+| Any information intake | | High-quality material selected in advance |
+| The environment drives selection | | Strategy drives selection |
+| Does not require notes | | Requires notes at moments of resonance |
+| Source quality varies | | The reader selects sources for quality |
 | Passive absorption | | Active engagement with pauses |
 
-**Typical Confusion**: "I read a lot, so I am doing SSR" (quantity ≠ Method; reading without notes and a plan is consumption).
+**Typical Confusion**: "I read a lot, so I am doing SSR" (quantity ≠ method; reading without notes or a plan is consumption)
 
-**Why It Matters**: Consumption can create an illusion of learning. SSR produces Educational Notes and integrates new Knowledge. Without this distinction, an agent may mistake entertainment for development.
+**Why It Matters**: Consumption can create an illusion of learning. SSR produces educational notes and helps integrate new information with existing knowledge. Without the distinction, an agent may mistake entertainment for development.
 
 **Related Items**:
 - Method: [PD.METHOD.003](../03-methods/PD.METHOD.003-systematic-slow-reading.md)
 - Failure Mode: [PD.FAIL.012](../05-failure-modes/PD.FAIL.012-environment-driven-reading.md)
 
 **SoTA**: `current`
-- Revision criterion: Evidence shows that passive consumption produces equivalent Educational Notes.
+- Revision criterion: Revise if passive consumption produces equivalent educational notes.
 
 ---
 
 ## [D.024] Cognitive Resonance vs. Reading Comprehension
 
-**Definition**: **Cognitive resonance** occurs when new information clashes with existing mental models and the tension produces insight. **Reading comprehension** means understanding the literal meaning of a text without that clash.
+**Definition**: **Cognitive resonance** occurs when new information collides with existing mental models and the tension generates insight. **Reading comprehension** means understanding the literal meaning of the text without that collision.
 
 **Distinction Test**:
-- Does the reader stop and want to write something down? (Yes → resonance; no → comprehension)
-- Does the reader feel, "This changes how I see things"? (Yes → resonance; no → comprehension)
+- Did the reader stop and want to write something down? (Yes → resonance; no → comprehension)
+- Did the reader think, "This changes how I see things"? (Yes → resonance; no → comprehension)
 
 | Cognitive Resonance | vs. | Reading Comprehension |
 |--------------------|-----|----------------------|
-| New information clashes with existing models | | The reader processes new information |
-| Prompts spontaneous notes | | The reader understands and moves on |
-| Moment of learning | | Acquisition of information |
-| Signals deep processing | | May involve surface processing |
+| New information collides with existing models | | The reader processes new information |
+| Prompts the reader to take notes | | The reader understands and moves on |
+| Learning moment | | Information acquisition |
+| Signals deep processing | | Can involve only surface processing |
 
-**Typical Confusion**: "I understood everything, so I learned it" (comprehension without resonance does not integrate the information with existing Knowledge).
+**Typical Confusion**: "I understood everything, so I learned it" (comprehension alone does not mean the reader integrated the information with existing knowledge)
 
-**Why It Matters**: Create Educational Notes at moments of cognitive resonance, not at fixed intervals. Otherwise, note-taking becomes mechanical and misses the moments when you actually learn.
+**Why It Matters**: Take educational notes at moments of cognitive resonance, not at arbitrary intervals. This way, the notes capture moments of learning rather than simply recording that you stopped.
 
 **Related Items**:
 - Work Product: [PD.WP.003](../04-work-products/PD.WP.003-educational-notes.md)
 - Method: [PD.METHOD.003](../03-methods/PD.METHOD.003-systematic-slow-reading.md)
 
 **SoTA**: `current`
-- Revision criterion: Research shows that taking notes at random intervals produces equivalent learning.
+- Revision criterion: Revise if research shows that taking notes at random intervals produces equivalent learning.
 
 ---
 
 ## [D.025] Thinker-in-Writing vs. Writer/Journalist
 
-**Definition**: A **thinker-in-writing** writes for themselves as the first reader. They produce Drafts to develop Understanding. A **writer/journalist** writes for a target audience and produces publications that aim to serve that audience.
+**Definition**: A **thinker-in-writing** is their own first reader and produces drafts to develop understanding. A **writer or journalist** writes for a target audience and produces publications that aim to benefit readers.
 
 **Distinction Test**:
 - Is the author the primary reader? (Yes → thinker-in-writing; no → writer/journalist)
-- Is the main goal personal insight or audience engagement? (Insight → thinker-in-writing; engagement → writer/journalist)
+- Is the primary goal personal insight or audience engagement? (Insight → thinker; engagement → writer)
 
 | Thinker-in-Writing | vs. | Writer/Journalist |
 |--------------------|-----|-------------------|
 | Writes for themselves | | Writes for an audience |
-| Product: Draft | | Product: article or publication |
+| Product: draft | | Product: article or publication |
 | Focuses on concepts | | Focuses on style and narrative |
-| Creative Pipeline stages 1-4 | | Creative Pipeline stages 5-7 |
-| No external quality criterion | | Quality depends on value to the audience |
+| Creative pipeline stages 1-4 | | Creative pipeline stages 5-7 |
+| No external quality criterion | | Assesses value to the audience |
 
-**Typical Confusion**: "My draft is not good enough to publish" (applying publication standards to Thinking in Writing), "I write a blog, so I am Thinking in Writing" (if the audience matters more than your own insight, you are writing for an audience).
+**Typical Confusion**: "My draft is not good enough to publish" (applying publication standards to a draft), "I write a blog, so I am thinking in writing" (if audience engagement matters more than personal insight, the author is writing for an audience)
 
-**Why It Matters**: Thinkers-in-writing need freedom from audience expectations to explore concepts. Applying publication standards to Drafts leads to Perfectionism Paralysis (FAIL.014).
+**Why It Matters**: Thinkers-in-writing need room to explore concepts without meeting audience expectations. Applying publication standards to drafts creates perfectionism paralysis (FAIL.014).
 
 **Related Items**:
 - Method: [PD.METHOD.004](../03-methods/PD.METHOD.004-thinking-in-writing.md)
@@ -861,719 +862,719 @@ Core conceptual distinctions for the Personal Development domain.
 - Distinction: [D.019](01B-distinctions.md#d019-tiw-vs-freewriting) (complementary pair)
 
 **SoTA**: `current`
-- Revision criterion: Evidence shows that writing with an audience in mind produces equivalent personal insight.
+- Revision criterion: Revise if evidence shows that writing with an audience in mind produces equivalent personal insight.
 
 ---
 
 ## [D.026] Draft vs. Publication
 
-**Definition**: A **Draft** is a text you produce for yourself and your peers during Thinking in Writing. It tests hypotheses and develops Understanding. A **publication** is a text you produce for a target audience using applied writing practices such as clear informational writing and storytelling.
+**Definition**: A **draft** is a text that an author produces for themselves and their peers while thinking in writing. It helps test hypotheses and develop understanding. A **publication** is a text that an author produces for a target audience using applied writing practices, such as concise informational writing and storytelling.
 
 **Distinction Test**:
-- Does the text require audience-specific Formatting? (No → Draft; yes → publication)
-- Is "better than yesterday's Draft" a sufficient quality criterion? (Yes → Draft; no → publication)
+- Does the text require formatting for a specific audience? (No → draft; yes → publication)
+- Is "better than yesterday's draft" enough as a quality criterion? (Yes → draft; no → publication)
 
 | Draft | vs. | Publication |
 |--------------------|-----|-------------|
-| For yourself and peers | | For a target audience |
+| For the author and peers | | For a target audience |
 | No external quality criterion | | Requires applied writing practices |
 | Result of pipeline stages 1-4 | | Result of pipeline stages 5-7 |
-| Tests hypotheses | | Shares Knowledge |
-| "Better today than yesterday" | | Must provide value to the audience |
+| Tests hypotheses | | Disseminates knowledge |
+| "Better than yesterday" | | Must meet the audience's needs |
 
-**Typical Confusion**: "My draft is not ready to publish" (a Draft does not need to meet publication standards), "I will publish when it is perfect" (share Drafts before they are polished; polish publications for the audience).
+**Typical Confusion**: "My draft is not ready to publish" (a draft does not need to be), "I will publish when it is perfect" (you can share drafts before polishing them; publications need editing)
 
-**Why It Matters**: Confusing Drafts with publications sets an impossible standard for beginners (FAIL.014) and blocks the Creative Pipeline at stage 4.
+**Why It Matters**: Confusing a draft with a publication sets an impossible standard for beginners (FAIL.014) and blocks the creative pipeline at stage 4.
 
 **Related Items**:
 - Work Product: [PD.WP.004](../04-work-products/PD.WP.004-draft.md)
 - Formalization: PD.FORM.005 (Creative Pipeline)
 
 **SoTA**: `current`
-- Revision criterion: The distinction between Draft and publication proves irrelevant to learning outcomes.
+- Revision criterion: Revise if the distinction between a draft and a publication does not matter for learning outcomes.
 
 ---
 
 ## [D.027] Thinking by Speaking vs. Rhetoric
 
-**Definition**: **Thinking by Speaking** means articulating concepts for the first time to integrate Knowledge. The speaker benefits most. **Rhetoric** means constructing persuasive arguments for an audience. The listener benefits most.
+**Definition**: **Thinking by speaking** means putting concepts into words for the first time to integrate knowledge. The speaker benefits most. **Rhetoric** means constructing persuasive arguments for an audience. The listener is the primary intended beneficiary.
 
 **Distinction Test**:
-- Who benefits most: the speaker who learns or the audience that hears the argument? (Speaker → Thinking by Speaking; audience → rhetoric)
-- Does the speaker use the concepts for the first time? (Yes → Thinking by Speaking; no → rhetoric)
+- Who benefits most: the speaker through learning, or the audience through persuasion? (Speaker → thinking by speaking; audience → rhetoric)
+- Is the speaker using the concepts for the first time? (Yes → thinking by speaking; no → rhetoric)
 
 | Thinking by Speaking | vs. | Rhetoric |
 |---------------------|-----|----------|
-| For the speaker (Knowledge integration) | | For the audience (persuasion) |
-| Learns new material | | Conveys familiar material |
-| Articulates concepts | | Constructs arguments |
+| For the speaker (knowledge integration) | | For the audience (persuasion) |
+| Learning new material | | Conveying familiar material |
+| Putting concepts into words | | Constructing arguments |
 | Slow thinking (System 2) | | Prepared arguments (System 1) |
 
-**Typical Confusion**: "I explained it well, so I understand it" (rhetoric can use concepts fluently without deep Understanding), "We had a great discussion" (pleasant conversation ≠ concept Practice).
+**Typical Confusion**: "I explained it well, so I understand it" (a speaker can use concepts fluently without understanding them deeply), "We had a great discussion" (a pleasant conversation is not necessarily practice with concepts)
 
-**Why It Matters**: Thinking by Speaking requires deliberate, slow thinking and a focus on concepts. You can use rhetoric on autopilot. Using rhetoric during learning can create an illusion of Understanding.
+**Why It Matters**: Thinking by speaking requires deliberate, slow thinking and attention to concepts. A speaker can deliver prepared arguments on autopilot. Using rhetoric while learning can create an illusion of understanding.
 
 **Related Items**:
 - Method: [PD.METHOD.005](../03-methods/PD.METHOD.005-thinking-by-speaking.md)
 - Failure Mode: [PD.FAIL.016](../05-failure-modes/PD.FAIL.016-conversation-mistaken-for-practice.md)
 
 **SoTA**: `current`
-- Revision criterion: Rhetorical Practice integrates concepts to the same degree as Thinking by Speaking.
+- Revision criterion: Revise if rhetorical practice helps learners integrate concepts to the same degree.
 
 ---
 
 ## [D.028] Thinking by Speaking vs. Brainstorming
 
-**Definition**: **Thinking by Speaking** is a learning Practice that produces insights new to the individual. **Brainstorming** generates ideas new to the group. Participants use concepts they already know how to apply.
+**Definition**: **Thinking by speaking** is a learning practice that produces insights new to the individual. **Brainstorming** generates ideas new to the group using concepts the participants already know how to apply.
 
 **Distinction Test**:
-- Do participants use the concepts for the first time or apply them fluently? (First time → Thinking by Speaking; fluently → brainstorming)
-- Is the goal to understand existing Knowledge or generate new ideas? (Understand → Thinking by Speaking; generate → brainstorming)
+- Are participants using the concepts for the first time or applying them fluently? (First time → thinking by speaking; fluently → brainstorming)
+- Is the goal to understand existing knowledge or generate new ideas? (Understand → thinking by speaking; generate → brainstorming)
 
 | Thinking by Speaking | vs. | Brainstorming |
 |---------------------|-----|---------------|
-| New to the individual | | New to the group |
-| Learns concepts | | Generates solutions |
-| Participants study the concepts | | Participants already use the concepts fluently |
+| New for the individual | | New for the group |
+| Learning concepts | | Generating solutions |
+| Participants are studying the concepts | | Participants already apply the concepts fluently |
 | Individual learning | | Group idea generation |
 
-**Typical Confusion**: "We brainstormed about Systems Thinking" (if participants are learning the concepts, they are Thinking by Speaking, not brainstorming).
+**Typical Confusion**: "We brainstormed about systems thinking" (if the participants are learning the concepts, they are thinking by speaking, not brainstorming)
 
-**Why It Matters**: In Thinking by Speaking, the speaker slows down and checks what each concept means. In brainstorming, speed and the number of ideas matter. Confusing the two leads to slow brainstorming or superficial concept Practice.
+**Why It Matters**: In thinking by speaking, the speaker slows down and checks what the concepts mean. In brainstorming, speed and the number of ideas matter. Confusing the practices either slows brainstorming or leaves learners with a superficial grasp of the concepts.
 
 **Related Items**:
 - Method: [PD.METHOD.005](../03-methods/PD.METHOD.005-thinking-by-speaking.md)
 
 **SoTA**: `current`
-- Revision criterion: Evidence shows that brainstorming helps Learners integrate concepts to the same degree.
+- Revision criterion: Revise if brainstorming helps learners integrate concepts to the same degree.
 
 ---
 
 ## [D.029] Form vs. Content in Communication
 
-**Definition**: **Form** is how a message presents information: its tone, style, and emotional coloring. **Content** is what the message communicates: its concepts, principles, and relationships. By default, 80% of attention goes to form and 20% to content.
+**Definition**: **Form** is how information is presented: tone, style, and emotional coloring. **Content** is what information is communicated: concepts, principles, and relationships. By default, attention goes 80% to form and 20% to content.
 
 **Distinction Test**:
-- Can the agent extract useful concepts from a poorly presented source? (Yes → focused on content; No → distracted by form)
-- Is the agent evaluating the speaker or the concepts? (Speaker → form; Concepts → content)
+- Can the agent extract useful concepts from a poorly presented source? (Yes → focuses on content; No → gets caught up in form)
+- Does the agent assess the speaker or the concepts? (Speaker → form; Concepts → content)
 
 | Form | vs. | Content |
 |------|-----|---------|
-| How the message says it | | What the message says |
+| How it is said | | What is said |
 | Emotional and aesthetic aspects | | Conceptual and informational aspects |
 | 80% of attention by default | | 20% of attention by default |
-| Fight-or-flight evaluation | | Concept extraction |
+| "Fight or flight" assessment | | Concept extraction |
 | Default mode | | Requires trained attention |
 
-**Typical Confusion**: "The instructor is boring, so the material is bad" (judging content by its form), or "Great presentation!" (appreciating the form without extracting concepts).
+**Typical Confusion**: "The instructor is boring, so the material is bad" (judging content by its form), or "Great presentation!" (appreciating the form without extracting the content).
 
-**Why It Matters**: Untrained attention defaults to evaluating form, with an 80/20 split. Trained attention can reverse that split and focus on concepts, Roles, and Work Products in any message. This skill supports all three information-processing methods: Systematic Slow Reading (SSR), Thinking in Writing (TIW), and Thinking by Speaking (TbS).
+**Why It Matters**: Untrained attention defaults to assessing form at an 80/20 ratio. Trained attention can reverse that ratio and focus on concepts, roles, and work products in any message. This skill supports all three information-processing methods: Systematic Slow Reading (SSR), Thinking in Writing (TIW), and Thinking by Speaking (TbS).
 
 **Related Items**:
-- Method: [Systematic Slow Reading (PD.METHOD.003)](../03-methods/PD.METHOD.003-systematic-slow-reading.md)
-- Method: [Thinking by Speaking (PD.METHOD.005)](../03-methods/PD.METHOD.005-thinking-by-speaking.md)
+- Method: [PD.METHOD.003](../03-methods/PD.METHOD.003-systematic-slow-reading.md)
+- Method: [PD.METHOD.005](../03-methods/PD.METHOD.005-thinking-by-speaking.md)
 
 **SoTA**: `current`
-- Revision criterion: Revisit if research disproves the default 80/20 split.
+- Revision criterion: Research disproves the 80/20 default allocation.
 
 ---
 
 ## [D.030] Slow Reading vs. Speed Reading
 
-**Definition**: **Slow reading** involves reading deeply and pausing to take notes. Use it to learn new material. **Speed reading** prioritizes how much you can read in a given time. Use it to get oriented and become familiar with the material.
+**Definition**: **Slow reading** involves processing new material in depth and pausing to take notes. **Speed reading** prioritizes reading quickly to get an overview.
 
 **Distinction Test**:
-- Do you take notes as you read? (Yes → slow reading; No → speed reading)
-- Is the goal deep Understanding or quick orientation? (Understanding → slow reading; Orientation → speed reading)
+- Does the reader take notes while reading? (Yes → slow reading; No → speed reading)
+- Is the goal deep understanding or a quick overview? (Understanding → slow reading; Overview → speed reading)
 
 | Slow Reading | vs. | Speed Reading |
 |-------------|-----|---------------|
 | Deep processing with pauses | | Quick overview |
 | For learning new material | | For getting familiar with material |
-| Produces notes | | Builds familiarity |
+| Produces notes | | Produces familiarity |
 | Focused sessions of 25–120 minutes | | Variable duration |
 
-**Typical Confusion**: "I can speed-read and take notes" (pausing removes the speed advantage and yields lower-quality notes than deliberate slow reading).
+**Typical Confusion**: "I can speed-read and take notes" (pausing to take notes cancels the speed advantage and produces lower-quality notes than deliberate slow reading).
 
-**Why It Matters**: Each Method serves a different purpose. Use speed reading to get oriented before deciding what to read slowly. If you use speed reading instead of slow reading to learn, you become familiar with the material without integrating the Knowledge.
+**Why It Matters**: Each method serves a different purpose. Use speed reading to get an overview before choosing what to read slowly. Using speed reading instead of slow reading when learning produces surface familiarity without integrating the knowledge.
 
 **Related Items**:
-- Method: [Systematic Slow Reading (PD.METHOD.003)](../03-methods/PD.METHOD.003-systematic-slow-reading.md)
+- Method: [PD.METHOD.003](../03-methods/PD.METHOD.003-systematic-slow-reading.md)
 
 **SoTA**: `current`
-- Revision criterion: Revisit if speed reading with notes produces equivalent learning outcomes.
+- Revision criterion: Speed reading with notes produces equivalent learning outcomes.
 
 ---
 
 ## [D.031] Master vs. Doer
 
-**Definition**: A **Master** has excellent command of a Practice and uses it to solve their own Problems. A **doer** is a Master who gains public recognition, helps popularize the Practice, and is willing to work at higher System levels by teaching hundreds or thousands of people.
+**Definition**: A **master** has excellent command of a practice and resolves their own problems with it. A **doer** is a master who earns public recognition, helps popularize the practice, and is willing to work at higher system levels, such as teaching hundreds or thousands of people.
 
 **Distinction Test**:
-- Does the agent teach others and seek public recognition? (Yes → doer; No → Master)
-- Is the agent willing to put their reputation on the line publicly? (Yes → doer; No → Master)
+- Does the agent teach others and seek public recognition? (Yes → doer; No → master)
+- Is the agent willing to "put skin in the game" publicly? (Yes → doer; No → master)
 
 | Master | vs. | Doer |
-|--------|-----|----------------|
-| Solves their own Problems | | Helps others solve theirs |
-| Personal Mastery | | Public recognition |
+|--------|-----|------|
+| Solves their own problems | | Helps others solve theirs |
+| Personal mastery | | Public recognition |
 | Reaches a comfort zone | | Feels compelled to teach |
-| Works at their own level | | Works at higher System levels |
+| Works at their own system level | | Works at higher system levels |
 
-**Typical Confusion**: "I am good at this, so I am done" (Mastery without the transition to doer leads to stagnation).
+**Typical Confusion**: "I am good at this, so I am done" (mastery without a transition to doer leads to stagnation — FAIL.011).
 
-**Why It Matters**: The transition from Master to doer brings memorable experiences, professional recognition, and a chance to contribute to technoevolution. Stopping at personal Mastery leaves much of that potential unrealized.
+**Why It Matters**: The transition from master to doer brings memorable experiences, professional recognition, and a chance to contribute to technoevolution. Stopping at mastery leaves significant potential unrealized.
 
 **Related Items**:
 - Role: [PD.ROLE.005](../02-domain-entities/02A-roles.md#educator)
-- Failure Mode: [Master Stagnation Without Transition to Educator (PD.FAIL.011)](../05-failure-modes/PD.FAIL.011-master-stagnation.md)
+- Failure Mode: [PD.FAIL.011](../05-failure-modes/PD.FAIL.011-master-stagnation.md)
 
 **SoTA**: `current`
-- Revision criterion: Revisit if evidence shows that Mastery without public contribution produces equivalent life satisfaction.
+- Revision criterion: Evidence shows that mastery without public contribution produces equivalent life satisfaction.
 
 ---
 
 ## [D.032] Extended Pomodoro (Time Investment) vs. Classic Pomodoro
 
-**Definition**: **Extended Pomodoro (time investment and Time Accounting)** uses the Pomodoro timer as part of a deliberate Role-entry ritual: Role → Method → Work Product. **Classic Pomodoro** uses the timer solely for concentration and productivity.
+**Definition**: **Extended Pomodoro (time investment and accounting)** uses the Pomodoro timer as a ritual for deliberate role entry (role → method → work product). **Classic Pomodoro** uses the timer solely for concentration and productivity.
 
 **Distinction Test**:
-- Does the agent name their Role, Method, and expected Work Product when they start the timer? (Yes → extended; No → classic)
-- Does the agent use the timer to build awareness or only to concentrate? (Awareness → extended; Concentration → classic)
+- Does the agent name their role, method, and expected work product when starting the timer? (Yes → extended; No → classic)
+- Does the timer support awareness or only concentration? (Awareness → extended; Concentration only → classic)
 
 | Extended Pomodoro | vs. | Classic Pomodoro |
 |-------------------|-----|------------------|
-| Entry ritual: Role → Method → Work Product | | Start the timer and begin work |
-| Tracks investment in new Mastery | | Tracks productivity |
+| Entry ritual: role → method → work product | | Start the timer and begin work |
+| Tracks investment in new mastery | | Tracks productivity |
 | Supports motivation | | Supports concentration |
-| Includes Leisure Organization | | Focuses only on work intervals |
-| Budgets time for Strategizing | | Counts sessions |
+| Includes leisure organization | | Focuses only on work intervals |
+| Budgets time for strategizing | | Counts sessions |
 
-**Typical Confusion**: "I use Pomodoro, so I am accounting for time" (Classic Pomodoro without the Role-entry ritual is not a time investment Practice).
+**Typical Confusion**: "I use Pomodoro, so I am accounting for time" (classic Pomodoro without the role-entry ritual is not a time investment practice).
 
-**Why It Matters**: The entry ritual turns a simple timer into a Tool for conceptual awareness. Without it, the Creator counts time but does not invest it: they work without identifying their Role or Method.
+**Why It Matters**: The entry ritual turns a simple timer into a tool for conceptual awareness. Without it, the creator counts time but does not invest it: they work without understanding their role or method.
 
 **Related Items**:
-- Method: [Time Accounting (PD.METHOD.001)](../03-methods/PD.METHOD.001-time-accounting.md)
-- Failure Mode: [Time Accounting Confused with Pomodoro (PD.FAIL.001)](../05-failure-modes/PD.FAIL.001-time-accounting-is-pomodoro.md)
+- Method: [PD.METHOD.001](../03-methods/PD.METHOD.001-time-accounting.md)
+- Failure Mode: [PD.FAIL.001](../05-failure-modes/PD.FAIL.001-time-accounting-is-pomodoro.md)
 
 **SoTA**: `current`
-- Revision criterion: Revisit if Classic Pomodoro produces equivalent gains in awareness.
+- Revision criterion: Classic Pomodoro produces equivalent awareness outcomes.
 
 ---
 
 ## [D.033] Individual Practice Mastery vs. Self-Development Mastery (Aggregate)
 
-**Definition**: **Individual practice mastery** is command of a specific Method, such as Thinking in Writing. **Self-development mastery** is the ability to apply all the Practices together as an integrated System.
+**Definition**: **Individual practice mastery** is command of a specific method, such as thinking in writing. **Self-development mastery** is the combined capability to apply all practices together as an integrated system.
 
 **Distinction Test**:
-- Does the Assessment cover one Method or all of them together? (One → individual; All → aggregate)
-- At lower degrees of Mastery, is the sum of the parts sufficient? (Yes → assess individual Practices; No → assess aggregate Mastery)
+- Does the assessment cover one method or all methods together? (One → individual; All → aggregate)
+- Is the sum of the parts sufficient at lower degrees? (Yes → focus on individual practices; No → assess aggregate mastery)
 
 | Individual Practice Mastery | vs. | Self-Development Mastery |
 |----------------------------|-----|--------------------------|
-| One Method | | All eight Methods together |
-| Can be assessed independently | | Emerges from the combination |
-| Adds up at lower degrees (Explanation, Skill) | | Gains new qualities at higher degrees |
+| One method | | All eight methods together |
+| Can be assessed independently | | Emergent property |
+| Adds up at lower degrees (explanation, skill) | | Qualitatively new at higher degrees |
 | "I can do X" | | "I live this way" |
 
-**Typical Confusion**: "I am good at Time Accounting, so my self-development is going well" (one Practice ≠ the whole System).
+**Typical Confusion**: "I am good at time accounting, so my self-development is going well" (one practice ≠ the whole system).
 
-**Why It Matters**: At lower degrees (Explanation, Skill), aggregate Mastery is the sum of Mastery in individual Practices. At higher degrees (Habit, Mastery), the Practices fit together automatically as part of a lifestyle. Assessing the Practices in isolation misses how they work together.
+**Why It Matters**: At lower mastery degrees (explanation, skill), aggregate mastery equals the sum of mastery in each practice. At higher degrees (habit, mastery), it becomes something different: all practices become an automatic part of daily life. Assessing only individual practices misses that change.
 
 **Related Items**:
 - Formalization: PD.FORM.006 (Mastery Degrees)
-- Distinction: [D.018](01B-distinctions.md#d018-mastery-level-vs-learning-stage)
+- Distinction: [D.018](01B-distinctions.md#d018-mastery-degree-vs-learning-stage)
 
 **SoTA**: `current`
-- Revision criterion: Revisit if aggregate Mastery proves to be merely additive at all levels.
+- Revision criterion: Aggregate mastery proves to be merely additive at all degrees.
 
 ---
 
 ## [D.034] Accounted Time vs. Unaccounted Time
 
-**Definition**: **Accounted time** covers activity the agent starts deliberately by naming the Role, Method, and Work Product in an entry ritual. **Unaccounted time** covers activity the agent starts without that awareness.
+**Definition**: **Accounted time** is time spent on an activity that the agent starts deliberately with an entry ritual: they name the role, method, and work product. **Unaccounted time** is time spent on an activity without that awareness.
 
 **Distinction Test**:
-- Does the agent perform the entry ritual before starting? (Yes → accounted; No → unaccounted)
-- Can the agent name the Role and Method for the current activity? (Yes → accounted; No → unaccounted)
+- Did the agent perform the entry ritual at the start? (Yes → accounted; No → unaccounted)
+- Can the agent name the role and method for the current activity? (Yes → accounted; No → unaccounted)
 
 | Accounted Time | vs. | Unaccounted Time |
 |----------------|-----|------------------|
 | Starts with the entry ritual | | No deliberate start |
-| Agent names the Role, Method, and Work Product | | Agent works on autopilot |
-| Can be classified as invested or spent | | Cannot be classified as invested or spent |
-| Visible during Strategizing | | Invisible during Strategizing |
+| Role, method, and work product are named | | Activity runs on autopilot |
+| Can be classified as invested or spent | | Cannot be classified |
+| Visible during strategizing | | Invisible during strategizing |
 
-**Typical Confusion**: "I worked eight hours today" (clock time ≠ accounted time; without the ritual, those hours are unaccounted).
+**Typical Confusion**: "I worked eight hours today" (clock time ≠ accounted time; without the ritual, the hours are unaccounted).
 
-**Why It Matters**: Only accounted time provides data for Strategizing and Planning. Unaccounted time does not inform the agent's decisions. The first step is to account for the hours, not to work more of them.
+**Why It Matters**: Only accounted time provides data for strategizing and planning. The agent cannot use unaccounted time to make decisions. The first step is to account for the hours, not to add more.
 
 **Related Items**:
-- Method: [Time Accounting (PD.METHOD.001)](../03-methods/PD.METHOD.001-time-accounting.md)
+- Method: [PD.METHOD.001](../03-methods/PD.METHOD.001-time-accounting.md)
 - Distinction: [D.016](01B-distinctions.md#d016-invested-time-vs-spent-time) (complementary: invested and spent time are two kinds of accounted time)
 
 **SoTA**: `current`
-- Revision criterion: Revisit if passive time tracking produces equivalent gains in awareness.
+- Revision criterion: Passive time tracking produces equivalent awareness outcomes.
 
 ---
 
 ## [D.035] Leisure Organization vs. Leisure Practice
 
-**Definition**: **Leisure Organization** is the Practice of selecting, scheduling, and monitoring leisure across time horizons. A **leisure practice** is a specific leisure activity, such as hiking, reading fiction, or going to the theater.
+**Definition**: **Leisure organization** is the meta-practice of selecting, scheduling, and monitoring leisure across time horizons. A **leisure practice** is a specific leisure activity, such as hiking, reading fiction, or going to the theater.
 
 **Distinction Test**:
-- Is the person selecting or scheduling an activity, or doing it? (Selecting or scheduling → organization; Doing → Practice)
+- Does the activity involve choosing and scheduling leisure, or doing the leisure activity itself? (Choosing and scheduling → organization; Doing → practice)
 
 | Leisure Organization | vs. | Leisure Practice |
 |---------------------|-----|-----------------|
-| Organizes Practices | | Is a specific activity |
-| Determines which Practices to include | | Fits into a leisure schedule |
-| Covers all time horizons | | Takes place within one horizon |
+| Meta-practice | | Specific activity |
+| Determines which practices to use | | Chosen through leisure organization |
+| Covers all time horizons | | Occurs within one time horizon |
 | One per person | | Many per person |
 
-**Typical Confusion**: "I hike on weekends, so my leisure is organized" (having one Practice ≠ organizing leisure across all horizons).
+**Typical Confusion**: "I hike on weekends, so my leisure is organized" (having one practice ≠ organizing leisure across all time horizons).
 
-**Why It Matters**: A person can have leisure Practices without organizing them. This can leave gaps in their schedule that contribute to burnout. Leisure Organization makes room for leisure at every horizon (PD.PRINC.011).
+**Why It Matters**: A person may have leisure practices without organizing them. This leaves gaps across time horizons that can lead to burnout. Leisure organization makes sure every horizon includes leisure (PRINC.011).
 
 **Related Items**:
-- Method: [Leisure Organization (PD.METHOD.006)](../03-methods/PD.METHOD.006-leisure-organization.md)
+- Method: [PD.METHOD.006](../03-methods/PD.METHOD.006-leisure-organization.md)
 - Principle: PD.PRINC.011 (Echeloned Leisure)
 
 **SoTA**: `current`
-- Revision criterion: Revisit if ad hoc leisure proves as effective as organized leisure at preventing burnout.
+- Revision criterion: Ad hoc leisure proves as effective as organized leisure at preventing burnout.
 
 ---
 
 ## [D.036] Physical Environment vs. Social Environment
 
-**Definition**: The **physical Environment** consists of tangible things that affect the agent, such as their workspace, tools, home, and city. The **social Environment** consists of people and communities that influence the agent, such as colleagues, Mentors, peers, and family.
+**Definition**: The **physical environment** consists of tangible things that affect the agent, such as their workspace, tools, home, and city. The **social environment** consists of people and communities that influence the agent, such as colleagues, mentors, peers, and family.
 
 **Distinction Test**:
-- Is this a physical object or a person or community? (Object → physical; Person or community → social)
+- Is the element a physical object, a person, or a community? (Object → physical; Person or community → social)
 
 | Physical Environment | vs. | Social Environment |
 |---------------------|-----|-------------------|
-| Workspace, tools, home | | Colleagues, Mentors, peers |
+| Workspace, tools, home | | Colleagues, mentors, peers |
 | Changes through design or purchases | | Changes through relationships |
-| Can be functional or aesthetically pleasing | | Can be supportive or challenging |
-| Can often be controlled directly | | Can be influenced indirectly |
+| Characteristics: functional, aesthetic | | Characteristics: supportive, challenging |
+| Can be controlled directly | | Can be influenced indirectly |
 
-**Typical Confusion**: "I need to change my Environment" (the physical and social Environments require different Methods).
+**Typical Confusion**: "I need to change my environment" (which one? The physical and social environments require different methods).
 
-**Why It Matters**: Each type calls for different applied Mastery, such as interior design or networking. On 11 December 2026, the pilot separated the two Methods. Environment Formation (PD.METHOD.007) covers the social Environment and the overall Environment map. Minimal Workplace Setup (PD.METHOD.085) covers the physical workspace.
+**Why It Matters**: Improving each type of environment requires different applied mastery, such as interior design or networking. Environment Formation (METHOD.007) addresses the social environment and the overall environment map. Minimal Workplace Setup (METHOD.085) addresses the workplace as the physical environment for work. The two methods were separated on 11 December 2026.
 
 **Related Items**:
-- Method: [Environment Formation (PD.METHOD.007)](../03-methods/PD.METHOD.007-environment-formation.md) — social Environment and overall Environment map; [Minimal Workplace Setup (PD.METHOD.085)](../03-methods/PD.METHOD.085-minimal-workplace-setup.md) — physical workspace.
+- Method: [PD.METHOD.007](../03-methods/PD.METHOD.007-environment-formation.md) — social environment and overall environment map; [PD.METHOD.085](../03-methods/PD.METHOD.085-minimal-workplace-setup.md) — workplace (physical environment for work).
 
 **SoTA**: `current`
-- Revision criterion: Revisit if distinguishing the physical and social Environments does not help people improve them.
+- Revision criterion: The distinction between physical and social environments proves unhelpful for improving either.
 
 ---
 
 ## [D.037] Strategizing (Process) vs. Strategy (Document)
 
-**Definition**: **Strategizing** is the ongoing process of developing, testing, and adapting hypotheses about how to achieve goals. A **strategy** is a document that captures the current hypotheses. It becomes obsolete within days.
+**Definition**: **Strategizing** is the ongoing process of developing, testing, and adapting hypotheses about how to achieve goals. A **strategy** is the document that captures the current state of those hypotheses. It becomes obsolete within days.
 
 **Distinction Test**:
-- Is this the ongoing process or a snapshot of it? (Process → Strategizing; Snapshot → strategy document)
+- Is this the ongoing process or a snapshot? (Process → strategizing; Snapshot → strategy document)
 
 | Strategizing (Process) | vs. | Strategy (Document) |
 |------------------------|-----|---------------------|
-| Adapts continuously | | Captures a snapshot of hypotheses |
-| Never finishes | | Becomes obsolete within days |
-| Takes place in weekly sessions | | Changes during those sessions |
-| Keeps decisions responsive to change | | Records assumptions that can go stale |
+| Continuous adaptation | | Snapshot of hypotheses |
+| Never complete | | Becomes obsolete within days |
+| Takes place in weekly sessions | | Updated during sessions |
+| Provides lasting value | | Has a short shelf life |
 
-**Typical Confusion**: "I wrote my strategy, so I am done" (the document starts to age as soon as you write it; Strategizing continues).
+**Typical Confusion**: "I wrote my strategy, so I am done" (the document quickly goes out of date; the ongoing process matters).
 
-**Why It Matters**: Treating a strategy document as final leads to rigid adherence to outdated Assumptions. "Strategy is nothing, strategizing is everything" (PD.PRINC.014).
+**Why It Matters**: Treating the strategy document as finished leads to rigid adherence to outdated assumptions. "Strategy is nothing, strategizing is everything" (PRINC.014).
 
 **Related Items**:
-- Method: [Strategizing (PD.METHOD.008)](../03-methods/PD.METHOD.008-strategizing.md)
+- Method: [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md)
 - Principle: PD.PRINC.014 (Strategy Is Nothing, Strategizing Is Everything)
 
 **SoTA**: `current`
-- Revision criterion: Revisit if static strategy documents prove as effective as continuous Strategizing.
+- Revision criterion: Static strategy documents prove as effective as continuous strategizing.
 
 ---
 
 ## [D.038] Task vs. Work Formulation vs. Work
 
-**Definition**: A **task** is a logical unit of what needs to be done. A **work formulation** adds six details to a task: who does it, by when, in what Role, by what Method, with what resources, and with what Work Product as a result. **Work** is the physical action itself, which takes place at a specific time.
+**Definition**: A **task** is a logical unit of what needs to be done. A **work formulation** adds six details to a task: who does it, by when, in what role, by what method, with what resources, and with what expected work product. **Work** is the physical action itself, carried out at a specific time.
 
 **Distinction Test**:
-- Does it specify all six components: person, deadline, Role, Method, resources, and Work Product? (No → task; Yes → work formulation)
-- Has anyone carried out the action? (No → formulation; Yes → work)
+- Does it have all six components (who, when, role, method, resources, work product)? (No → task; Yes → work formulation)
+- Has someone actually carried it out? (No → formulation; Yes → work)
 
 | Task | vs. | Work Formulation | vs. | Work |
 |------|-----|-----------------|-----|------|
-| What to do | | Who does it, when, and how | | Doing it |
+| What to do | | Who does it, when, and how | | Actually doing it |
 | Logical | | Organizational | | Physical |
-| Comes from Strategizing | | Comes from Planning | | Comes from execution |
-| Does not require a deadline | | Requires a deadline | | Takes place at a specific time |
+| Comes from strategizing | | Comes from planning | | Takes place during execution |
+| No deadline required | | Deadline required | | Occurs at a specific time |
 
-**Typical Confusion**: "I have a plan" (a list of tasks ≠ a plan; a plan contains work formulations with all six components).
+**Typical Confusion**: "I have a plan" (a list of tasks ≠ a plan; a plan consists of work formulations with all six components).
 
-**Why It Matters**: Procrastination often signals that a task still lacks a work formulation (PD.FAIL.019). People tend to resist unclear tasks. Specifying all six components makes the work executable.
+**Why It Matters**: Procrastination often signals that a task lacks a work formulation (FAIL.019). Unclear tasks are hard to start. Providing all six components makes the work executable.
 
 **Related Items**:
 - Method: PD.METHOD.009 (Planning)
-- Formalization: PD.FORM.014 (Work Formulation — 6 components)
-- Failure Mode: [Procrastination as Refusal of Unclear Task (PD.FAIL.019)](../05-failure-modes/PD.FAIL.019-procrastination-unclear-task.md)
+- Formalization: PD.FORM.014 (Work Formulation — Six Components)
+- Failure Mode: [PD.FAIL.019](../05-failure-modes/PD.FAIL.019-procrastination-unclear-task.md)
 
 **SoTA**: `current`
-- Revision criterion: Revisit if incomplete task descriptions produce equivalent execution rates.
+- Revision criterion: Incomplete task descriptions produce equivalent execution rates.
 
 ---
 
 ## [D.039] Important vs. Current (Routine)
 
-**Definition**: **Important** work advances long-term goals and develops new Mastery. It counts as invested time. **Current (routine)** work keeps daily operations running and uses familiar Methods.
+**Definition**: **Important** work advances long-term goals, develops new mastery, and counts as invested time. **Current (routine)** work keeps everyday operations running with methods the agent already knows.
 
 **Distinction Test**:
-- Does this work develop new Mastery? (Yes → important; No → current)
-- Would the agent do this work without external pressure? (Yes → important; No → likely current)
+- Does this work develop new mastery? (Yes → important; No → current)
+- Would the agent do this work even without external pressure? (Yes → important; No → likely current)
 
 | Important | vs. | Current (Routine) |
 |-----------|-----|-------------------|
 | Advances long-term goals | | Maintains operations |
-| Involves new Methods or Mastery | | Uses familiar Methods |
+| Develops new methods or mastery | | Uses known methods |
 | Invested time | | Spent time |
-| Requires protected time | | Fills the remaining time |
+| Requires protected time | | Fills remaining time |
 
-**Typical Confusion**: "Everything is important" (if everything is important, nothing is; apply the invested-versus-spent time test).
+**Typical Confusion**: "Everything is important" (if everything is important, nothing is; apply the invested versus spent time test).
 
-**Why It Matters**: Too much urgent routine work often results from too little attention to important work (PD.FAIL.018). Schedule important work in protected morning time (PD.PRINC.019).
+**Why It Matters**: A large amount of urgent routine work usually results from giving too little attention to important work (FAIL.018). Set aside protected time in the morning for important work (PRINC.019).
 
 **Related Items**:
 - Method: PD.METHOD.009 (Planning)
-- Failure Mode: [Too Much Urgent Displacing Important (PD.FAIL.018)](../05-failure-modes/PD.FAIL.018-urgent-displaces-important.md)
+- Failure Mode: [PD.FAIL.018](../05-failure-modes/PD.FAIL.018-urgent-displaces-important.md)
 - Distinction: [D.016](01B-distinctions.md#d016-invested-time-vs-spent-time) (invested ≈ important; spent ≈ current)
 
 **SoTA**: `current`
-- Revision criterion: Revisit if distinguishing important and current work does not help people allocate time.
+- Revision criterion: The distinction between important and current work proves unhelpful for allocating time.
 
 ---
 
 ## [D.040] Planned vs. Urgent
 
-**Definition**: The agent identifies **planned** work during a Strategizing session and records it in the task list and work plan. **Urgent** work arises between sessions and requires immediate, unscheduled attention.
+**Definition**: The agent selects **planned** work during the strategizing session and records it in the task list and work plan. **Urgent** work comes up between sessions and requires immediate, unscheduled attention.
 
 **Distinction Test**:
-- Was the work already in the plan when the need arose? (Yes → planned; No → check urgency)
-- Does it need attention before the next Strategizing session? (No → not urgent; write a Fleeting note. Yes → urgent.)
+- Was this work already in the plan? (Yes → planned; No → potentially urgent)
+- Does it need attention before the next strategizing session? (No → not urgent; record it as a fleeting note. Yes → urgent)
 
 | Planned | vs. | Urgent |
 |---------|-----|--------|
-| Comes from a Strategizing session | | Arises between sessions |
-| Appears in the work plan | | Enters the schedule at short notice |
+| Comes from the strategizing session | | Comes up between sessions |
+| Listed in the work plan | | Added ad hoc |
 | Predictable | | Unpredictable |
-| Agent sets it | | Environment imposes it |
+| Controlled by the agent | | Imposed by the environment |
 
-**Typical Confusion**: "Everything feels urgent" (if it can wait until the next Strategizing session, write a Fleeting note).
+**Typical Confusion**: "Everything feels urgent" (if it can wait until the next strategizing session, it is not urgent; record it as a fleeting note).
 
-**Why It Matters**: Urgent work displaces planned work. Without this distinction, the agent reacts to whatever comes up and does not complete strategic priorities.
+**Why It Matters**: Urgent work displaces planned work. Without this distinction, the agent spends their time reacting and never completes strategic priorities.
 
 **Related Items**:
 - Method: PD.METHOD.009 (Planning)
-- Method: [Strategizing (PD.METHOD.008)](../03-methods/PD.METHOD.008-strategizing.md)
+- Method: [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md)
 
 **SoTA**: `current`
-- Revision criterion: Revisit if reactive scheduling proves as effective as Proactive Planning.
+- Revision criterion: Reactive scheduling proves as effective as proactive planning.
 
 ---
 
 ## [D.041] Permanent vs. Temporary Tasks
 
-**Definition**: **Permanent tasks** recur indefinitely and have no defined end date. Examples include learning, regular meetings, and Strategizing sessions. **Temporary tasks** have a deadline or a known duration.
+**Definition**: **Permanent tasks** recur indefinitely and have no defined end date. Examples include learning, regular meetings, and strategizing sessions. **Temporary tasks** have a deadline or a known duration.
 
 **Distinction Test**:
 - Does this task have a foreseeable end? (Yes → temporary; No → permanent)
 
 | Permanent | vs. | Temporary |
 |-----------|-----|-----------|
-| Has no end date | | Has a deadline or an end |
-| Needs only a weekly review of the time budget | | Needs a new formulation each cycle |
-| Follows a rhythm | | Follows a project |
+| No end date | | Has a deadline or known duration |
+| Only needs a weekly review of time allocation | | Needs reformulation each cycle |
+| Rhythm-based | | Project-based |
 | Examples: learning, regular meetings | | Examples: deliverables, projects |
 
-**Typical Confusion**: "I will study this topic for three months" (studying a particular topic may be temporary, but the Practice of learning is permanent).
+**Typical Confusion**: "I will study this topic for three months" (studying one topic may be temporary, but the practice of learning is permanent).
 
-**Why It Matters**: For permanent tasks, review the time budget each week instead of reformulating the task. This simplifies weekly Planning.
+**Why It Matters**: For permanent tasks, review the time budget each week rather than reformulating the tasks. This simplifies weekly planning.
 
 **Related Items**:
 - Method: PD.METHOD.009 (Planning)
 - Formalization: PD.FORM.010 (Task Classification 3×2)
 
 **SoTA**: `current`
-- Revision criterion: Revisit if distinguishing permanent and temporary tasks does not help with weekly Planning.
+- Revision criterion: The distinction between permanent and temporary tasks proves unhelpful for weekly planning.
 
 ---
 
 ## [D.042] Strategizing Horizon vs. Planning Horizon
 
-**Definition**: The **Strategizing horizon** can span months, years, or a lifetime. It covers all Dissatisfactions and projects. The **Planning horizon** covers only priority projects and specifies the work for the next cycle, typically one week.
+**Definition**: The **strategizing horizon** can cover months, years, or a lifetime. It includes all dissatisfactions and projects. The **planning horizon** covers only priority projects and goes into detail only for the next cycle, typically one week.
 
 **Distinction Test**:
-- Does this cover all projects or only priority projects? (All → Strategizing horizon; Priorities only → Planning horizon)
-- Does this specify work formulations or describe concepts and hypotheses? (Work formulations → Planning; Concepts and hypotheses → Strategizing)
+- Does this cover all projects or only priority projects? (All → strategizing horizon; Priority only → planning horizon)
+- Does this specify work formulations or stay at the level of hypotheses? (Specific formulations → planning; Hypotheses → strategizing)
 
 | Strategizing Horizon | vs. | Planning Horizon |
 |---------------------|-----|-----------------|
 | Months to a lifetime | | Typically one week |
-| All projects and Dissatisfactions | | Only priority projects |
+| All projects and dissatisfactions | | Only priority projects |
 | Concepts and hypotheses | | Specific work formulations |
-| Shifts at each session | | Specifies only the next cycle |
+| Shifts at each session | | Detailed only for the next cycle |
 
-**Typical Confusion**: "I need a detailed five-year plan" (beyond the next Planning cycle, work with hypotheses through Strategizing rather than writing detailed plans).
+**Typical Confusion**: "I need a detailed five-year plan" (beyond the next week, work with hypotheses rather than detailed plans).
 
-**Why It Matters**: Detailed long-term plans waste effort as circumstances change. Keep the longer horizon at the level of hypotheses and detail only the next Planning cycle.
+**Why It Matters**: Detailed long-term plans waste effort because circumstances change. Keep hypotheses for longer horizons and plan only the next cycle in detail.
 
 **Related Items**:
-- Method: [Strategizing (PD.METHOD.008)](../03-methods/PD.METHOD.008-strategizing.md) — Strategizing horizon
-- Method: PD.METHOD.009 (Planning) — Planning horizon
+- Method: [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md) — strategizing horizon
+- Method: PD.METHOD.009 (Planning) — planning horizon
 
 **SoTA**: `current`
-- Revision criterion: Revisit if detailed long-term plans prove as effective as rolling short-term plans.
+- Revision criterion: Detailed long-term plans prove as effective as rolling short-term plans.
 
 ---
 
 ## [D.043] Goal-Setting vs. Strategizing vs. Planning vs. Execution
 
-**Definition**: A project has four distinct stages. **Goal-setting** identifies Problems and Dissatisfactions to decide what to pursue. **Strategizing** selects Methods and priority projects. **Planning** turns tasks into work formulations and specifies who does the work and when. **Execution** uses applied Mastery to do the work.
+**Definition**: Four distinct stages of carrying out a project: **goal-setting** identifies problems and dissatisfactions to address. **Strategizing** selects methods and priority projects. **Planning** turns tasks into work formulations that specify when the work happens and who does it. **Execution** uses applied mastery to carry out the work.
 
 **Distinction Test**:
-- What should we do? → Goal-setting
-- Which approach should we take? → Strategizing
-- When should we do it, and who should do it? → Planning
-- How well do we carry out the work? → Execution
+- Is the question what to pursue? → Goal-setting
+- Is the question which approach to take? → Strategizing
+- Is the question when to do it and who does it? → Planning
+- Is the issue doing the work itself? → Execution
 
 | Goal-Setting | Strategizing | Planning | Execution |
 |-------------|-------------|----------|-----------|
-| What to pursue | Which approach to take | When, by whom, and how | Doing the work |
-| Dissatisfaction List | Strategy document | Work plan | Work Products |
-| Identify Problems | Choose hypotheses | Formulate work | Produce results |
+| What to pursue | Which approach to take | When, who, and how | Doing the work |
+| Dissatisfaction list | Strategy document | Work plan | Work products |
+| Identify problems | Choose hypotheses | Formulate the work | Produce results |
 
-**Typical Confusion**: "My plans never work" (many apparent Planning failures start earlier, in goal-setting or Strategizing).
+**Typical Confusion**: "My plans never work" (most complaints about planning point to failures in earlier stages: goal-setting or strategizing).
 
-**Why It Matters**: If you diagnose the wrong stage, you may keep improving the plan even though the goals are unclear or the strategy is wrong. Each stage has its own Methods and failure modes.
+**Why It Matters**: Diagnosing failure at the wrong stage leads to repeated planning changes when the real problem is an unclear goal or the wrong strategy. Each stage has its own methods and failure modes.
 
 **Related Items**:
-- Method: [Strategizing (PD.METHOD.008)](../03-methods/PD.METHOD.008-strategizing.md) — stages 1–2
+- Method: [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md) — stages 1–2
 - Method: PD.METHOD.009 (Planning) — stage 3
-- Failure Mode: [Blaming Everything on Planning (PD.FAIL.017)](../05-failure-modes/PD.FAIL.017-blaming-everything-on-planning.md)
+- Failure Mode: [PD.FAIL.017](../05-failure-modes/PD.FAIL.017-blaming-everything-on-planning.md)
 - Formalization: PD.FORM.012 (Project Realization Stages)
 
 **SoTA**: `current`
-- Revision criterion: Revisit if the four-stage model proves too detailed for personal use.
+- Revision criterion: The four-stage model proves too detailed for personal use.
 
 ---
 
 ## [D.044] Agent vs. Personality
 
-**Definition**: An **agent** is the whole person as an autonomous System that acts, makes decisions, and experiences Dissatisfaction. **Personality** is a functional Subsystem of the agent. It comprises all of the agent's abilities, or life Mastery, much as software runs on hardware. The organism is the hardware in this analogy.
+**Definition**: An **agent** is the whole person as an autonomous system that acts, makes decisions, and has dissatisfactions. **Personality** is a functional subsystem of the agent: the full set of their abilities, or life mastery. It is analogous to software running on hardware, where the organism is the hardware.
 
 **Distinction Test**:
-- Does this describe the whole acting entity or only its abilities? (Whole → agent; Abilities → personality)
+- Does this describe the whole acting entity or only its abilities? (Whole entity → agent; Abilities → personality)
 - Does this include the organism and exobody? (Yes → agent; No → personality)
 
 | Agent | vs. | Personality |
 |-------|-----|-------------|
-| Whole acting System | | Functional Subsystem comprising abilities |
-| Includes the organism and exobody | | Covers cognitive capabilities and Mastery |
-| Has Dissatisfactions and intentions | | Has Mastery and a worldview |
+| Whole acting system | | Functional subsystem (abilities) |
+| Includes organism and exobody | | Includes only cognitive and mastery capabilities |
+| Has dissatisfactions and intentions | | Has mastery and a worldview |
 | Analogy: computer (hardware and software) | | Analogy: software or firmware |
 
-**Typical Confusion**: "She has a strong personality" (often refers to strong agency), or treating personality traits as the whole agent.
+**Typical Confusion**: "She has a strong personality" (often means strong agency), or treating personality traits as if they describe the whole agent.
 
-**Why It Matters**: Developing the agent requires work on personality (Mastery and worldview) and on the body, exobody, and resources. Focusing only on personality overlooks the rest of the System.
+**Why It Matters**: Developing the agent means working on both personality (mastery and worldview) and the physical side (body, exobody, and resources). Focusing only on personality misses half the system.
 
 **Related Items**:
 - Formalization: PD.FORM.018 (Agent Model)
 - Characteristic: [PD.CHR.001](../02-domain-entities/characteristics/PD.CHR.001-characteristics.md)
 
 **SoTA**: `current` — SystemThinking 3.0 distinction
-- Revision criterion: Revisit if agent and personality prove inseparable in practice.
+- Revision criterion: Agent and personality prove inseparable in practice.
 
 ---
 
 ## [D.045] Conscious vs. Unconscious Learning
 
-**Definition**: In **conscious learning**, the agent deliberately enters the Learner Role, uses specific Methods such as Systematic Slow Reading, Thinking in Writing, and Thinking by Speaking, and focuses on concepts and principles. In **unconscious learning**, the agent absorbs models of the world from the Environment without deliberately entering the Learner Role.
+**Definition**: In **conscious learning**, the agent deliberately enters the learner role, uses specific learning methods (SSR, TIW, and TbS), and focuses on concepts and principles. In **unconscious learning**, the agent absorbs models of the world from the environment without deliberately entering the learner role.
 
 **Distinction Test**:
-- Does the agent deliberately use learning Methods? (Yes → conscious; No → unconscious)
-- Does the agent focus on concepts and principles? (Yes → conscious; No → unconscious)
+- Does the agent deliberately use learning methods? (Yes → conscious; No → unconscious)
+- Does the agent direct attention to concepts and principles? (Yes → conscious; No → unconscious)
 
 | Conscious Learning | vs. | Unconscious Learning |
 |--------------------|-----|----------------------|
-| Deliberately enters the Learner Role | | Absorbs material passively |
-| Uses specific Methods | | Uses no deliberate learning Methods |
-| Targets concepts and principles | | Absorbs what the Environment provides |
-| Agent controls the content | | Environment controls the content |
+| Deliberate entry into the learner role | | Passive absorption |
+| Uses specific methods | | Uses no learning methods |
+| Focuses on concepts and principles | | Absorbs whatever the environment provides |
+| Agent controls content | | Environment controls content |
 
-**Typical Confusion**: "I learn from experience" (learning may be unconscious without deliberate Reflection), or "Gamification teaches you" (form without a deliberate Method).
+**Typical Confusion**: "I learn from experience" (this may be unconscious unless the learner reflects deliberately), or "Gamification teaches you" (form without a conscious method).
 
-**Why It Matters**: When agents do not direct their own learning, their Environment shapes what they learn. Whoever controls the flow of information can shape their beliefs without their noticing.
+**Why It Matters**: Without conscious learning, the environment shapes what the agent learns. Whoever controls the flow of information can instill beliefs that the agent never examines.
 
 **Related Items**:
-- Role: [PD.ROLE.001](../02-domain-entities/roles/PD.ROLE.001-learner.md) — Learner Role
+- Role: [PD.ROLE.001](../02-domain-entities/roles/PD.ROLE.001-learner.md) — learner role
 - Method: [PD.METHOD.002](../03-methods/PD.METHOD.002-learner-method.md)
 
 **SoTA**: `current`
-- Revision criterion: Revisit if unconscious learning proves equally effective for complex Knowledge.
+- Revision criterion: Unconscious learning methods prove equally effective for acquiring complex knowledge.
 
 ---
 
 ## [D.046] Transdiscipline vs. Discipline
 
-**Definition**: A **transdiscipline** provides general concepts and principles that apply across Disciplines. A **Discipline** covers Knowledge in a particular Domain. Transdisciplines develop the intellect, or thinking Mastery. Disciplines develop professional Mastery.
+**Definition**: A **transdiscipline** provides general concepts and principles that apply across disciplines. A **discipline** is a specific area of knowledge within a domain. Transdisciplines develop the intellect (thinking mastery); disciplines develop professional mastery.
 
 **Distinction Test**:
-- Can you use these concepts in any project Domain? (Yes → transdiscipline; No → Discipline)
-- Does learning this primarily strengthen general thinking or a specific Skill? (Thinking → transdiscipline; Skill → Discipline)
+- Do these concepts apply across project domains? (Yes → transdiscipline; No → discipline)
+- Does learning this primarily strengthen general thinking or a specific skill? (General thinking → transdiscipline; Specific skill → discipline)
 
 | Transdiscipline | vs. | Discipline |
 |-----------------|-----|------------|
-| General concepts | | Domain-specific concepts |
-| Develops the intellect | | Develops professional Mastery |
-| Applies across projects | | Applies in a specific Domain |
-| Examples: Systems Thinking, ethics, Ontology | | Examples: surgery, accounting, programming |
+| General or universal concepts | | Domain-specific concepts |
+| Develops the intellect | | Develops professional mastery |
+| Applies across projects | | Applies in a specific domain |
+| Examples: systems thinking, ethics, ontology | | Examples: surgery, accounting, programming |
 
-**Typical Confusion**: "I just need to learn React" (a Discipline without a transdisciplinary foundation), or "Philosophy is impractical" (overlooking its value across Disciplines).
+**Typical Confusion**: "I just need to learn React" (a discipline without a transdisciplinary foundation), or "Philosophy is impractical" (overlooking the value of a transdiscipline).
 
-**Why It Matters**: Investing only in Disciplines can leave you unprepared for unfamiliar situations. Transdisciplines give you concepts and principles that help you learn new Disciplines quickly.
+**Why It Matters**: Investing only in disciplines creates mastery that does not hold up in unfamiliar situations. Transdisciplines provide a foundation for learning new disciplines quickly.
 
 **Related Items**:
 - Formalization: PD.FORM.019 (Intelligence Stack)
 
 **SoTA**: `current`
-- Revision criterion: Revisit if the Distinction between transdisciplines and Disciplines does not help explain differences in learning speed.
+- Revision criterion: The distinction between transdisciplines and disciplines proves irrelevant to learning speed.
 
 ---
 
 ## [D.047] Education vs. Professionalism
 
-**Definition**: **Education** characterizes the intellect. It reflects Mastery of the transdisciplines in the Intelligence Stack. **Professionalism** characterizes applied Mastery. It reflects Skill in a specific professional Method.
+**Definition**: **Education** is a characteristic of the intellect: the level of mastery in the transdisciplines of the intelligence stack. **Professionalism** is a characteristic of applied mastery: the level of skill in a specific professional method.
 
 **Distinction Test**:
-- Can the person explain unexpected situations well across Domains? (Yes → educated)
-- Can the person produce high-quality Work Products in a specific Domain? (Yes → professional)
+- Can this person give good explanations for unexpected situations across domains? (Yes → educated)
+- Can this person produce high-quality results in a specific domain? (Yes → professional)
 
 | Education | vs. | Professionalism |
-|-----------------------------|-----|-----------------|
-| Characteristic of the intellect | | Characteristic of applied Mastery |
-| Draws on transdisciplines | | Draws on a specific Discipline |
-| Gives good explanations across fields | | Produces good results in one field |
-| Messi's football skills do not measure his education | | Messi's football skills show his professionalism |
+|-----------|-----|-----------------|
+| Characteristic of the intellect | | Characteristic of applied mastery |
+| Based on transdisciplines | | Based on a specific discipline |
+| Good explanations across fields | | Good results in one field |
+| Messi's football skill ≠ his education | | Messi's football skill demonstrates his professionalism |
 
-**Typical Confusion**: "He is highly educated" (often means he has a diploma, not that he can explain diverse phenomena), or taking professional success as evidence of general education.
+**Typical Confusion**: "He is highly educated" (often means he has a diploma, not that he can explain a range of phenomena), or treating professional success as evidence of general education.
 
-**Why It Matters**: Education and professionalism together make up life Mastery. Investing only in professionalism can leave a specialist unable to adapt to unfamiliar challenges.
+**Why It Matters**: Education and professionalism together make up life mastery. Investing only in professionalism leaves a specialist less able to adapt to new challenges.
 
 **Related Items**:
 - Characteristic: [PD.CHR.001](../02-domain-entities/characteristics/PD.CHR.001-characteristics.md)
 
 **SoTA**: `current`
-- Revision criterion: Revisit if education and professionalism prove indistinguishable in their effects on career outcomes.
+- Revision criterion: Education and professionalism prove indistinguishable in their effects on career outcomes.
 
 ---
 
 ## [D.048] Characteristic vs. State
 
-**Definition**: A **characteristic** is a relatively stable property of the agent that changes slowly through deliberate work. Examples include agency, Mastery level, and emotional stability. A **state** is temporary and can change quickly in response to circumstances. Examples include fatigue, anger, and the Role the agent currently occupies.
+**Definition**: A **characteristic** is a relatively stable property of the agent that changes slowly through deliberate work, such as agency, mastery level, or emotional stability. A **state** is a temporary condition that can change quickly in response to circumstances, such as fatigue, anger, or the role the agent performs at the moment.
 
 **Distinction Test**:
 - Does this change within hours or days? (Yes → state; No → characteristic)
-- Is this a persistent property or a temporary mode? (Persistent → characteristic; Temporary → state)
+- Is this a persistent property or a temporary condition? (Persistent → characteristic; Temporary → state)
 
 | Characteristic | vs. | State |
 |---------------|-----|-------|
 | Relatively stable | | Temporary |
 | Changes through deliberate work | | Changes in response to circumstances |
-| Examples: agency, Mastery, resilience | | Examples: fatigue, anger, flow, current Role |
+| Examples: agency, mastery, resilience | | Examples: fatigue, anger, flow, current role |
 | Measured over weeks or months | | Measured over hours or days |
 
-**Typical Confusion**: "I am not the kind of person who takes initiative" (mistaking temporary low agency for a permanent characteristic), or "I am always stressed" (treating a persistent state as a characteristic instead of addressing its cause).
+**Typical Confusion**: "I am not someone who takes initiative" (treating a temporary state of low agency as a permanent characteristic), or "I am always stressed" (treating a persistent state as a characteristic without addressing the cause).
 
-**Why It Matters**: If you mistake a state for a characteristic, you may give up on changing it. If you mistake a characteristic for a state, you may expect it to change instantly. Manage states and develop characteristics.
+**Why It Matters**: Confusing the two leads people to give up on states they can change or expect deep characteristics to change instantly. Manage states and develop characteristics.
 
 **Related Items**:
 - Characteristic: [PD.CHR.001](../02-domain-entities/characteristics/PD.CHR.001-characteristics.md)
 - States: [PD.STATE.001](../02-domain-entities/states/PD.STATE.001-states.md)
 
 **SoTA**: `current`
-- Revision criterion: Revisit if evidence shows no meaningful boundary between characteristics and states.
+- Revision criterion: The distinction between characteristic and state proves illusory.
 
 ---
 
 ## [D.049] Role Interest vs. Personal Dissatisfaction
 
-**Definition**: A **Role interest** is what matters to a Role regardless of who fills it. For example, a chief financial officer is responsible for financial health. A **personal Dissatisfaction** is a concern specific to the person who fills the Role, such as career growth or family issues.
+**Definition**: A **role interest** is what matters to a role regardless of who performs it. For example, financial health matters to a CFO. A **personal dissatisfaction** is what bothers the individual role performer, such as limited career growth or family issues.
 
 **Distinction Test**:
-- Would anyone in this Role have this interest? (Yes → Role interest)
-- Is this specific to the person's life situation? (Yes → personal Dissatisfaction)
+- Would anyone in this role have this interest? (Yes → role interest)
+- Is this specific to the individual's circumstances? (Yes → personal dissatisfaction)
 
 | Role Interest | vs. | Personal Dissatisfaction |
 |--------------|-----|--------------------------|
-| Tied to the Role | | Tied to the agent |
-| Shared by everyone in the Role | | Specific to the individual |
+| Tied to the role | | Tied to the agent |
+| Shared by all role performers | | Specific to the individual |
 | Part of the activity | | Part of the person's life |
-| Addressed through the Role's Method | | Addressed through a life strategy |
+| Addressed through the role's method | | Addressed through a life strategy |
 
-**Typical Confusion**: Bringing personal grievances into Role meetings or using the authority of a Role to address personal Dissatisfactions.
+**Typical Confusion**: Bringing personal grievances into meetings for the role or using the role's authority to address personal dissatisfactions.
 
-**Why It Matters**: Mixing Role interests with personal Dissatisfactions can distort decisions. A leader can show how good Role performance helps address personal Dissatisfactions without mistaking one for the other.
+**Why It Matters**: Mixing role interests with personal dissatisfactions distorts decisions. A leader can connect them by showing how good role performance addresses personal dissatisfactions, without confusing the two.
 
 **Related Items**:
 - Distinction: [D.002](#d002-role-vs-person)
 
 **SoTA**: `current`
-- Revision criterion: Revisit if effective action requires treating Role interests and personal interests as inseparable.
+- Revision criterion: Role interests and personal interests prove inseparable for effective action.
 
 ---
 
 ## [D.050] Biological Body vs. Exobody
 
-**Definition**: The **biological body** is present at birth and is a product of biological evolution. The **exobody** includes all the agent's technological and material extensions, from tools and clothing to financial assets, computers, and the exocortex assembly.
+**Definition**: The **biological body** is the body a person has at birth, shaped by biological evolution. The **exobody** comprises the agent's technological and material extensions, from tools and clothing to financial assets, computers, and the exocortex assembly.
 
-This is a **modular** Distinction (FPF A.7): it classifies what carries the agent. It is independent of functional decomposition into organism, personality, exo-organism, and exo-personality (see PD.FORM.018 §2). Each Module pairs a carrier with a description. Each function is a Role. Treating a Module as a function violates FPF A.7.
+This is a **modular** distinction (FPF A.7: by carrier, meaning what carries the agent). It is independent of functional decomposition (organism / personality / exo-organism / exo-personality — see PD.FORM.018 §2). Modules pair a carrier with its description; functions are roles. Mixing the two levels in one table violates A.7.
 
 **Distinction Test**:
 - Was this part of the agent at birth? (Yes → biological body; No → exobody)
-- Can this be transferred to another agent? (No → biological body; Yes → exobody)
+- Can the agent transfer it to another agent? (No → biological body; Yes → exobody)
 
 | Biological Body | vs. | Exobody |
 |----------------|-----|---------|
-| Product of biological evolution | | Product of technoevolution |
-| Does not transfer between agents | | Can be given away, bought, or sold |
+| Evolves biologically | | Develops through technoevolution |
+| Cannot be transferred | | Can be given, bought, or sold |
 | Carrier: muscles, nerves, brain as an organ | | Carrier: clothing, vehicles, computers, paper |
 | Description: information in neural connections | | Description: programs, AI models, notes, texts |
-| Implements **organism** (hardware functions) and **personality** (psychological functions) | | Implements **exo-organism** (hardware functions) and **exo-personality** (psychological functions, implemented by the modular assembly commonly called the **exocortex**) |
+| Implements **organism** (hardware functions) and **personality** (mental functions) | | Implements **exo-organism** (hardware functions) and **exo-personality** (mental functions implemented by the modular assembly commonly called the **exocortex**) |
 
-**Note on the exocortex**: The exocortex is the *modular assembly* that implements exo-personality. It combines a computer as the carrier with programs, models, and notes as the description. It belongs to the exobody and is not a separate fifth Component. See PD.FORM.018 §4 for how functions map to Modules.
+**Note on the "exocortex"**: It is the *modular assembly* that implements exo-personality. Its carrier is the computer, and its description comprises programs, models, and notes. It belongs to the exobody. It is not a separate fifth component. See PD.FORM.018 §4 for the mapping between functions and modules.
 
-**Typical Confusion**: Neglecting exobody development by focusing only on education and Mastery, treating tools as unrelated to the agent, or calling the exocortex a function rather than a modular assembly (see PD.FORM.018 §1).
+**Typical Confusion**: Ignoring exobody development by focusing only on education and mastery, treating tools as unrelated to the agent, or calling the exocortex a function when it is a modular assembly (mixing FPF A.7 levels — see PD.FORM.018 §1).
 
-**Why It Matters**: Creator development requires attention to the biological body (health, sleep, fitness) and the exobody (exocortex, resources, technologies). Neglecting either limits the whole agent.
+**Why It Matters**: Creator development requires attention to both the biological body (health, sleep, and fitness) and the exobody (exocortex, resources, and technologies). Neglecting either limits the whole agent.
 
 **Related Items**:
 - Architecture: [PD.ARCH.001](../02-domain-entities/architecture/PD.ARCH.001-transparent-box.md)
 
 **SoTA**: `current`
-- Revision criterion: Revisit if integration between biology and technology erases the boundary, for example through brain-computer interfaces.
+- Revision criterion: Integration of biology and technology erases the boundary, for example through brain–computer interfaces.
 
 ---
 
 ## [D.051] Genes vs. Memes
 
-**Definition**: **Genes** are biological replicators that transmit inherited characteristics through reproduction. **Memes** are cultural replicators: ideas, models, theories, Knowledge, and norms that spread between people and shape personality, the exobody, and technoevolution.
+**Definition**: **Genes** are biological replicators that transmit physical characteristics through reproduction. **Memes** are cultural replicators: ideas, models, theories, knowledge, and cultural norms that pass from person to person and shape personality, the exobody, and technoevolution.
 
 **Distinction Test**:
-- Does this pass on biologically through reproduction? (Yes → gene)
-- Does this spread socially through communication or education? (Yes → meme)
+- Does this pass biologically through reproduction? (Yes → gene)
+- Does this pass socially through communication or education? (Yes → meme)
 
 | Genes | vs. | Memes |
 |-------|-----|-------|
@@ -1582,341 +1583,341 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 | Evolution over millions of years | | Technoevolution over centuries or decades |
 | Change through mutation and selection | | Change through creation and adoption |
 
-**Typical Confusion**: "Intelligence is genetic" (confusing genetic contributions to computational capacity with thinking Mastery acquired through culture), or assuming that biology fully determines personality.
+**Typical Confusion**: "Intelligence is genetic" (confusing computational capacity from genes with thinking mastery from memes), or assuming that biology fully determines personality.
 
-**Why It Matters**: Self-development primarily changes the memes you adopt, including your worldview, Mastery, and Methods. In the hardware and software analogy, genes constrain the hardware, and memes determine what software runs. Agents can deliberately choose which memes to adopt.
+**Why It Matters**: Self-development primarily improves memes: worldview, mastery, and methods. Genes set hardware constraints; memes determine what software runs. Recognizing the distinction lets the agent deliberately choose which memes to adopt.
 
 **SoTA**: `current`
-- Revision criterion: Revisit if epigenetic research shows that memes can reprogram genes on timescales relevant to self-development.
+- Revision criterion: Epigenetic research shows that memes can reprogram genes on relevant timescales.
 
 ---
 
 ## [D.052] Finite Game vs. Infinite Game
 
-**Definition**: A **finite game** has specified players, fixed rules, and a definite endpoint. Someone wins, and the game ends. An **infinite game** has no defined endpoint. The goal is to keep playing, expand possibilities, and involve new participants.
+**Definition**: A **finite game** has defined players, fixed rules, and a clear endpoint: someone wins and the game ends. An **infinite game** has no defined endpoint. Its goal is to keep playing, expand possibilities, and involve new participants.
 
 **Distinction Test**:
-- Is there a clear endpoint and a winner? (Yes → finite game)
+- Is there a clear endpoint and winner? (Yes → finite game)
 - Is the goal to keep playing and expand the game? (Yes → infinite game)
 
 | Finite Game | vs. | Infinite Game |
 |-------------|-----|---------------|
 | Has an endpoint and a winner | | Has no endpoint or winner |
 | Goal: win | | Goal: keep playing |
-| Rules stay fixed | | Rules evolve |
+| Fixed rules | | Rules evolve |
 | Victory, power, control | | Continuation, expansion, inclusion |
 
-**Typical Confusion**: Treating a career as a finite game that ends with a promotion, or treating education as a finite game that ends with a diploma.
+**Typical Confusion**: Treating a career as finite (a promotion means winning) or education as finite (a diploma marks the end).
 
-**Why It Matters**: Self-development is an infinite game. Reaching a goal and stopping leads to stagnation. The principle of continuous and infinite development treats each goal as a step rather than an endpoint.
+**Why It Matters**: Self-development is an infinite game. Treating it as finite leads to stagnation once the agent reaches a goal and stops. The principle of continuous and infinite development requires thinking in terms of an infinite game.
 
 **Related Items**:
 - Principle: PD.PRINC.022 (Continuous and Infinite Development)
 
 **SoTA**: `current` — James Carse, adapted for self-development
-- Revision criterion: Revisit if the finite-versus-infinite framing does not help with Planning.
+- Revision criterion: The distinction between finite and infinite games proves unhelpful for planning.
 
 ---
 
 ## [D.053] Success vs. Happiness
 
-**Definition**: **Success** is an external Assessment: others recognize the agent's achievements in creating successful Systems. **Happiness** is an internal state: the agent experiences satisfaction, fulfillment, and relief from Dissatisfactions.
+**Definition**: **Success** is an external assessment: other people recognize the agent's achievements in creating successful systems. **Happiness** is an internal state: the agent experiences satisfaction, fulfillment, and relief from dissatisfactions.
 
 **Distinction Test**:
-- Does this depend on how other people evaluate the outcome? (Yes → success)
+- Does this depend on how other people assess the result? (Yes → success)
 - Does this depend on the agent's own experience? (Yes → happiness)
 
 | Success | vs. | Happiness |
 |---------|-----|-----------|
-| External Assessment | | Internal state |
-| Depends on others' recognition | | Depends on personal Experience |
-| Relates to Systems the agent creates | | Relates to resolving Dissatisfactions |
+| External assessment | | Internal state |
+| Depends on recognition from others | | Depends on personal experience |
+| Relates to the systems the agent creates | | Relates to resolving dissatisfactions |
 | Can exist without happiness | | Can exist without success |
 
-**Typical Confusion**: "If I am successful, I will be happy" (success does not guarantee happiness), or "I do not need success" (overlooking the motivational role of social recognition).
+**Typical Confusion**: "If I succeed, I will be happy" (success does not guarantee happiness), or "I do not need success" (overlooking the role of social recognition in motivation).
 
-**Why It Matters**: Pursuing success alone leads to burnout. Pursuing happiness alone leads to disconnection from the world. Integral success requires both: at least one outstanding System and no critical failures in other areas of life.
+**Why It Matters**: Pursuing success without happiness leads to burnout. Pursuing happiness without success leads to disconnection from the world. Integral success requires both: at least one outstanding system and no critical failures in other areas of life.
 
 **Related Items**:
 - Formalization: PD.FORM.021 (Integral Success Model)
 
 **SoTA**: `current`
-- Revision criterion: Revisit if evidence shows that success and happiness are inseparable.
+- Revision criterion: Empirical evidence shows that success and happiness are inseparable.
 
 ---
 
 ## [D.054] Composure vs. Concentration
 
-**Definition**: **Composure** is Mastery of attention management across all time scales, from the present moment to a life Trajectory. It includes preparation, error detection, resource management, and rhythm control. On 17 November 2026, PD.FORM.145 proposed measuring Composure by how well a person maintains and returns to a chosen focus. It uses a scale from 0 to 5 for each time window, from one slot to one year. It assesses state management through productive state (PD.FORM.038) and evaluates weekly hours by their regularity. **Concentration** is one aspect of Composure: the ability to focus deeply on one task and minimize distractions.
+**Definition**: **Composure** is mastery of attention management across all time scales, from the present moment to an entire life trajectory. It includes preparation, error detection, resource management, and rhythm control. On 17 November 2026, PD.FORM.145 proposed measuring how well a person holds and returns to a chosen focus on a scale from 0 to 5 for each time window, from a slot to a year. The proposal assesses state management by productive state (PD.FORM.038) and weekly hours by regularity. **Concentration** is one aspect of composure: the ability to focus deeply on a single task while minimizing distractions.
 
 **Distinction Test**:
-- Does this apply only to one work session? (Yes → concentration)
-- Does this cover attention management across time horizons? (Yes → Composure)
+- Does this apply only to a single work session? (Yes → concentration)
+- Does this span attention management at all time horizons? (Yes → composure)
 
 | Composure | vs. | Concentration |
-|--------------------------|-----|---------------|
-| All time scales | | One session |
+|-----------|-----|---------------|
+| All time scales | | A single session |
 | Includes preparation, error detection, and rhythm | | Focused attention only |
-| Transdiscipline in the Intelligence Stack | | One capability within Composure |
-| Prevents burnout and sustains productivity | | Enables short-term deep work |
+| Transdiscipline of the intelligence stack | | One capability within composure |
+| Prevents burnout and supports long-term productivity | | Enables short-term deep work |
 
-**Typical Confusion**: "I just need to focus better" (reducing Composure to concentration), or "Pomodoro = Composure" (reducing Composure to one time management technique).
+**Typical Confusion**: "I just need to focus better" (reducing composure to concentration), or "Pomodoro = composure" (reducing composure to one time management technique).
 
-**Why It Matters**: Concentration alone can produce bursts of productivity followed by burnout. Composure also requires leisure across time horizons, attention management, and having everything ready before starting.
+**Why It Matters**: Working on concentration alone leads to bursts of productivity followed by burnout. Composure also includes echeloned leisure, attention management, and getting everything ready before work begins.
 
 **SoTA**: `current`
-- Revision criterion: Revisit if treating concentration separately from Composure adds no value.
+- Revision criterion: Composure subsumes concentration entirely, leaving no useful distinction.
 
 ---
 
 ## [D.055] Facts vs. Knowledge vs. Beliefs
 
-**Definition**: **Facts** are specific observations or measurements without interpretation. **Knowledge** draws on theories and applies across different projects and situations. **Beliefs** are convictions that come from Experience or faith and carry the most subjective weight in decisions.
+**Definition**: **Facts** are specific data about events or measurements without interpretation. **Knowledge** is information based on theories that apply across projects and situations. **Beliefs** are convictions based on experience or faith that carry the greatest subjective weight in decisions.
 
 **Distinction Test**:
-- Does this report a specific observation about an event or measurement? (Yes → fact)
-- Can you apply it across different projects? (Yes → Knowledge)
-- Does it carry the most weight for the agent regardless of the evidence? (Yes → belief)
+- Is this a specific data point about an event? (Yes → fact)
+- Can this apply across projects? (Yes → knowledge)
+- Does this carry the greatest subjective weight regardless of evidence? (Yes → belief)
 
 | Facts | vs. | Knowledge | vs. | Beliefs |
 |-------|-----|-----------|-----|---------|
 | Specific data | | Transferable theories | | Strong convictions |
-| "Revenue was $1M" | | "Double-entry accounting" | | "Hard work always pays off" |
-| No interpretation | | Scientific basis | | Basis in Experience or faith |
+| "Revenue was $1 million" | | "Double-entry accounting" | | "Hard work always pays off" |
+| No interpretation | | Scientific basis | | Based on experience or faith |
 
-**Typical Confusion**: Presenting unexamined convictions as facts, or treating data without a theoretical framework as Knowledge.
+**Typical Confusion**: Treating unexamined beliefs as knowledge or presenting facts without a theoretical framework as knowledge.
 
-**Why It Matters**: Facts, Knowledge, and beliefs make up a worldview. Self-development aims to replace untested beliefs with current transdisciplinary Knowledge and verify that Knowledge through personal Experience. The Distinction helps you revise your worldview deliberately.
+**Why It Matters**: Facts, knowledge, and beliefs together make up a worldview. Self-development aims to replace untested beliefs with current transdisciplinary knowledge that the agent verifies through personal experience. This distinction helps the agent shape their worldview deliberately.
 
 **Related Items**:
 - Formalization: PD.FORM.022 (Worldview Structure)
 
 **SoTA**: `current`
-- Revision criterion: Revisit if the three-part classification does not help people decide what to learn.
+- Revision criterion: The three-part classification proves unhelpful for learning decisions.
 
 ---
 
 ## [D.056] Physical World vs. Mental Space
 
-**Definition**: The **physical world** is material reality governed by natural laws, such as those of physics, chemistry, and biology. **Mental space** consists of the concepts, theories, models, and descriptions agents construct to understand and change the physical world.
+**Definition**: The **physical world** is material reality governed by natural laws, such as those of physics, chemistry, and biology. **Mental space** comprises concepts, theories, models, and descriptions that agents construct to understand and change the physical world.
 
 **Distinction Test**:
-- Can instruments measure this directly? (Yes → physical world)
-- Does it exist only as a concept or model in a mind or a text? (Yes → mental space)
+- Can instruments measure this? (Yes → physical world)
+- Does this exist only as a concept or model in someone's mind or in a text? (Yes → mental space)
 
 | Physical World | vs. | Mental Space |
 |---------------|-----|-------------|
 | Material reality | | Concepts, models, theories |
-| Follows natural laws | | Follows logic and agreements |
+| Governed by natural laws | | Governed by logic and agreements |
 | Changes through physical action | | Changes through thinking and communication |
 
-**Typical Confusion**: Treating a mental model as physical reality. In "the strategy exists," the document is physical, but the strategy itself is a mental construct.
+**Typical Confusion**: Treating a mental model as physical reality. A strategy document exists as an artifact; the strategy it describes is a mental construct.
 
-**Why It Matters**: Self-development Methods produce new Knowledge and models in mental space. These then guide physical action. Confusing the two makes it easy to mistake describing a result for achieving it.
+**Why It Matters**: Self-development methods produce changes in mental space, such as new knowledge and models, that guide physical action. Confusing the two leads people to mistake descriptions for achievements.
 
 **SoTA**: `current`
-- Revision criterion: Revisit if this Distinction does not help with self-development Practice.
+- Revision criterion: The distinction proves unhelpful for self-development practice.
 
 ---
 
 ## [D.057] Creator vs. Consumer
 
-**Definition**: In **Creator** mode, a person produces new Systems, Artifacts, or Knowledge for others. In **Consumer** mode, a person uses what others create without producing something new. The same person switches between these modes throughout the day.
+**Definition**: In **creator** mode, a person produces new systems, artifacts, or knowledge for others. In **consumer** mode, a person uses what others create without producing anything new. The same person switches between the two modes throughout the day.
 
 **Distinction Test**:
-- Is the person producing something new for others? (Yes → Creator mode)
-- Is the person using something without producing anything? (Yes → Consumer mode)
+- Does the person produce something new for others? (Yes → creator mode)
+- Does the person use something without producing anything new? (Yes → consumer mode)
 
 | Creator Mode | vs. | Consumer Mode |
 |-------------|-----|--------------|
-| Produces Systems or Artifacts | | Uses what others create |
+| Produces systems or artifacts | | Uses others' creations |
 | Invests time | | Spends time |
 | Generates value for others | | Receives value from others |
-| Active, driven by S2 | | Passive, driven by S1 |
+| Active, S2-driven | | Passive, S1-driven |
 
-**Typical Confusion**: "I read a lot, so I create" (consuming information is not creation unless it yields a Work Product).
+**Typical Confusion**: "I read a lot, so I create" (consuming information is not creation unless it produces a work product).
 
-**Why It Matters**: Self-development aims to increase the share of time a person spends in Creator mode. Time Accounting distinguishes invested time (Creator mode) from spent time (Consumer mode).
+**Why It Matters**: Self-development aims to increase the share of time in creator mode. Time accounting distinguishes invested time (creator mode) from spent time (consumer mode).
 
 **Related Items**:
 - Distinction: [D.016](#d016-invested-time-vs-spent-time)
 
 **SoTA**: `current`
-- Revision criterion: Revisit if two modes are insufficient, for example if the model needs a "prosumer" mode.
+- Revision criterion: The two-mode distinction proves too simple, for example if a "prosumer" mode is needed.
 
 ---
 
 ## [D.058] Heredity vs. Mastery vs. Luck
 
-**Definition**: Three factors shape life outcomes. **Heredity** includes starting conditions, such as genes and family, that a person does not choose. **Luck** covers chance encounters and timing, which the person cannot control. **Mastery** comprises the Competencies a person can develop.
+**Definition**: Three factors shape life outcomes. **Heredity**, including genes and family, sets a starting point outside the agent's control. **Luck**, including chance encounters and timing, is random. **Mastery**, which consists of developed competencies, is the only factor the agent can control.
 
 **Distinction Test**:
 - Did birth determine this? (Yes → heredity)
-- Did this occur by chance? (Yes → luck)
-- Did the person develop it through deliberate Practice? (Yes → Mastery)
+- Did this happen by chance? (Yes → luck)
+- Did the agent develop this through deliberate practice? (Yes → mastery)
 
 | Heredity | vs. | Mastery | vs. | Luck |
 |----------|-----|---------|-----|------|
-| Fixed at birth | | Develops through Practice | | Comes from random events |
-| Outside the person's control | | Within the person's control | | Outside the person's control |
-| Genes, family, country of birth | | Skills, Knowledge, worldview | | Chance meetings, timing |
+| Fixed at birth | | Develops through practice | | Comes from random events |
+| Outside the agent's control | | Within the agent's control | | Outside the agent's control |
+| Genes, family, country | | Skills, knowledge, worldview | | Chance encounters, timing |
 
-**Typical Confusion**: Attributing success to luck or heredity when Mastery made the difference, or crediting Mastery when luck or heredity made the difference.
+**Typical Confusion**: Attributing success to luck or heredity when mastery was the key factor, or attributing it to mastery when luck or heredity was decisive.
 
-**Why It Matters**: Self-development focuses on Mastery because it is the factor you can change. Overattributing outcomes to heredity or luck, as in "I am not talented enough" or "I was just lucky," undermines agency.
+**Why It Matters**: Self-development focuses on mastery. Attributing too much to heredity or luck ("I am not talented enough" or "I was just lucky") undermines agency.
 
 **SoTA**: `current`
-- Revision criterion: Revisit if evidence shows that heredity and luck outweigh Mastery for most outcomes.
+- Revision criterion: Evidence shows that heredity and luck outweigh mastery for most outcomes.
 
 ---
 
 ## [D.059] Life Mastery vs. Applied Mastery
 
-**Definition**: **Life Mastery** is the Competency of managing your own development: choosing what to learn, allocating time, and deciding how to approach long-term goals. **Applied Mastery** is expertise in a particular Domain that helps you produce Work Products in that field.
+**Definition**: **Life mastery** is the ability to manage one's own development: choosing what to learn, how to allocate time, and how to strategize. **Applied mastery** is domain-specific expertise for producing work products in a particular field.
 
 **Distinction Test**:
-- Does this help me decide what to do next in life? (Yes → life Mastery)
-- Does this help me do a specific task better? (Yes → applied Mastery)
+- Does this help me decide what to do next in life? (Yes → life mastery)
+- Does this help me do a specific task better? (Yes → applied mastery)
 
 | Life Mastery | vs. | Applied Mastery |
 |-------------|-----|----------------|
-| Platform for directing development | | Expertise applied within a Domain |
-| Self-development Practices | | Professional Skills |
-| Transfers across Domains | | Specific to a Domain |
+| Platform (meta-level) | | Application (domain level) |
+| Self-development practices | | Professional skills |
+| Transfers across domains | | Applies in a specific domain |
 | Develops slowly and compounds | | Can develop more quickly |
 
-**Typical Confusion**: "I will focus on professional Skills and life will sort itself out" (applied Mastery without life Mastery leaves a career Trajectory to chance).
+**Typical Confusion**: "I will focus on professional skills and life will sort itself out" (applied mastery without life mastery leaves the career trajectory to chance).
 
-**Why It Matters**: This Pack describes the characteristics of life Mastery. Domain-specific Packs describe applied Mastery. Investing only in applied Mastery is like building applications without an operating system.
+**Why It Matters**: This pack describes characteristics of life mastery. Domain-specific packs describe applied mastery. Investing only in applied mastery is like building applications without an operating system.
 
 **Related Items**:
 - Distinction: [D.033](#d033-individual-practice-mastery-vs-self-development-mastery-aggregate)
 
 **SoTA**: `current`
-- Revision criterion: Revisit if life Mastery proves unnecessary when AI handles decisions about what to learn and do.
+- Revision criterion: Life mastery proves unnecessary when AI handles decisions about development.
 
 ---
 
 ## [D.060] Task vs. Problem
 
-**Definition**: A **task** is a situation in which the agent knows the Method for solving it and can estimate the effort. A **Problem** is a situation in which the agent lacks the Mastery to formulate an approach.
+**Definition**: A **task** is something the agent knows how to do and can estimate the effort for. A **problem** is a situation where the agent lacks the mastery to formulate an approach.
 
 **Distinction Test**:
-- Can you name the Method and estimate how long it takes? (Yes → task)
-- Are you stuck without knowing where to start? (Yes → Problem)
+- Can you name the method and estimate how many hours you need? (Yes → task)
+- Are you stuck because you do not know where to start? (Yes → problem)
 
 | Task | vs. | Problem |
-|-----------------|-----|-------------------|
-| A known Method exists | | The agent knows no suitable Method |
-| The agent can estimate the effort | | The agent cannot estimate the effort |
+|------|-----|---------|
+| Has a known method | | No known method |
+| Effort can be estimated | | Effort is unknown |
 | Requires execution | | Requires learning first |
-| Uses applied Mastery | | Uses life Mastery |
+| Uses applied mastery | | Uses life mastery |
 
-**Typical Confusion**: Treating Problems as tasks and trying harder instead of first acquiring the necessary Knowledge.
+**Typical Confusion**: Treating a problem as a task and trying to push through before acquiring the necessary knowledge.
 
-**Why It Matters**: When the Creator faces a Problem rather than a task, the next step is to learn, not execute. This determines whether to invest time in learning or spend it on execution.
+**Why It Matters**: When a creator faces a problem rather than a task, the next step is to learn, not to execute. This distinction determines whether the creator needs to invest time in learning or spend time on execution.
 
 **Related Items**:
 - Distinction: [D.016](#d016-invested-time-vs-spent-time)
 
 **SoTA**: `current`
-- Revision criterion: Revisit if AI assistance gives the agent a usable approach in every situation and removes the need for this Distinction.
+- Revision criterion: AI assistance makes every situation solvable with a known method.
 
 ---
 
 ## [D.061] Automatic Attention (S1) vs. Conceptual Attention (S2)
 
-**Definition**: **Automatic attention** is the default, fast-thinking mode (System 1). Salience, Emotion, and habit direct it. **Conceptual attention** is the slow-thinking mode (System 2). The agent directs it deliberately through concepts such as Role, Method, and Work Product.
+**Definition**: **Automatic attention** is the default mode of fast thinking (System 1). Salience, emotion, and habit direct it. **Conceptual attention** is a mode of slow thinking (System 2). The agent deliberately directs it using concepts such as role, method, and work product.
 
 **Distinction Test**:
-- Am I attending to whatever grabbed my attention? (Yes → automatic attention, S1)
-- Am I using a concept to focus on something I deliberately chose? (Yes → conceptual attention, S2)
-- Do I have to *remember* the action or *make myself* do it? (Yes → S2; the action is not yet automatic.) In S1, the action runs on its own. The effort of remembering is itself a sign of S2.
+- Am I attending to what grabs my attention? (Yes → S1 automatic)
+- Am I using a concept to focus on something I deliberately chose? (Yes → S2 conceptual)
+- The "must not forget" test: Do I need to *remember* the action or *make myself* do it? (Yes → S2; the action is new and not yet automatic.) In S1, there is nothing to remember: the action runs by itself. The effort of recalling the action is a sign of S2.
 
 | Automatic Attention (S1) | vs. | Conceptual Attention (S2) |
 |-------------------------|-----|--------------------------|
-| Default and effortless | | Deliberate and effortful |
-| Follows salience and Emotion | | Follows chosen concepts |
-| Does not rely on sustained deliberate effort | | Limited by cognitive resources |
-| Produces habitual behavior | | Produces conscious choices |
-| Runs on its own | | Requires the agent to remember to act |
+| Default, effortless | | Deliberate, effortful |
+| Driven by salience or emotion | | Directed by chosen concepts |
+| Unlimited endurance | | Limited by cognitive resources |
+| Produces habitual behavior | | Produces deliberate choices |
+| Runs by itself, with nothing to remember | | Requires remembering |
 
-**Everyday markers**: You may not remember *how* you checked the rearview mirror while driving: S1 handled it. You may still need to remind yourself to start a self-development slot or drink water after waking: these actions remain on S2. When the effort of remembering disappears, the action has moved from S2 to S1 (compilation, PD.FORM.042; HD "Automaticity ≠ Attention").
+**Everyday markers**: A driver may not recall *how* they checked the rear-view mirror because the action runs in S1. A self-development slot or drinking water after waking still requires a conscious reminder until it becomes automatic. When the "must not forget" effort disappears, the action moves from S2 to S1 (compilation, PD.FORM.042; HD "Automaticity ≠ Attention").
 
-**Typical Confusion**: "I am paying attention" when you are actually on autopilot. Feeling focused does not mean you are directing attention through concepts.
+**Typical Confusion**: "I am paying attention" when actually on autopilot (feeling focused without using concepts to direct attention).
 
-**Why It Matters**: Composure lets you engage S2 conceptual attention when you need to stop and reconsider. The entry ritual (PD.PRINC.020) helps you switch from S1 to S2.
+**Why It Matters**: Composure means engaging S2 conceptual attention at critical moments when the agent needs to pause. The entry ritual (PRINC.020) helps the agent switch from S1 to S2.
 
 **Related Items**:
 - Distinction: [D.054](#d054-composure-vs-concentration)
-- Principle: PD.PRINC.020 (Entry Ritual)
+- Principle: PRINC.020 (Entry Ritual)
 
 **SoTA**: `current`
-- Revision criterion: Revisit if another theory supersedes dual-process theory.
+- Revision criterion: Another theory supersedes dual-process theory.
 
 ---
 
 ## [D.062] Conscious vs. Unconscious Dissatisfaction
 
-**Definition**: **Unconscious Dissatisfaction** shows up as anxiety, apathy, or irritation. The agent senses that something is wrong but cannot name it. To make a **conscious Dissatisfaction** explicit, the agent uses Thinking in Writing to frame a testable hypothesis about the gap between the current and desired states.
+**Definition**: **Unconscious dissatisfaction** appears as anxiety, apathy, irritation, or other emotions that signal an unnamed gap. The agent feels that something is wrong but cannot say why. The agent uses thinking in writing to turn **conscious dissatisfaction** into a testable hypothesis about the gap between the current and desired states.
 
 **Distinction Test**:
 - Can you write down exactly what is wrong and what would fix it? (Yes → conscious; No → unconscious)
 
 | Unconscious Dissatisfaction | vs. | Conscious Dissatisfaction |
 |---------------------------|-----|--------------------------|
-| Feels like a diffuse Emotion | | Names a specific gap |
-| Does not yet suggest an action | | Can become a project |
+| Feels like a diffuse emotion | | Identifies a specific gap |
+| Does not yet support action | | Can become a project |
 | Produces anxiety or apathy | | Produces motivation |
-| Requires Thinking in Writing | | Ready for Strategizing |
+| Requires thinking in writing | | Ready for strategizing |
 
-**Typical Confusion**: Trying to solve an unconscious Dissatisfaction through action before naming what is wrong.
+**Typical Confusion**: Trying to resolve an unconscious dissatisfaction through action before naming what is wrong.
 
-**Why It Matters**: Strategizing (PD.METHOD.008) takes conscious Dissatisfactions as input. Use Thinking in Writing (PD.METHOD.004) first to make unconscious Dissatisfactions specific enough to act on.
+**Why It Matters**: Strategizing (METHOD.008) takes conscious dissatisfactions as input. Use thinking in writing (METHOD.004) to articulate unconscious dissatisfactions before acting on them.
 
 **Related Items**:
-- Method: [Strategizing (PD.METHOD.008)](../03-methods/PD.METHOD.008-strategizing.md)
-- Method: [Thinking in Writing (PD.METHOD.004)](../03-methods/PD.METHOD.004-thinking-in-writing.md)
+- Method: [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md)
+- Method: [PD.METHOD.004](../03-methods/PD.METHOD.004-thinking-in-writing.md)
 
 **SoTA**: `current`
-- Revision criterion: Revisit if evidence shows that every Dissatisfaction is at least partly conscious.
+- Revision criterion: All dissatisfactions prove to be at least partially conscious.
 
 ---
 
 ## [D.063] Dissatisfaction vs. Need (Maslow)
 
-**Definition**: **Dissatisfaction** is the agent's sense that something is wrong or that the current state falls short of the desired state. It does not depend on a hierarchy. A **Need**, in Maslow's model, is a Requirement ranked in a fixed hierarchy. This Pack uses "Dissatisfaction" to distinguish it from a Stakeholder's Need in Systems Thinking.
+**Definition**: **Dissatisfaction** is the agent's sense that something is wrong, regardless of any hierarchy. A **need**, in Maslow's sense, is a requirement ranked in a fixed hierarchy. This domain uses "dissatisfaction" to avoid confusion with the systems thinking use of "need" for a stakeholder requirement.
 
 **Distinction Test**:
-- Does this occupy a ranked level in a hierarchy? (Yes → Need in Maslow's sense)
-- Does this describe a gap between current and desired states regardless of any hierarchy? (Yes → Dissatisfaction)
+- Does this occupy a ranked position in a hierarchy? (Yes → Maslow's need)
+- Does this describe a gap between the current and desired states, regardless of rank? (Yes → dissatisfaction)
 
 | Dissatisfaction | vs. | Need (Maslow) |
 |----------------|-----|--------------|
 | Detects a gap at any level | | Has a rank in a hierarchy |
-| Can be addressed through Strategizing | | Lower levels come first |
-| Characteristic of the agent | | Part of a universal model of human behavior |
+| Can be addressed through strategizing | | Follows a sequence, starting with lower needs |
+| Agent characteristic | | Universal human model |
 
-**Typical Confusion**: "I need to satisfy basic needs before pursuing self-development" (you can address Dissatisfactions at different levels at the same time).
+**Typical Confusion**: "I need to satisfy basic needs before pursuing self-development" (the agent can process dissatisfactions at any level at the same time).
 
-**Why It Matters**: Using "Dissatisfaction" avoids assuming that lower levels always come first. It also prevents confusion with Stakeholder Needs in systems engineering.
+**Why It Matters**: Using "dissatisfaction" avoids assuming a hierarchy and keeps the term distinct from stakeholder needs in systems engineering.
 
 **Related Items**:
-- Work Product: [Dissatisfaction List (PD.WP.005)](../04-work-products/PD.WP.005-dissatisfaction-list.md)
+- Work Product: [PD.WP.005](../04-work-products/PD.WP.005-dissatisfaction-list.md)
 
 **SoTA**: `current`
-- Revision criterion: Revisit if evidence confirms that Maslow's hierarchy works in a fixed sequence.
+- Revision criterion: Evidence confirms Maslow's hierarchy and its fixed sequence.
 
 ---
 
 ## [D.064] Emotion vs. Feeling vs. Sensation
 
-**Definition**: These three forms of experience differ in nature, duration, and awareness. **Sensation** is physiological and immediate, with low awareness, as in cold or hunger. **Emotion** is psychophysiological and short-lived, with partial awareness, as in anger or joy. **Feeling** is psychological and long-lasting, with full awareness, as in love, guilt, or chronic anxiety.
+**Definition**: Three levels of affective experience differ in nature, duration, and awareness. A **sensation** is physiological and immediate, with little awareness, such as cold or hunger. An **emotion** is psychophysiological and short-lived, with partial awareness, such as anger or joy. A **feeling** is psychological, long-lasting, and fully conscious, such as love, guilt, or chronic anxiety.
 
 **Distinction Test**:
 - Is this purely bodily? (Yes → sensation)
-- Is this brief and reactive? (Yes → Emotion)
-- Does this persist, and can you reflect on it? (Yes → Feeling)
+- Is this brief and reactive? (Yes → emotion)
+- Does this persist, and can you reflect on it? (Yes → feeling)
 
 | Sensation | vs. | Emotion | vs. | Feeling |
 |-----------|-----|---------|-----|---------|
@@ -1924,239 +1925,239 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 | Immediate | | Minutes to hours | | Days to years |
 | Low awareness | | Partial awareness | | Full awareness |
 
-**Typical Confusion**: "I feel angry" (in this model, anger is an Emotion; persistent frustration may be the underlying Feeling).
+**Typical Confusion**: "I feel angry" (anger is an emotion in this distinction; chronic frustration may be the underlying feeling).
 
-**Why It Matters**: Emotional stability (PD.CHR.002) calls for different responses at each level. Address sensations through physical regulation, such as sleep or food. Address Emotions through Composure and deliberate pauses. Address Feelings through Thinking in Writing and Strategizing.
+**Why It Matters**: Emotional stability (CHR.002) works differently at each level. Sensations require physical regulation, such as sleep and food. Emotions require composure, including knowing when to pause. Feelings require thinking in writing and strategizing.
 
 **SoTA**: `current`
-- Revision criterion: Revisit if neuroscience explains all three through a single mechanism.
+- Revision criterion: Neuroscience shows that all three share one mechanism.
 
 ---
 
 ## [D.065] Motivation vs. Intention
 
-**Definition**: **Motivation** is a general desire for change rooted in Dissatisfactions. An **intention** gives that desire a clear goal, an action plan, and resources.
+**Definition**: **Motivation** is a general drive rooted in dissatisfactions: a desire for something to change. **Intention** gives that drive a clear goal, an action plan, and a commitment of resources.
 
 **Distinction Test**:
-- Is there a plan with specific actions and deadlines? (Yes → intention; No → motivation alone)
+- Is there a plan with specific actions and deadlines? (Yes → intention; No → motivation only)
 
 | Motivation | vs. | Intention |
 |-----------|-----|----------|
-| General desire | | Specific plan |
+| General drive | | Specific plan |
 | "I want to change" | | "I will do X by Y" |
-| Based on Dissatisfaction | | Based on strategy |
-| Necessary but not sufficient | | Specific enough to act on |
+| Based on dissatisfaction | | Based on strategy |
+| Necessary but not sufficient | | Sufficient for action |
 
-**Typical Confusion**: "I am very motivated!" without a concrete plan (motivation without intention does not produce results).
+**Typical Confusion**: "I am very motivated!" without a concrete plan (motivation without intention produces no results).
 
-**Why It Matters**: Strategizing (PD.METHOD.008) turns motivations into intentions. Planning (PD.METHOD.009) makes intentions executable. Without these steps, motivation dissipates.
+**Why It Matters**: Strategizing (METHOD.008) turns motivation into intention. Planning (METHOD.009) makes intentions executable. Without these steps, motivation fades.
 
 **SoTA**: `current`
-- Revision criterion: Revisit if motivation alone proves sufficient for sustained action.
+- Revision criterion: Motivation alone proves sufficient for sustained action.
 
 ---
 
 ## [D.066] Direct Pleasure vs. Pleasure Through System Creation
 
-**Definition**: **Direct pleasure** comes from immediate personal gratification, such as food, entertainment, or recognition. **Pleasure through System creation** requires investment in Mastery. It comes from seeing a System work for others and provides deeper, more lasting satisfaction.
+**Definition**: These are two ways to experience satisfaction. **Direct pleasure** provides immediate personal gratification, such as food, entertainment, or recognition. **Pleasure through system creation** requires investing in mastery but produces deeper, more lasting satisfaction from seeing a system work for others.
 
 **Distinction Test**:
 - Does this satisfy me directly? (Yes → direct pleasure)
-- Does it satisfy me because a System I created serves others? (Yes → pleasure through System creation)
+- Does satisfaction come from seeing a system I create serve others? (Yes → pleasure through system creation)
 
 | Direct Pleasure | vs. | Pleasure Through System Creation |
 |----------------|-----|--------------------------------|
-| Immediate | | Delayed because it requires Mastery |
+| Immediate | | Delayed (requires mastery) |
 | Low effort | | High effort |
 | Diminishing returns | | Compounding returns |
 | Consumer mode | | Creator mode |
 
-**Typical Confusion**: Optimizing life for direct pleasure and wondering why it feels empty (the hedonic treadmill versus finding fulfillment in meaningful activity).
+**Typical Confusion**: Organizing life around direct pleasure and wondering why it feels empty (the hedonic treadmill versus a life organized around meaningful activity).
 
-**Why It Matters**: Over the Creator's Trajectory (PD.FORM.087), pleasure increasingly comes from creating Systems rather than immediate gratification. This shift helps identify the person's development stage.
+**Why It Matters**: The creator trajectory (FORM.087) shifts from direct pleasure toward pleasure through system creation. This shift indicates the stage of development.
 
 **SoTA**: `current`
-- Revision criterion: Revisit if direct pleasure and pleasure through System creation prove neurologically identical.
+- Revision criterion: Direct pleasure and pleasure through system creation prove neurologically identical.
 
 ---
 
 ## [D.067] Brain Computational Power vs. Computation Speed
 
-**Definition**: **Computational power** is the brain's raw capacity. This model treats it as largely genetic and only slightly improvable. **Computation speed** depends on the theories, Methods, and mental models the person uses. Training and exocortex use can increase it substantially.
+**Definition**: **Computational power** is the brain's raw capacity. It is largely genetic and can improve slightly. **Computation speed** depends on the theories, methods, and mental models the agent uses. Training and use of the exocortex can improve it substantially.
 
 **Distinction Test**:
 - Is this about the brain's raw capacity? (Yes → power)
-- Is this about how quickly the brain solves a particular class of Problems? (Yes → speed, which depends on the Methods it uses)
+- Is this about how quickly the brain solves a specific kind of problem? (Yes → speed, which depends on the methods available)
 
 | Computational Power | vs. | Computation Speed |
 |--------------------|-----|-------------------|
-| Hardware analogy: largely genetic | | Software analogy: procedures learned through training |
+| Hardware (largely genetic) | | Software (learned methods) |
 | Can improve slightly | | Can improve substantially |
-| Challenging study acts as a "mental barbell" | | Learning the right theories improves speed |
+| Improves with the "mental barbell" | | Improves with the right theories |
 | General capacity | | Domain-specific throughput |
 
-**Typical Confusion**: "I am not smart enough" (mistaking slow performance on unfamiliar Problems for low capacity rather than a lack of suitable Methods).
+**Typical Confusion**: "I am not smart enough" (mistaking low speed on unfamiliar problems for low computational power, when the right methods may help).
 
-**Why It Matters**: Self-development primarily improves computation speed by building on transdisciplinary theories. Studying complex Disciplines also slightly improves computational power, an effect described as the "mental barbell."
+**Why It Matters**: Self-development primarily improves computation speed by teaching transdisciplinary theories. Studying complex disciplines also improves computational power slightly through the "mental barbell" effect.
 
 **SoTA**: `current`
-- Revision criterion: Revisit if neuroscience shows that computational power and speed reflect the same mechanism.
+- Revision criterion: Neuroscience shows that power and speed are the same mechanism.
 
 ---
 
 ## [D.068] Role Mastery vs. Applied Mastery
 
-**Definition**: **Role Mastery** is the transferable ability to identify and enter a Role, switch between Roles, and reach a state of flow in a Role. It is part of the general intellect. **Applied Mastery** is the Domain-specific Skill that determines Work Product quality within a particular Role.
+**Definition**: **Role mastery** is the transferable ability to identify roles, enter them, switch between them, and reach flow in any role. It is part of the general intellect. **Applied mastery** is the domain-specific skill that determines the quality of work products in a particular role.
 
 **Distinction Test**:
-- Does this help me switch Roles effectively? (Yes → Role Mastery)
-- Does this help me produce better work in a specific Domain? (Yes → applied Mastery)
+- Does this help me switch between roles effectively? (Yes → role mastery)
+- Does this help me produce better work in a specific domain? (Yes → applied mastery)
 
 | Role Mastery | vs. | Applied Mastery |
 |-------------|-----|----------------|
-| Transfers across Domains | | Specific to a Domain |
-| Part of the Intelligence Stack | | Part of professional Skill |
-| Develops through self-development | | Develops through Domain Practice |
-| Helps identify and enter a Role | | Improves Work Product quality |
+| Transfers across domains | | Applies in a specific domain |
+| Part of the intelligence stack | | Part of professional skill |
+| Develops through self-development | | Develops through practice |
+| Helps identify and enter roles | | Improves work product quality |
 
-**Typical Confusion**: "I am a great engineer but terrible at meetings" (high applied Mastery but low Role Mastery: difficulty switching from engineer to communicator).
+**Typical Confusion**: "I am a good engineer but terrible at meetings" (high applied mastery does not guarantee the ability to switch from the engineer role to the communicator role).
 
-**Why It Matters**: Role Mastery helps the agent manage how they work, as life Mastery does (D.059). Applied Mastery helps them do the work itself. Self-development Practices primarily develop Role Mastery, while Domain Practice develops applied Mastery.
+**Why It Matters**: Role mastery helps the agent work across roles, like life mastery (D.059). Applied mastery helps the agent do work within a role. Self-development practices primarily develop role mastery; domain practice develops applied mastery.
 
 **Related Items**:
 - Distinction: [D.059](#d059-life-mastery-vs-applied-mastery)
 - Distinction: [D.002](#d002-role-vs-person)
 
 **SoTA**: `current`
-- Revision criterion: Revisit if AI makes switching Roles automatic.
+- Revision criterion: AI augmentation makes switching between roles automatic.
 
 ---
 
 ## [D.069] Stop-Moment vs. Automatic Action
 
-**Definition**: **Automatic action** is habitual behavior driven by fast thinking (S1). A **stop-moment** is a deliberate pause that uses slow thinking (S2) to analyze the situation, choose a Role, and select a Method. It is the basic unit of composure.
+**Definition**: **Automatic action** is habit-driven behavior that relies on fast thinking (S1). A **stop-moment** is a deliberate pause that uses slow thinking (S2) to analyze the situation, choose a role, and select a method. It is the basic unit of composure.
 
 **Distinction Test**:
 - Am I acting on autopilot? (Yes → automatic action)
-- Did I pause to check whether I have the right Role, Method, and Priority? (Yes → stop-moment)
+- Did I pause to check whether I have the right role, method, and priority? (Yes → stop-moment)
 
 | Stop-Moment | vs. | Automatic Action |
 |------------|-----|-----------------|
 | Deliberate S2 pause | | Default S1 flow |
-| Requires cognitive energy | | Uses little cognitive energy |
+| Requires cognitive energy | | Conserves cognitive energy |
 | Enables conscious choice | | Follows established patterns |
-| Limited number per day | | No comparable daily limit |
+| Limited per day | | No daily limit |
 
-**Typical Confusion**: Treating any S1 → S2 transition as a stop-moment. A stop-moment requires directing attention to the relevant concepts, not just noticing something.
+**Typical Confusion**: Treating any shift from S1 to S2 as a stop-moment. A stop-moment requires you to direct your attention using concepts, not just notice something.
 
-**Why It Matters**: Stop-moments let you interrupt old patterns and establish new practices. The entry ritual (PRINC.020) creates a structured stop-moment.
+**Why It Matters**: Small, deliberate pauses make self-development possible. Without them, you cannot establish new practices. The entry ritual (PRINC.020) provides a structured stop-moment.
 
 **Related Items**:
 - Distinction: [D.061](#d061-automatic-attention-s1-vs-conceptual-attention-s2)
 - Principle: PRINC.020 (Entry Ritual)
 
 **SoTA**: `current`
-- Revision criterion: Evidence that people can develop composure without conscious stop-moments
+- Revision criterion: Evidence that people can develop composure without deliberate stop-moments
 
 ---
 
 ## [D.070] Activity Outlook vs. Professional Mastery
 
-**Definition**: **Activity outlook** is breadth of Knowledge about a Domain: how its Roles, Methods, Systems, and Stakeholders fit together. **Professional mastery** is depth of Skill in specific Methods within that Domain.
+**Definition**: **Activity outlook** is a broad understanding of how a domain is structured: its roles, methods, systems, and stakeholders. **Professional mastery** is the ability to apply specific methods well within that domain.
 
 **Distinction Test**:
-- Can I name the Roles, Methods, and Work Products in this Domain? (Yes → activity outlook)
-- Can I produce high-quality Work Products using specific Methods? (Yes → professional mastery)
+- Can I name the roles, methods, and work products in this domain? (Yes → activity outlook)
+- Can I produce high-quality work products using specific methods? (Yes → professional mastery)
 
 | Activity Outlook | vs. | Professional Mastery |
 |-----------------|-----|---------------------|
-| Breadth: map of the Domain | | Depth: execution of Methods |
+| Breadth: a map of the domain | | Depth: the ability to apply methods |
 | "I know who does what" | | "I can do this well" |
-| Helps identify Roles | | Helps create Work Products |
-| Grows through study | | Grows through Practice |
+| Helps identify roles | | Helps create work products |
+| Grows through study | | Grows through practice |
 
-**Typical Confusion**: "I know a lot about this field." The person can describe the work but cannot produce the Work Products.
+**Typical Confusion**: "I know a lot about this field." Someone with activity outlook but no professional mastery can describe the work but cannot produce the results.
 
-**Why It Matters**: Career development requires both. Activity outlook helps you decide which Roles to develop. Professional mastery helps you perform those Roles well.
+**Why It Matters**: Career development requires both. Activity outlook helps you decide which roles to develop. Professional mastery helps you perform those roles well.
 
 **SoTA**: `current`
-- Revision criterion: Evidence that instant access to Domain Knowledge through AI removes the need to develop activity outlook
+- Revision criterion: Evidence that instant access to domain knowledge through AI removes the need to develop activity outlook
 
 ---
 
 ## [D.071] Professional Growth vs. Positional Growth
 
-**Definition**: **Professional growth** means deepening Mastery in the same Role and handling more complex tasks. **Positional growth** means moving into positions that require new Roles and grant broader authority.
+**Definition**: **Professional growth** means deepening mastery in the same role so you can handle more complex tasks. **Positional growth** means moving into positions that require new roles and grant broader authority.
 
 **Distinction Test**:
-- Do I perform the same Role but handle harder problems? (Yes → professional growth)
-- Do I take on new Roles with new responsibilities? (Yes → positional growth)
+- Am I performing the same role but handling harder problems? (Yes → professional growth)
+- Am I taking on new roles and responsibilities? (Yes → positional growth)
 
 | Professional Growth | vs. | Positional Growth |
 |--------------------|-----|------------------|
-| Same Role, harder tasks | | New Roles, broader authority |
-| Depth of Mastery | | Breadth of Roles |
+| Same role, harder tasks | | New roles, broader authority |
+| Depth of mastery | | Breadth of roles |
 | Specialist track | | Management or leadership track |
 | Measured by task complexity | | Measured by scope of responsibility |
 
-**Typical Confusion**: "I got promoted, so I grew." Positional growth without professional growth in the new Role leads to the Careerist Trap.
+**Typical Confusion**: "I got promoted, so I grew." Positional growth without professional growth in the new role leads to the careerist trap.
 
-**Why It Matters**: Development works best when both dimensions grow. Professional growth without positional growth leads to stagnation. Positional growth without professional growth leads to the Peter Principle.
+**Why It Matters**: Effective development combines both. Professional growth without positional growth can lead to stagnation. Positional growth without professional growth leads to the Peter Principle.
 
 **SoTA**: `current`
-- Revision criterion: Flat organizational structures eliminate organizational hierarchies
+- Revision criterion: Flat structures replace organizational hierarchies
 
 ---
 
 ## [D.072] Person's Emotions vs. Emotions from Role Execution
 
-**Definition**: Emotions have two sources during Role execution. **Person's emotions** arise from a state the person brings to the Role, such as anxiety about personal problems or irritability from fatigue. **Emotions from role execution** arise from the work itself, such as satisfaction with quality work or frustration with a blocker.
+**Definition**: Emotions during role performance come from two sources. **A person's emotions** come from a pre-existing state, such as anxiety about a personal problem or irritability from fatigue. They should not spill over into the role. **Emotions from role execution** arise from doing the work, such as satisfaction with a good result or frustration with an obstacle.
 
 **Distinction Test**:
-- Would I feel this way regardless of which Role I perform? (Yes → person's emotions)
-- Does this Feeling arise specifically from the work in this Role? (Yes → emotions from Role execution)
+- Would I feel this way regardless of which role I perform? (Yes → person's emotions)
+- Does this emotion arise specifically from the work in this role? (Yes → emotions from role execution)
 
 | Person's Emotions | vs. | Emotions from Role Execution |
 |------------------|-----|------------------------------|
-| Arise from a pre-existing state | | Arise from work |
-| Independent of the Role | | Specific to the current Role |
-| Should not spill into Role behavior | | Provide useful feedback |
-| Managed through leisure and composure | | Managed through Role mastery |
+| Come from a pre-existing state | | Arise from the work |
+| Independent of the role | | Specific to the current role |
+| Should not spill over into the role | | Provide useful feedback |
+| Managed through leisure and composure | | Managed through role mastery |
 
-**Typical Confusion**: Blaming a meeting for your irritability when you brought that irritability into the meeting.
+**Typical Confusion**: Feeling irritable in a meeting and blaming the meeting, even though you brought the irritation into the role.
 
-**Why It Matters**: Role mastery includes separating personal Emotions from Role behavior, like an actor who leaves personal problems offstage. Stop-moments and conceptual attention help develop this Skill.
+**Why It Matters**: Role mastery means keeping personal emotions from driving role behavior, much as an actor keeps personal problems offstage. Stop-moments and conceptual attention help you practice this separation.
 
 **Related Items**:
 - Distinction: [D.068](#d068-role-mastery-vs-applied-mastery)
 - Distinction: [D.069](#d069-stop-moment-vs-automatic-action)
 
 **SoTA**: `current`
-- Revision criterion: Evidence that completely compartmentalizing Emotions harms well-being
+- Revision criterion: Evidence that complete emotional separation harms well-being
 
 ---
 
 ## [D.073] Logical Time (Stages) vs. Physical Time (Milestones)
 
-**Definition**: **Logical time** orders activities by the dependencies in a Method: what has to follow what. **Physical time** orders activities on a calendar: what happens on which day or week.
+**Definition**: **Logical time** orders methods and activities by what must follow what. **Physical time** places activities on a calendar and specifies when they happen.
 
 **Distinction Test**:
-- Is this about the sequence required by a Method? (Yes → logical time / stages)
-- Is this about calendar dates and deadlines? (Yes → physical time / Milestones)
+- Is this about the sequence a method requires? (Yes → logical time / stages)
+- Is this about calendar dates and deadlines? (Yes → physical time / milestones)
 
 | Logical Time (Stages) | vs. | Physical Time (Milestones) |
 |----------------------|-----|---------------------------|
 | Conceptual order | | Calendar order |
 | Method sequence | | Weekly schedule |
 | "What follows what" | | "What happens when" |
-| Stages of a Practice | | Deadlines and events |
+| Stages of a practice | | Deadlines and events |
 
-**Typical Confusion**: Scheduling a learning path without understanding the Method sequence, or designing a sound sequence without putting it on the calendar.
+**Typical Confusion**: Scheduling a learning path without understanding the method sequence, or designing a sound sequence without putting it on the calendar.
 
-**Why It Matters**: Learning stages describe the Method sequence. Calendar plans commit time to it. Confusing the two leads either to carrying out steps out of order or to making plans without setting aside time.
+**Why It Matters**: Learning stages and calendar plans serve different purposes. Confusing them leads you to either follow a schedule that ignores the method or make a plan without setting aside time for it.
 
 **Related Items**:
-- Method: [Planning (PD.METHOD.009)](../03-methods/PD.METHOD.009-planning.md)
+- Method: [PD.METHOD.009](../03-methods/PD.METHOD.009-planning.md)
 - Distinction: [D.017](#d017-strategizing-vs-planning)
 
 **SoTA**: `current`
@@ -2166,75 +2167,75 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 
 ## [D.074] Task vs. Work
 
-**Definition**: A **task** states what needs doing. It comes from analysis or Strategizing. A **work** assigns a task to a specific performer and specifies six components: (1) performer, (2) deadline, (3) Role, (4) Method, (5) resources, and (6) expected Work Product.
+**Definition**: A **task** states what needs to be done. Analysis or strategizing identifies it. An **instance of work** is a task with six specified components: (1) performer, (2) deadline, (3) role, (4) method, (5) resources, and (6) expected work product.
 
 **Distinction Test**:
-- Does this state what needs doing without specifying who, when, or how? (Yes → task)
-- Does this specify all six components? (Yes → work)
+- Does this state what needs doing without specifying who does it, when, or how? (Yes → task)
+- Does it specify all six components: performer, deadline, role, method, resources, and work product? (Yes → instance of work)
 
 | Task | vs. | Work |
 |------|-----|------|
-| What needs doing | | Task with all six components |
-| Output of analysis | | Output of Planning |
-| "We need to improve Onboarding" | | "The UX designer produces wireframes by Friday using the prototyping Method and Figma" |
+| What needs doing | | A task with all six components |
+| Output of analysis | | Output of planning |
+| "We need to improve onboarding" | | "Alice, as UX designer, uses the prototyping method and Figma to produce wireframes by Friday" |
 
-**Typical Confusion**: Expecting results from a Dissatisfaction List without turning its tasks into work by specifying the performer, deadline, Method, and other components.
+**Typical Confusion**: Expecting results from a Dissatisfaction List without turning its tasks into instances of work by specifying who does them, by when, and by which method.
 
-**Why It Matters**: A task becomes work only when all six components are known. Otherwise, tasks accumulate without anyone carrying them out. Planning (PD.METHOD.009) turns tasks into work.
+**Why It Matters**: A task becomes an instance of work only when all six components are known. Otherwise, tasks accumulate without getting done. Planning specifies these components.
 
 **Related Items**:
 - Formalization: [PD.FORM.014](../02-domain-entities/formalizations/PD.FORM.014-work-formulation.md)
-- Method: [Planning (PD.METHOD.009)](../03-methods/PD.METHOD.009-planning.md)
+- Method: [PD.METHOD.009](../03-methods/PD.METHOD.009-planning.md)
 
 **SoTA**: `current`
-- Revision criterion: Evidence that performers can carry out tasks without explicit assignment of the components
+- Revision criterion: Evidence that people can execute tasks without explicitly specifying the six components
 
 ---
 
 ## [D.075] Iteration vs. Increment
 
-**Definition**: An **Iteration** repeats a cycle to test a hypothesis or refine an approximation. An **increment** is the tangible improvement to a System or to an agent's capability that results from an Iteration.
+**Definition**: An **iteration** repeats a cycle to test a hypothesis or refine a result. An **increment** is the tangible improvement that the iteration adds to the system or to the agent's capability.
 
 **Distinction Test**:
-- Is this about repeating the Practice cycle? (Yes → Iteration)
+- Is this about repeating the practice cycle? (Yes → iteration)
 - Is this about the measurable gain in capability from that cycle? (Yes → increment)
 
 | Iteration | vs. | Increment |
 |-----------|-----|-----------|
-| Repetition of a cycle | | Tangible improvement |
-| Process: repeating the cycle | | Result: gaining a capability |
-| "Another week of Practice" | | "I can now do X, which I could not do before" |
+| Repeats the cycle | | Adds a tangible improvement |
+| Process: going through the cycle again | | Product: the capability gained |
+| "Another week of practice" | | "I can now do X, which I could not do before" |
 
-**Typical Confusion**: Repeating Practice cycles without tracking gains in Skill.
+**Typical Confusion**: Repeating practice cycles without checking whether the skill improves.
 
-**Why It Matters**: Developing Mastery requires both Practice cycles and measurable gains. If you do not track gains, you only know that you repeated the cycle. This Distinction applies to both products and the Creator's Mastery.
+**Why It Matters**: Developing mastery requires both practice cycles and measurable gains. Without tracking increments, you know only that you repeated the cycle. This distinction applies to the creator's mastery as well as to products.
 
 **Related Items**:
 - Qualification: [PD.QUAL.001](../02-domain-entities/characteristics/PD.QUAL.001-qualification-system.md)
 
 **SoTA**: `current`
-- Revision criterion: Evidence that Mastery develops without Iterations
+- Revision criterion: Evidence that mastery develops without iterative cycles
 
 ---
 
 ## [D.076] Conscious Role Execution vs. Automatic Behavior
 
-**Definition**: In **conscious role execution**, you identify your Role and Method and track your Work Product. This is deliberate S2 behavior. In **automatic behavior**, you act from habit without noticing the Role or Method. This is energy-efficient S1 behavior, but you cannot deliberately improve it until you make it visible.
+**Definition**: In **conscious role execution**, you deliberately identify the role, use a known method, and track the work product. It relies on S2. In **automatic behavior**, you act out of habit without noticing the role or method. It relies on S1, saves energy, and does not improve until you make the behavior visible.
 
 **Distinction Test**:
-- Can you name your Role, the Method you use, and the Work Product you create? (Yes → conscious Role execution)
-- Do you act on autopilot? (Yes → automatic behavior)
+- Can you name the role you perform, the method you use, and the work product you create? (Yes → conscious role execution)
+- Are you acting out of habit, on autopilot? (Yes → automatic behavior)
 
 | Conscious Role Execution | vs. | Automatic Behavior |
 |-------------------------|-----|--------------------|
-| Role and Method are explicit | | Role and Method go unnoticed |
-| S2-driven and deliberate | | S1-driven and habitual |
-| Open to deliberate improvement | | Stays the same until you notice it |
-| Costs cognitive energy | | Uses little cognitive energy |
+| Role and method are visible | | Role and method are invisible |
+| Deliberate; relies on S2 | | Habitual; relies on S1 |
+| Can improve | | Does not improve until made visible |
+| Requires cognitive energy | | Conserves cognitive energy |
 
-**Typical Confusion**: Thinking you are working hard because you feel productive, even though you cannot name the Method you use.
+**Typical Confusion**: Thinking you are working hard because you feel productive, even though you cannot name the method you use.
 
-**Why It Matters**: Switch to conscious execution when you want to change your behavior. Otherwise, habits conserve attention. A stop-moment (D.069) enables the switch.
+**Why It Matters**: Switch to conscious execution when you want to change the behavior. Otherwise, automatic behavior conserves attention. A stop-moment (D.069) lets you make the switch.
 
 **Related Items**:
 - Distinction: [D.069](#d069-stop-moment-vs-automatic-action)
@@ -2247,104 +2248,104 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 
 ## [D.077] Analytical Work vs. Engineering Work (Agent's Daily Split)
 
-**Definition**: **Analytical work** produces internal Work Products, such as plans, analyses, and models for your own use. **Engineering work** produces external Work Products: Artifacts that change the physical world or that you hand to others.
+**Definition**: **Analytical work** produces internal work products, such as plans, analyses, and models for your own use. **Engineering work** produces external work products: artifacts that change the physical world or that you hand over to others.
 
 **Distinction Test**:
-- Does this Work Product stay with me for my own use? (Yes → analytical work)
-- Does this Work Product go to someone else or change something outside my own workspace? (Yes → engineering work)
+- Do I keep this work product for my own use? (Yes → analytical work)
+- Do I give this work product to someone else, or does it change something outside my own work? (Yes → engineering work)
 
 | Analytical Work | vs. | Engineering Work |
 |----------------|-----|-----------------|
-| Internal Work Products (plans, analyses) | | External Work Products (deliverables) |
-| Helps you orient yourself | | Changes something outside your own work |
+| Internal work products: plans, analyses | | External work products: deliverables |
+| Helps you decide what to do | | Changes something outside your own work |
 | Reading, planning, modeling | | Writing, building, delivering |
 
-**Typical Confusion**: "I was productive today." The entire day goes to analysis, with no external deliverables. This is the productivity illusion.
+**Typical Confusion**: "I was productive today," even though the whole day went to analysis and produced no external deliverables.
 
-**Why It Matters**: An evening Review shows how you split your time. A day of analysis can feel productive without delivering anything to others. Each evening, list the external Work Products you created that day.
+**Why It Matters**: A daily review shows the balance. A day spent entirely on analysis can feel productive without delivering anything to others. In the evening, list the external work products you created that day.
 
 **Related Items**:
-- Failure Mode: [No External Work Products (Productivity Illusion) (PD.FAIL.033)](../05-failure-modes/PD.FAIL.033-no-external-work-products.md)
-- Method: [Daily Reflective Role-Product Review (PD.METHOD.010)](../03-methods/PD.METHOD.010-daily-reflective-review.md)
+- Failure Mode: [PD.FAIL.033](../05-failure-modes/PD.FAIL.033-no-external-work-products.md)
+- Method: [PD.METHOD.010](../03-methods/PD.METHOD.010-daily-reflective-review.md)
 
 **SoTA**: `current`
-- Revision criterion: Evidence that days devoted entirely to analysis yield equally productive long-term outcomes
+- Revision criterion: Evidence that days spent entirely on analysis produce equally good long-term outcomes
 
 ---
 
 ## [D.078] Intention (Agent) vs. Preference (Role)
 
-**Definition**: **Intention** belongs to the person acting as an agent. Dissatisfaction prompts the person to choose a Role and decide what to pursue. **Preference** belongs to the Role. It describes what the Role needs from the System, regardless of who performs it.
+**Definition**: An **intention** belongs to the person acting as an agent. Dissatisfaction drives the person's choice of role and goal. A **preference** belongs to the role. It reflects the role's interests in the system, regardless of who performs it.
 
 **Distinction Test**:
 - Does this come from the person's circumstances and choices? (Yes → intention)
-- Would anyone in this Role share this interest? (Yes → preference)
+- Does this interest apply to anyone who performs the role? (Yes → preference)
 
 | Intention (Agent) | vs. | Preference (Role) |
 |------------------|-----|-------------------|
-| Belongs to the person | | Belongs to the Role |
-| "I want to grow as an engineer" | | "The engineering Role requires quality" |
-| Driven by Dissatisfaction | | Comes from the structure of the activity |
+| Belongs to the person | | Belongs to the role |
+| "I want to grow as an engineer" | | "The engineering role requires quality" |
+| Driven by dissatisfaction | | Follows from how the activity is structured |
 | Personal characteristic | | Role characteristic |
 
-**Typical Confusion**: Expecting a Role to want things or expecting a person to act only on motives that come from the Role. People have intentions; Roles have preferences.
+**Typical Confusion**: Expecting a role to want something personally, or expecting a person to act only on the interests of their role.
 
-**Why It Matters**: Confusing personal intentions with Role preferences can lead you to use Role authority for personal goals or to expect personal commitment simply because someone holds a Role.
+**Why It Matters**: An agent's intention to act is personal. A role's preference follows from its structure. Confusing the two can lead people to use role authority for personal goals or to expect a role description to secure personal commitment.
 
 **Related Items**:
 - Distinction: [D.049](#d049-role-interest-vs-personal-dissatisfaction)
 - Distinction: [D.002](#d002-role-vs-person)
 
 **SoTA**: `current`
-- Revision criterion: Evidence that personal intentions and Role preferences cannot be separated
+- Revision criterion: Evidence that personal intentions and role preferences cannot be separated
 
 ---
 
 ## [D.079] Position vs. Role
 
-**Definition**: A **position** is an assigned place in an organization. It comes with obligations, rights, and authority over resources such as money, people, and time. A **Role** is a pattern of behavior that requires Mastery of specific Methods. It describes what the person actually does.
+**Definition**: A **position** is a formal place in an organization. It comes with obligations, rights, and authority over resources such as money, staff, and time. A **role** describes what a person does and which methods they must master to do it.
 
 **Distinction Test**:
-- Does this come with formal authority over resources? (Yes → position)
-- Does this describe a pattern of behavior that uses specific Methods? (Yes → Role)
+- Does this grant formal authority over resources? (Yes → position)
+- Does this describe a pattern of behavior that uses specific methods? (Yes → role)
 
 | Position | vs. | Role |
-|----------|-----|------|
-| Assigned place in an organization | | Pattern of behavior |
-| Obligations and rights | | Methods and Work Products |
-| Grants control over resources | | Requires Mastery of Methods |
-| "CTO" | | "Architect," "People Manager," "Strategist" |
+|---------------------|-----|------|
+| Formal place in an organization | | Pattern of behavior |
+| Obligations and rights | | Methods and work products |
+| Grants control over resources | | Requires mastery of methods |
+| "CTO" | | "Architect", "People Manager", "Strategist" |
 
-**Typical Confusion**: Equating promotion with Mastery in new Roles. A manager who takes over every Role prevents team members from exercising their Mastery.
+**Typical Confusion**: Treating promotion as proof of mastery in new roles. A manager who takes over every role prevents team members from exercising their own mastery.
 
-**Why It Matters**: Positional growth grants authority over resources and lets you take on more Roles. Professional growth develops the Mastery you need to perform those Roles well. You need both.
+**Why It Matters**: Positional growth gives you authority to take on more roles and control more resources. Professional growth gives you the mastery to perform those roles well. You need both.
 
 **Related Items**:
 - Distinction: [D.071](#d071-professional-growth-vs-positional-growth)
 
 **SoTA**: `current`
-- Revision criterion: Evidence that positions and Roles converge in flat organizations
+- Revision criterion: Evidence that positions and roles converge in flat organizations
 
 ---
 
 ## [D.080] Voluntary Regulation vs. Involuntary Regulation (Body)
 
-**Definition**: **Voluntary regulation** is conscious, even control of bodily effort. You can assess its quality through measures such as uniformity, continuity, and consistency of force. **Involuntary regulation** uses automatic patterns in the nervous system to respond to context without conscious control. These patterns can weaken, respond late, or persist when they are no longer useful.
+**Definition**: **Voluntary regulation** is conscious, steady control of bodily effort. You can assess it by measures such as uniformity, continuity, and even force. **Involuntary regulation** relies on automatic patterns in the nervous system. These patterns respond to context without conscious control. They can fade, lag, or get stuck.
 
 **Distinction Test**:
 - Am I consciously choosing how much effort to use and how to distribute it? (Yes → voluntary regulation)
-- Does my body respond automatically through habit or training? (Yes → involuntary regulation)
+- Does my body respond automatically based on habit or training? (Yes → involuntary regulation)
 
 | Voluntary Regulation | vs. | Involuntary Regulation |
 |---------------------|-----|----------------------|
 | Conscious control | | Automatic patterns |
-| Assessed using five measures of uniformity | | Assessed by outcome alone |
-| Improves through Practice | | Changes slowly through repetition |
-| Uses attention | | Saves attention |
+| Assessed against five measures of uniformity | | Assessed only by the outcome |
+| Improves through practice | | Changes slowly through repetition |
+| Requires attention | | Conserves attention |
 
-**Typical Confusion**: Equating good posture with conscious effort. Sustainable posture depends on automatic patterns that develop through deliberate Practice.
+**Typical Confusion**: Assuming that good posture requires constant conscious effort. Sustainable posture relies on automatic patterns that develop through deliberate practice.
 
-**Why It Matters**: The Creator uses two control loops: conscious control and automatic control by the nervous system. Bodily self-regulation (CHR.003, CHR.004) requires deliberate actions to become reliable automatic patterns. This is the bodily counterpart of D.076 (Conscious Role Execution vs. Automatic Behavior).
+**Why It Matters**: The creator uses two control loops: what they manage consciously and what their nervous system handles by habit. Bodily self-regulation (CHR.003, CHR.004) turns deliberate regulation into reliable automatic patterns. This is the bodily counterpart of D.076 (Conscious Role Execution vs. Automatic Behavior).
 
 **Related Items**:
 - Distinction: [D.076](#d076-conscious-role-execution-vs-automatic-behavior)
@@ -2352,201 +2353,201 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 - Characteristic: [PD.CHR.004](../02-domain-entities/characteristics/PD.CHR.004-bodily-self-regulation.md)
 
 **SoTA**: `current`
-- Revision criterion: Evidence that voluntary and involuntary regulation cannot be separated in bodily Practice
+- Revision criterion: Evidence that voluntary and involuntary regulation cannot be separated in bodily practice
 
 ---
 
 ## [D.081] Habitual Effort vs. Sufficient Effort vs. Necessary Effort
 
-**Definition**: **Habitual effort** is the default level of effort, which is often excessive. **Sufficient effort** is the minimum that keeps the task functioning as intended. **Necessary effort** is the absolute minimum at which you still retain control.
+**Definition**: These are three levels of effort. **Habitual effort** is the level you use by default, often more than you need. **Sufficient effort** is just enough to maintain function. **Necessary effort** is the bare minimum below which you lose control.
 
 **Distinction Test**:
-- Am I using the level of effort I always use? (Yes → habitual, likely excessive)
-- Am I using only what this task requires? (Yes → sufficient)
-- Am I at the lowest level of effort at which I still have control? (Yes → necessary)
+- Am I using my usual level of effort? (Yes → habitual, likely excessive)
+- Am I using just enough for this task? (Yes → sufficient)
+- Is this the bare minimum before I lose control? (Yes → necessary)
 
 | Habitual Effort | vs. | Sufficient Effort | vs. | Necessary Effort |
 |----------------|-----|-------------------|-----|-----------------|
-| Automatic default | | Deliberately calibrated | | Absolute minimum |
+| Automatic default | | Deliberately calibrated | | Bare minimum |
 | Often excessive | | Just enough | | At the edge of control |
 | Leads to chronic fatigue | | Sustainable | | Useful for diagnosis |
 
-**Typical Confusion**: Equating more effort with better results when the task requires less effort and finer control.
+**Typical Confusion**: Equating more effort with better results when the task calls for less effort and finer control.
 
-**Why It Matters**: Excessive habitual effort leads to fatigue, bodily tension, and mental overexertion. Choosing the right level of effort is a basic regulation Skill in physical work, cognitive tasks, and social interactions.
+**Why It Matters**: Excessive habitual effort leads to chronic fatigue, tissue tension, and cognitive overexertion. Distinguishing and choosing effort levels is a basic regulation skill for physical work, cognitive tasks, and social interactions.
 
 **Related Items**:
 - State: [PD.STATE.004](../02-domain-entities/states/PD.STATE.004-overexertion.md)
-- Failure Mode: [Force-Through Instead of Regulation (PD.FAIL.035)](../05-failure-modes/PD.FAIL.035-force-through-instead-of-regulation.md)
+- Failure Mode: [PD.FAIL.035](../05-failure-modes/PD.FAIL.035-force-through-instead-of-regulation.md)
 
 **SoTA**: `current`
-- Revision criterion: Evidence that habitual effort is optimal for most tasks
+- Revision criterion: Evidence that habitual effort levels are optimal for most tasks
 
 ---
 
 ## [D.082] Exploratory Step vs. Habitual Step
 
-**Definition**: An **exploratory step** is the smallest increase in effort that elicits a relaxation response from the nervous system. A **habitual step** is the default jump in effort that a person tends to make.
+**Definition**: An **exploratory step** is the smallest increase in effort that elicits a relaxation response from the nervous system. A **habitual step** is the jump in effort you make by default.
 
 **Distinction Test**:
 - Am I making the smallest possible increase to test the response? (Yes → exploratory)
-- Am I jumping to my usual level of effort? (Yes → habitual)
+- Am I jumping straight to my usual effort level? (Yes → habitual)
 
 | Exploratory Step | vs. | Habitual Step |
 |-----------------|-----|---------------|
 | Smallest increase | | Default jump |
-| Tests the response | | Skips straight to the outcome |
-| Builds fine control | | Reinforces coarse patterns |
+| Tests the response | | Goes straight to the outcome |
+| Develops fine control | | Reinforces coarse patterns |
 | Slow and deliberate | | Fast and automatic |
 
-**Typical Confusion**: Making a large change in effort and expecting precise feedback, like adjusting a thermostat by 10 degrees instead of one.
+**Typical Confusion**: Making large changes in effort and expecting precise feedback. It is like adjusting a thermostat by 10 degrees instead of one.
 
-**Why It Matters**: Smaller Steps give the Creator finer control of bodily effort, learning intensity, and attention. This helps develop bodily sensitivity (CHR.003) and self-regulation (CHR.004). In learning, the exploratory step is the smallest testable hypothesis about your Understanding.
+**Why It Matters**: Taking smaller steps gives the creator finer control over the body, learning intensity, and attention. It helps develop bodily sensitivity (CHR.003) and self-regulation (CHR.004). In learning, an exploratory step tests the smallest hypothesis you can formulate about your understanding.
 
 **Related Items**:
 - Characteristic: [PD.CHR.003](../02-domain-entities/characteristics/PD.CHR.003-bodily-sensitivity.md)
 - Characteristic: [PD.CHR.004](../02-domain-entities/characteristics/PD.CHR.004-bodily-self-regulation.md)
 
 **SoTA**: `current`
-- Revision criterion: Evidence that large jumps in effort develop regulation as effectively as exploratory Steps
+- Revision criterion: Evidence that large changes in effort develop regulation just as effectively
 
 ---
 
 ## [D.083] Tissue Sensation (Mechanical Modality) vs. Abstract Sensation Description
 
-**Definition**: **Tissue sensation** is the perception of specific mechanical changes, such as pressure, tension, a push, or a pull, at identifiable points on the skeleton. An **abstract sensation description** uses vague or metaphorical terms, such as "tension," "heaviness," or "energy flow," without specifying the mechanical sensation.
+**Definition**: **Tissue sensation** is the perception of specific mechanical changes, such as pressure, tension, a push, or a pull, at identifiable points on the skeleton. An **abstract sensation description** uses vague or metaphorical language such as "tension," "heaviness," or "energy flow" without specifying the mechanical change.
 
 **Distinction Test**:
-- Can I identify the exact point on the skeleton and describe the direction of force? (Yes → tissue sensation)
-- Do I use general or metaphorical terms without a precise location? (Yes → abstract sensation description)
+- Can I point to the exact location on the skeleton and describe the direction of force? (Yes → tissue sensation)
+- Am I using general or metaphorical terms without identifying a precise location? (Yes → abstract sensation description)
 
 | Tissue Sensation | vs. | Abstract Description |
 |-----------------|-----|---------------------|
 | Specific location and direction | | Vague area and metaphor |
-| "Outward pressure at the level of L3" | | "Tension in my lower back" |
-| Gives you something to adjust | | Gives you nothing specific to adjust |
-| Develops through Practice | | Default without training |
+| "Outward push at L3" | | "Tension in my lower back" |
+| Gives you enough detail to adjust | | Gives you too little detail to adjust |
+| Develops through practice | | Default without practice |
 
-**Typical Confusion**: Describing mechanical pressure as "energy" or "warmth." The metaphor hides the information you need to adjust your effort.
+**Typical Confusion**: Describing mechanical pressure as "energy" or "warmth." The metaphor hides the detail you need to regulate the effort.
 
-**Why It Matters**: Noticing specific mechanical sensations rather than vague Feelings gives the Creator a basis for bodily sensitivity (CHR.003) and self-regulation (CHR.004). The same principle applies to cognitive work: a precise description of a Problem helps you solve it, while a vague description keeps it unclear.
+**Why It Matters**: A precise description gives you something to adjust. Perceiving the body through specific mechanical sensations rather than vague feelings is the basis of bodily sensitivity (CHR.003) and self-regulation (CHR.004). The same principle applies to thinking: a precise problem description helps you find a solution, while a vague one prolongs confusion.
 
 **Related Items**:
 - Distinction: [D.064](#d064-emotion-vs-feeling-vs-sensation)
 - Characteristic: [PD.CHR.003](../02-domain-entities/characteristics/PD.CHR.003-bodily-sensitivity.md)
 
 **SoTA**: `current`
-- Revision criterion: Evidence that abstract sensation descriptions develop self-regulation as effectively as precise descriptions
+- Revision criterion: Evidence that abstract descriptions of sensation develop self-regulation just as effectively
 
 ---
 
 ## [D.084] Productive State vs. Characteristic
 
-**Definition**: A **productive state** is the agent's current configuration. It can change within a day and is measured by current values. A **characteristic** is a stable property that changes over months and defines the agent's range of potential performance.
+**Definition**: A **productive state** describes how the agent is functioning now. It can change within a day, and current measurements show it. A **characteristic** is a stable property. It changes over months and defines the agent's potential range.
 
 **Distinction Test**:
-- Does it change within a single day? (Yes → state)
+- Can it change within a single day? (Yes → state)
 - Does it change only with sustained development? (Yes → characteristic)
 
 | Productive State | vs. | Characteristic |
 |-----------------|-----|----------------|
-| Current configuration | | Stable property |
-| Changes over hours | | Changes over months |
-| Measured by current values | | Defines the range of potential performance |
+| Current condition | | Stable property |
+| Changes within hours | | Changes over months |
+| Measured by current values | | Defines the potential range |
 | "Today I am at level 3" | | "My baseline is level 4" |
 
-**Typical Confusion**: "I am always at level 5" confuses a peak state with a baseline characteristic. "My productivity is low" leaves it unclear whether you mean today's state or a stable characteristic.
+**Typical Confusion**: "I am always at level 5" confuses a peak state with a baseline characteristic. "My productivity is low" does not say whether the speaker means a state or a characteristic.
 
-**Why It Matters**: To manage a state, use Monitoring, prevention, and recovery. To develop a characteristic, train systematically over months. Mistaking a temporary low for a stable characteristic leads to despair. Expecting a stable characteristic to change as quickly as a state leads to unrealistic expectations.
+**Why It Matters**: Managing a state takes monitoring, prevention, and recovery. Developing a characteristic takes systematic practice over months. Mistaking a temporary state for a stable characteristic can lead to despair. Expecting a characteristic to change as quickly as a state sets unrealistic expectations.
 
 **Related Items**:
-- Distinction: [D.048](#d048-characteristic-vs-state) — the general Distinction; D.084 applies it to productivity
+- Distinction: [D.048](#d048-characteristic-vs-state) — the general distinction that D.084 applies to productivity
 - Characteristic: [PD.CHR.001](../02-domain-entities/characteristics/PD.CHR.001-characteristics.md)
 - State: [PD.STATE.001](../02-domain-entities/states/PD.STATE.001-states.md)
 
 **SoTA**: `current`
-- Revision criterion: Evidence that states and characteristics cannot be separated in the context of productivity
+- Revision criterion: Evidence that productive states and characteristics cannot be separated
 
 ---
 
-## [D.085] System vs. Agent (by Source of Function)
+## [D.085] System vs. Agent (by Function Source)
 
-**Definition**: A **System** gets its function from an external source, such as a Supersystem or designer. An **agent** determines its own function through goal-setting and Strategizing.
+**Definition**: A supersystem or designer assigns a **system** its function. An **agent** determines its own function through goal-setting and strategizing.
 
 **Distinction Test**:
-- Who defines the purpose? (An external Role → System; an internal mechanism → agent)
-- Can it refuse its assigned function? (No → System; yes → agent)
+- Who defines the purpose? (External role → system; internal mechanism → agent)
+- Can it refuse the assigned function? (No → system; yes → agent)
 
 | System | vs. | Agent |
 |--------|-----|-------|
-| Gets its function from outside | | Determines its own function |
-| Cannot refuse its Role | | Can accept or refuse its Role |
-| Gets its purpose from a Supersystem | | Gets its purpose from its own Strategizing |
+| Receives its function from outside | | Determines its own function |
+| Cannot refuse an assigned role | | Can choose to accept or refuse |
+| Gets its purpose from a supersystem | | Sets its purpose through strategizing |
 | Thermostat, organization | | Creator, AI with goals |
 
-**Typical Confusion**: "The company decided." Agents performing Roles make decisions, not the company itself. "I have to." An agent can choose, even if the alternatives have different consequences.
+**Typical Confusion**: "The company decided" obscures which agents acting in which roles made the decision. "I have to" obscures the fact that agents can choose, even when the options have different consequences.
 
-**Why It Matters**: A Creator is an agent, not merely a System. Self-development means engineering the agent's characteristics, not optimizing a System. Treating yourself as a System obscures your choices. Treating an organization as an agent obscures who actually makes decisions.
+**Why It Matters**: The creator acts as an agent, not as a system with an assigned function. Self-development means developing an agent's characteristics, not optimizing a system. Treating yourself as a system ("I must do X because my role demands it") limits self-determination. Treating a system as an agent ("the organization wants this") hides who actually makes decisions.
 
 **Related Items**:
 - Formalization: [PD.FORM.018](../02-domain-entities/formalizations/PD.FORM.018-agent-model.md)
 - Distinction: [D.044](#d044-agent-vs-personality)
 
 **SoTA**: `current`
-- Revision criterion: Evidence that the Distinction between an internal and an external source of function does not hold for biological agents
+- Revision criterion: Evidence that the distinction between internal and external sources of function does not hold for biological agents
 
 ---
 
 ## [D.086] Psychological Language vs. Engineering Language
 
-**Definition**: **Psychological language** describes Problems in terms of traits, trauma, and character: "I am lazy" or "I have low self-esteem." **Engineering language** describes Problems in terms of functions, processes, and Systems: "I need Practice breaking down tasks" or "I have no regular strategy Review."
+**Definition**: **Psychological language** describes problems in terms of traits, trauma, and character: "I am lazy" or "I have low self-esteem." **Engineering language** describes them in terms of functions, processes, and systems: "I lack practice in breaking down tasks" or "I do not review my strategy regularly."
 
 **Distinction Test**:
-- Can I design a concrete intervention from this description? (No → psychological; yes → engineering)
-- Does this description assign a trait or identify a missing function? (Trait → psychological; function → engineering)
+- Does the description suggest a concrete intervention? (No → psychological; yes → engineering)
+- Does it assign a trait or identify a missing function? (Trait → psychological; function → engineering)
 
 | Psychological Language | vs. | Engineering Language |
 |----------------------|-----|---------------------|
 | Traits and character | | Functions and processes |
-| "I am lazy" | | "I do not break down tasks" |
-| Leads to self-analysis | | Leads to System design |
+| "I am lazy" | | "I do not break tasks down" |
+| Leads to self-analysis | | Leads to system design |
 | Focuses on comfort | | Focuses on results |
 
-**Typical Confusion**: "I need to work on my motivation" can hide a missing Planning Method. "I am not disciplined enough" can hide missing Infrastructure.
+**Typical Confusion**: Saying "I need to work on my motivation" when a planning method may be missing, or "I am not disciplined enough" when the necessary infrastructure is missing.
 
-**Why It Matters**: Engineering language turns self-analysis into an actionable intervention. Instead of saying "I am lazy," identify what is missing: "I have no protected daily slot for this project."
+**Why It Matters**: To approach self-development as engineering, describe problems in terms that suggest an intervention. Psychological language can keep you circling through self-analysis. Engineering language gives you something to change: "I am lazy" → "I have no protected daily slot for this project."
 
 **Related Items**:
 - Failure Mode: [PD.FAIL.037](../05-failure-modes/PD.FAIL.037-treating-engineering-as-psychological.md)
 - Formalization: [PD.FORM.041](../02-domain-entities/formalizations/PD.FORM.041-four-levels-of-problem-origin.md)
 
 **SoTA**: `current`
-- Revision criterion: Evidence that psychological framing is equally actionable for self-development
+- Revision criterion: Evidence that psychological framing leads to equally actionable interventions for self-development
 
 ---
 
 ## [D.087] Resonance Attraction vs. Resonance Repulsion
 
-**Definition**: **Resonance attraction** occurs when a new formulation fits and extends your existing model: "Yes, that is exactly what I meant!" **Resonance repulsion** occurs when a new idea contradicts your Assumptions: "This cannot be right, but I cannot dismiss it."
+**Definition**: **Resonance attraction** occurs when a new formulation fits and extends your existing model: "Yes, this is exactly what I meant!" **Resonance repulsion** occurs when a new idea challenges your assumptions: "This cannot be right, but I cannot dismiss it."
 
 **Distinction Test**:
-- Does the idea extend my model or challenge it? (Extend → attraction; challenge → repulsion)
-- Do I feel comfort or discomfort? (Comfort → attraction; discomfort → repulsion)
+- Does the idea extend my model or challenge it? (Extends → attraction; challenges → repulsion)
+- Do I feel comfortable or uncomfortable with it? (Comfort → attraction; discomfort → repulsion)
 
 | Resonance Attraction | vs. | Resonance Repulsion |
 |---------------------|-----|---------------------|
 | Extends the existing model | | Challenges the existing model |
-| Increases coherence | | Requires restructuring the model |
-| Feels like something clicks | | Creates lingering discomfort |
-| Easy to integrate | | Takes effort to process |
+| Makes the model more coherent | | Requires restructuring the model |
+| Comfortable sense that the idea fits | | Persistent sense that something does not fit |
+| Easy to integrate | | Takes effort to work through |
 
-**Typical Confusion**: Assuming that an idea is true because it feels right, or dismissing a challenging idea as the author's mistake when it may reveal a gap in your model.
+**Typical Confusion**: Treating only attraction as productive ("If it feels right, it is true") and assuming the author is wrong when repulsion points to a chance to revise your model.
 
-**Why It Matters**: Both forms of resonance can support development. Ignoring repulsion reinforces confirmation bias (FAIL.038): you integrate only Knowledge that feels comfortable. Give both forms the same attention and apply the echo test: does the idea stay with you after 24 hours?
+**Why It Matters**: Both forms of resonance are equally productive. Ignoring repulsion leads to confirmation bias (FAIL.038): you incorporate only ideas you are comfortable with. Give both forms the same attention and use the echo test: does the idea stay with you after 24 hours?
 
 **Related Items**:
-- Method: [Systematic Slow Reading (PD.METHOD.003)](../03-methods/PD.METHOD.003-systematic-slow-reading.md)
-- Work Product: [Educational Notes (PD.WP.003)](../04-work-products/PD.WP.003-educational-notes.md)
+- Method: [PD.METHOD.003](../03-methods/PD.METHOD.003-systematic-slow-reading.md)
+- Work Product: [PD.WP.003](../04-work-products/PD.WP.003-educational-notes.md)
 - Failure Mode: [PD.FAIL.038](../05-failure-modes/PD.FAIL.038-ignoring-resonance-repulsion.md)
 
 **SoTA**: `current`
@@ -2556,199 +2557,199 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 
 ## [D.088] Dopamine Novelty vs. Structural Novelty
 
-**Definition**: **Dopamine novelty** gives you a momentary thrill, like clickbait, but does not refine your model. **Structural novelty** prompts clarifying questions and makes you want to integrate the idea into your work.
+**Definition**: **Dopamine novelty** produces a quick "wow" that fades without changing your model. **Structural novelty** raises questions and makes you want to integrate the idea into your existing processes.
 
-**Distinction Test** (Echo Test): Does the thought stay with you after 24 hours and point to a specific place in your work? Yes → structural novelty. No → dopamine novelty.
+**Distinction Test** (Echo Test): Does the idea stay with you after 24 hours and point to a specific place in your work where it applies? Yes → structural novelty. No → dopamine novelty.
 
 | Dopamine Novelty | vs. | Structural Novelty |
 |-----------------|-----|-------------------|
-| Fades within hours | | Persists and develops |
-| "Wow, that is cool!" | | "Wait, this changes how I think about X" |
-| Prompts no follow-up questions | | Prompts clarifying questions |
-| Entertains | | Gives you something to integrate |
+| Fades within hours | | Persists and grows |
+| "Wow, cool!" | | "Wait, this changes how I think about X" |
+| Raises no follow-up questions | | Raises clarifying questions |
+| Entertains | | Gives you an idea you can use |
 
-**Typical Confusion**: Treating all interesting content as valuable, or overlooking structural novelty because it does not provoke a strong reaction.
+**Typical Confusion**: Treating everything interesting as valuable. Dopamine novelty dominates social media, while quieter ideas that could change your model often go unnoticed.
 
-**Why It Matters**: Dopamine novelty can dominate what you read and watch, leaving little for the Creative Pipeline. Structural novelty gives you ideas that can develop your worldview and inform creative work. Use the echo test to tell them apart.
+**Why It Matters**: Without this distinction, short-lived novelty can crowd out ideas that feed the creative pipeline. Structural novelty helps develop your worldview and gives you material for creative work. Use the echo test to tell the two apart.
 
 **Related Items**:
 - Distinction: [D.087](#d087-resonance-attraction-vs-resonance-repulsion)
-- Method: [Systematic Slow Reading (PD.METHOD.003)](../03-methods/PD.METHOD.003-systematic-slow-reading.md)
+- Method: [PD.METHOD.003](../03-methods/PD.METHOD.003-systematic-slow-reading.md)
 
 **SoTA**: `current`
-- Revision criterion: Evidence that dopamine novelty supports model development as effectively as structural novelty
+- Revision criterion: Evidence that dopamine novelty contributes just as much to model development
 
 ---
 
 ## [D.089] Resilience Mastery vs. Problem Solving
 
-**Definition**: **Resilience mastery** is the ability to recover quickly from setbacks and return to a productive state. **Problem solving** removes a specific current Problem.
+**Definition**: **Resilience mastery** is the ability to recover quickly from failures and return to a productive state. **Problem solving** eliminates a specific problem you face now.
 
 **Distinction Test**:
-- Am I making future failures less likely or improving my ability to recover? (Yes → resilience mastery)
-- Am I fixing today's specific issue? (Yes → problem solving)
+- Am I reducing the likelihood of future failures? (Yes → resilience mastery)
+- Am I fixing a specific issue I face today? (Yes → problem solving)
 
 | Resilience Mastery | vs. | Problem Solving |
 |-------------------|-----|-----------------|
 | Focuses on the future | | Focuses on the present |
-| Builds the ability to recover | | Removes a specific Problem |
-| "Self-righting toy" metaphor | | "Fix and forget" |
-| Applies to your lifestyle | | Applies to a task |
+| Builds the capacity to recover | | Eliminates a specific problem |
+| Like a self-righting toy | | "Fix and forget" |
+| Applies to a lifestyle | | Applies to a task |
 
-**Typical Confusion**: "I solved the Problem, so I am resilient." Solving one Problem does not necessarily make you better at recovering from the next one.
+**Typical Confusion**: "I solved the problem, so I am resilient." Solving one problem does not build your capacity to recover. Focusing only on urgent problems leaves little room to build that capacity.
 
-**Why It Matters**: Build a lifestyle that makes failures less frequent and helps you recover quickly from those you cannot avoid. Resilience mastery is a characteristic that develops slowly. Problem solving is a Skill you can apply immediately.
+**Why It Matters**: Instead of solving each problem in isolation, build a lifestyle that reduces future failures and helps you recover from unavoidable ones. Resilience mastery is a characteristic that develops slowly. Problem solving is a skill you apply as needed.
 
 **Related Items**:
-- Characteristic: [PD.FORM.062](../02-domain-entities/formalizations/PD.FORM.062-six-cybercharacteristics.md) — Stress resistance (CHR.K.003)
+- Characteristic: [PD.FORM.062](../02-domain-entities/formalizations/PD.FORM.062-six-cybercharacteristics.md) — stress resistance (CHR.K.003)
 
 **SoTA**: `current`
-- Revision criterion: Evidence that resilience cannot be separated from Domain-specific problem-solving ability
+- Revision criterion: Evidence that resilience cannot be separated from domain-specific problem-solving ability
 
 ---
 
 ## [D.090] Selfflow vs. Reflash
 
-**Definition**: In **selfflow**, lifestyle patterns accumulate without deliberate design. They come from childhood, parents, chance influences, and marketing. In **reflash**, the agent deliberately identifies outdated patterns and replaces them through small daily Changes.
+**Definition**: In **selfflow**, lifestyle patterns accumulate without deliberate design. They come from childhood, parents, chance influences, and marketing. In **reflash**, the agent identifies outdated patterns and replaces them through small daily adjustments.
 
 **Distinction Test**:
 - Can I trace the pattern to a deliberate design decision? (Yes → reflash; no → selfflow)
-- Do I assess the results and adjust the pattern? (Yes → reflash; no → selfflow)
+- Is there a feedback loop that includes evaluation? (Yes → reflash; no → selfflow)
 
 | Selfflow | vs. | Reflash |
 |----------|-----|---------|
-| Unconscious accumulation | | Deliberate engineering |
-| External sources, such as parents or media | | A deliberate decision and a Method |
-| No feedback loop | | Daily or weekly Assessment |
-| "Phone on factory firmware" | | "Phone with continuous OTA updates" |
+| Patterns accumulate without deliberate choice | | Patterns change through deliberate design |
+| External sources: parents, media | | Personal decision and method |
+| No feedback loop | | Daily or weekly evaluation |
+| "Phone on factory firmware" | | "Phone with continuous over-the-air updates" |
 
-**Typical Confusion**: "I chose this lifestyle," when most patterns come from elsewhere. "I can change anytime," when there is no routine for putting Changes into practice.
+**Typical Confusion**: "I chose this lifestyle," when most patterns came from elsewhere. "I can change anytime," when the infrastructure to make changes is missing.
 
-**Why It Matters**: Most Creators do not notice when they operate in selfflow. Distinguishing inherited patterns from deliberate ones helps you see what needs to change. Recognizing selfflow is the first step toward reflash.
+**Why It Matters**: Most creators operate in selfflow without realizing it. This distinction helps you see which parts of your lifestyle you designed and which you inherited. Recognizing selfflow is the first step toward reflash.
 
 **Related Items**:
 - Principle: [PD.PRINC.030](../02-domain-entities/principles/PD.PRINC.030-continuous-reflash.md)
 - Distinction: [D.093](#d093-lifestyle-as-architecture-vs-lifestyle-as-habits)
 
 **SoTA**: `current`
-- Revision criterion: Evidence that inherited patterns are as effective as deliberately designed ones
+- Revision criterion: Evidence that inherited lifestyle patterns work just as well as deliberately designed ones
 
 ---
 
 ## [D.091] Anti-Entropy Practice vs. Willpower
 
-**Definition**: An **anti-entropy practice** is a Method built into an Architecture of rhythms, standards, and rituals. It reduces disorder systematically. **Willpower** is a limited cognitive resource that helps you override impulses in the moment.
+**Definition**: An **anti-entropy practice** is a method built into rhythms, standards, or rituals. It systematically reduces disorder. **Willpower** is a finite cognitive resource you use to override an impulse in the moment.
 
 **Distinction Test**:
-- Does this work on bad days? (Yes → anti-entropy Practice; no → depends on willpower)
-- Does it require a fresh decision each time? (Yes → willpower; no → anti-entropy Practice)
+- Does this work on bad days? (Yes → anti-entropy practice; no → depends on willpower)
+- Do I have to make a decision each time? (Yes → willpower; no → anti-entropy practice)
 
 | Anti-Entropy Practice | vs. | Willpower |
 |----------------------|-----|-----------|
-| Built into the schedule | | Requires effort in the moment |
+| Built into the schedule | | Requires a decision in the moment |
 | Works on bad days | | Fails under fatigue |
 | Preventive | | Reactive |
 | "I make the bed every morning by default" | | "Today I will force myself to do it" |
 
-**Typical Confusion**: "I need more Discipline" or "I need to try harder." Both treat a gap in the Architecture as a shortage of willpower.
+**Typical Confusion**: "I need more discipline" or "I just need to try harder," when the problem is that nothing in the routine supports the practice.
 
-**Why It Matters**: Creators who rely on willpower burn out. Creators who build anti-entropy practices maintain order without extraordinary effort. This is the shift from Discipline as a character trait to Discipline as Infrastructure (D.010).
+**Why It Matters**: Creators who rely on willpower burn out. Those who build anti-entropy practices into their routines maintain order without exceptional effort. This is the shift from discipline as a character trait to discipline as infrastructure (D.010).
 
 **Related Items**:
 - Distinction: [D.010](#d010-infrastructure-vs-intervention)
 - Formalization: [PD.FORM.043](../02-domain-entities/formalizations/PD.FORM.043-entropy-fronts-model.md)
 
 **SoTA**: `current`
-- Revision criterion: Evidence that willpower is sustainable as the main resource for self-management
+- Revision criterion: Evidence that willpower is sustainable as the primary resource for self-management
 
 ---
 
 ## [D.092] Meme (Productive) vs. Meme (Unproductive)
 
-**Definition**: A **productive meme** is a short mental formula that you deliberately adopt, test against reality, and use to further your goals. An **unproductive meme** comes from culture, childhood, or your Environment. It operates automatically and may conflict with your goals.
+**Definition**: A **productive meme** is a short mental formula that the agent adopts deliberately, tests against reality, and uses to serve their own goals. An **unproductive meme** comes from culture, childhood, or the surrounding environment. It operates automatically and may conflict with the agent's goals.
 
 **Distinction Test**:
 - Can you state the formula explicitly? (No → unproductive by default)
-- Do you test it against reality? (No → unproductive)
+- Have you tested it against reality? (No → unproductive)
 - Does it serve your goals or someone else's? (Someone else's → unproductive)
 
 | Productive Meme | vs. | Unproductive Meme |
 |-----------------|-----|-------------------|
-| Adopted deliberately | | Inherited without awareness |
+| Deliberately adopted | | Inherited without awareness |
 | Tested against reality | | Never verified |
-| Serves the agent's goals | | Serves external interests |
-| Editable | | Invisible until you notice it |
+| Serves the agent's goals | | Serves outside interests |
+| Can be edited | | Invisible until noticed |
 
-**Typical Confusion**: "That is just how things are" treats an unnoticed meme as fact. "Everyone knows that..." spreads an unexamined meme through social proof.
+**Typical Confusion**: "That is just how things are" treats an invisible meme as fact. "Everyone knows that..." spreads an unexamined meme by appealing to what others believe.
 
-**Why It Matters**: An agent is the sum of their memes. Self-development means spotting unproductive memes and replacing them with productive ones. AI accelerates the spread of memes, and generative AI may push diverse ways of thinking toward the same standard templates.
+**Why It Matters**: Taken together, the agent's memes define how the agent thinks. Self-development involves detecting unproductive memes and replacing them with productive ones. In the AI era, memes spread faster, and generative AI may replace diverse personal patterns with generic ones.
 
 **Related Items**:
-- Method: [Meme Editing Practice (PD.METHOD.014)](../03-methods/PD.METHOD.014-meme-editing-practice.md)
-- Distinction: [D.015](#d015-worldview-vs-description) — memes are Components of a worldview
+- Method: [PD.METHOD.014](../03-methods/PD.METHOD.014-meme-editing-practice.md)
+- Distinction: [D.015](#d015-worldview-vs-description) — memes are components of a worldview
 
 **SoTA**: `current`
-- Revision criterion: Evidence that meme-level analysis is unreliable for engineering a worldview
+- Revision criterion: Evidence that analyzing individual memes is unreliable for developing a worldview
 
 ---
 
 ## [D.093] Lifestyle as Architecture vs. Lifestyle as Habits
 
-**Definition**: **Lifestyle as architecture** is a deliberately designed set of Methods for work, rest, nutrition, communication, learning, and fitness. You regularly review and update those Methods. **Lifestyle as habits** is a set of repeated behaviors whose structure, origins, and connections you do not examine.
+**Definition**: **Lifestyle as architecture** is a deliberately designed set of methods for work, rest, nutrition, communication, learning, and fitness. You review and update those methods regularly. **Lifestyle as habits** is a set of repeated behaviors whose structure, origins, and connections you do not examine.
 
 **Distinction Test**:
-- Can you name the Methods in your lifestyle? (Yes → Architecture; no → habits)
-- Do you review your lifestyle regularly? (Yes → Architecture; no → habits)
+- Can you list the methods that make up your lifestyle? (Yes → architecture; no → habits)
+- Do you review your lifestyle regularly? (Yes → architecture; no → habits)
 
 | Architecture | vs. | Habits |
 |-------------|-----|--------|
 | Deliberately designed | | Accumulates over time |
-| Methods have names | | Behaviors go unnamed |
-| Regular Review | | No Assessment |
-| Connections across Domains are visible | | Domains go unnoticed |
+| Methods have names | | Behaviors have no names |
+| Regular review | | No review |
+| Connections across domains are visible | | The domains themselves are not visible |
 
-**Typical Confusion**: "My lifestyle is fine" without any Assessment is selfflow. "I have good habits" does not mean you have a lifestyle Architecture.
+**Typical Confusion**: "My lifestyle is fine" leaves the lifestyle unexamined and in selfflow. "I have good habits" does not mean you have a lifestyle architecture.
 
-**Why It Matters**: Treating your lifestyle as a set of Methods that work together across Domains lets you manage it deliberately.
+**Why It Matters**: You can design a lifestyle as a set of methods that work together across domains. This lets you manage and revise it systematically rather than treating it as a collection of habits.
 
-**Dynamics:** A lifestyle that develops by habit is not a static list of behaviors. Its Methods reinforce one another and resist Change:
-1. About 43% of daily actions are automatic and tied to a time and place (Wood 2002). These Methods run without deliberate input.
-2. These Methods can create recurring emergencies that leave no time to change them. "A business trip made me miss a session" may reflect how you routinely allocate time rather than an exceptional event (the firefighting loop, Repenning-Sterman).
-3. Putting out one fire, such as rescheduling a session, leaves the Methods that create the fires intact. That is single-loop learning. Double-loop learning asks not "How do I make up the session?" but "What conditions does my Practice depend on?" (Argyris).
+**Dynamics:** A lifestyle that develops by default is not a static set of habits. Its methods reinforce themselves and resist change:
+1. About 43% of daily actions are automatic and tied to a place and time (Wood 2002). These methods run without deliberate attention.
+2. These methods create their own urgent problems, which consume the time needed to change them. "The business trip wiped out my practice session" describes the normal result of how you allocate time, not an exceptional event. This is the firefighting loop (Repenning and Sterman).
+3. Putting out one fire, such as rescheduling one practice session, is single-loop learning. It does not change the methods that cause the fires. Change requires double-loop learning (Argyris): ask not "How do I get the session back?" but "What conditions did the practice depend on?"
 
-**Distinction Test (Dynamics)**: "I had no time because I was traveling" explains the missed Practice by circumstances and leaves the underlying Methods hidden. "My Practice depends on conditions my lifestyle does not provide" makes those Methods visible.
+**Distinction Test (Dynamics)**: If you explain a missed practice by circumstances ("I had no time because I was on a business trip"), the methods remain invisible. If you explain it by design ("The practice depended on conditions my lifestyle does not provide"), you can see the methods.
 
 **Related Items**:
 - Distinction: [D.090](#d090-selfflow-vs-reflash)
-- Distinction: [D.189](#d189-lifestyle-change-as-skill) — the Skill of changing the lifestyle described here
+- Distinction: [D.189](#d189-lifestyle-change-as-skill) — the skill of changing the lifestyle described here
 - Formalization: [PD.FORM.002](../02-domain-entities/formalizations/PD.FORM.002-development-directions.md)
 
 **SoTA**: `current`
-- Revision criterion: Evidence that managing a lifestyle through habits is as effective as managing it through Architecture
+- Revision criterion: Evidence that managing a lifestyle through habits works as well as managing it through architecture
 
 ---
 
 ## [D.094] Knowledge Base vs. Creative Process
 
-**Definition**: A **knowledge base** is a Repository of accumulated information. A **creative process** is a pipeline that turns ideas into concrete results.
+**Definition**: A **knowledge base** is a repository of accumulated information. A **creative process** is a pipeline that transforms ideas into tangible results.
 
 **Distinction Test**:
-- Do you primarily measure how much you store or how much you produce in a given time? (Stored → knowledge base; produced → creative process)
+- Do you primarily measure how much you store or how much you produce per unit of time? (Stored → knowledge base; produced → creative process)
 
 | Knowledge Base | vs. | Creative Process |
 |---------------|-----|------------------|
-| Repository: result | | Flow: activity |
+| Repository: a result | | Flow: an activity |
 | Focuses on accumulation | | Focuses on output |
-| Can accumulate unused material | | Continually turns ideas into results |
+| Can accumulate unused material | | Continually transforms material |
 | "What I have" | | "What I produce" |
 
-**Typical Confusion**: Building an elaborate note System as a substitute for thinking. "I am organizing my Knowledge" does not mean you produce anything.
+**Typical Confusion**: Building an elaborate note system in place of thinking. Organizing knowledge does not by itself produce a new result.
 
-**Why It Matters**: AI handles search and retrieval. The bottleneck is the quality and consistency of the thinking itself. A knowledge base is a by-product of the creative process, not its goal.
+**Why It Matters**: AI handles search and retrieval. The bottleneck shifts from storage to the quality and consistency of thinking. The knowledge base is a by-product of the creative process, not its goal.
 
 **Related Items**:
 - Distinction: [D.012](#d012-artifact-vs-process)
-- Method: [Thinking in Writing (PD.METHOD.004)](../03-methods/PD.METHOD.004-thinking-in-writing.md)
+- Method: [PD.METHOD.004](../03-methods/PD.METHOD.004-thinking-in-writing.md)
 
 **SoTA**: `current`
 - Revision criterion: Evidence that AI-augmented knowledge bases are as productive as active creative processes
@@ -2757,51 +2758,51 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 
 ## [D.095] Creator's Norm vs. Ideal Conditions
 
-**Definition**: A **Creator** normally works in imperfect conditions and improves the Environment. Starting in ideal conditions is the exception.
+**Definition**: A **creator** normally works in imperfect conditions and improves the environment while working. Starting with ideal conditions is the exception.
 
 **Distinction Test**:
-- Does the agent wait for ideal conditions or act to create them? (Wait → consumer expectation; act → Creator's norm)
+- Do I wait for ideal conditions before acting, or do I act to create those conditions? (Wait → consumer expectation; act → creator's norm)
 
 | Creator's Norm | vs. | Consumer Expectation |
 |---------------|-----|---------------------|
-| Works in imperfect conditions | | Seeks ideal conditions first |
-| Creates the Environment they need | | Uses the Environment others provide |
-| Sets up their own way of working | | Relies on others to set it up |
+| Works in imperfect conditions | | Looks for ideal conditions first |
+| Builds the environment they need | | Uses an environment someone else provides |
+| Sets up their own way of working | | Relies on a setup someone else provides |
 
-**Typical Confusion**: "I cannot work without the right tools, space, or team." This applies a consumer expectation to a Creator's work.
+**Typical Confusion**: "I cannot work without the right tools, workspace, or team." This applies a consumer expectation to a creator's situation.
 
-**Why It Matters**: A Creator works with the conditions they have and improves them. Taking satisfaction in that Change, rather than waiting for comfort, distinguishes an agent who shapes their Environment.
+**Why It Matters**: Creators can work in imperfect conditions and improve them. They take satisfaction in changing the environment rather than simply enjoying its comforts. Waiting for ideal conditions is the consumer's default, not the creator's.
 
 **Related Items**:
-- Characteristic: [PD.CHR.001](../02-domain-entities/characteristics/PD.CHR.001-characteristics.md) — Agency (CHR.K.001)
+- Characteristic: [PD.CHR.001](../02-domain-entities/characteristics/PD.CHR.001-characteristics.md) — agency (CHR.K.001)
 
 **SoTA**: `current`
-- Revision criterion: Evidence that creative work in any Domain requires ideal conditions
+- Revision criterion: Evidence that ideal conditions are necessary for creative work across domains
 
 ---
 
 ## [D.096] Quick Pleasure vs. Creative Pleasure
 
-**Definition**: **Quick pleasures** offer immediate rewards with little or no effort. **Creative pleasures** come from sustained engagement, developing Mastery, handling complex tasks, and completing creative cycles. They require time, effort, tolerance for stress, and patience with uncertainty.
+**Definition**: **Quick pleasures** offer immediate dopamine rewards with no effort. **Creative pleasures** come from deep work, growing mastery, complex tasks, and completing creative cycles. They take time, sustained effort, tolerance for stress, and patience with uncertainty.
 
 **Distinction Test**:
-- Does the pleasure require sustained effort and produce a Work Product? (Yes → creative; no → quick)
+- Does this pleasure require sustained effort and yield a work product? (Yes → creative; no → quick)
 
 | Quick Pleasure | vs. | Creative Pleasure |
 |---------------|-----|-------------------|
-| Immediate dopamine reward | | Deeper satisfaction after a delay |
+| Immediate dopamine reward | | Deeper satisfaction that comes later |
 | Requires no effort | | Requires sustained effort |
-| Produces no Work Product | | Produces a Work Product |
+| Yields no work product | | Yields a work product |
 | Fades quickly | | Grows over time |
 
-**Typical Confusion**: Treating quick pleasures as rest when they consume attention without helping you recover, or assuming that creative work cannot be pleasurable.
+**Typical Confusion**: Treating quick pleasures as rest, even when they consume attention without helping you recover. Another mistake is assuming creative work cannot be pleasurable.
 
-**Why It Matters**: Quick pleasures crowd out creative ones in a reinforcing cycle (FAIL.041): less creative work → less appetite for creating → greater attraction to easy stimulation → weaker attention → more difficulty returning to creative work.
+**Why It Matters**: Quick pleasures crowd out creative ones in a self-reinforcing cycle (FAIL.041): you create less, lose interest in creating, turn more often to simple stimuli, and find it harder to concentrate and return to creative work.
 
 **Related Items**:
 - Distinction: [D.066](#d066-direct-pleasure-vs-pleasure-through-system-creation)
 - Failure Mode: [PD.FAIL.041](../05-failure-modes/PD.FAIL.041-quick-pleasure-displacement-cycle.md)
-- Failure Mode: [Passive Leisure Default (PD.FAIL.020)](../05-failure-modes/PD.FAIL.020-passive-leisure-default.md)
+- Failure Mode: [PD.FAIL.020](../05-failure-modes/PD.FAIL.020-passive-leisure-default.md)
 
 **SoTA**: `current`
 - Revision criterion: Evidence that quick and creative pleasures do not compete
@@ -2810,7 +2811,7 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 
 ## [D.097] Role as Expectation Frame vs. Role-Relevant State Parameters
 
-**Definition**: A **role as expectation frame** specifies the expected Method, Work Product, deadline, and basis for the obligation. **Role-relevant state parameters** describe whether the agent can perform the Method given their current physical, cognitive, and emotional state and their available resources.
+**Definition**: A **role as an expectation frame** specifies the expected method, work product, and deadline, as well as why the agreement is binding. **Role-relevant state parameters** indicate whether the agent can use the expected method given their physical, cognitive, and emotional state and their available resources.
 
 **Distinction Test**:
 - Is the question "What do others expect?" (→ expectation frame)
@@ -2818,163 +2819,163 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 
 | Expectation Frame | vs. | State Parameters |
 |------------------|-----|------------------|
-| Which Method, Work Product, and deadline? | | Can the agent do the work? |
+| Method, work product, and deadline | | Ability to perform |
 | External agreement | | Current capacity |
-| Comes from the Role contract | | Comes from the agent's current state |
-| "What should happen" | | "What can happen" |
+| Defined by the role agreement | | Defined by the agent's current state |
+| "What should happen" | | "What can actually happen" |
 
-**Typical Confusion**: Blaming poor Role performance on unclear expectations when the real issue is the agent's state, or the reverse.
+**Typical Confusion**: Blaming unclear expectations for a problem with the agent's state, or blaming the agent's state when expectations are unclear.
 
-**Why It Matters**: When someone struggles in a Role, check both layers. Do people agree on the Method, Work Product, and authority? Does the agent have the health, Competency, and resources to perform? Different causes call for different interventions.
+**Why It Matters**: If someone struggles in a role, check whether the parties agree on the method, work product, and authority. Then check whether the agent has the health, competency, and resources to deliver. Different causes require different interventions.
 
 **Related Items**:
 - Distinction: [D.002](#d002-role-vs-person)
 - State: [PD.STATE.007](../02-domain-entities/states/PD.STATE.007-role-relevant-state.md)
 
 **SoTA**: `current`
-- Revision criterion: Evidence that Role expectations and the agent's state cannot be separated in Practice
+- Revision criterion: Evidence that role expectations and the agent's state cannot be separated in practice
 
 ---
 
 ## [D.098] Self-Declared vs. Recognized vs. Formally Assigned Role
 
-**Definition**: Role legitimacy has three sources: (1) **Self-declaration**: the agent considers themselves to be in the Role. (2) **Recognition**: others accept the agent in the Role and act accordingly. (3) **Formal assignment**: an agreement or contract documents the Role. These sources can agree or diverge.
+**Definition**: Role legitimacy comes from three sources: (1) **self-declaration**, when the agent considers themselves the role performer; (2) **recognition**, when others accept and follow the agent in that role; and (3) **formal assignment**, when an agreement or contract records the assignment. The sources can agree or diverge.
 
 **Distinction Test**:
-- Who says the agent is in the Role: the agent, other people, or a document? Check each source independently.
+- Who says the agent performs this role: the agent, other people, or a document? Check each independently.
 
 | Self-Declared | vs. | Recognized | vs. | Formally Assigned |
 |--------------|-----|-----------|-----|-------------------|
-| Agent's self-perception | | Acceptance by others | | Documented authority |
+| Agent's own view | | Other people's acceptance | | Documented authority |
 | Internal only | | Social validation | | Institutional backing |
-| Can be unfounded | | Can be fragile | | Can exist only on paper |
+| Can be mistaken | | Can be fragile | | Can be empty in practice |
 
-**Typical Confusion**: "I am the leader," but nobody follows. Or: "I have the title," but nobody listens.
+**Typical Confusion**: "I am the leader," but nobody follows. "I have the title," but nobody listens.
 
-**Why It Matters**: Management breaks down when all three sources diverge. Self-declaration without recognition creates confusion. Formal assignment without acceptance leaves authority on paper. Recognition without formal backing may not survive a Conflict. An effective Role requires at least two sources to agree.
+**Why It Matters**: When all three sources diverge, management breaks down. Self-declaration without recognition leads to chaos. Formal assignment without acceptance leaves authority empty. Recognition without a formal basis can collapse at the first conflict. Effective role performance requires at least two of the three sources to align.
 
 **Related Items**:
 - Distinction: [D.002](#d002-role-vs-person)
-- Failure Mode: [Role-Person Conflation in Conflict (PD.FAIL.026)](../05-failure-modes/PD.FAIL.026-role-person-conflation.md)
+- Failure Mode: [PD.FAIL.026](../05-failure-modes/PD.FAIL.026-role-person-conflation.md)
 
 **SoTA**: `current`
-- Revision criterion: Evidence that a single source can establish Role legitimacy on its own
+- Revision criterion: Evidence that one source alone can establish role legitimacy
 
 ---
 
 ## [D.099] "Boring Life" (Low Entropy) vs. Boredom (Absence of Meaning)
 
-**Definition**: A **"boring life"** has low daily entropy: repeatable practices, steady rhythms, protected attention, and deliberately limited disorder. **Boredom** signals difficulty sustaining meaningful engagement. The two are independent. A predictable life can be deeply engaging, and an eventful life can feel empty.
+**Definition**: A **"boring life"** has low daily entropy: repeatable practices, rhythms, protected attention, and deliberately limited chaos. **Boredom** signals difficulty sustaining meaningful mental engagement. The two are independent. A predictable life can be deeply engaging, and an eventful one can feel empty.
 
 **Distinction Test**:
-- Does the person struggle to sustain meaningful engagement? (→ boredom, regardless of entropy)
-- Are their days predictable, with little variation? (→ low entropy, regardless of meaning)
+- Does the person struggle to stay meaningfully engaged? (→ boredom, regardless of entropy)
+- Is the person's day predictable with little variation? (→ low entropy, regardless of meaning)
 
 | "Boring Life" (Low Entropy) | vs. | Boredom (No Meaning) |
 |-----------------------------|-----|---------------------|
 | Predictable practices | | Lack of engagement |
-| Protects attention | | Psychological signal |
-| Deliberately limits disorder | | Signals difficulty finding or sustaining meaning |
+| Protects attention | | Signals a psychological state |
+| Deliberately limits chaos | | Signals difficulty staying engaged in something meaningful |
 | Independent of meaning | | Independent of entropy |
 
-**Typical Confusion**: "A disciplined life is boring" confuses low entropy with a lack of meaning. "An exciting life is meaningful" confuses high entropy with deep engagement.
+**Typical Confusion**: "A disciplined life is boring" confuses low entropy with a lack of meaning. "An exciting life is meaningful" confuses high entropy with engagement.
 
-**Why It Matters**: Low entropy protects the Creator's attention and makes deeper work possible. Boredom signals a lack of meaningful engagement, regardless of how much stimulation the Environment provides.
+**Why It Matters**: Calling a disciplined creator's life boring confuses external disorder with internal meaning. Low entropy protects attention and makes deeper work possible. Boredom signals a loss of meaningful engagement regardless of how much stimulation the environment provides.
 
 **Related Items**:
 - Formalization: [PD.FORM.024](../02-domain-entities/formalizations/PD.FORM.024-composure-actions.md)
-- Method: [Leisure Organization (PD.METHOD.006)](../03-methods/PD.METHOD.006-leisure-organization.md)
+- Method: [PD.METHOD.006](../03-methods/PD.METHOD.006-leisure-organization.md)
 
 **SoTA**: `current`
-- Revision criterion: Evidence that low entropy and boredom correlate in Practice
+- Revision criterion: Evidence that low entropy and boredom correlate in practice
 
 ---
 
 ## [D.100] Development as Lifestyle vs. Course
 
-**Definition**: **Development as lifestyle** means paying attention to growth every day, indefinitely. It takes about 10 hours a week across all seven days and fits into the daily rhythm like meals or hygiene. A **course** is a learning event with a start date, an end date, and a diploma.
+**Definition**: **Development as a lifestyle** means paying attention to growth every day. It takes about 10 hours per week across all seven days and fits into the daily rhythm like meals or hygiene. A **course** is a time-limited learning activity with a start, an end, and a diploma.
 
 **Distinction Test**:
 - Is there an end date after which the person finishes? (Yes → course; no → lifestyle)
-- Does the person pay attention to development every day, including weekends? (Yes → lifestyle; no → course mentality)
+- Does the person give attention to development every day, including weekends? (Yes → lifestyle; no → course mentality)
 
 | Development as Lifestyle | vs. | Course |
 |--------------------------|-----|--------|
-| No end date: an infinite game | | Start and end dates: a finite game |
-| About 10 hours per week across seven days | | Fixed schedule, five days per week |
+| No end date: an infinite game | | Has a start and an end: a finite game |
+| About 10 hours a week over seven days | | Fixed schedule over five days a week |
 | Part of the daily rhythm | | Added to the existing schedule |
-| Results in 1–2 years: fundamental and irreversible | | Results in weeks or months: often shallow |
+| Fundamental, irreversible results in one to two years | | Results in weeks or months, often shallow |
 | 700–2,100 hours of total investment | | Typically 40–200 hours |
-| Like hygiene: not a sacrifice | | Like a project: a temporary effort |
+| Like hygiene: not a sacrifice | | Like a project: temporary effort |
 
-**Typical Confusion**: "I will take a course on Systems Thinking, and then I will know it." This applies course expectations to ongoing development. Daily development does not mean giving up weekends or pleasure (see D.096). It means making development part of everyday life.
+**Typical Confusion**: "I will take a course on systems thinking, and then I will know it." This treats ongoing development as something you can finish. It is also a mistake to see development across seven days as giving up weekends. Development is not the opposite of pleasure (see D.096). Daily attention to growth is a lifestyle, not a sacrifice.
 
-**Why It Matters**: The course mentality creates an expectation that development ends. People feel disappointed when a course ends but their development is not complete. Like physical fitness, development requires ongoing attention.
+**Why It Matters**: If people expect to finish development when a course ends, they are disappointed when they still have more to learn. Treat development like physical fitness: it continues after any one course ends.
 
 **Related Items**:
 - Distinction: [D.096](#d096-quick-pleasure-vs-creative-pleasure)
 - Distinction: [D.099](#d099-boring-life-low-entropy-vs-boredom-absence-of-meaning)
 - Formalization: [PD.FORM.001](../02-domain-entities/formalizations/PD.FORM.001-development-programs.md)
-- Failure Mode: [Development-as-Sacrifice Framing (PD.FAIL.044)](../05-failure-modes/PD.FAIL.044-development-as-sacrifice-framing.md)
+- Failure Mode: [PD.FAIL.044](../05-failure-modes/PD.FAIL.044-development-as-sacrifice-framing.md)
 - Cross-pack: MIM.PRG.001 (Personal Development Program)
 
 **SoTA**: `current`
-- Basis: The Community of Engineer-Managers reports 700–2,100 hours for fundamental results. See "What the Community of Engineer-Managers Requires," systemsworld.club, 20 February 2026.
-- Revision criterion: Evidence that time-limited courses are as effective as continuous lifestyle development
+- Basis: The Community of Engineer-Managers reports that fundamental results take 700–2,100 hours. See "What the Community of Engineer-Managers Requires" (systemsworld.club, 20 February 2026).
+- Revision criterion: Evidence that time-limited courses are as effective as continuous development as a lifestyle
 
 ---
 
 ## [D.101] Development Time ⊂ Work Time vs. Development Time as Extra
 
-**Definition**: **Development time as part of work time** means reallocating 1.5–2 hours a day within your existing schedule. You replace lower-value activities rather than adding hours. **Development time as extra** means trying to add development to an already full schedule.
+**Definition**: **Development time as part of work time** means setting aside 1.5–2 hours a day from your existing schedule. You replace lower-value activities instead of adding hours. **Development time as extra** means adding development to an already full schedule.
 
 **Distinction Test**:
-- Do you replace an existing activity with development? (Yes → part of work time)
-- Do you extend the day to fit development in? (Yes → extra time, which is unsustainable)
+- Did I replace an existing activity with development? (Yes → part of work time)
+- Did I extend my day to fit development in? (Yes → extra time, which is unsustainable)
 
 | Development ⊂ Work Time | vs. | Development as Extra |
 |--------------------------|-----|---------------------|
-| Replaces lower-value activities | | Adds to the existing load |
-| Sustainable over the long term | | Leads to burnout in weeks |
+| Replaces lower-value activities | | Adds to the existing workload |
+| Sustainable over time | | Leads to burnout within weeks |
 | Investment means reallocating hours | | Investment means adding hours |
 | "Development is part of my work" | | "Development is homework" |
 | Like breakfast: built into the day | | Like overtime: a temporary burden |
 
-**Typical Confusion**: "I do not have time for development." This assumes you need extra hours when you can replace lower-value activities instead.
+**Typical Confusion**: "I do not have time for development." This assumes development requires more hours when it requires replacing less valuable activities.
 
-**Why It Matters**: Treating development as extra time is the main reason people do not start or do not continue. Reallocating existing work time removes that barrier. Development is work, not something to fit in after work.
+**Why It Matters**: Treating development as extra time is the main reason people do not start or stop after starting. Reallocating work time removes that barrier. Development is work and takes priority over lower-value activities.
 
 **Related Items**:
 - Distinction: [D.016](#d016-invested-time-vs-spent-time)
 - Distinction: [D.039](#d039-important-vs-current-routine)
-- Method: [Time Accounting (PD.METHOD.001)](../03-methods/PD.METHOD.001-time-accounting.md)
+- Method: [PD.METHOD.001](../03-methods/PD.METHOD.001-time-accounting.md)
 
 **SoTA**: `current`
-- Basis: "What the Community of Engineer-Managers Requires," systemsworld.club, 20 February 2026: "Set aside time from your existing work hours rather than adding to them."
+- Basis: "What the Community of Engineer-Managers Requires" (systemsworld.club, 20 February 2026): "Take the time out of your work time rather than adding it on top."
 - Revision criterion: Evidence that adding extra hours for development is sustainable
 
 ---
 
 ## [D.102] Project vs. System
 
-**Definition**: A **project** is a time-limited activity that creates or changes a System. A **System** is a physical Thing that exists in space and time and performs a function. The project creates or changes the System but is not the System it produces.
+**Definition**: A **project** is an activity with a beginning and an end. It aims to create or change a system. A **system** is a physical thing that extends through space and time (4D) and performs a function. The project creates or changes the system but is not itself that system.
 
 **Distinction Test**:
-- Can you point to it in physical space after the project ends? (Yes → System; no → project)
-- Does it have elements that perform a function together? (Yes → System)
-- Does it have a start and end date, with the activity stopping at the end? (Yes → project)
+- Can you point to it in physical space after the project ends? (Yes → system; no → project)
+- Do its elements work together to perform a function? (Yes → system)
+- Does it have a start date and an end date, after which the activity stops? (Yes → project)
 
 | Project (Activity) | vs. | System (Thing) |
 |--------------------|-----|----------------|
-| Has a start and an end | | Extends through space and time and can outlast the project |
-| Creates or changes a System | | Performs a function |
+| Starts and ends | | Has a 4D extent and exists after the project ends |
+| Creates or changes a system | | Performs a function |
 | "Construction project" | | "Building" |
-| "Software development project" | | "Software Platform" |
-| Has a budget, team, and deadlines | | Has elements, Roles, and boundaries |
+| "Software development project" | | "Software platform" |
+| Has a budget, team, and deadlines | | Has elements, roles, and boundaries |
 
-**Typical Confusion**: "Your project is a System" conflates the activity with what it creates. The building has walls and floors. The construction project has a budget and deadlines.
+**Typical Confusion**: "Your project is a system." This confuses the activity with the thing it creates. The building has walls and floors; the project does not. The project has deadlines and a budget; the building does not.
 
-**Why It Matters**: Projects and Systems have different Stakeholders and lifecycles. A project ends, while the System continues to operate. When modeling the result, apply Systems Thinking to the System of Interest, not to the project that creates it.
+**Why It Matters**: Project stakeholders and lifecycles differ from system stakeholders and lifecycles. A project ends, but the system continues to operate. Apply Systems Thinking to the System of Interest, not to the project that manages its creation.
 
 **Related Items**:
 - Distinction: [D.043](#d043-goal-setting-vs-strategizing-vs-planning-vs-execution)
@@ -2982,8 +2983,8 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 - Cross-pack: FPF A.15 (Role–Method–Work Alignment)
 
 **SoTA**: `current`
-- Basis: Systems Thinking fundamentals distinguish a physical Thing that extends through space and time from a time-limited activity.
-- Revision criterion: Evidence that modeling a project as a System is useful for teaching this Distinction
+- Basis: Systems Thinking fundamentals distinguish a physical thing that extends through space and time from a time-limited project.
+- Revision criterion: Evidence that framing a project as a system helps in a teaching context
 
 ---
 
@@ -2991,22 +2992,22 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 
 | Execution Skill | | Self-Regulation Skill |
 |---|---|---|
-| Planning, breaking down tasks, and delivery | | Sleep, tension management, and anxiety regulation |
-| "How to get things done" | ≠ | "How to stay capable of doing things" |
-| Develops through projects and deadlines | | Develops through bodily awareness and recovery Methods |
+| Planning, breaking down tasks, delivering results | | Managing sleep, tension, and anxiety |
+| "How to get things done" | ≠ | "How to stay able to do things" |
+| Develops through projects and deadlines | | Develops through body awareness and recovery methods |
 
-**Typical Confusion**: Treating low productivity as laziness or lack of execution Skill when the issue is poor sleep, chronic tension, or unmanaged anxiety. Both Skills matter, but they develop through different forms of Practice.
+**Typical Confusion**: Treating low productivity as laziness or a lack of execution skill when the actual problem is poor sleep, chronic tension, or unmanaged anxiety. Both skills matter, but they develop through different practices.
 
-**Why It Matters**: Strong execution without self-regulation leads to burnout. Strong self-regulation without execution makes you feel better but does not produce results. Sustainable productivity combines both Skills in a loop [PD.FORM.048].
+**Why It Matters**: Strong execution skill without self-regulation leads to burnout. Strong self-regulation without execution skill helps the agent feel good but produces no results. Sustainable productivity combines both skills in a loop [PD.FORM.048].
 
 **Related Items**:
-- Formalization: [PD.FORM.048](../02-domain-entities/formalizations/PD.FORM.048-sustainable-productivity-loop.md) — the loop connecting both Skills
+- Formalization: [PD.FORM.048](../02-domain-entities/formalizations/PD.FORM.048-sustainable-productivity-loop.md) — the loop connecting both skills
 - Formalization: [PD.FORM.017](../02-domain-entities/formalizations/PD.FORM.017-two-keys-for-action.md) — Two Keys (desire and ability)
 - Characteristic: [PD.CHR.004](../02-domain-entities/characteristics/PD.CHR.004-bodily-self-regulation.md)
 
 **SoTA**: `current`
-- Basis: "Productivity, Skill, and Desire," 21 February 2026; PD.D.065; PD.CHR.004
-- Revision criterion: Validation of a model that treats productivity as a single Skill
+- Basis: "Productivity, Skill, and Desire" (21 February 2026), PD.D.065, PD.CHR.004
+- Revision criterion: Validation of a model that combines both skills into a single productivity skill
 
 ---
 
@@ -3014,13 +3015,13 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 
 | Skill | | Role |
 |---|---|---|
-| Basic capability: input → output | | Functional Position with obligations |
+| Basic capability: input → output | | Functional position with obligations |
 | Independent of context: "What I can do" | ≠ | Depends on context: "What others expect me to do" |
-| Develops through repetition | | A person takes it on by agreement |
+| Develops through repetition | | Taken on by agreement |
 
-**Typical Confusion**: "I have Skills X, Y, and Z" does not mean "I perform this Role." A person can have the Skills without performing the Role, or take on the Role without the required Skills.
+**Typical Confusion**: "I have skills X, Y, and Z" does not mean "I perform this role." People can have the necessary skills without taking on the role. They can also hold a role without having the skills it requires.
 
-**Why It Matters**: Planning self-development around Skills alone misses the Role context: who expects which Work Product, by when, and to what quality standard. Start with the Role to identify which Skills to develop.
+**Why It Matters**: A self-development plan that targets only skills misses the role context: who expects which work product, by when, and at what quality. Knowing the role helps you choose which skills to develop.
 
 **Related Items**:
 - Distinction: [D.007](#d007-method-vs-skill) — Method vs. Skill
@@ -3028,30 +3029,30 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 - Distinction: [D.068](#d068-role-mastery-vs-applied-mastery)
 
 **SoTA**: `current`
-- Basis: "Your Role Is Not Who You Are," 10 January 2026; PD.FORM.004
-- Revision criterion: A formal framework shows that Skill and Role converge
+- Basis: "A Role Is Not Who You Are" (10 January 2026), PD.FORM.004
+- Revision criterion: A formal framework that shows skill and role converge
 
 ---
 
-### D.105: Abstraction (up) vs. Distinction (down) {#d105-abstraction-vs-distinction}
+### D.105: Abstraction (Up) vs. Distinction (Down) {#d105-abstraction-vs-distinction}
 
 | Abstraction | | Distinction |
 |---|---|---|
-| Set aside specifics to find what things share | | See how similar things differ |
+| Set aside specific details to find what things share | | Identify differences between things that look alike |
 | "What do these share?" | ≠ | "How do these differ?" |
 | Moves up the hierarchy | | Moves down the hierarchy |
 
-**Typical Confusion**: Treating intelligence as pattern finding alone and overlooking the ability to draw boundaries. Intelligence requires switching between the two Operations.
+**Typical Confusion**: Treating intelligence as the ability to find patterns and overlooking the equally important ability to see boundaries. Intelligence requires switching between the two.
 
-**Why It Matters**: Abstraction without Distinction leads to overgeneralization. Distinction without Abstraction makes it easy to get lost in details. The Creator's intellectual caliber [CHR.K.002] depends on fluency in both. Chi, Feltovich, and Glaser show that experts group problems by underlying principles, while novices group them by surface features.
+**Why It Matters**: People who only abstract overgeneralize. People who only distinguish get lost in detail. The creator's intellectual caliber [CHR.K.002] depends on fluency in both operations. Chi, Feltovich, and Glaser show that experts group problems by underlying principles, while novices group them by surface features.
 
 **Related Items**:
 - Formalization: [PD.FORM.019](../02-domain-entities/formalizations/PD.FORM.019-intelligence-stack.md)
 - Distinction: [D.046](#d046-transdiscipline-vs-discipline)
 
 **SoTA**: `current`
-- Basis: "The Elephant and the Fly," 22 February 2026; Hofstadter on analogy; Chi et al. on how experts and novices group problems
-- Revision criterion: Evidence from cognitive science that invalidates the two-movement model
+- Basis: "The Elephant and the Fly" (22 February 2026), Hofstadter on analogy, and Chi et al. on how experts and novices group problems
+- Revision criterion: Cognitive science findings that invalidate the two-movement model
 
 ---
 
@@ -3059,13 +3060,13 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 
 | Expert Grouping | | Novice Grouping |
 |---|---|---|
-| Groups by underlying principles | | Groups by surface features |
-| "This problem uses Newton's laws" | ≠ | "This problem is about a spring" |
-| Sees the structure beneath concrete details | | Sees visible similarities |
+| Groups problems by underlying principles | | Groups problems by surface features |
+| "This problem is about Newton's laws" | ≠ | "This problem is about a spring" |
+| Sees the structure beneath the details | | Sees visible similarities |
 
-**Typical Confusion**: Assuming that expertise means knowing more. Expertise changes what people notice: experts see principles where novices see objects (Chi, Feltovich, and Glaser, 1981).
+**Typical Confusion**: Expertise means having more information. In fact, expertise changes what people notice: experts see principles where novices see objects (Chi, Feltovich, Glaser 1981).
 
-**Why It Matters**: Grouping provides a measurable indicator of a Creator's cognitive development. The shift from novice to expert grouping marks a qualitative change in the Intelligence Stack [PD.FORM.019]. Practicing Distinctions speeds up this shift.
+**Why It Matters**: How a creator groups problems is a measurable characteristic of cognitive development. The shift from novice to expert grouping marks a qualitative change in the intelligence stack [PD.FORM.019]. Practicing distinctions speeds up this shift.
 
 **Related Items**:
 - Distinction: [D.105](#d105-abstraction-vs-distinction)
@@ -3073,8 +3074,8 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 - Formalization: [PD.FORM.023](../02-domain-entities/formalizations/PD.FORM.023-competence-quadrant.md)
 
 **SoTA**: `current`
-- Basis: Chi, Feltovich, and Glaser (1981); post "The Elephant and the Fly" (22 February 2026)
-- Revision criterion: Revise if another model supersedes expert and novice grouping
+- Basis: Chi, Feltovich, Glaser (1981); post "The Elephant and the Fly" (22 February 2026)
+- Revision criterion: Revise if a better model supersedes the expert and novice grouping model
 
 ---
 
@@ -3086,19 +3087,19 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 | The agent's ability declines over time | ≠ | The agent's ability develops over time |
 | "What should I do?" | | "Here is what I think. What am I missing?" |
 
-**Typical Confusion**: Treating all AI assistance as equally beneficial. The difference lies in the interaction pattern, not the technology. The same tool can act as a prosthesis or an Exoskeleton, depending on how the agent uses it.
+**Typical Confusion**: Treating all AI assistance as equally beneficial. The difference lies **not** in the technology but in how the agent interacts with it. The same tool can serve as a prosthesis or an exoskeleton.
 
-**Why It Matters**: The ratio of Exoskeleton interactions to prosthesis interactions provides a measurable indicator of a Creator's agency [CHR.K.001] and predicts their Development Trajectory. Provide more support at first and reduce it as the agent develops.
+**Why It Matters**: This is a measurable characteristic of the creator's agency [CHR.K.001]. The ratio of exoskeleton interactions to prosthesis interactions predicts the development trajectory. Provide more support at first and reduce it as the agent develops.
 
 **Related Items**:
 - Distinction: [D.108](#d108-affordances-vs-method)
-- Failure mode: [PD.FAIL.045 — Affordance Delegation to AI](../05-failure-modes/PD.FAIL.045-affordance-delegation-to-ai.md)
+- Failure mode: [PD.FAIL.045](../05-failure-modes/PD.FAIL.045-affordance-delegation-to-ai.md)
 - Cross-pack: DP.ARCH.001 #21 (Exoskeleton Principle)
 
 **SoTA**: `current`
 - Basis: Post "Prosthesis or Exoskeleton" (6 March 2026), DP.ARCH.001 #21, IWE §5.1
-- Empirical evidence: Bastani et al. (2024) report that using an LLM reduces mental effort through cognitive offloading but makes thinking shallower. This supports the claim that the prosthesis pattern weakens cognitive functions
-- Revision criterion: Revise if research shows that the prosthesis pattern does not weaken cognitive functions
+- Empirical evidence: Bastani et al. (2024) find that LLM use reduces mental effort through cognitive offloading but also reduces depth of thinking. This supports the claim that using AI as a prosthesis weakens cognitive functions
+- Revision criterion: Revise if research shows that using AI as a prosthesis does not weaken cognitive functions
 
 ---
 
@@ -3106,22 +3107,22 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 
 | Affordances ("What is possible here?") | | Method ("What should I do?") |
 |---|---|---|
-| Seeing possibilities in a situation | | Following a procedure |
+| Seeing what a situation makes possible | | Following a procedure |
 | Requires awareness of the situation | ≠ | Requires knowledge of the procedure |
-| Reveals options before a choice | | Prescribes an action directly |
+| Opens up options before a choice | | Prescribes an action directly |
 
-**Typical Confusion**: Asking "What should I do?" before asking "What is possible here?" Skipping the second question can lead the agent to apply a familiar Method when the situation calls for another one.
+**Typical Confusion**: Jumping to "What should I do?" before asking "What is possible here?" An agent who skips the second question may apply a familiar procedure to a situation that calls for a different one.
 
-**Why It Matters**: Recognizing affordances is a cognitive Skill that improves with practice [D.105, FORM.019]. Delegating it to AI [FAIL.045] weakens it. A Creator who recognizes affordances can choose better Methods. A Creator who does not becomes dependent on outside instructions.
+**Why It Matters**: Recognizing affordances is a trainable cognitive skill [D.105, FORM.019]. Delegating it to AI [FAIL.045] weakens it. A creator who recognizes affordances chooses better methods. One who does not becomes dependent on others to prescribe what to do.
 
 **Related Items**:
 - Distinction: [D.107](#d107-prosthesis-vs-exoskeleton)
-- Failure mode: [PD.FAIL.045 — Affordance Delegation to AI](../05-failure-modes/PD.FAIL.045-affordance-delegation-to-ai.md)
+- Failure mode: [PD.FAIL.045](../05-failure-modes/PD.FAIL.045-affordance-delegation-to-ai.md)
 - Formalization: [PD.FORM.019](../02-domain-entities/formalizations/PD.FORM.019-intelligence-stack.md)
 
 **SoTA**: `current`
 - Basis: Gibson's affordance theory; post "Prosthesis or Exoskeleton" (6 March 2026)
-- Revision criterion: Revise if another theory supersedes affordance theory in cognitive science
+- Revision criterion: Revise if cognitive science adopts a theory that supersedes affordance theory
 
 ---
 
@@ -3129,13 +3130,13 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 
 | Life Evaluation | | Experienced Well-Being |
 |---|---|---|
-| Reflective judgment: "How is my life going?" | | Emotional quality from moment to moment |
-| Correlates strongly with income | ≠ | Has a complex relationship with income (Kahneman and Killingsworth) |
-| Can be high even when a person feels bad | | Can be low even when a person is doing well on paper |
+| Reflective judgment: "How is my life going?" | | How life feels from moment to moment |
+| Correlates strongly with income | ≠ | Has a complex relationship with income (Kahneman–Killingsworth) |
+| Can be high even when you feel bad | | Can be low even when life looks good on paper |
 
-**Typical Confusion**: Using Life Evaluation as a proxy for Experienced Well-Being. A person can report high life satisfaction while experiencing chronic stress, anxiety, or emptiness. Self-diagnosis requires distinguishing the two.
+**Typical Confusion**: Using life evaluation as a proxy for experienced well-being. A person can report high life satisfaction while experiencing chronic stress, anxiety, or emptiness. Self-diagnosis requires distinguishing the two.
 
-**Why It Matters**: Someone who confuses the two may overlook the need for self-regulation [D.103, CHR.004] because they judge their life to be going well. Ask about each separately.
+**Why It Matters**: A person who confuses the two may overlook the need for self-regulation [D.103, CHR.004] because they judge their life to be going well. Ask about each separately.
 
 **Related Items**:
 - Distinction: [D.053](#d053-success-vs-happiness)
@@ -3143,8 +3144,8 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 - State: [PD.STATE.001](../02-domain-entities/states/PD.STATE.001-states.md)
 
 **SoTA**: `current`
-- Basis: Kahneman and Deaton (2010), Killingsworth (2021); post "The Myth of a Life of Leisure" (18 January 2026)
-- Revision criterion: Revise if a single construct accounts for both measures
+- Basis: Kahneman & Deaton (2010), Killingsworth (2021); post "The Myth of a Life of Leisure" (18 January 2026)
+- Revision criterion: Revise if a single construct replaces the two-construct model
 
 ---
 
@@ -3152,21 +3153,21 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 
 | Economic Value of Time | | Subjective Time Freedom |
 |---|---|---|
-| Higher hourly income makes time more valuable | | The feeling of having enough time |
+| Income per hour: the more you earn, the more your time is worth | | Feeling that you have enough time |
 | Increases with productivity and income | ≠ | Often decreases with productivity and income |
 | Objective measure | | Subjective experience |
 
-**Typical Confusion**: Expecting higher productivity to create more free time. The time pressure paradox is that the more economically valuable your time is, the more pressure you feel not to waste it (Whillans et al.). Becoming more productive can make time feel scarcer.
+**Typical Confusion**: Expecting higher productivity to create more free time. The time pressure paradox is that the more your time is worth economically, the more pressure you feel not to waste it (Whillans et al.). Higher productivity can make time feel scarcer, not more abundant.
 
-**Why It Matters**: The goal of Time Accounting (METHOD.001) is not just to produce more per hour. It is also to use time in a sustainable way. A Creator who overlooks this paradox can improve productivity at the expense of well-being.
+**Why It Matters**: The goal of Time Accounting (METHOD.001) is not just to produce more per hour. It is to build a sustainable relationship with time. Without recognizing the paradox, a creator may improve productivity at the expense of well-being.
 
 **Related Items**:
 - Distinction: [D.016](#d016-invested-time-vs-spent-time)
-- Method: [PD.METHOD.001 — Time Accounting](../03-methods/PD.METHOD.001-time-accounting.md)
-- Failure mode: [PD.FAIL.036 — Overtraining Without Recovery](../05-failure-modes/PD.FAIL.036-overtraining-without-recovery.md)
+- Method: [PD.METHOD.001](../03-methods/PD.METHOD.001-time-accounting.md)
+- Failure mode: [PD.FAIL.036](../05-failure-modes/PD.FAIL.036-overtraining-without-recovery.md)
 
 **SoTA**: `current`
-- Basis: Whillans, Dunn, Smeets, Stoinescu, and Norton (2017); post "The Myth of a Life of Leisure" (18 January 2026)
+- Basis: Whillans, Dunn, Smeets, Stoinescu, Norton (2017); post "The Myth of a Life of Leisure" (18 January 2026)
 - Revision criterion: Revise if evidence disproves the time pressure paradox
 
 ---
@@ -3175,13 +3176,13 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 
 | Stop-Moment | | Generic S1→S2 Transition |
 |---|---|---|
-| Focuses attention on the Role, Method, and Work Product | ≠ | Any switch from automatic to deliberate thinking |
-| Requires naming the current Role and Method | | Can happen without Reflection |
-| Produces deliberate reorientation | | May only interrupt the activity |
+| Focuses attention on the role, method, and work product | ≠ | Any switch from automatic to deliberate mode |
+| Requires naming the current role and method | | May happen without reflection |
+| Deliberately redirects attention | | May simply interrupt what you are doing |
 
-**Typical Confusion**: Using a Pomodoro timer and calling it a Stop-Moment. A timer triggers an S1→S2 switch. Without questions such as "What is my Role? What Method am I using? What Work Product am I creating?" the switch is not a Stop-Moment.
+**Typical Confusion**: Calling a Pomodoro timer a stop-moment. A timer triggers an S1→S2 switch. It is not a stop-moment unless you ask: What is my role? What method am I using? What work product am I producing?
 
-**Why It Matters**: Stop-Moments are the operational unit of composure. Without a deliberate shift in focus, transitions remain mechanical and do not build awareness.
+**Why It Matters**: Stop-moments are the basic unit of composure in practice. Without this deliberate focus, switches remain mechanical and do not build awareness.
 
 **Related Items**:
 - State: [PD.STATE.003](../02-domain-entities/states/PD.STATE.003-stop-moment.md)
@@ -3189,7 +3190,7 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 
 **SoTA**: `current`
 - Basis: Post "Attention in the Moment" (10 January 2025)
-- Revision criterion: Revise if evidence shows that this deliberate shift in focus is unnecessary for composure
+- Revision criterion: Revise if evidence shows that conceptual focusing is unnecessary for composure
 
 ---
 
@@ -3197,13 +3198,13 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 
 | Generalized Role | | Specialized Role |
 |---|---|---|
-| "Entrepreneur", "Engineer", "Doctor" | ≠ | "Product Owner", "DevOps Engineer", "Cardiologist" |
-| Has multiple interpretations | | Has a clear meaning in the project |
-| Helps with external communication | | Helps assign responsibility |
+| "Entrepreneur," "engineer," "doctor" | ≠ | "Product owner," "DevOps engineer," "cardiologist" |
+| Has several possible meanings | | Has a clear meaning in the project |
+| Helps communicate with outsiders | | Makes it possible to assign responsibilities |
 
-**Typical Confusion**: "I am an entrepreneur." Which Role, exactly? Generalized Role names obscure accountability within a project. Use Specialized Role names instead.
+**Typical Confusion**: "I am an entrepreneur." Which role does that mean in this project? Generalized role names obscure accountability. Use specialized role names within a project.
 
-**Why It Matters**: Role clarity (D.002) requires specialization. Generalized names make people think they understand who does what, even when responsibilities remain undefined.
+**Why It Matters**: Role clarity (D.002) requires specialization. Generalized names give the impression of shared understanding while leaving responsibilities undefined.
 
 **Related Items**:
 - Distinction: [D.002](#d002-role-vs-person)
@@ -3211,7 +3212,7 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 
 **SoTA**: `current`
 - Basis: Post "The Many Meanings of Entrepreneur" (17 January 2025)
-- Revision criterion: Revise if a formal mapping from Generalized Roles to Specialized Roles exists
+- Revision criterion: Revise if a formal mapping from generalized to specialized roles becomes available
 
 ---
 
@@ -3219,21 +3220,21 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 
 | Readiness for Resources | | Having Resources |
 |---|---|---|
-| Worldview caliber, agency, and the ability to put resources to use | ≠ | Actual money, connections, and Infrastructure |
-| Develops before resources arrive | | Can come from outside |
+| Worldview caliber, agency, and ability to put resources to use | ≠ | Money, connections, and infrastructure |
+| Develops before resources arrive | | Can come from external sources |
 | Internal characteristic | | External circumstance |
 
-**Typical Confusion**: "First I need money, then I will develop." Readiness comes first and helps the person acquire resources, not the other way around.
+**Typical Confusion**: "First I need money. Then I can develop." Readiness comes first and helps you acquire resources, not the other way around.
 
-**Why It Matters**: Without readiness, resources dissipate. A Creator with high caliber but few resources develops faster than one with many resources but little readiness.
+**Why It Matters**: Without readiness, resources dissipate. A creator with high caliber and few resources grows faster than one with many resources and low readiness.
 
 **Related Items**:
 - Principle: [PD.PRINC.035](../02-domain-entities/principles/PD.PRINC.035-readiness-precedes-resources.md)
 - Characteristic: [PD.CHR.007](../02-domain-entities/characteristics/PD.CHR.007-personality-caliber.md)
 
 **SoTA**: `current`
-- Basis: Post "Preparing to Be Rich" (15 February 2025)
-- Revision criterion: Revise if evidence shows that resource acquisition does not depend on readiness
+- Basis: Post "Getting Ready to Be Wealthy" (15 February 2025)
+- Revision criterion: Revise if evidence shows that acquiring resources does not depend on readiness
 
 ---
 
@@ -3241,22 +3242,22 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 
 | Dissatisfaction State | | Intention State |
 |---|---|---|
-| The agent recognizes a Problem | ≠ | The agent knows what to do |
+| The agent recognizes a problem | ≠ | The agent knows what to do |
 | "Something is wrong" | | "Here is my plan" |
 | Passive awareness of a gap | | Active readiness to act |
 | Can persist indefinitely | | Leads toward action |
 
-**Typical Confusion**: Treating Dissatisfaction as intention. "I am unhappy with my fitness" ≠ "I will run three times a week." Dissatisfaction without a concrete plan is not yet intention.
+**Typical Confusion**: Treating dissatisfaction as intention. "I am unhappy with my fitness" ≠ "I will run three times a week." Dissatisfaction without a concrete plan is not yet intention.
 
-**Why It Matters**: The shift from Dissatisfaction to intention is a critical point in the motivation cycle. Many Creators remain dissatisfied without forming an intention they can act on.
+**Why It Matters**: The shift from dissatisfaction to intention is a critical step in the motivation cycle. Many creators remain dissatisfied without deciding what to do.
 
 **Related Items**:
 - Formalization: [PD.FORM.020](../02-domain-entities/formalizations/PD.FORM.020-dissatisfaction-levels.md)
 - State: [PD.STATE.001](../02-domain-entities/states/PD.STATE.001-states.md)
 
 **SoTA**: `current`
-- Basis: Post "Dissatisfactions and Intentions as States" (14 March 2025)
-- Revision criterion: Revise if evidence shows that Dissatisfaction and intention form a single continuum
+- Basis: Post "Dissatisfaction and Intention as States" (14 March 2025)
+- Revision criterion: Revise if evidence shows that dissatisfaction and intention form a single continuum
 
 ---
 
@@ -3264,13 +3265,13 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 
 | Finding Meaning | | Creating Meaning |
 |---|---|---|
-| Meaning already exists and awaits discovery | ≠ | The agent creates meaning |
+| Assumes meaning already exists and awaits discovery | ≠ | The agent creates meaning |
 | Implies a fixed purpose | | Allows the agent to revise their purpose |
 | "What am I meant to do?" | | "What do I choose to do?" |
 
-**Typical Confusion**: "I have not found my purpose yet," as if purpose were hidden somewhere. People choose a purpose and refine it through action.
+**Typical Confusion**: "I have not found my purpose yet," as if it were hidden somewhere. You choose a purpose and refine it through action.
 
-**Why It Matters**: The search for a pre-existing purpose encourages passivity. The agent can create meaning without waiting for a revelation.
+**Why It Matters**: The idea that you have to find meaning encourages you to wait. The idea that you can create it lets you act without waiting for a revelation.
 
 **Related Items**:
 - Distinction: [D.052](#d052-finite-game-vs-infinite-game)
@@ -3285,21 +3286,21 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 
 | Blogger | | Thinker-in-Writing |
 |---|---|---|
-| Writes for an audience | ≠ | Writes to develop their own thinking |
+| Writes for an audience | ≠ | Writes to think |
 | Goal: engagement and reach | | Goal: clarity and compilation |
-| Optional for a Creator | | Necessary for systematic development |
+| Optional for a creator | | Necessary for systematic development |
 
-**Typical Confusion**: "I am not a blogger, so I do not write." This confuses blogging, which is public, with Thinking in Writing, which is a personal Practice. Creators need the Thinker-in-Writing Role. The Blogger Role is optional.
+**Typical Confusion**: "I am not a blogger, so I do not write." This confuses public writing with thinking in writing, a private practice. Creators need to think in writing. They do not need to blog.
 
-**Why It Matters**: Without Thinking in Writing (METHOD.004), the Creative Pipeline breaks. A person does not need to publish to practice writing.
+**Why It Matters**: Without thinking in writing (METHOD.004), the creative pipeline breaks. This distinction removes the expectation that writing means publishing.
 
 **Related Items**:
 - Distinction: [D.025](#d025-thinker-in-writing-vs-writer-journalist)
-- Method: [PD.METHOD.004 — Thinking in Writing](../03-methods/PD.METHOD.004-thinking-in-writing.md)
+- Method: [PD.METHOD.004](../03-methods/PD.METHOD.004-thinking-in-writing.md)
 
 **SoTA**: `current`
 - Basis: Post "Why Students Do Not Write" (5 March 2025)
-- Revision criterion: Revise if evidence shows that blogging and Thinking in Writing have the same effect on cognitive development
+- Revision criterion: Revise if evidence shows that blogging and thinking in writing have the same effect on cognitive development
 
 ---
 
@@ -3308,13 +3309,13 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 | Compilation | | Memorization |
 |---|---|---|
 | Cognitive processing: source code → executable worldview | ≠ | Storage: information → memory buffer |
-| Produces usable Knowledge | | Produces facts a person can recall |
-| Requires Practices such as writing, speaking, and slow reading | | Requires repetition |
-| Output: changed behavior and new Distinctions | | Output: ability to quote |
+| Produces operational knowledge | | Produces facts you can recall |
+| Requires practices such as writing, speaking, and slow reading | | Requires repetition |
+| Output: changed behavior and new distinctions | | Output: ability to quote |
 
-**Typical Confusion**: "I read the book, so I know it." Reading loads the source code. Only compilation through Practice builds an executable worldview. Most Learners load the source code but never compile it.
+**Typical Confusion**: "I read the book, so I know it." Reading stores source code. Only compilation through practice builds an executable worldview. Most learners load the material but never compile it.
 
-**Why It Matters**: The compilation gap explains why Learners consume a great deal of content yet change little about how they act. Systematic Slow Reading (METHOD.003), Thinking in Writing (METHOD.004), and Thinking by Speaking (METHOD.005) act as the compiler.
+**Why It Matters**: The compilation gap explains why learners consume a lot of content but change little about how they act. The practices in METHOD.003, METHOD.004, and METHOD.005 serve as the compiler.
 
 **Related Items**:
 - Formalization: [PD.FORM.042](../02-domain-entities/formalizations/PD.FORM.042-compilation-as-neural-route-building.md)
@@ -3322,23 +3323,23 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 - Distinction: [D.014](#d014-knowledge-vs-skill)
 
 **SoTA**: `current`
-- Basis: Post "Compilation: How Knowledge Differs from a Worldview" (8 May 2025)
-- Revision criterion: Revise if passive reading produces the same depth of Understanding as active processing
+- Basis: Post "Compilation: How Knowledge and Worldview Differ" (8 May 2025)
+- Revision criterion: Revise if evidence shows that passive reading yields the same depth of understanding as active processing
 
 ---
 
-### D.118: Intellect Development Mode vs. Applied Mastery Mode {#d118-intellect-vs-applied-mastery-mode}
+### D.118: Intelligence Development Mode vs. Applied Mastery Mode {#d118-intellect-vs-applied-mastery-mode}
 
-| Intellect Development | | Applied Mastery |
+| Intelligence Development | | Applied Mastery |
 |---|---|---|
-| Like upgrading an operating system | ≠ | Like installing an application |
-| Continuous and lifelong | | Tied to a situation or project |
+| Like upgrading the operating system | ≠ | Like installing an app |
+| Continues throughout life | | Serves a specific situation or project |
 | Transdisciplinary | | Domain-specific |
-| Changes how you think | | Changes what you can do |
+| Changes how you **think** | | Changes what you **can do** |
 
-**Typical Confusion**: "I will learn Python, and that counts as development." Applied Mastery develops through projects. Intellect Development is part of everyday life. Creators need both, but the two modes serve different purposes.
+**Typical Confusion**: "I will learn Python, and that counts as development." Applied mastery serves projects. Intelligence development is part of how you live. You need both, but they work differently.
 
-**Why It Matters**: Without this Distinction, Creators invest only in applied Skills and neglect the intellectual Infrastructure that helps them learn faster across Domains.
+**Why It Matters**: Without this distinction, creators invest only in applied skills and neglect the intellectual foundation that helps them learn faster in any domain.
 
 **Related Items**:
 - Distinction: [D.046](#d046-transdiscipline-vs-discipline)
@@ -3357,11 +3358,11 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 | Favors immediate rewards | ≠ | Favors future rewards |
 | Correlates with procrastination and quick pleasures | | Correlates with investment in education and health |
 | Short planning horizon | | Long planning horizon |
-| Culture shapes it; it is not innate | | Culture shapes it; it is not innate |
+| Shaped by culture, not innate | | Shaped by culture, not innate |
 
-**Typical Confusion**: Treating time preference as a personality trait: "I am just impatient." Culture shapes time preference, and Practices such as Time Accounting and Strategizing can change it.
+**Typical Confusion**: Treating time preference as a personality trait: "I am just impatient." Culture shapes time preference. You can change it through practices such as Time Accounting and Strategizing.
 
-**Why It Matters**: Time preference is a meta-characteristic that shapes investment decisions in learning, health, and relationships. Lowering it can have a large effect across all three areas.
+**Why It Matters**: Time preference is a meta-characteristic that shapes investment decisions in learning, health, and relationships. Lowering it is one of the most effective interventions.
 
 **Related Items**:
 - Characteristic: [PD.CHR.005](../02-domain-entities/characteristics/PD.CHR.005-time-preference.md)
@@ -3369,7 +3370,7 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 
 **SoTA**: `current`
 - Basis: Post "Time Preference" (28 May 2025); Austrian economics (Mises, Hoppe)
-- Revision criterion: Revise if evidence shows that time preference is primarily genetic
+- Revision criterion: Revise if evidence shows that genetics primarily determines time preference
 
 ---
 
@@ -3377,17 +3378,17 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 
 | Creativity | | Creation |
 |---|---|---|
-| Generates new ideas | ≠ | Covers the full pipeline from idea to realized result |
-| First Phase only | | All Phases: ideation, design, implementation, and delivery |
+| Generates new ideas | ≠ | Covers the full pipeline from idea to realization |
+| First phase only | | All phases: ideation, design, implementation, and delivery |
 | Can remain internal | | Must produce external results |
 
-**Typical Confusion**: "I am creative" means "I am a Creator." Generating ideas is only the start. Creation covers the whole chain from idea to impact.
+**Typical Confusion**: "I am creative" means "I am a creator." Creativity is only the start. Creation covers the entire chain from idea to impact.
 
-**Why It Matters**: Many agents identify as creative but never produce Work Products. This Distinction separates generating ideas from the engineering work needed to deliver value.
+**Why It Matters**: Many agents describe themselves as creative but never produce work products. This distinction separates the ability to generate ideas from the ability to deliver something valuable.
 
 **Related Items**:
 - Distinction: [D.031](#d031-master-vs-doer)
-- Method: [PD.METHOD.010 — Daily Reflective Role-Product Review](../03-methods/PD.METHOD.010-creative-conveyor.md)
+- Method: [PD.METHOD.010](../03-methods/PD.METHOD.010-creative-conveyor.md)
 
 **SoTA**: `current`
 - Basis: Post "Creativity" (9 June 2025)
@@ -3399,22 +3400,22 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 
 | Traditional View | | Activity Parity |
 |---|---|---|
-| Labor is hard; leisure is the reward | ≠ | Both are activities people can design |
-| Labor has Methods; leisure is just rest | | Both require Methods and design |
-| Well-being comes only from leisure | | Well-being = f(quality of labor) + f(quality of leisure) |
+| Labor is hard; leisure is the reward | ≠ | Both are activities you can design |
+| Labor has methods; leisure is "just rest" | | Both require methods and design |
+| Well-being comes only from leisure | | Well-being depends on the quality of both labor and leisure |
 
-**Typical Confusion**: "I will rest after I finish work." This treats leisure as leftover time rather than something to plan. Labor and leisure deserve equal attention to how they are organized.
+**Typical Confusion**: "I will rest **after** I finish work." This treats leisure as whatever time is left over. Labor and leisure deserve the same attention to how you organize them.
 
-**Why It Matters**: Unplanned leisure, such as scrolling or passive consumption, worsens a person's state. Deliberately organized leisure, such as rest at different timescales and creative hobbies, supports recovery and development.
+**Why It Matters**: Unplanned leisure, such as scrolling or passive consumption, worsens your state. Deliberately organized leisure, such as echeloned rest or creative hobbies, helps you recover and develop.
 
 **Related Items**:
 - Distinction: [D.020](#d020-leisure-vs-work)
 - Principle: [PD.PRINC.038](../02-domain-entities/principles/PD.PRINC.038-activity-parity.md)
-- Method: [PD.METHOD.006 — Leisure Organization](../03-methods/PD.METHOD.006-leisure-organization.md)
+- Method: [PD.METHOD.006](../03-methods/PD.METHOD.006-leisure-organization.md)
 
 **SoTA**: `current`
-- Basis: Post "The Disutility of Labor" (12 June 2025)
-- Revision criterion: Revise if evidence shows that labor and leisure require fundamentally different engineering approaches
+- Basis: Post "The Negative Utility of Labor" (12 June 2025)
+- Revision criterion: Revise if evidence shows that labor and leisure require fundamentally different approaches to design
 
 ---
 
@@ -3422,22 +3423,22 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 
 | Flight Hours | | Completion Checkmark |
 |---|---|---|
-| Total time invested in deliberate Practice | ≠ | Binary status: "completed the course" |
+| Total time invested in deliberate practice | ≠ | Binary: "I completed the course" |
 | Continuous measure | | One-time event |
-| Correlates with actual changes in Skill | | May not correlate with learning |
+| Correlates with actual changes in skill | | May not correlate with learning |
 | Culture of development | | Culture of credentialing |
 
-**Typical Confusion**: "I finished the course" means "I have developed." A ten-hour course may change less than a hundred hours of deliberate Practice outside any course.
+**Typical Confusion**: "I finished the course" means "I have developed." A 10-hour course may produce less change than 100 hours of deliberate practice outside a course.
 
-**Why It Matters**: Flight Hours, not certificates, measure the time a person invests in Intellect Development. Track cumulative investment rather than course completion alone.
+**Why It Matters**: Measure intelligence development in flight hours, not certificates. Track how much time you invest in practice, not just what you complete.
 
 **Related Items**:
-- Method: [PD.METHOD.001 — Time Accounting](../03-methods/PD.METHOD.001-time-accounting.md)
+- Method: [PD.METHOD.001](../03-methods/PD.METHOD.001-time-accounting.md)
 - Distinction: [D.016](#d016-invested-time-vs-spent-time)
 
 **SoTA**: `current`
 - Basis: Post "Flight Hours Matter More Than a Completion Checkmark" (4 June 2025)
-- Revision criterion: Revise if course completion reliably indicates actual learning
+- Revision criterion: Revise if evidence shows that course completion reliably indicates actual learning
 
 ---
 
@@ -3445,14 +3446,14 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 
 | Fundamental Role | | Applied Role |
 |---|---|---|
-| Independent of context | ≠ | Tied to a Domain |
-| "Learner", "Creator" | | "DevOps Engineer", "Product Manager" |
-| Applies at any System level | | Applies within a specific Domain |
-| Develops transdisciplinary Skills | | Develops Domain-specific Skills |
+| Independent of context | ≠ | Tied to a domain |
+| "Learner," "creator" | | "DevOps engineer," "product manager" |
+| Applies at any system level | | Applies within a specific domain |
+| Develops transdisciplinary skills | | Develops domain-specific skills |
 
-**Typical Confusion**: Developing only Applied Roles and ignoring Fundamental Roles. For example, someone wants to become a better engineer but does not invest in the Learner Role that supports all Applied Mastery.
+**Typical Confusion**: Developing only applied roles. "I need to become a better engineer" overlooks the fundamental role of learner, which makes applied mastery possible.
 
-**Why It Matters**: Fundamental Roles (Learner → Intellectual → Professional) form the backbone of the Development Trajectory. Without them, people in Applied Roles lack the Skills they need to keep adapting.
+**Why It Matters**: Fundamental roles (learner → intellectual → professional) form the backbone of the development trajectory. They provide the skills people need to keep adapting in applied roles.
 
 **Related Items**:
 - Role: [PD.ROLE.001](../02-domain-entities/roles/PD.ROLE.001-learner.md)
@@ -3460,8 +3461,8 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 - Distinction: [D.112](#d112-generalized-role-vs-specialized-role)
 
 **SoTA**: `current`
-- Basis: Post "Learner Is a Fundamental Role" (15 June 2025)
-- Revision criterion: Revise if a set of applied Skills fully accounts for Fundamental Roles
+- Basis: Post "The Learner Is a Fundamental Role" (15 June 2025)
+- Revision criterion: Revise if evidence shows that a set of applied skills fully accounts for fundamental roles
 
 ---
 
@@ -3472,18 +3473,18 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 | Base layer: regularity | Middle layer: throughput | Top layer: impact |
 | Learner focus | Intellectual focus | Professional focus |
 | "Do it every day" | "Do it faster and better" | "Do the right things" |
-| Requires Discipline | Requires Methods | Requires strategy |
+| Requires discipline | Requires methods | Requires strategy |
 
-**Typical Confusion**: Focusing on value before establishing rhythm. Speed without rhythm leads to burnout. A focus on value without enough speed makes the work irrelevant.
+**Typical Confusion**: Jumping to value before establishing rhythm. Speed without rhythm leads to burnout. Value without speed leads to irrelevance.
 
-**Why It Matters**: Each layer builds on the previous one. Higher layers cannot hold without a solid base.
+**Why It Matters**: Each layer builds on the previous one. The development stack collapses if you try to build higher layers before the lower ones are stable.
 
 **Related Items**:
-- Role trajectory: [PD.FORM.087 — Creator Role Trajectory Model](../02-domain-entities/formalizations/PD.FORM.087-creator-role-trajectory.md)
+- Role trajectory: [PD.FORM.087](../02-domain-entities/formalizations/PD.FORM.087-creator-role-trajectory.md)
 - Principle: [PD.PRINC.041](../02-domain-entities/principles/PD.PRINC.041-rhythm-over-confidence.md)
 
 **SoTA**: `current`
-- Basis: Post "Rhythm, Speed, Value" (12 August 2025)
+- Basis: Post "Rhythm, Speed, and Value" (12 August 2025)
 - Revision criterion: Revise if evidence shows that the order of the layers depends on context
 
 ---
@@ -3492,22 +3493,22 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 
 | Wanting | Liking | Joy |
 |---|---|---|
-| Anticipation, dopamine | Enjoyment during the activity | Satisfaction from a result achieved through Mastery |
+| Anticipation associated with dopamine | Enjoyment of the activity | Satisfaction with what mastery produces |
 | "I want to start" | "I enjoy doing it" | "I am glad I did it" |
 | Can occur without action | Requires engagement | Requires completion |
-| Prompts a person to start | Encourages a person to continue | Encourages repetition |
+| Makes you start | Keeps you going | Makes you do it again |
 
-**Typical Confusion**: Chasing the dopamine response to novelty and mistaking it for meaningful engagement. Wanting without liking or joy can reinforce addictive cycles.
+**Typical Confusion**: Chasing the novelty that produces wanting and mistaking it for meaningful engagement. Wanting without liking or joy produces cycles of addiction.
 
-**Why It Matters**: Sustainable Practice requires all three. Relying too much on wanting perpetuates the search for short-lived pleasure. Joy from Mastery is the most sustainable motivator.
+**Why It Matters**: Sustainable practice requires all three types to work together. Relying too much on wanting creates a cycle of chasing pleasure. Joy from mastery is the most sustainable motivator.
 
 **Related Items**:
 - Distinction: [D.096](#d096-quick-pleasure-vs-creative-pleasure)
 - Distinction: [D.088](#d088-dopamine-novelty-vs-structural-novelty)
 
 **SoTA**: `current`
-- Basis: Post "Pleasure" (27 July 2025); Berridge and Robinson's research on dopamine and liking
-- Revision criterion: Revise if a more nuanced taxonomy of pleasure supersedes the three-part model
+- Basis: Post "Pleasure" (27 July 2025); Berridge & Robinson's research on dopamine and liking
+- Revision criterion: Revise if a more nuanced classification supersedes the three-part model
 
 ---
 
@@ -3515,20 +3516,20 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 
 | Attention Problem | Worldview Problem | Mastery Problem | Systems Problem |
 |---|---|---|---|
-| The Environment or habit controls focus, not the agent | Incorrect model of reality | Missing Skills | Dysfunctional Environment |
-| Fix: notice automatic behavior, ask why, and use a Stop-Moment | Fix: learn new Distinctions and reframe the Problem | Fix: practice and train | Fix: redesign the System |
-| "Urgent work crowds out what matters" | "I do not understand why" | "I do not know how" | "The System blocks me" |
+| The environment or a habit controls the agent's focus | The model of reality is wrong | The agent lacks skills | The environment does not work |
+| Fix: notice automatic behavior, ask why, and use a stop-moment | Fix: make new distinctions and reframe the problem | Fix: practice and train | Fix: redesign the system |
+| "Urgent tasks take up all my time. I never get to what matters" | "I do not understand why" | "I do not know how" | "The system blocks me" |
 
-**Typical Confusion**: Treating all Problems as Mastery Problems: "I just need to try harder." The cause may instead be at the attention level (the Environment captures focus), the worldview level (the model is wrong), or the Systems level (the Environment is dysfunctional).
+**Typical Confusion**: Treating every problem as a mastery problem: "I just need to try harder." The cause may lie at the attention level (the environment captures focus), the worldview level (the model is wrong), or the systems level (the environment is toxic).
 
-**Why It Matters**: Identifying the level determines what to change. Working at the wrong level wastes effort. Each of the four levels requires a different response. Attention is the entry point: a person cannot work on their worldview without first making it an object of attention.
+**Why It Matters**: The problem level determines the intervention. Addressing the wrong level wastes effort. The four levels call for different responses. Attention is the starting point: you cannot work on your worldview until you direct attention to it.
 
 **Related Items**:
 - Formalization: [PD.FORM.041](../02-domain-entities/formalizations/PD.FORM.041-four-levels-of-problem-origin.md)
 
 **SoTA**: `current`
-- Basis: Post "We Are Treating the Wrong Thing" (18 August 2025); the pilot added the attention level on 16 August 2026
-- Revision criterion: Revise if evidence supports a more detailed taxonomy of Problems
+- Basis: Post "We Are Treating the Wrong Problem" (18 August 2025); the pilot decided to add the attention level on 16 August 2026
+- Revision criterion: Revise if evidence supports a more detailed classification of problems
 
 ---
 
@@ -3536,22 +3537,22 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 
 | Creative Debt | | Technical Debt |
 |---|---|---|
-| Builds up when a person does not create or develop | ≠ | Builds up when people take shortcuts in code or Systems |
-| Hard to see directly: appears as boredom, irritation, or stagnation | | Visible in defects and slowdowns |
-| A person repays it by writing, reading, and creating | | A team repays it through Refactoring |
+| Builds up when you stop creating or developing | ≠ | Builds up when you take shortcuts in code or systems |
+| Hard to see: shows up as boredom, irritation, or stagnation | | Visible as bugs or slowdowns |
+| Repay it through writing, reading, and creating | | Repay it through refactoring |
 | Personal and existential | | Professional and systemic |
 
-**Typical Confusion**: Blaming external circumstances for boredom, irritation with useful Knowledge, or stagnation instead of recognizing a long-standing lack of creative Practice.
+**Typical Confusion**: Blaming external circumstances for boredom, irritation at useful knowledge, or stagnation instead of recognizing that a lack of creative practice has built up over time.
 
-**Why It Matters**: Creative Debt compounds quietly. The longer it accumulates, the harder it becomes to resume creative Practice. That resistance lets the debt grow further.
+**Why It Matters**: Creative debt grows unnoticed. The longer it builds up, the harder it becomes to return to creative practice, which allows the debt to grow further.
 
 **Related Items**:
 - Distinction: [D.099](#d099-boring-life-low-entropy-vs-boredom-absence-of-meaning)
-- Method: [PD.METHOD.010 — Daily Reflective Role-Product Review](../03-methods/PD.METHOD.010-creative-conveyor.md)
+- Method: [PD.METHOD.010](../03-methods/PD.METHOD.010-creative-conveyor.md)
 
 **SoTA**: `current`
 - Basis: Post "Creative Debt" (12 September 2025)
-- Revision criterion: Revise if evidence shows that creative stagnation has purely neurological causes unrelated to Practice
+- Revision criterion: Revise if evidence shows that neurological factors alone cause creative stagnation, independent of practice
 
 ---
 
@@ -3559,21 +3560,21 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 
 | Click | Resonance | Vibration |
 |---|---|---|
-| Sudden insight | Agreement with the existing model | Discomfort when something does not fit the model |
-| "Aha!" — a new Distinction emerges | "Yes, this fits!" — confirmation | "Something is wrong" — contradiction |
+| Sudden insight | Fit with an existing model | Discomfort when something does not fit the model |
+| "Aha!" — a new distinction | "Yes, this fits!" — confirmation | "Something is wrong" — contradiction |
 | Rare and valuable | Common and reinforcing | Uncomfortable but useful for diagnosis |
 
-**Typical Confusion**: Seeking only clicks and avoiding vibration. Vibration is the most useful signal for diagnosis because it shows where the worldview needs updating.
+**Typical Confusion**: Looking only for clicks and avoiding vibration. Vibration offers the clearest diagnostic signal: it shows where you need to update your worldview.
 
-**Why It Matters**: All three signals provide feedback during learning. Ignoring vibration means overlooking the most important opportunities for growth.
+**Why It Matters**: All three signals provide feedback during learning. Ignoring vibration means missing the most important opportunities to develop.
 
 **Related Items**:
 - Distinction: [D.087](#d087-resonance-attraction-vs-resonance-repulsion)
-- Method: [PD.METHOD.003 — Systematic Slow Reading](../03-methods/PD.METHOD.003-slow-reading.md)
+- Method: [PD.METHOD.003](../03-methods/PD.METHOD.003-systematic-slow-reading.md)
 
 **SoTA**: `current`
 - Basis: Post "Development Signals" (15 September 2025)
-- Revision criterion: Revise if evidence supports a richer taxonomy of cognitive signals
+- Revision criterion: Revise if evidence supports a richer classification of cognitive signals
 
 ---
 
@@ -3582,13 +3583,13 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 | Biological Human | | Cyberhuman |
 |---|---|---|
 | Organism only | ≠ | Organism + exocortex + exobody |
-| Fixed cognitive capacity | | External Systems extend cognitive capacity |
+| Fixed cognitive capacity | | Cognitive capacity that external systems augment |
 | Subject of classical psychology | | Subject of engineering |
 | Big Five personality traits | | Cybercharacteristics |
 
-**Typical Confusion**: Modeling the Creator as a purely biological entity. A modern Creator operates as a Cyberhuman, integrating digital tools, AI agents, and Knowledge management Systems into their work.
+**Typical Confusion**: Modeling the creator as a purely biological entity. A modern creator operates as a cyberhuman, integrating digital tools, AI agents, and knowledge management systems.
 
-**Why It Matters**: Self-development programs that ignore the cyber layer, including the exocortex, digital twin, and AI, are incomplete. Cybercharacteristics extend and redefine classical personality models.
+**Why It Matters**: Self-development programs are incomplete if they ignore the technology layer: the exocortex, digital twin, and AI. Cybercharacteristics extend and redefine classical personality models.
 
 **Related Items**:
 - Distinction: [D.050](#d050-biological-body-vs-exobody)
@@ -3596,8 +3597,8 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 - Characteristic: [PD.CHR.006](../02-domain-entities/characteristics/PD.CHR.006-technointegration.md)
 
 **SoTA**: `current`
-- Basis: Post "Human Character: From Psychology to an Engineering Perspective" (17 September 2025)
-- Revision criterion: Revise if evidence shows that technology is only a superficial addition and does not change how the person functions
+- Basis: Post "Human Character: From Psychology to Engineering" (17 September 2025)
+- Revision criterion: Revise if evidence shows that technology integration is superficial and does not change what constitutes the system
 
 ---
 
@@ -3605,14 +3606,14 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 
 | Character / Big Five (Psychology) | | Cybercharacteristic (Engineering) |
 |---|---|---|
-| Describes what a person is like | ≠ | Guides how to design the person's development |
-| Based on relatively stable traits | | Can be measured, improved, and shaped by design |
-| Five dimensions (OCEAN) | | Six dimensions (agency, intellect, stress resistance, resourcefulness, technointegration, and caliber) |
-| Descriptive | | Prescriptive: target values, Methods, and risks |
+| Describes what a person is like | ≠ | Guides the design of their development |
+| Based on relatively stable traits | | Can be measured, improved, and designed |
+| 5 dimensions (OCEAN) | | 6 dimensions (agency, intellect, stress resistance, resourcefulness, technointegration, caliber) |
+| Descriptive | | Prescriptive: specifies target values, methods, and risks |
 
-**Typical Confusion**: Using Big Five traits to plan self-development. Traits describe a person. Cybercharacteristics help guide changes. The two tools serve different purposes.
+**Typical Confusion**: Using Big Five personality traits to plan self-development. Traits describe a person. Cybercharacteristics guide changes. The two serve different purposes.
 
-**Why It Matters**: Cybercharacteristics help a person decide what to measure, how to improve it, and what risks to watch for. Fixed personality dimensions do not provide that guidance.
+**Why It Matters**: Cybercharacteristics show what you can change and how. Each has indicators, methods for improvement, and risks. Fixed personality dimensions do not provide the same guidance.
 
 **Related Items**:
 - Distinction: [D.086](#d086-psychological-language-vs-engineering-language)
@@ -3621,7 +3622,7 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 
 **SoTA**: `current`
 - Basis: Post "Human Character" (17 September 2025)
-- Revision criterion: Revise if the Big Five model expands to offer practical guidance equivalent to Cybercharacteristics
+- Revision criterion: Revise if an extension of the Big Five offers the same guidance as cybercharacteristics
 
 ---
 
@@ -3629,21 +3630,21 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 
 | Human Collapse | | LLM Collapse |
 |---|---|---|
-| Reliance on Experience displaces the search for novelty | ≠ | Training on the model's own outputs erodes the tails of the distribution |
-| Thinking narrows to familiar patterns | | The model generates increasingly average responses |
-| Response: seek new, complex input and explore new Domains | | Response: introduce new, diverse training data |
+| Reliance on experience replaces the search for novelty | ≠ | Training on the model's own outputs loses the tails of the distribution |
+| Thinking narrows to familiar, proven patterns | | The model produces increasingly average responses |
+| Remedy: new, complex input and unfamiliar domains | | Remedy: new, diverse training data |
 
-**Typical Confusion**: Assuming that collapse only happens to AI. Without new, complex input, human thinking also narrows to habitual patterns. A Creator who reads only familiar content loses cognitive range.
+**Typical Confusion**: Assuming that collapse happens only to AI. Without new, complex input, human thinking also narrows to habitual patterns. A creator who reads only familiar material loses cognitive range.
 
-**Why It Matters**: Collapse can affect any learning System, biological or artificial. To counter it, deliberately introduce varied, challenging input.
+**Why It Matters**: Collapse poses a risk to any learning system, biological or artificial. To counter it, seek out diverse, challenging input.
 
 **Related Items**:
 - Distinction: [D.088](#d088-dopamine-novelty-vs-structural-novelty)
-- Method: [PD.METHOD.003 — Systematic Slow Reading](../03-methods/PD.METHOD.003-slow-reading.md)
+- Method: [PD.METHOD.003](../03-methods/PD.METHOD.003-systematic-slow-reading.md)
 
 **SoTA**: `hypothesis`
-- Basis: Post "Collapse" (27 October 2025); Shumailov et al., "Model Collapse" (2023)
-- Revision criterion: Revise if evidence shows that human cognitive narrowing and LLM model collapse follow different mechanisms
+- Basis: Post "Collapse" (27 October 2025); Shumailov et al. "Model Collapse" (2023)
+- Revision criterion: Revise if evidence shows that different mechanisms drive human cognitive narrowing and LLM model collapse
 
 ---
 
@@ -3655,17 +3656,17 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 | Understanding | Direction | Worth |
 | Cognitive | Motivational | Evaluative |
 
-**Typical Confusion**: Treating meaning as one-dimensional: "I have a purpose, so my life is meaningful." A Creator can have purpose but still feel that life does not make sense or does not matter.
+**Typical Confusion**: Treating meaning as one-dimensional: "I have purpose, so my life is meaningful." A creator can have a purpose and still feel that life makes no sense or does not matter.
 
-**Why It Matters**: Distinguishing the three dimensions helps identify what to address: build Understanding for coherence, set goals for purpose, or connect with larger Systems for significance.
+**Why It Matters**: Diagnose each dimension separately to choose a response: build understanding for coherence, set goals for purpose, or connect to larger systems for significance.
 
 **Related Items**:
 - Distinction: [D.115](#d115-finding-vs-creating-meaning)
 - Distinction: [D.053](#d053-success-vs-happiness)
 
 **SoTA**: `current`
-- Basis: Post "The Meaning of Life as an Engineering Practice" (7 November 2025); Martela and Steger's three-dimensional model of meaning (2016)
-- Revision criterion: Revise if evidence supports a simpler or richer taxonomy of meaning
+- Basis: Post "The Meaning of Life as an Engineering Practice" (7 November 2025); Martela & Steger's (2016) three-dimensional model of meaning
+- Revision criterion: Revise if evidence supports a simpler or richer classification of meaning
 
 ---
 
@@ -3673,13 +3674,13 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 
 | Disappointment-as-Telemetry | | Disappointment-as-Dead-End |
 |---|---|---|
-| Signals that the model needs updating | ≠ | Appears to show that the effort was wasted |
+| Signals that the model needs updating | ≠ | Seems to confirm that you wasted your effort |
 | Prompts recalibration | | Prompts withdrawal |
-| "My expectations were wrong. I need to update them." | | "Nothing works. I should give up." |
+| "My expectations were wrong. I need to adjust them" | | "Nothing works. I should give up" |
 
-**Typical Confusion**: Feeling disappointed and deciding that the effort is pointless. Disappointment signals a mismatch between expectations and reality. Update the expectations rather than dismissing the whole Domain.
+**Typical Confusion**: Feeling disappointed and concluding, "There is no point." Treat disappointment as telemetry: your expectations were wrong. Update them rather than writing off the whole domain.
 
-**Why It Matters**: Disappointment is the most common trigger for abandoning self-development. Treating it as telemetry turns it into information a person can use to diagnose a Problem.
+**Why It Matters**: Disappointment is the most common trigger for abandoning self-development. Treating it as telemetry turns it into useful diagnostic data.
 
 **Related Items**:
 - Distinction: [D.008](#d008-observation-vs-judgment)
@@ -3693,25 +3694,25 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 
 ### D.134: Chaos / Ceiling / Pivot (Diagnostic States of the Adult Learner) {#d134-chaos-dead-end-pivot}
 
-> **See [D.155](#d155-four-states-creator) for the complete set of four states**, including Growth. D.134 continues to distinguish the three states associated with stagnation. A decision on 15 November 2026 established D.155 as the reference for the state descriptions used by `/test`, the Tailor, and the bot feed.
+> **For all four states, see [D.155](#d155-four-states-creator)**, which also includes Growth. D.134 distinguishes three states associated with stagnation. On 15 November 2026, D.155 became the reference for state descriptions used by the `/test` command, the tailor, and the bot feed.
 
 | Chaos | Ceiling | Pivot |
 |---|---|---|
-| Maximum disorder | External stability without growth | Deliberate change in Trajectory |
-| No rhythm, Methods, or plan | Methods are in place but no longer work | The Learner redefines goals and Methods |
-| Needs basic Infrastructure | Needs new input and a different perspective | Needs strategy and courage |
+| Maximum disorder | Outward stability without growth | Deliberate change in trajectory |
+| No rhythm, methods, or plan | Has methods, but they no longer work | Redefines goals and methods |
+| Needs basic infrastructure | Needs new input and a new perspective | Needs strategy and courage |
 
-**Typical Confusion**: Treating all forms of stagnation alike. Chaos needs structure. Ceiling needs a fresh perspective. Pivot needs a strategic decision.
+**Typical Confusion**: Treating all states of stagnation the same. Chaos needs structure. Ceiling calls for a fresh perspective. Pivot calls for a strategic decision.
 
-**Why It Matters**: Identifying the state determines the response. More Discipline at Ceiling or fresh ideas in Chaos can make the situation worse.
+**Why It Matters**: The diagnosis determines the intervention. Applying "more discipline" at Ceiling or "fresh ideas" in Chaos makes things worse.
 
 **Related Items**:
 - State: [PD.STATE.006](../02-domain-entities/states/PD.STATE.006-pivot-state.md)
 - Formalization: [PD.FORM.020](../02-domain-entities/formalizations/PD.FORM.020-dissatisfaction-levels.md)
 
 **SoTA**: `current`
-- Basis: Post "Why Adults Want to Develop but Remain Stuck" (29 November 2025)
-- Revision criterion: Revise if evidence identifies additional states associated with stagnation
+- Basis: Post "Why Adults Want to Develop but Stay Stuck" (29 November 2025)
+- Revision criterion: Revise if evidence identifies more states of stagnation
 
 ---
 
@@ -3721,12 +3722,12 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 |---|---|---|
 | Wants to feel right here and now | ≠ | Wants an accurate view of reality |
 | Seeks confirmation | | Seeks calibration |
-| Avoids the discomfort of being wrong | | Treats error as a signal |
+| Avoids the discomfort of being wrong | | Treats errors as signals |
 | "Am I doing it right?" | | "Is my model accurate?" |
 
-**Typical Confusion**: Mistaking approval-seeking for learning. A Learner who seeks approval asks for validation. A Learner who focuses on reality asks for correction.
+**Typical Confusion**: Mistaking approval-seeking for learning. A learner who seeks approval asks for validation. A learner who seeks accuracy asks for correction.
 
-**Why It Matters**: The shift from Approval Orientation to Reality Orientation marks the key transition from a Disciplined Learner to a Proactive Creator. Without it, learning stays superficial.
+**Why It Matters**: The shift from approval to reality orientation marks the move from disciplined learner to proactive creator. Without it, learning stays superficial.
 
 **Related Items**:
 - Principle: [PD.PRINC.045](../02-domain-entities/principles/PD.PRINC.045-error-as-signal.md)
@@ -3734,7 +3735,7 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 
 **SoTA**: `current`
 - Basis: Post "A Creator Is a Learner Who Stops Learning for Likes" (5 December 2025)
-- Revision criterion: Revise if evidence shows that Approval Orientation supports advanced learning
+- Revision criterion: Revise if evidence shows that approval orientation supports advanced learning
 
 ---
 
@@ -3742,13 +3743,13 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 
 | Loaded Context | | Abstract Intelligence |
 |---|---|---|
-| Domain-specific Knowledge active in working memory | ≠ | General cognitive ability, such as IQ or reasoning speed |
-| Determines the outcome in a specific situation | | Determines learning speed across Domains |
-| "I know this market" | | "I am good at reasoning in general" |
+| Domain-specific knowledge active in working memory | ≠ | General cognitive ability, such as IQ and reasoning speed |
+| Determines the outcome in a specific situation | | Determines learning speed across domains |
+| "I know this market" | | "I am smart in general" |
 
-**Typical Confusion**: Assuming a professor will outperform a seller because the professor has higher general intelligence. In a specific transaction, the seller has the advantage because the market rules, prices, and buyer behavior are fresh in their mind. A person with average general intelligence and the right context can outperform someone with higher general intelligence who lacks that context.
+**Typical Confusion**: "The professor is smarter than the seller." In a specific transaction, the seller may still do better because they have the relevant market rules, prices, and buyer patterns in mind. A person with average intelligence and the right context can outperform a person with higher abstract intelligence who lacks that context.
 
-**Why It Matters**: This explains why Applied Mastery (D.070) matters most in concrete situations. It also explains why AI works as an Exoskeleton: AI brings the relevant context into view, and the agent uses it to think. AI does not replace the agent's thinking (D.107).
+**Why It Matters**: This explains why applied mastery (D.070) matters more in specific situations. It also explains why AI works as an exoskeleton: it loads context that the agent uses to think instead of doing the thinking for them (D.107).
 
 **Related Items**:
 - Distinction: [D.070](#d070-role-mastery-vs-applied-mastery)
@@ -3756,7 +3757,7 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 - Formalization: [PD.FORM.019](../02-domain-entities/formalizations/PD.FORM.019-intelligence-stack.md)
 
 **SoTA**: `current`
-- Revision criterion: Revise if evidence shows that abstract reasoning matters more than Domain context in applied settings
+- Revision criterion: Revise if evidence shows that abstract reasoning matters more than domain context in applied settings
 
 ---
 
@@ -3767,23 +3768,23 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 | Vector: {ZP.1:3, ZP.2:1, ZP.3:4, ...} | ≠ | Scalar: "level 2.7" |
 | Preserves information for each principle | | Loses information about differences |
 | Helps identify bottlenecks | | Hides weak spots |
-| Supports personalized learning | | Applies one approach to everyone at level X |
-| Like separate CEFR Skill scores | | Like a single GPA |
+| Supports personalized learning | | Gives everyone at level X the same approach |
+| Like separate CEFR skill scores | | Like a single GPA |
 
-**Typical Confusion**: "This student is at level 3," without specifying which principles score 3 and which score 1. Two students at level 3 may have very different profiles: {3,3,3,3,3,3} vs. {5,1,5,1,5,1}. The first needs broad development. The second needs to address bottlenecks first.
+**Typical Confusion**: "This student is at level 3." This does not say which principles are at level 3 and which are at level 1. Two students at "level 3" may have very different profiles: {3,3,3,3,3,3} vs. {5,1,5,1,5,1}. The first needs broad development. The second needs to address bottlenecks first.
 
-**Why It Matters**: The Profile supports personalization. A single Level hides the differences needed to identify bottlenecks and choose a learning strategy.
+**Why It Matters**: Profiles make personalization possible. A level reduces the vector to a single number and loses the information you need to identify bottlenecks and choose a learning strategy.
 
-**Analogy**: CEFR gives an overall Level, such as B2, and separate scores for reading, writing, listening, and speaking. The Profile works the same way with N axes.
+**Analogy**: CEFR gives an overall level, such as B2, and separate scores for reading, writing, listening, and speaking. The profile works the same way, with N axes.
 
 **Related Items**:
-- Formalization: MIM.FORM.006 — Thinking Profile Model (TPM)
+- Formalization: MIM.FORM.006 — Thinking Profile Model
 - Role: MIM.R.009 — Bottleneck Diagnostician
-- Cross-pack: MIM.WP.008 — Principles Proficiency Diagnostic Assessment (output: Profile)
+- Cross-pack: MIM.WP.008 — Diagnostic Assessment (output: profile)
 
 **SoTA**: `current`
-- Basis: Competency-Based Medical Education (AAMC, 2024); separate CEFR Skill scores; Hattie (2023) on differential diagnosis
-- Revision criterion: Revise if a single score proves as effective for personalization as a vector of scores
+- Basis: Competency-Based Medical Education (AAMC, 2024); CEFR skill scores; Hattie (2023) on differential diagnosis
+- Revision criterion: Revise if scalar assessment proves as effective as vector assessment for personalization
 
 ---
 
@@ -3791,35 +3792,35 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 
 | Thinking Skills | | Applied Skills |
 |---|---|---|
-| Systems Thinking, Conceptual Work, and Modelling as Thinking Technique | ≠ | Practical abilities in a specific Role |
-| Transdisciplinary and transferable across Domains | | Specific to the Role: Learner, Professional, Researcher, or Educator |
-| "How to think" | | "How to do it" |
-| Develop through intellectual Practices such as reading, writing, and making Distinctions | | Develop through Domain Practices such as tasks, projects, and experiments |
+| Systems thinking, working with concepts, and modeling | ≠ | Practical abilities used in a specific role |
+| Transdisciplinary and transferable between domains | | Specific to learner, professional, researcher, or educator roles |
+| "How to think" | | "How to do" |
+| Develop through intellectual practices: reading, writing, and making distinctions | | Develop through domain practices: tasks, projects, and experiments |
 
-**Subtypes of Applied Skills** (depend on the dominant Role in PD.FORM.087):
+**Subtypes of applied skills** (depend on the dominant role in PD.FORM.087):
 
-| Role | Applied Skill Type | Examples |
+| Role | Type of Applied Skills | Examples |
 |------|----------------------|---------|
-| Learner | Learning | Rhythm, Discipline, working with texts, and taking notes |
-| Professional | Professional | Domain Mastery, Work Product quality, and mentoring |
-| Researcher | Research | Forming hypotheses, experimenting, and analyzing data |
-| Educator | Education and outreach | Public speaking, clear presentation, and extending reach |
+| Learner | Learning skills | Rhythm, discipline, working with text, and note-taking |
+| Professional | Professional skills | Domain mastery, work product quality, and mentoring |
+| Researcher | Research skills | Forming hypotheses, running experiments, and analyzing data |
+| Educator | Education and outreach skills | Public speaking, explaining clearly, and expanding reach |
 
-**Distinction Test**: "Can I transfer this Skill to another Domain without adaptation?" Yes → Thinking Skill. No → Applied Skill.
+**Distinction Test**: "Can I transfer this skill to another domain without adapting it?" Yes → thinking skill. No → applied skill.
 
-**Typical Confusion**: "Studying Systems Thinking develops my Skills." It does, but those are Thinking Skills. Conducting a code Review is an Applied Skill of the professional subtype. Both belong to Direction 2 (Skills and Mastery), but they require different content and Practices.
+**Typical Confusion**: "Learning systems thinking develops my skills." True, but it develops thinking skills. Conducting a code review is an applied professional skill. Both belong to direction 2 (Skills and Mastery), but each requires different content and practices.
 
-**Why It Matters**: The Tailor (MIM.SOP.001) needs to know which type of Skill to develop when selecting content for Direction 2. The dominant Role determines the type: Intellectual → Thinking Skills; other Roles → the corresponding subtype of Applied Skills. Without this Distinction, the Tailor recommends generic Mastery content that does not meet the current Need.
+**Why It Matters**: The tailor (MIM.SOP.001) needs to know which type of skill the learner needs when selecting content for direction 2. The dominant role determines the type: the intellectual develops thinking skills; each other role develops the corresponding subtype of applied skills. Without this distinction, the tailor offers generic mastery content that misses the learner's current need.
 
 **Related Items**:
-- Distinction: [D.118](#d118-intellect-vs-applied-mastery-mode) — related development modes; D.118 distinguishes modes, whereas D.138 distinguishes Skill types
-- Formalization: [PD.FORM.006](../02-domain-entities/formalizations/PD.FORM.006-mastery-degrees.md) — Mastery levels apply to both Skill types
-- Trajectory: [PD.FORM.087 — Creator Role Trajectory Model](../02-domain-entities/formalizations/PD.FORM.087-creator-role-trajectory.md) — determines the Applied Skill subtype
-- SOP: MIM.SOP.001 — the Tailor uses this Distinction in Step 5
+- Distinction: [D.118](#d118-intellect-vs-applied-mastery-mode) — covers development modes, while D.138 covers skill types
+- Formalization: [PD.FORM.006](../02-domain-entities/formalizations/PD.FORM.006-mastery-degrees.md) — mastery degrees apply to both skill types
+- Trajectory: [PD.FORM.087](../02-domain-entities/formalizations/PD.FORM.087-creator-role-trajectory.md) — the Creator Role Trajectory Model determines the subtype of applied skills
+- SOP: MIM.SOP.001 — the tailor uses this distinction in step 5
 
 **SoTA**: `current`
-- Basis: PD.FORM.002 (Direction 2 already describes the Role trajectory within Skills), D.118 (two modes), and PD.FORM.087 (five Roles with different Mastery priorities)
-- Revision criterion: Revise if a single Skill-type model proves sufficient for personalization across all Roles
+- Basis: PD.FORM.002 (direction 2 already describes the role trajectory for skill development), D.118 (two modes), PD.FORM.087 (five roles with different mastery focuses)
+- Revision criterion: Revise if one skill-type model proves sufficient for personalization across all roles
 
 ---
 
@@ -3827,29 +3828,29 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 
 | System | | Characteristic |
 |---|---|---|
-| Something that exists, such as a person, car, or team | ≠ | An aspect of a System that receives attention |
-| Has Subsystems and boundaries | | An attribute that matters to a Stakeholder |
-| "What is it?" | | "What is it like?" / "What property are we assessing?" |
-| A person acting as a Creator | | Learning speed, autonomy, endurance, and creativity |
-| Car | | Acceleration, safety, price, and ease of repair |
+| Something that exists: a person, a car, or a team | ≠ | An aspect of a system that someone focuses on |
+| Has subsystems and boundaries | | Is an attribute that matters to a stakeholder |
+| "What is it?" | | "What is it like?" or "Which property are we assessing?" |
+| A person acting as a creator | | Learning speed, autonomy, endurance, and creativity |
+| A car | | Acceleration, safety, price, and ease of repair |
 
-**Distinction Test:** "Are we talking about what exists or about a property we use to assess it?" The first is a System. The second is a Characteristic.
+**Distinction Test:** "Are we talking about what exists or how we assess it?" The first is the system. The second is a characteristic.
 
-**Typical Confusion:** "We are developing endurance." Endurance is a **Characteristic**. We develop the **System** (the person), and their endurance changes. A more precise statement is "We are developing the person so that their endurance improves." Confusing work on a System with work on one of its aspects can lead to improving one Characteristic at the expense of others.
+**Typical Confusion:** "We develop endurance." Endurance is a **characteristic**. What we develop is the **system**, the person whose endurance improves. More precisely: "We develop the person so that their endurance improves." Confusing the system with its characteristics can lead you to optimize one characteristic at the expense of others.
 
-**Why It Matters:** A person has dozens of Characteristics. The catalog lists about 70 (see the source). Improving one without considering the others can upset the balance. For example, increasing productivity without considering sleep quality can lead to burnout. The System architect (in the Personal Development Program, the person and their Mentor) chooses **which Characteristics to improve and by how much relative to one another**. This is a decision about the design of the System, not about an isolated Characteristic.
+**Why It Matters:** A person has dozens of characteristics. The catalog cited below lists about 70. Improving one without considering the others can upset the balance. For example, pushing productivity without considering sleep quality can lead to burnout. The system architect, which in Personal Development (LR) means the person and their mentor, decides **which characteristics to improve and by how much**. This is a decision about the design of the system, not about one characteristic in isolation.
 
-**Analogy:** A car is not its acceleration. A racing driver cares about acceleration, an environmental specialist about emissions, and a logistics specialist about cargo capacity. One car has many Characteristics. Maximizing one, such as acceleration, can compromise others, such as fuel economy or ease of repair. The engineer responsible for the Architecture considers them together.
+**Analogy:** Consider a car and its acceleration. A race driver cares about acceleration, an environmental specialist about emissions, and a logistics specialist about cargo capacity. The car is one system with many characteristics. Maximizing acceleration can make it less economical or harder to repair. The engineer designing the car considers all these characteristics together.
 
 **Related Items:**
-- Distinction: [D.084](#d084-productive-state-vs-characteristic) — State vs. Characteristic (a state is a dynamic Characteristic)
-- Formalization: [PD.FORM.088](../02-domain-entities/formalizations/PD.FORM.088-human-potential.md) — Human Potential (uses this Distinction)
-- External source: the pack author, "Do Not Confuse a System with Its Characteristic", systemsworld.club, 18 December 2024
-- External source: the pack author, "Human Characteristics", systemsworld.club, 25 December 2024
+- Distinction: [D.084](#d084-productive-state-vs-characteristic) — State vs. Characteristic (a state is a dynamic characteristic)
+- Formalization: [PD.FORM.088](../02-domain-entities/formalizations/PD.FORM.088-human-potential.md) — Human Potential (uses this distinction)
+- External source: the pack author, "Do Not Confuse a System with Its Characteristic," systemsworld.club, 18 December 2024
+- External source: the pack author, "Human Characteristics," systemsworld.club, 25 December 2024
 
 **SoTA:** `current`
-- Basis: Systems Thinking (Levenchuk, Deutsch); systems engineering (the Distinction between a System of Interest and its Characteristics)
-- Revision criterion: Revise if a different Ontology of attributes gains wider adoption
+- Basis: Systems thinking (Levenchuk, Deutsch); systems engineering (the distinction between a system of interest and its characteristics)
+- Revision criterion: Revise if a different ontological account of attributes gains wider adoption
 
 ---
 
@@ -3857,49 +3858,49 @@ This is a **modular** Distinction (FPF A.7): it classifies what carries the agen
 
 | Characteristic | Measure/Scale | Value | Potential |
 |---|---|---|---|
-| A System property under consideration | The chosen scale and unit of measurement | A specific number on the scale, either current or baseline | The limit of what is achievable on the scale |
-| Speed | km/h | Current: 40; baseline: 80 | 200 km/h (fixed for a given car) |
-| Learning speed | Days to master a new technology | Current: 2 days; baseline: 3 days | 1 day (a person **can improve this limit**) |
-| Composure | Level 0–5 for maintaining a chosen focus within a time window (PD.FORM.145) | One-day window: current 2; baseline 3 | The longest window in which a person maintains focus. This grows with development, for example to a quarter or a year |
-| What property exists | How we measure it | What the current and sustained values are | What is possible |
+| Property of the system that you focus on | Chosen scale and unit of measurement | Specific number on the scale: current or baseline | Limit of what is possible on the scale |
+| Speed | km/h | Current: 40; baseline: 80 | 200 km/h (fixed for the car) |
+| Learning speed | Days to learn a new technology | Current: 2 days; baseline: 3 days | 1 day (a person **can improve this limit**) |
+| Composure | Level 0–5 for maintaining a chosen focus over a time window (PD.FORM.145) | Over one day: current 2; baseline 3 | Longest window over which focus holds (extends with development to a quarter or a year) |
+| What exists (qualitative) | How you measure it (unit) | Where it stands now or usually stands (quantitative) | What is possible (limits) |
 
-**Distinction Tests (four tests, in order):**
-1. "Is this the property itself or how we measure it?" — Characteristic or Measure
-2. "Is this a scale or unit, or a specific number?" — Measure or Value
-3. "Is this a reading at one moment or a sustained level?" — Current Value or Baseline Value
-4. "Is this a number on the scale or the limit of what is achievable?" — Value or Potential
+**Distinction Tests (Four Tests in Order):**
+1. "Is this the property itself or how we measure it?" — characteristic or measure
+2. "Is this the scale or unit, or a specific number?" — measure or value
+3. "Is this a momentary reading or a stable level?" — current value or baseline value
+4. "Is this a number on the scale or the limit of the scale?" — value or potential
 
 **Typical Confusion:**
-- "My learning speed is low" mixes up Characteristic, Measure, and Value. Everyone has the Characteristic (learning speed). The Measure (days per technology) is a choice. The Value (2 days) is an observation. A precise statement is "My Baseline Value for days per technology is 2, and my Potential is 1."
-- Confusing Value with Potential encourages a fixed mindset: "That is just how I am." Confusing Current Value with Baseline Value leads to overreacting to noise. One bad week does not mean the baseline drops.
+- "My learning speed is low" mixes up the characteristic, the measure, and the value. Everyone has the characteristic (learning speed). The measure (days per technology) is a choice. The value (2 days) is an observed fact. Say: "My baseline is 2 days per technology. My potential is 1 day."
+- Confusing value with potential encourages fixed thinking: "That is just how I am." Confusing a current value with the baseline encourages reactions to noise. A bad week does not mean the baseline dropped.
 
-**Why It Matters (a central principle of the Personal Development Program):**
+**Why It Matters (a Key Principle of the Personal Development (LR) Program):**
 
-1. **Baseline Value** changes through **Methods and regular Practice** (M1 composure, M2 IWE). The timescale is weeks to months.
-2. **Potential** expands through **fundamental development**: Systems Thinking (M4), intellectual Practices, and transdisciplines. The timescale is years.
-3. Unlike a car, a person can **change both parameters at once**. A car engine has a fixed Potential, but a driver's Baseline Value improves with training. A person can improve their Baseline Value through habits and Methods and extend their Potential through fundamental development.
-4. **The Personal Development Program targets both parameters:** weekly and monthly cycles improve the baseline, while quarterly and yearly cycles expand Potential. When the baseline reaches the current limit, shift the focus to expanding what is possible.
-5. **Current Value** provides feedback for adjustment. It is not a goal. State goals in terms of Baseline Value or Potential.
+1. **The baseline value** changes through **methods and regular practice** (M1: composure; M2: IWE). The time horizon is weeks to months.
+2. **Potential** expands through **fundamental development**: systems thinking (M4), intellectual practices, and transdisciplines. The time horizon is years.
+3. Unlike a machine, a person can **change both parameters at once**. A car's engine has a fixed limit, but the driver's baseline improves with practice. A person can improve both their baseline through habits and methods and their potential through fundamental development.
+4. **The LR program targets both parameters:** weekly and monthly cycles improve the baseline; quarterly and annual cycles expand potential. When the baseline reaches the limit of current potential, shift focus to expanding that limit.
+5. **The current value** provides feedback for adjustments. It is not the target. Set targets in terms of the baseline or potential.
 
-**Analogy:** A car engine has a fixed Potential: 200 km/h is its limit. The driver's Current Value and Baseline Value can change. A person **can also expand their Potential**: fundamental Disciplines develop thinking, and solving larger Problems develops caliber. The meta-characteristic that explains the difference is **evolvability**.
+**Analogy:** A car engine has a fixed limit, such as 200 km/h. The driver's current value and baseline can change. A person can **also expand their potential**: fundamental disciplines develop thinking, and solving larger problems develops caliber. The difference lies in **evolvability** as a meta-characteristic.
 
 **Why the distinction matters for the learner:**
 
-Vague goals include "I want to learn faster" and "I want to be more composed." Precise goals specify what changes and over what timescale:
-- "Raise my composure **Baseline Value** from 2 to 3 in a one-week window" → M1, 4–8 weeks (the number of slots per week measures regularity, not composure; PD.FORM.145 §2)
-- "Improve my learning speed **Potential** from 2 days to 1 day" → M4, years
-- "Keep my **Baseline Value** at 3 or higher during a crisis" → M1 + M2 (protective Practices)
+"I want to learn faster" and "I want to be more composed" are vague goals. A clear goal specifies what you want to change and over what period:
+- "Raise my **baseline value** for composure over a one-week window from 2 to 3" → M1, 4–8 weeks (the number of slots per week measures regularity, not composure; PD.FORM.145 §2)
+- "Expand my learning speed **potential** from 2 days to 1 day" → M4, years
+- "Keep my **baseline** from dropping below 3 during a crisis" → M1 + M2 (protective practices)
 
 **Related Items:**
-- Distinction: [D.139](#d139-system-vs-characteristic) — System vs. Characteristic (preceding Distinction)
-- Distinction: [D.141](#d141-system-vs-role) — System vs. Role (a System vs. its Functional Position in another System)
-- Formalization: [PD.FORM.088](../02-domain-entities/formalizations/PD.FORM.088-human-potential.md) — Human Potential (full model; §2 covers the four levels, §2.1 the baseline, and §2.2 how both parameters change)
-- Formalization: [PD.FORM.038](../02-domain-entities/formalizations/PD.FORM.038-productive-state-scale.md) — Productive State Scale (an example Measure for one Characteristic)
-- External source: the pack author, "Human Potential", systemsworld.club, 28 April 2025
+- Distinction: [D.139](#d139-system-vs-characteristic) — System vs. Characteristic (the preceding distinction)
+- Distinction: [D.141](#d141-system-vs-role) — System vs. Role (the system and its functional position in another system)
+- Formalization: [PD.FORM.088](../02-domain-entities/formalizations/PD.FORM.088-human-potential.md) — Human Potential (full model: §2 four levels, §2.1 baseline, §2.2 change in both parameters)
+- Formalization: [PD.FORM.038](../02-domain-entities/formalizations/PD.FORM.038-productive-state-scale.md) — Productive State Scale (an example measure for one characteristic)
+- External source: the pack author, "Human Potential," systemsworld.club, 28 April 2025
 
 **SoTA:** `current`
-- Basis: Systems engineering (System of Interest × measure of effectiveness × Current Value × design space); Dweck (2006) on growth mindset; evolvability as a meta-characteristic; the statistical distinction between a reading at one moment and a baseline
-- Revision criterion: Revise if evidence shows that genetics fully determines Potential and development has no effect, if the four-level Distinction proves redundant (for example, if combining Current Value and Baseline Value does not weaken the guidance), or if a different Ontology gains wider adoption (for example, one with five or more levels or different axes)
+- Basis: Systems engineering (system of interest × measure of effectiveness × current value × design space); Dweck (2006) on growth mindset; evolvability as a meta-characteristic; the statistical distinction between a momentary reading and a baseline
+- Revision criterion: Revise if evidence shows that genetics fully determines potential and development has no effect; if the four-part distinction proves redundant, for example if merging current and baseline values does not weaken guidance; or if a different ontology with more levels or different axes gains wider adoption
 
 ---
 
@@ -3907,703 +3908,698 @@ Vague goals include "I want to learn faster" and "I want to be more composed." P
 
 | System | | Role |
 |---|---|---|
-| Something that exists as a whole and has its own Characteristics | ≠ | A Functional Position that a System occupies in another System |
-| Performs Roles; one agent can perform many | | Defines responsibilities, authority, and Methods in a context |
-| Has Characteristics (D.139, D.140) | | Carries obligations and Stakeholder expectations |
-| "What is it?" (Ontology) | | "What part does it play here?" (activity) |
-| A person | | The same person as a Mentor, author, parent, or Learner |
-| A car | | The same car as a taxi, personal vehicle, or driver-training vehicle |
+| Exists as a whole with its own characteristics | ≠ | Functional position that a system occupies in another system |
+| Performs roles (one agent can perform many) | | Set of responsibilities, powers, and methods in a context |
+| Has characteristics (D.139, D.140) | | Has obligations and stakeholder expectations |
+| "What is it?" (ontology) | | "What does it do here?" (activity) |
+| Ivan as a person | | Ivan as a mentor, author, father, or learner |
+| A car | | The car as a taxi, a personal vehicle, or a training vehicle |
 
-**Distinction Test:** "Are we talking about something that exists in its own right or a Functional Position in an activity?" The first is a System. The second is a Role.
+**Distinction Test:** "Are we talking about what exists independently or about its functional position in an activity?" The first is the system. The second is the role.
 
 **Typical Confusion:**
-- "They are a bad Learner" confuses the System (the person) with the Role (Learner). A more precise statement is "In the Learner Role, the person has not yet reached the composure baseline." The person remains the same System. The Problem concerns Role performance.
-- "We need a Tailor." The Tailor is a **Role** that produces personal guides, not a System. An LLM agent, a team, or an algorithm can perform it. Confusing the two ties the Role to one implementation.
+- "He is a bad learner" confuses the system (the person) with the role (the learner). Say: "Ivan has not yet reached the composure baseline in his role as a learner." Ivan remains the same system. The problem lies in how he performs that role.
+- "We need a tailor." The tailor is a **role**, not a system. The role involves generating personal guides. An LLM agent, a team of people, or an algorithm can perform it. Confusing the role and the system ties the role to a single implementation.
 
 **Why It Matters:**
-1. **A Role can move between Systems without moving the original System.** Different Systems can perform the Learner's Mentor Role: a person, an AI agent, or a guidebook. Separating the Role from the System makes other implementations possible.
-2. **One System can perform many Roles.** A person can simultaneously be a Learner, Intellectual, Professional, and Researcher (FORM.087). The Personal Development Program focuses on the Learner Role without ruling out the others.
-3. **Characteristics belong to the System; obligations belong to the Role.** Learning speed is a Characteristic of the person (D.139, D.140). Reviewing homework every week is an obligation of the Mentor Role, not a Characteristic of the person who performs it.
-4. The **Creator Role Trajectory Model** (FORM.087) describes a sequence of **priorities**: which Roles receive most of the System's attention. It does not describe the development of the System itself.
+1. **A role can transfer between systems.** Different systems can mentor a learner: a person, an AI agent, or a guidebook. Separating the role from the system gives you implementation options.
+2. **One system can perform many roles.** A person can be a learner, intellectual, professional, and researcher at the same time (FORM.087). The Personal Development (LR) program focuses on the learner role without ruling out other roles.
+3. **Characteristics belong to the system; obligations belong to the role.** Learning speed is a characteristic of a person (D.139, D.140). "Review homework every week" is an obligation of the mentor role, not a characteristic of Ivan as a system.
+4. **The role trajectory** (FORM.087) is not the development path of one system. It is a sequence of **focuses**: the roles to which the system gives most of its attention.
 
-**Analogy:** A hammer is a System with a mass, a handle length, and a material. It can serve as a tool for driving nails, a paperweight, or a weapon. One System performs three Roles, each with different expectations and performance criteria.
+**Analogy:** A hammer is a system: it has a mass, a handle length, and a material. It can serve as a tool for driving nails, as a paperweight, or as a weapon. One system performs three roles, each with different expectations and criteria for good performance.
 
-**Distinction from D.139:** D.139 separates the System from **an aspect of its own design** (a Characteristic). D.141 separates the System from **a Functional Position in another System** (a Role). The Characteristic concerns the System itself. The Role concerns what it does in another System.
+**Distinction from D.139:** D.139 separates a system from an **aspect of its design** (a characteristic). D.141 separates a system from its **functional position in another system** (a role). A characteristic concerns the system itself. A role concerns what it does in another system.
 
 **Related Items:**
-- Distinction: [D.139](#d139-system-vs-characteristic) — System vs. Characteristic (the preceding Distinction concerns what is internal to the System)
-- Distinction: [D.140](#d140-characteristic-vs-measure-vs-value-vs-potential) — related: how to measure System Characteristics
-- Formalization: [PD.FORM.087 — Creator Role Trajectory Model](../02-domain-entities/formalizations/PD.FORM.087-creator-role-trajectory.md) (five Roles of one Creator)
-- External source: FPF A.6 Role / RoleFiller — a Role is a position in an activity; a Role Performer fills that position
+- Distinction: [D.139](#d139-system-vs-characteristic) — System vs. Characteristic (the preceding distinction, which looks within the system)
+- Distinction: [D.140](#d140-characteristic-vs-measure-vs-value-vs-potential) — how to measure system characteristics
+- Formalization: [PD.FORM.087](../02-domain-entities/formalizations/PD.FORM.087-creator-role-trajectory.md) — Creator Role Trajectory Model (five roles for one creator)
+- External source: FPF A.6 Role / RoleFiller — a role defines a position in an activity; a role performer fills it
 
 **SoTA:** `current`
-- Basis: FPF (Functional Platform Framework) Distinction between Role and RoleFiller; classical Role Ontology (Zachman, BPMN); Distinction between an object of interest and its Functional Position
-- Revision criterion: Revise if another way of describing Functional Positions, such as using capability or Service without Role, proves sufficient for the Domain without loss of clarity
+- Basis: The Role/RoleFiller distinction in FPF (Functional Platform Framework); classical role ontology (Zachman, BPMN); the distinction between an object of interest and its functional position
+- Revision criterion: Revise if a different account of functional position, such as capability or service without a role, serves the domain just as clearly
 
 ---
 
 ### D.142: Self-Development vs. Work {#d142-self-development-methods-vs-work-culture-elements}
 
-The Distinction applies at four levels:
+The distinction applies at four levels:
 
 | Level | Layer 1: Self-Development | | Layer 2: Work |
 |---------|----------------------|---|-----------------|
-| **Mastery** | Mastery of self-development | ≠ | Mastery of work |
+| **Mastery** | Mastery of developing yourself | ≠ | Mastery of doing the work |
 | **Culture** | Self-development culture | ≠ | Work culture |
-| **Methods** | Self-development Methods (eight Methods, M001–M008) | ≠ | Methods for organizing work (14 elements) |
-| **Work Products** | Educational Work Products produced by Learners | ≠ | Work Products from actual projects |
+| **Methods** | Self-Development Methods (8 methods, M001–M008) | ≠ | Methods for organizing work (14 elements) |
+| **Work Products** | Learner work products for education | ≠ | Actual project work products |
 
-**Distinction Test:** "If you change teams, companies, or projects tomorrow, what stays with you and what stays in that Environment?" What stays with you, such as an ability, habit, or Characteristic, points to a self-development Method. What stays in the Environment, such as a Protocol, format, or workflow Skill, points to an element of work culture.
+**Distinction Test:** "If you change teams, companies, or projects tomorrow, what goes with you and what stays behind?" What goes with you (a capability, a habit, or a characteristic) belongs to the self-development method. What stays in the environment (a protocol, a format, or a workflow skill) belongs to the work culture.
 
 **Typical Confusion:**
-- Time Accounting appears in both layers. As a Method, M001 is the personal Practice of learning to see time as a resource. Element 3, the accounting ritual, is a workflow rule: track time by Work Product, use a budget, and link the time to the result. The topic is the same, but the two approaches change different things.
-- Strategizing (M008) develops the ability to see further ahead. The Learner Planning Cascade (element 2) is a format for organizing the work of a team or System. A person can have the Method without the corresponding culture, and vice versa.
+- Time Accounting appears in both layers. As a method, M001 is a personal practice for noticing how you use time. Element 3, the time accounting ritual, is a workflow rule: account for time by work product, use a budget, and link time to the result. The topic is the same, but the object of change differs.
+- Strategizing (M008) develops a person's ability to look ahead. The planning cascade (element 2) organizes how a team or system works. You can have the method without the culture, or the culture without the method.
 
 **Why It Matters:**
-1. **Different layers require different fixes.** A lack of regularity can mean the Learner has not mastered M002, in which case the fix is to practice the Method. It can also mean the workflow lacks Work Rhythm (ORZ), in which case the fix is to change the work culture. Confusing the layers leads to the wrong fix.
-2. **The layers develop in different ways.** Learn Methods in sequence, working on one in depth at a time according to the current bottleneck. Build cultural elements into existing work. They change how people do the work rather than adding more work on top.
-3. **The program covers both.** The Personal Development Program develops self-development Methods and the ability to work with IWE, but these learning tracks do not become two mandatory RCS fields. The dual gate in FORM.089 confirms Mastery stage 4. `cp.iwe` remains a source of information for recommendations.
+1. **Intervene at the right layer.** A lack of regularity can mean that the learner has not mastered method M002 or that the workflow lacks Work Rhythm (ORZ). In the first case, address the method. In the second, change the work culture.
+2. **Learn and apply them differently.** Master methods one at a time. Choose the method that addresses the bottleneck and learn it in depth. Build cultural elements into existing work so they change how you do it rather than adding another layer of tasks.
+3. **The program covers both.** Personal Development (LR) develops both Self-Development Methods and the ability to work with IWE. These learning tracks do not become two mandatory RCS fields. The dual gate in FORM.089 confirms stage 4. `cp.iwe` remains an informational view for recommendations.
 
-**Analogy:** Consider a football player and the game. Self-development Methods are training activities, such as running, shooting drills, and conditioning. They develop the player. The 14 elements are tactics and rules. They determine how the player acts on the field. A player can train well but play chaotically, or the reverse.
+**Analogy:** Think of a soccer player and the game. Self-Development Methods are training: running, practicing shots, and building fitness. They develop the player. The 14 elements are tactics and rules: they shape how the player acts on the field. A player can train well but play chaotically, or the other way around.
 
 **Related Items:**
-- Methods: [PD.METHOD.001–008](../03-methods/) — eight self-development Methods (M001–M008)
-- Formalization: [PD.FORM.082 — Three Lifestyle Development Contexts](../02-domain-entities/formalizations/PD.FORM.082-three-lifestyle-contexts.md) — work (context 2) relates to 14 elements of work culture (DP.M.008)
-- Formalization: [PD.FORM.080](../02-domain-entities/formalizations/PD.FORM.080-stage-direction-normative-matrix.md) — matrix of Mastery stages and learning tracks; M1 and M2 are content categories, not RCS fields
+- Methods: [PD.METHOD.001–008](../03-methods/) — eight Self-Development Methods (M001–M008)
+- Formalization: [PD.FORM.082](../02-domain-entities/formalizations/PD.FORM.082-three-lifestyle-contexts.md) — Three Lifestyle Development Contexts; work (context 2) relates to the 14 elements of work culture (DP.M.008)
+- Formalization: [PD.FORM.080](../02-domain-entities/formalizations/PD.FORM.080-stage-direction-normative-matrix.md) — matrix of stages and learning tracks; M1/M2 are content categories here, not RCS fields
 
 **SoTA:** `current`
-- Basis: Structure of the learning directions in FORM.094; the Distinction between Mastery of self-development and Mastery of work; FPF Object ≠ Description ≠ Carrier
-- Revision criterion: Revise if the program merges self-development Practice and work-culture interventions, or if evidence shows that the Distinction does not predict which fix works
+- Basis: The structure of the learning directions in FORM.094; the distinction between mastery of developing yourself and mastery of doing the work; FPF Object ≠ Description ≠ Carrier
+- Revision criterion: Revise if the program merges self-development practices with work-culture interventions, or if evidence shows that the distinction does not help select different interventions
 
 ## [D.143] Unified Style vs. Fragmented Style {#d143-unified-style-vs-fragmented-style}
 
-**Definition**: A **Unified Style** is a stable way of acting across work, home life, and learning. A person with a **Fragmented Style** maintains composure in one area but acts chaotically in another.
+**Definition**: A **unified style** is a consistent way of acting across work, home, and learning. A **fragmented style** means a person shows composure in one area and chaos in another.
 
 **Distinction Test**:
-- Does the person's style at work differ significantly from their style at home or during leisure? → Fragmented Style (a sign of immature style)
-- Is the person consistently composed or consistently chaotic across these areas? → Unified Style (a sign of mature style)
+- Does the person's way of working differ significantly from how they act at home or during leisure? → Fragmented (a sign of an immature style)
+- Does the same pattern of composure or chaos appear across all areas? → Unified (a sign of a mature style)
 
-**Diagnostic Use (MIM.R.009)**: Fragmented Style indicates low Mastery (stages 1–2). It reflects immature style, not a lack of ability in a specific Domain.
+**Diagnostic Use (MIM.R.009)**: A fragmented style indicates an early mastery stage (stage 1 or 2). It reflects an immature style, not a lack of domain-specific capability.
 
-**Key Claim**: Style is a Characteristic of the Creator, not of the area of life. "I stay composed at work but act chaotically at home" indicates a style that has not taken hold across contexts, not a difference in Domain ability.
+**Key Claim**: Style is a characteristic of the creator, not of the area of life. "I am composed at work but chaotic at home" means the style has not taken root, not that the domains require different styles.
 
 **Related Items**:
-- Formalization: [PD.FORM.098 — Style as Personal Development Material](../02-domain-entities/formalizations/PD.FORM.098-style-as-lr-material.md)
+- Formalization: [PD.FORM.098](../02-domain-entities/formalizations/PD.FORM.098-style-as-lr-material.md)
 - Role: MIM.R.009 — Bottleneck Diagnostician
 
-## [D.144] False Opposition: "Clear Chaos First" vs. "Develop Self First" {#d144-false-opposition-chaos-clearing-vs-self-development}
+## [D.144] False Opposition: "Clear Chaos First" vs. "Develop Yourself First" {#d144-false-opposition-chaos-clearing-vs-self-development}
 
-**Definition**: The apparent choice between "First fix the chaos around me, then work on myself" and "First develop myself, then deal with the chaos" is a **false opposition**. Both options treat the person and their Environment as separate. Behavior emerges from interaction with the Environment, not from willpower alone.
+**Definition**: The choice between "First I will deal with external chaos, then I will work on myself" and "First I will develop myself, then I will deal with chaos" is a **false opposition**. Both treat the person and their environment as separate. In practice, the environment shapes behavior, and willpower alone does not determine it.
 
 **Distinction Test**:
-- Does the person wait for the right conditions to start personal development? → They accept the false opposition
-- Does the person use the current chaos as the *material* for developing their style? → They move beyond the false opposition
+- Does the person wait for the right conditions to start developing? → Still accepts the false opposition
+- Does the person use the chaos they already face as *material* for developing their style? → Moves beyond the false opposition
 
-**Key Claim**: The person and the Environment are not separate rooms. They are two aspects of the same situation. Chaos in ongoing work is not a reason to postpone development. It provides the material for building a style.
+**Key Claim**: The person and their environment are two sides of the same situation. Chaos at work is not a reason to postpone development. It gives you something on which to build your style.
 
 **Related Items**:
-- Formalization: [PD.FORM.098 — Style as Personal Development Material](../02-domain-entities/formalizations/PD.FORM.098-style-as-lr-material.md) §2
+- Formalization: [PD.FORM.098](../02-domain-entities/formalizations/PD.FORM.098-style-as-lr-material.md) §2
 - Distinction: [D.143](#d143-unified-style-vs-fragmented-style)
-- Distinction: [D.180](#d180-style-as-method-set) — Style as a Set of Methods
-- Principle: [PD.PRINC.039](../02-domain-entities/principles/PD.PRINC.039-lifestyle-as-method-set.md) — style as a deliberately designed set of Methods
+- Distinction: [D.180](#d180-style-as-method-set) — style as a set of methods
+- Principle: [PD.PRINC.039](../02-domain-entities/principles/PD.PRINC.039-lifestyle-as-method-set.md) — style as a designed set of methods
 - Navigator narrative: MIM.R.007 (SS.2, SS.6)
 
 ## [D.145] Universal Guide vs. Personal Guide {#d145-universal-guide-vs-personal-guide}
 
-**Definition**: Both the **universal guide** (docs) and the **personal guide** (personal-guide) are Projections from PACK-personal-development, the single source of truth. They differ in how they personalize content.
+**Definition**: The **universal guide** (docs) and the **personal guide** (personal-guide) are both projections of PACK-personal-development. They differ in how they use personal context.
 
-- **Universal guide** (docs): Presents the Method for everyone. It does not use RCS or tie content to a specific pilot.
-- **Personal guide** (personal-guide): Uses a specific pilot's current RCS (`current_stage`, `bottleneck_slice`, and, when relevant, `stage5_transition_blocker`). It joins the project Domain and Persona context separately. Supporting data from `cp.knw` and `cp.traj` may inform recommendations, but neither is a Domain field or a hard gate.
+- **Universal guide** (docs): presents methods for everyone. It does not use an individual practitioner's context or RCS data.
+- **Personal guide** (personal-guide): uses the practitioner's current RCS (`current_stage`, `bottleneck_slice`, and, when relevant, `stage5_transition_blocker`). It adds project domain and Persona context separately. The supporting slices `cp.knw` and `cp.traj` may inform recommendations, but neither serves as a domain field or a hard gate.
 
-**Distinction Test**: Does the Artifact use current RCS data (`current_stage`, `bottleneck_slice`, and optionally `stage5_transition_blocker`) together with separately obtained project and Persona context to filter or select content? → Personal. Does it present a generic Method without personal context? → Universal.
+**Distinction Test**: Does the artifact use current RCS data (`current_stage`, `bottleneck_slice`, and optionally `stage5_transition_blocker`) along with separately obtained project and Persona context to filter or select content? → Personal. Does it present a generic method without personal context? → Universal.
 
-**Anti-pattern**: Edit the personal guide based on the universal guide, or vice versa. Both derive from the Pack, not from each other. The single source of truth is PACK-personal-development.
+**Anti-pattern**: Editing the personal guide based on the universal guide, or vice versa. Both derive from the pack, not from each other. PACK-personal-development is the single source of truth.
 
 **Related Items**:
 - Pack: PACK-personal-development (single source of truth)
-- Carrier: docs/ folder (universal) vs. personal-guide Repository (personal)
+- Carrier: docs/ folder (universal) vs. personal-guide repository (personal)
 
 ## [D.146] Domain Activity vs. Marker Event {#d146-domain-activity-vs-marker-event}
 
-**Definition**: Confirmed activity in the relevant Domain (`activity_domain IN ('practice','learning')`) marks a **day of practice**. Ritual marker events do not count. The rule explicitly excludes `RITUAL_MARKER_EVENT_TYPES = {day_plan_opened, day_open, day_plan_closed, day_close, week_plan_closed, month_plan_closed}`, even if a producer labels one of those events as learning activity.
+**Definition**: A **day of practice** counts when there is confirmed activity in the relevant domain (`activity_domain IN ('practice','learning')`), not when a ritual marker event occurs. The calculation explicitly excludes `RITUAL_MARKER_EVENT_TYPES = {day_plan_opened, day_open, day_plan_closed, day_close, week_plan_closed, month_plan_closed}`, even if a producer labels one of those events as learning activity.
 
-**Distinction Test**: When calculating `bh.sys` or `bh.stb`, does the criterion require a ritual marker or count confirmed Domain activity? Marker-only → undercounts actual days of Practice. Domain activity → counts Practice even if the Closing ritual does not occur.
+**Distinction Test**: Does the calculation of `bh.sys` or `bh.stb` require a ritual marker, or does it count confirmed domain activity? Counting markers alone undercounts actual days of practice. Counting domain activity includes practice even when the practitioner skips the closing ritual.
 
-**Concrete bug fixed (11 May 2026)**: The filter `event_type IN ('day_close', 'day_plan_closed')` produced a systematicity index of 1 despite four actual days of Practice. Switching to `COUNT(DISTINCT DATE) WHERE activity_domain IN ('practice','learning')` restored the correct behavioral signal. In the current schema, this signal feeds `bh.sys` and `bh.stb`; it is not a `cp.*` value.
+**Concrete bug fixed (11 May 2026)**: The filter `event_type IN ('day_close', 'day_plan_closed')` returned a systematicity score of 1 despite four actual days of practice. Switching to `COUNT(DISTINCT DATE) WHERE activity_domain IN ('practice','learning')` restored the correct behavioral signal. In the current model, this signal feeds `bh.sys` and `bh.stb`; it does not supply a `cp.*` value.
 
-**Generalization**: For any streak metric, such as consecutive days or weekly cadence, count **Domain activity**, not ritual completion. Count each calendar date once if at least one non-marker event has the required `activity_domain`. Markers signal intent or closure, not the act of Practice. PD.FORM.095 uses the same event boundary: an Artifact or other observation must first become a classified Domain Event before it can feed `bh.sys` or `bh.stb`.
+**Generalization**: Metrics such as consecutive-day streaks and weekly cadence must count **domain activity**, not ritual completion. The calculation counts each calendar date once if at least one non-marker event has the required `activity_domain`. Markers signal intent or closure, not practice itself. PD.FORM.095 uses the same event boundary: the system first classifies an artifact or other observation as a domain event. Only then can it feed `bh.sys` or `bh.stb`.
 
 **Related Items**:
 - Formalization: [PD.FORM.089](../02-domain-entities/formalizations/PD.FORM.089-learner-rcs.md) §12, `bh.sys` and `bh.stb`
 
 ## [D.147] Four Natures of Personal AI {#d147-four-natures-of-personal-ai}
 
-**Definition**: Personal AI use is not a yes-or-no question of whether AI helps. It has four layers, each requiring a different investment and paying off on a different timescale. This Distinction extends DP.D.046 (Exoskeleton ≠ Autopilot) with a more detailed taxonomy.
+**Definition**: Personal AI use is not a yes-or-no question of whether AI helps. It has four layers, each requiring a different investment and paying off over a different time horizon. This taxonomy extends DP.D.046 (Exoskeleton ≠ Autopilot).
 
 | Nature | What it requires | Time to payoff |
 |---------|------------|-----------------|
-| **Tool** | Nothing beyond opening the tool, asking a question, and getting an answer | Immediate |
+| **Tool** | No setup: open the AI, ask a question, and get an answer | Immediately |
 | **Partner** | Share the working context of the task | Days |
-| **Memory** | Maintain a data structure across Sessions | Weeks |
-| **Mirror** | Record decisions regularly → AI reflects patterns in your thinking | Months |
+| **Memory** | Maintain a data structure across sessions | Weeks |
+| **Mirror** | Record decisions regularly so the AI can reflect patterns in your thinking | Months |
 
-**Different from DP.D.046:** The digital-platform Pack defines the binary Distinction between Exoskeleton and Autopilot. D.147 classifies ways to use AI by the measurable investment each requires.
+**Different from DP.D.046:** PACK-digital-platform distinguishes exoskeleton from autopilot. D.147 classifies ways of using AI by the investment each requires.
 
-**Distinction Test**: “If you start from scratch tomorrow, what remains?” With the Tool, nothing. With the Mirror, accumulated thinking patterns remain in the Memory structure.
+**Distinction Test**: “If you start from scratch tomorrow, what carries over?” With the tool, nothing carries over. With the mirror, accumulated thinking patterns remain in the memory structure.
 
-**Key Claim**: “Most people get stuck at the first layer” because it works immediately and requires no investment. The next three require investment that pays off later. The Mirror is the only layer that Autopilot cannot provide.
+**Key Claim**: Most people stay at the tool layer because it works immediately and requires no investment. The next three layers require investment and pay off later. The mirror is the only one that autopilot cannot provide.
 
-**Context as user capital**: Moving from Tool to Partner, Memory, and Mirror builds more than a message history. It builds a user asset: decisions, preferences, tested hypotheses, and thinking patterns. The user needs to be able to access and transfer that asset. Scattered vendor chats may contain valuable information, but they do not give the user reliable ownership of it.
+**Context as user capital**: Moving from tool to partner, memory, and mirror builds more than a message history. It gives the user an asset: decisions, preferences, tested hypotheses, and thinking patterns. Users must be able to access and transfer this asset. Scattered chats across vendors can contain valuable information without giving users reliable control over it.
 
-**Operational evidence (IWE Seminar, 8 August 2026)**: Participants described moving from one-off answers to repeatable work in which AI remembers context, helps them spot gaps, and reflects their own patterns back to them. This supports the idea that the four layers build on one another. It does not make them a linear series of technical stages under DP.D.289: the same AI can act as a Tool in one work item and a Mirror in another.
+**Operational evidence**: IWE seminar participants described moving from one-off answers to repeatable work in which AI remembered context, helped them spot gaps, and reflected their own thinking patterns. This supports the cumulative nature of the four layers. It does not make them a linear sequence of technical stages like those in DP.D.289. The same AI can serve as a tool in one task and as a mirror in another.
 
-**Application for the Navigator (R27)**: At stages 1–2, explain why context matters: “Right now you use AI as a Tool. To use it as a Partner, take one more Step: share the context of the task.”
+**Application for the Navigator (R27)**: At stages 1–2, explain why context matters: “You currently use AI as a tool. To use it as a partner, take one more step: share the context of the task.”
 
 **Related Items**:
 - Distinction: DP.D.046 (Exoskeleton ≠ Autopilot)
-- Source: IWE Seminar, 8 August 2026
 
 ## [D.148] Worldview Maturity ≠ Worldview {#d148-worldview-maturity-vs-worldview}
 
-**Distinction**: The diagnostic slice `cp.wld` assesses the maturity of a worldview, not whether it exists. Everyone has a worldview. What varies is how explicitly people formalize it, how well they can test it against real cases, and how well it holds up when they encounter discrepancies.
+**Distinction**: The diagnostic slice `cp.wld` assesses the maturity of a worldview, not whether someone has one. Everyone has a worldview. What varies is how explicitly they formulate it, how well they can test it against real cases, and how well it holds up when discrepancies arise.
 
-| | Worldview | Worldview Maturity |
+| | Worldview | Worldview maturity |
 |--|--|--|
-| **Meaning** | A System of views that everyone has | The degree to which that System is formalized and testable |
-| **Diagnostician's question** | “Do you have a worldview?” | “How explicitly have you formalized your worldview?” |
-| **Level 0** | Not possible: everyone has a worldview | No formalization; the person does not test their views against cases |
-| **Level 5** | — | Formalized rules that the person can test for recall and precision |
+| **Meaning** | A system of views that everyone has | How explicitly people formulate and test that system |
+| **Diagnostic Assessor's question** | “Do you have a worldview?” | “How explicitly have you formulated your worldview?” |
+| **Level 0** | Impossible: everyone has a worldview | The person does not formalize their views or test them against cases |
+| **Level 5** | — | Explicit rules that can be tested for recall and precision |
 
-**Test**: “Can you use a concrete case to check whether this view fails to match what happens?” No → an opinion, not a mature worldview.
+**Test**: “Can you use a concrete case to check whether this view conflicts with what happens?” If not, it is an opinion, not a mature worldview.
 
 **Related Items**:
 - Slice `cp.wld`: [PD.FORM.089](../02-domain-entities/formalizations/PD.FORM.089-learner-rcs.md) §4
-- Distinction: distinctions.md (author distinctions) — “Worldview ≠ Opinion” (D.FORM.097)
+- Distinction: “Worldview ≠ Opinion” (D.FORM.097) in distinctions.md
 
 ## [D.149] Exocortex ≠ IWE Operation {#d149-exocortex-vs-iwe-orz}
 
-**Distinction**: The current RCS separates two informational slices. `cp.exo` assesses whether a person uses an external cognitive System to extend their thinking. `cp.iwe` assesses how they operate a specific IWE Environment and its Protocols.
+**Distinction**: The current RCS separates two informational slices. `cp.exo` assesses whether a person uses an external cognitive system to extend their thinking. `cp.iwe` assesses how they operate a specific IWE and use its protocols.
 
-| | IWE Operation — `cp.iwe` | Exocortex — `cp.exo` |
+| | IWE operation — `cp.iwe` | Exocortex — `cp.exo` |
 |--|--|--|
-| **Question** | How confidently does the person manage IWE Repositories, rituals, and tools? | How much does the external System extend the person's thinking rather than replace it? |
-| **Dependence on implementation** | Changes when the Environment and Protocols change | Keeps the same meaning when the tool changes |
-| **Status in the stage** | Informational slice | Informational slice |
+| **Question** | How confidently does the person manage IWE repositories, rituals, and tools? | How much does the external system extend their thinking rather than replace it? |
+| **Dependence on implementation** | Changes when the environment or protocols change | Measures the same capability even when the tool changes |
+| **Status in stage assessment** | Informational slice | Informational slice |
 
-**Test**: “The person can run the Protocols, but can they explain and reproduce the reasoning without the model's answer?” The first shows `cp.iwe`; the second distinguishes mature `cp.exo`.
+**Test**: “The person can run the protocols, but can they explain and reproduce the reasoning without the model's answer?” The first provides evidence for `cp.iwe`. The second is evidence of a mature `cp.exo`.
 
 **Related Items**:
 - Slices `cp.iwe` and `cp.exo`: [PD.FORM.089](../02-domain-entities/formalizations/PD.FORM.089-learner-rcs.md) §§2, 4
-- Concept: DP.D.046 “Exoskeleton ≠ Autopilot” (digital-platform)
+- Concept: DP.D.046, “Exoskeleton ≠ Autopilot” (PACK-digital-platform)
 
-## [D.150] LR Focus vs. Out-of-Scope (Four Nodes) {#d150-lr-focus-vs-out-of-scope}
+## [D.150] Personal Development (LR) Focus vs. Out of Scope (Four Nodes) {#d150-lr-focus-vs-out-of-scope}
 
-**Definition**: The Personal Development Program (LR) focuses on four areas of Creator Mastery and explicitly excludes the others. These exclusions define the program's scope; they are not oversights.
+**Definition**: The Personal Development (LR) program focuses on four areas of creator mastery and explicitly excludes the rest. These exclusions define the program. They are not oversights.
 
 | In scope for LR | Out of scope for LR |
 |-------------------|----------------|
-| Thinking Mastery | Professional Mastery |
-| Self-Development Mastery | Other forms of Applied Mastery |
-| IWE Operation Mastery | — |
-| IWE Creation Mastery | — |
+| Thinking mastery | Professional mastery |
+| Self-development mastery | Other forms of applied mastery |
+| IWE operation mastery | — |
+| IWE creation mastery | — |
 
-**Distinction Test**: “Can I complete the Personal Development Program and become proficient in X?” If X is thinking, self-development, IWE Operation, or IWE Creation → yes, it is in scope. If X is programming, design, or medicine → no, it is Professional Mastery and is out of scope.
+**Distinction Test**: “Can I complete LR and gain mastery in X?” If X is thinking, self-development, IWE operation, or IWE creation, yes: it is in scope. If X is programming, design, or medicine, no: it is professional mastery and falls outside the program.
 
-**Anti-pattern**: Expect the Personal Development Program to develop professional Skills. This confuses LR with the Professional Development Program (RR) or with specialized courses. Without explicit exclusions, participants expect the program to cover everything and end up disappointed.
+**Anti-pattern**: Expecting LR to build professional skills. This confuses LR with professional programs such as Work Development (RR) or specialized courses. Without explicit boundaries, participants expect the program to cover everything and end up disappointed.
 
-**Mechanism (how LR develops each of the four nodes)**:
-- **Thinking Mastery** → theory (PACK-personal) and Methods M001–M008 (ways to improve thinking)
-- **Self-Development Mastery** → Work Rhythm (ORZ) rituals (Opening → Work → Closing) and regular work culture practices
-- **IWE Operation Mastery** → everyday hygiene: navigation, day-open/close, captures, and running existing Skills
-- **IWE Creation Mastery** → starts in LR (first Skills, a Pack, and Hooks), then continues and deepens in RR (see D.154)
+**Mechanism (how LR develops each of the four focus nodes)**:
+- **Thinking mastery** → theory (PACK-personal) and methods M001-M008, which give learners ways to improve their thinking
+- **Self-development mastery** → Work Rhythm (ORZ) rituals (Opening → Work → Closing) and recurring elements of work culture
+- **IWE operation mastery** → daily routines: navigation, opening and closing the day, capturing information, and running existing skills
+- **IWE creation mastery** → starts in LR with basic skills, packs, and hooks, then advances in RR (see D.154)
 
-**Key Claim**: A program that does not say what it excludes invites expectations it cannot meet. Stating what is out of scope shows respect for participants.
+**Key Claim**: Without explicit exclusions, a program has no clear boundaries and invites expectations it cannot meet. Stating what falls outside the scope respects participants.
 
 **Related Items**:
 - Formalization: [PD.FORM.080](../02-domain-entities/formalizations/PD.FORM.080-stage-direction-normative-matrix.md) §3.1
 - Distinction: [D.118](#d118-intellect-vs-applied-mastery-mode)
 
-## [D.151] Slice ≠ Legacy/Curricular Slot {#d151-slice-vs-slot}
+## [D.151] Slice ≠ Legacy or Curricular Slot {#d151-slice-vs-slot}
 
-**Definition**: In the current RCS, `cp.*` identifies a type of diagnostic slice with a rubric, a date, and a confidence level. “W/M1–M4/IT/A slot” belongs to the previous schema. FORM.094 allows M1–M4 only as headings for learning content. A dated record such as `cp.rhy = 3` is a slice measurement, not a new slot.
+**Definition**: In the current RCS, `cp.*` denotes a diagnostic slice with a rubric, a date, and a confidence rating. “W/M1–M4/IT/A slot” comes from the old model. FORM.094 permits M1–M4 only as headings for curriculum content. A dated record such as `cp.rhy = 3` is a measurement of a slice, not a new slot.
 
-| | `cp` slice | Legacy/curricular slot |
+| | `cp` slice | Legacy or curricular slot |
 |--|---------|----------------------|
-| **Purpose** | Assess potential against a rubric | Group content or describe the previous schema |
+| **Purpose** | Assess potential against a rubric | Group content or describe the old model |
 | **Example** | `cp.rhy`, `cp.wld`, `cp.skl` | W, M1, M2, M3, M4, IT, A |
-| **In the stage formula** | Core `cp.*` slices count as specified in FORM.089 | Does not count |
-| **In a guide** | `cp_checks: [cp.rhy]` with the current Assessment value | M1–M4 can serve as section headings |
+| **In the stage formula** | Core `cp.*` slices contribute as defined in FORM.089 | Does not contribute |
+| **In a guide** | `cp_checks: [cp.rhy]` with a current value from the assessment | M1–M4 can serve as section headings |
 
-**Distinction Test**: “Does FORM.089 define a normative `cp.*` rubric for this code?” Yes → a current diagnostic slice. “Is this a W/M1–M4 label for selecting a topic?” → a curricular label, not an RCS field.
+**Distinction Test**: “Does FORM.089 define a normative `cp.*` rubric for the code?” Yes → current diagnostic slice. “Is it W/M1–M4 used to select a topic?” → Curriculum label, not an RCS field.
 
-**Why It Matters**: Mixing the two creates incompatible stage formulas and lets consumers bypass current `bh.*` and `cp.*` values.
+**Why It Matters**: Confusing slices and slots creates two incompatible stage formulas and lets consumers bypass current `bh.*` and `cp.*` measurements.
 
 **Related Items**:
-- Method: [PD.METHOD.032](../03-methods/PD.METHOD.032-guide-section-template-v4.md) — Guide Subsection Template v4; frontmatter anchors refer to `cp.*`
+- Method: [PD.METHOD.032](../03-methods/PD.METHOD.032-guide-section-template-v4.md) — Guide Subsection Template v4 uses frontmatter anchors that refer to `cp.*`
 - Formalization: [PD.FORM.089](../02-domain-entities/formalizations/PD.FORM.089-learner-rcs.md)
 - Distinction: [D.152](#d152-node-axis-slice-characteristic)
 
-## [D.152] Node / Axis / bh-Characteristic / cp-Slice / Graduate Characteristic {#d152-node-axis-slice-characteristic}
+## [D.152] Node / Axis / bh Characteristic / cp Slice / Graduate Characteristic {#d152-node-axis-slice-characteristic}
 
-**Definition**: The development model uses five concepts to answer five different questions:
+**Definition**: The development model needs five concepts to answer five different questions:
 
 | Question | Concept | Example |
 |--------|---------|--------|
-| What develops? | Node | Self-Development Mastery |
-| In which direction does it grow? | Axis | Worldview / Mastery |
-| What does the System observe automatically over time? | `bh` characteristic | `bh.sys`, `bh.inv` |
-| What does the Diagnostician assess against a rubric now? | `cp` slice | `cp.rhy`, `cp.wld` |
-| What quality should a Proactive Learner demonstrate? | Profile characteristic | Clarity, Agency, ability to produce results |
+| What develops? | Node | Self-development mastery |
+| In what direction does it develop? | Axis | Worldview / mastery |
+| What does the system observe automatically over time? | `bh` characteristic | `bh.sys`, `bh.inv` |
+| What does the Diagnostic Assessor assess against a rubric now? | `cp` slice | `cp.rhy`, `cp.wld` |
+| What characteristic should a learner at the proactive stage demonstrate? | Profile characteristic | Clarity, agency, ability to produce results |
 
-**Distinction Test**: Ask whether the item is a part of the System, a direction of growth, an automatically captured event series, a diagnostic Assessment, or an expected outcome. One fact can provide evidence for several views without making them interchangeable.
+**Distinction Test**: Ask whether the item is part of the system, a direction of growth, an automatically recorded series of events, a diagnostic assessment, or an expected outcome. One fact can provide evidence for several views without making those views interchangeable.
 
-**Typical Confusion**: Treat a commit as a `cp.*` value, call `cp.agt` a node, or restore W/M1–M4 as fields in FORM.089.
+**Typical Confusion**: Treating a commit as a `cp.*` value, calling `cp.agt` a node, or reintroducing W/M1–M4 as fields in FORM.089.
 
-**Why It Matters**: The Distinction keeps the Attester and Diagnostician independent. It also keeps the program's interventions separate from the measurement of their results.
+**Why It Matters**: The separation preserves the independence of the Attestor and the Diagnostic Assessor. It also keeps program interventions separate from outcome measurement.
 
 **Related Items**:
 - Form: [PD.FORM.089](../02-domain-entities/formalizations/PD.FORM.089-learner-rcs.md) §1
 - Distinctions: [D.139](#d139-system-vs-characteristic), [D.140](#d140-characteristic-vs-measure-vs-value-vs-potential), [D.141](#d141-system-vs-role)
 - SoTA: `current`
-- Revision criterion: Revise this Distinction if two of the five questions cannot be distinguished in practice without losing reproducibility.
+- Revision criterion: Revise if two of the five questions can be treated as the same in practice without losing reproducibility.
 
 ## [D.153] Agency as a Transition Gate ≠ Developmental Node {#d153-agency-as-gate-vs-developmental-node}
 
-**Definition**: **Agency** in the Creator model is a condition for the special 4→5 transition, not a separate developmental node. In the composite RCS gate, Agency appears as a recent `cp.agt ≥ 4` slice. In the PD.FORM.093 metric gate, it appears as the mandatory characteristic `agency_idx ≥ 4`. The transition requires all three conditions: a current RCS gate `bh + cp` (four core `cp` slices and `cp.agt`), a current metric Profile of five mandatory characteristics, and a recent, confirmed change in scope of ≥2. The previous three-scalar shortcut no longer applies.
+**Definition**: In the creator model, **agency** is a condition for the special 4→5 transition, not a developmental node in its own right. In the composite RCS gate, it appears as a current `cp.agt ≥ 4` slice. In the metric gate in PD.FORM.093, it appears as the mandatory characteristic `agency_idx ≥ 4`. The full transition requires all three: a current `bh + cp` RCS gate result (including four core `cp` slices and `cp.agt`), a current metric profile covering five mandatory characteristics, and a recent, verified change in scope of at least 2. The earlier formula that reduced the gate to three scalar values no longer applies.
 
 **Distinction Test**:
-- Can you teach it separately with a dedicated Method? (Yes → likely a node.) If it only measures how outcomes from other nodes show up and blocks a specific transition, it is a gate, not a node.
-- Methods develop Self-Development Mastery and Thinking Mastery. Agency is not a separate node. It shows up in actions, and `bh.agn`, `cp.agt`, and `agency_idx` check it independently.
+- Can you teach it separately using a dedicated method? If so, it is likely a node. If a characteristic only measures outcomes from other nodes and can block a specific transition, it is a gate, not a node.
+- Methods develop self-development mastery and thinking mastery. Agency is not a separate node. It shows up in actions, and `bh.agn`, `cp.agt`, and `agency_idx` measure it independently.
 
 | Node | vs. | Gate |
 |------|-----|------|
-| Has its own development Method | | Does not define separate learning content |
+| Has its own development method | | Does not define separate learning content |
 | Can be taught in isolation | | Uses behavioral and diagnostic evidence |
-| Example: Self-Development Mastery, Thinking Mastery | | Example: `cp.agt` and `agency_idx` as separate measurement conditions for the 4→5 transition |
+| Example: self-development mastery, thinking mastery | | Example: `cp.agt` and `agency_idx` as distinct measurement conditions for the 4→5 transition |
 
-**Typical Confusion**: Treat Agency as another developmental node alongside the pilot's other nodes and design a separate “Agency module.” This is a category error: Agency emerges from independent action on real tasks.
+**Typical Confusion**: Adding agency alongside the practitioner's other nodes as one more area to develop, then designing a separate agency module. This is a category error: agency develops through independent action on real tasks.
 
-**Why It Matters**: The Interface shows `cp.agt` as a transition blocker and `agency_idx` as a mandatory Profile characteristic. This preserves their distinct measurement roles. The program does not need a separate Agency module; it measures Agency using behavioral and diagnostic evidence from Practice.
+**Why It Matters**: The interface shows `cp.agt` as a transition blocker and `agency_idx` as a mandatory profile characteristic. This keeps their measurement roles distinct. The program has no separate agency module. It measures agency through behavioral and diagnostic evidence from practice.
 
 **Related Items**:
-- Form: [PD.FORM.089](../02-domain-entities/formalizations/PD.FORM.089-learner-rcs.md) §1, §5.2 (triple gate from Disciplined to Proactive)
+- Form: [PD.FORM.089](../02-domain-entities/formalizations/PD.FORM.089-learner-rcs.md) §§1, 5.2 (triple gate from disciplined to proactive)
 - Distinction: [D.152](#d152-node-axis-slice-characteristic)
 - Characteristic: [PD.CHR.001](../02-domain-entities/characteristics/PD.CHR.001-characteristics.md) — Agency (CHR.K.001)
 - SoTA: `current`
-- Revision criterion: Revise this Distinction if a reproducible, standalone Method develops Agency independently of Practice in the other nodes.
+- Revision criterion: Revise if a reproducible, standalone method develops agency without relying on practice in the other nodes.
 
 ## [D.154] IWE Operation ≠ IWE Creation {#d154-iwe-operation-vs-iwe-creation}
 
-**Definition**: In the Creator's node tree, IWE as a tool splits into two *distinct* developmental nodes:
-- **IWE Operation** — everyday use of existing Protocols: navigation, day-open/day-close, captures, and running existing Skills.
-- **IWE Creation** — engineering the Exocortex: designing new Skills, editing CLAUDE.md or a Pack, debugging Hooks, and creating MCP tools.
+**Definition**: The creator's node tree treats IWE as a tool with two *distinct* developmental nodes:
+- **IWE operation** — daily use of existing protocols: navigation, opening and closing the day, capturing information, and running existing skills.
+- **IWE creation** — exocortex engineering: designing new skills, editing CLAUDE.md or a pack, debugging hooks, and creating MCP tools.
 
 **Distinction Test**:
-- Does the activity *use* existing IWE Artifacts? → IWE Operation.
-- Does the activity *change* IWE Artifacts such as Skills, Hooks, or Packs? → IWE Creation.
-- Check the user's Role (see PD.D.142 §3.3): “user of existing agents” vs. “developer of their own agents.”
+- Does the activity *use* existing IWE artifacts? → Operation.
+- Does the activity *change* IWE artifacts such as skills, hooks, or packs? → Creation.
+- Check which role the person performs (see PD.D.142 §3.3): user of existing agents or developer of their own agents.
 
-| IWE Operation | vs. | IWE Creation |
+| Operation | vs. | Creation |
 |-----------|-----|----------|
-| Uses existing Protocols | | Designs new Protocols |
-| Everyday hygiene | | Exocortex engineering |
-| Highest Mastery stage: Disciplined (stage 4) | | Highest Mastery stage: Proactive (stage 5) |
-| Part of the Personal Development Program | | Starts in LR, then continues and deepens in RR |
+| Uses existing protocols | | Designs new protocols |
+| Daily routines | | Exocortex engineering |
+| Mastery ceiling: disciplined (stage 4) | | Mastery ceiling: proactive (stage 5) |
+| Part of LR | | Starts in LR and advances in RR |
 
-**Typical Confusion**: A single `time-on-IWE` metric hides Progress: an hour debugging Hooks is not the same as an hour spent on day-close. “I use IWE” is not evidence of stage 4 or 5 unless the activity shows which node it belongs to.
+**Typical Confusion**: Using `time-on-IWE` as a single metric hides progress. An hour debugging hooks is not equivalent to an hour closing the day. “I use IWE” is not evidence of stage 4 or 5 unless the evidence distinguishes use from creation.
 
 **Related Items**:
 - Form: [PD.FORM.089](../02-domain-entities/formalizations/PD.FORM.089-learner-rcs.md) §1 (node tree)
 - Distinctions: [D.142](#d142-self-development-methods-vs-work-culture-elements), [D.152](#d152-node-axis-slice-characteristic)
-- External: CLAUDE.md distinctions-warm — “AI User ≠ Developer of Their Own Agents”
 - SoTA: `current`
-- Revision criterion: Revise this Distinction if measurements cannot distinguish IWE Operation from IWE Creation.
+- Revision criterion: Revise if measurement cannot distinguish operation from creation.
 
-## [D.155] Four States of Creator: Chaos / Dead-End / Pivot / Development {#d155-four-states-creator}
+## [D.155] Four Creator States: Chaos / Dead End / Pivot / Growth {#d155-four-states-creator}
 
-**Definition**: The Creator's Trajectory passes through four diagnostic states. Each calls for a different intervention. Diagnose before acting: applying the intervention for one state to another makes the situation worse.
+**Definition**: A creator's trajectory passes through four diagnostic states, each requiring a different intervention. Diagnose before acting. Applying the intervention for one state to another makes the situation worse.
 
 | State | Signal | Required action |
 |-----------|--------|-------------------|
-| **Chaos** | No rhythm, Methods, or plan | Systematize: set up basic Infrastructure |
-| **Dead-End** | Methods are in place but no longer work | Look for alternatives: seek new input or reframe the situation |
-| **Pivot** | The Trajectory is changing | Consolidate: record the new direction |
-| **Development** | Progress and growing momentum | Accelerate: reinforce what works |
+| **Chaos** | No rhythm, methods, or plan | Establish order: build basic infrastructure |
+| **Dead End** | Methods are in place but no longer work | Look for alternatives: get fresh input or reframe the problem |
+| **Pivot** | The trajectory is changing | Consolidate: record the new direction |
+| **Growth** | Progress and momentum | Accelerate: build on what works |
 
 **Distinction Test**: “Which of the four states am I in now?”
 - Do I have a daily rhythm that works? (No → Chaos)
-- Do my Methods work? (No → Dead-End or Pivot)
+- Do my methods work? (No → Dead End or Pivot)
 - Am I deliberately changing direction? (Yes → Pivot)
-- Is momentum growing? (Yes → Development)
+- Is momentum building? (Yes → Growth)
 
-**Key Principle**: Diagnose before acting. Naming your state accurately is the basis for meaningful Change. “More Discipline” in Dead-End or “fresh ideas” in Chaos make the situation worse.
+**Key Principle**: Diagnose before acting. Accurately naming your state is the starting point for real change. “More discipline” at a dead end or “fresh ideas” in chaos make the situation worse.
 
-**Extends**: [D.134](#d134-chaos-dead-end-pivot) — adds Development as the fourth, positive state and states the principle explicitly: diagnose before acting.
+**Extends**: [D.134](#d134-chaos-dead-end-pivot) — adds growth as a fourth, positive state and makes the principle “diagnose before acting” explicit.
 
-**Shared state definition (15 November 2026).** D.155 provides a single definition of the four Practitioner States for the whole Pack and its implementations: the bot's `/test` command (identifiers `chaos`, `deadlock`, `turning_point`, and `development`; ties produce “mixed,” `mixed`), guide selection (MIM.SOP.001, Step 3), PD.FORM.002, and PD.FORM.080. Where the Pack uses other names for the same states, those names are synonyms, not separate states:
+**Unified description of the states (15 November 2026).** D.155 defines the four states for the entire pack and its implementations: the bot's `/test` command (identifiers `chaos`, `deadlock`, `turning_point`, `development`; the bot records `mixed` if scores tie), guide selection (MIM.SOP.001, Step 3), PD.FORM.002, and PD.FORM.080. When the pack uses different names for the same states, those names are synonyms, not additional states:
 
-| D.155 | In Strategizing (PD.FORM.078, PD.METHOD.008) | What the Strategizing view emphasizes |
+| D.155 | In Strategizing (PD.FORM.078, PD.METHOD.008) | How the perspective differs |
 |---|---|---|
 | Chaos | Chaos | — |
-| Dead-End | Ceiling | The Work Product completion rate shows stable results without growth |
-| Pivot | Pivot | Evidence disproves a strategic Assumption |
-| Development | Growth | — |
+| Dead End | Ceiling | The work product completion rate shows that results hold steady but growth has stopped |
+| Pivot | Pivot | A disproved strategic assumption prompts the change |
+| Growth | Growth | — |
 
-The Strategizing scale in PD.FORM.078 provides a playbook for the same states. It does not introduce new ones. To add a fifth state or distinguish two synonyms, revise D.155 rather than a separate document.
+Strategic Position States & Playbooks (PD.FORM.078) gives the strategist a playbook for the same states. It does not introduce new states. To add a fifth state or split synonyms into distinct states, revise D.155 rather than a separate document.
 
 **Related Items**:
-- Distinction: [D.134](#d134-chaos-dead-end-pivot) — original three-state model (Chaos / Dead-End / Pivot)
-- Formalization: [PD.FORM.078](../02-domain-entities/formalizations/PD.FORM.078-strategic-position-playbooks.md) — Strategic Position States & Playbooks
+- Distinction: [D.134](#d134-chaos-dead-end-pivot) — the original three-state model (Chaos / Dead End / Pivot)
+- Formalization: [PD.FORM.078](../02-domain-entities/formalizations/PD.FORM.078-strategic-position-playbooks.md)
 - SoTA: `current`
 
-## [D.156] Stage = Confirmed Profile ≠ Self-Assessment {#d156-stage-as-behavior-mode}
+## [D.156] Stage = Verified Profile ≠ Self-Assessment {#d156-stage-as-behavior-mode}
 
-**Stage** depends on a combination of independent evidence, not on how someone feels or on four selected proxies:
+A **stage** reflects a combination of independent evidence, not a feeling or four selected proxies:
 
-| Layer | What it provides | Constraint |
+| Layer | What it provides | Limitation |
 |------|----------|-------------|
-| Attester's 7 `bh.*` characteristics | Behavioral signal from events | Does not capture depth or assign a stage on its own |
-| Diagnostician's 13 `cp.*` slices | A current Profile of potential, with four core slices for stages 1–4 | Does not copy `bh.*`; requires a rubric and a confidence level |
-| PD.FORM.093 for the 4→5 transition | Five mandatory characteristics plus a real Change | Applies only alongside the full stage 5 RCS gate |
+| Attestor's 7 `bh.*` characteristics | Behavioral signals from events | They do not capture depth or determine the stage on their own |
+| Diagnostic Assessor's 13 `cp.*` slices | A current profile of potential, with four core slices for stages 1–4 | Each slice requires a rubric and a confidence rating; do not copy values from `bh.*` |
+| PD.FORM.093 for the 4→5 transition | Five mandatory characteristics and evidence of an actual change | Supplements, but does not replace, the full RCS gate for stage 5 |
 
-A self-report can serve as one explicitly labeled source, but it cannot determine the final decision. Incomplete or stale data yields `indeterminate`, not a guessed stage.
+Self-report can serve as one clearly labeled source, but it cannot determine the final decision. Incomplete or stale data yields `indeterminate`, not a guessed stage.
 
-**Distinction Test**: “Can you reproduce the decision from current `bh.*` and `cp.*` data and, for stage 5, FORM.093?” No → an opinion or an incomplete Assessment. Yes → a confirmed Profile.
+**Distinction Test**: “Can you reproduce the decision from current `bh.*` and `cp.*` data and, for stage 5, FORM.093?” No → opinion or incomplete assessment. Yes → verified profile.
 
 **Related Items**:
 - Formalization: [PD.FORM.089](../02-domain-entities/formalizations/PD.FORM.089-learner-rcs.md) §§5–6, 12
 - Formalization: [PD.FORM.093](../02-domain-entities/formalizations/PD.FORM.093-graduate-characteristics-catalog.md)
-- Role: MIM.R.009 (Diagnostician) — confirms `cp.*` and investigates discrepancies
+- Role: MIM.R.009 (Diagnostic Assessor) — confirms `cp.*` values and investigates discrepancies
 
 ## [D.157] Systemic Self-Development Project ≠ Course with a Deadline {#d157-systemic-self-development-project-vs-course}
 
-**Course with a deadline** = a one-off task (start → finish → get a result → stop practicing → feel guilty → find new inspiration → take another course...).
-**Systemic self-development project** = an ongoing cycle: diagnose → design → implement → check → diagnose again.
+A **course with a deadline** is a one-off task: start → finish → get a result → drop the practice → feel guilty → find fresh inspiration → take another course.  
+A **Systemic Self-Development project** is an ongoing cycle: assess → design → implement → check → assess again.
 
 Courses end. A lifestyle does not.
 
-**Course mindset**: The person looks for “the last course I will ever need” and expects to gain the Skill simply by finishing it. That model is wrong: there is no final deadline, only Iterations.
+**Course Mindset**: A person looks for “the final course that explains everything” and expects to master the subject as soon as they finish. This is the wrong model: development has iterations, not a final deadline.
 
-**Distinction Test**: “What happens after you finish?” Nothing, because you have learned it all → course mindset. Another round of diagnosis → systemic self-development project.
+**Distinction Test**: “What happens when you finish?” Nothing, because you have learned everything → course mindset. Another round of assessment → Systemic Self-Development project.
 
-**Application for Navigator R27**: When someone asks “How much longer do I need to study?”, frame the answer around Iterations: “The question is not ‘When does it end?’ but ‘What will you work on in the next Iteration?’”
+**Application for the Navigator (R27)**: When someone asks, “How much learning do I have left?”, frame the answer in terms of iterations: “The question is not ‘When does it end?’ but ‘What will you work on in the next iteration?’”
 
 **Related Items**:
 - Method: [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md) — Strategizing as an ongoing cycle
-- Role: MIM.R.007 (Navigator) — uses this Distinction when responding to SS.5 and SS.6
+- Role: MIM.R.007 (Navigator) — uses this distinction in responses to SS.5 and SS.6
 
-## [D.158] Thinking = Modelling (Not Memorizing Facts) {#d158-thinking-as-modeling}
+## [D.158] Thinking = Modeling, Not Memorizing Facts {#d158-thinking-as-modeling}
 
-**Definition**: In Systems Thinking, thinking means building models, not recalling facts or quoting terms. A model connects concepts. Different modelling techniques and sets of concepts produce different models of the same object.
+**Definition**: In Systems Thinking, thinking means building models, not recalling facts or repeating terms. A model consists of concepts and relationships. Different modeling techniques and sets of concepts yield different models of the same object.
 
-| Thinking as Modelling | | Thinking as Memorizing Facts |
+| Thinking as modeling | | Thinking as memorizing facts |
 |---|---|---|
-| Builds a representation of what the object is, what its parts are, and how they relate | ≠ | Retrieves a ready-made answer from Memory |
-| Produces a model you can rebuild | | Produces wording you can repeat |
-| Quality = explanatory and predictive power | | Quality = accuracy in reproducing the source |
-| Two people → two different models of one object, based on their techniques and concepts | | Two people → the same quotation |
+| Describes what the object is, what parts it has, and how they relate | ≠ | Retrieves a ready-made answer from memory |
+| Produces a model you can revise | | Produces wording you can repeat |
+| Quality depends on explanatory and predictive power | | Quality depends on how accurately you reproduce the source |
+| Two people can build different models of the same object using different techniques and concepts | | Two people repeat the same quotation |
 
-**Distinction Test**: “Can you rebuild the model if the object changes slightly?” Yes → modelling. No, you can only repeat the wording → memorization.
+**Distinction Test**: “Can you revise the model if the object changes slightly?” Yes → modeling. No, you can only repeat the wording → memorization.
 
-**How the model depends on who builds it**: A finance specialist, a marketer, and an engineer build different models of the same early-stage startup. The finance specialist looks at cash flow, runway, and burn rate; the marketer looks at PMF, ICP, and CAC/LTV; and the engineer looks at Architecture and technical debt. The question is not who is right. Each person uses different modelling techniques and concepts. Combining the models gives a fuller picture than choosing a single “correct” one.
+**How the model depends on who builds it**: A finance specialist, a marketer, and an engineer build different models of the same early-stage startup. The finance specialist considers cash flow, runway, and burn rate. The marketer considers PMF, ICP, and CAC/LTV. The engineer considers architecture and technical debt. The models differ because they use different techniques and concepts, not because one person is right and the others are wrong. Combining the models gives a fuller picture than choosing a single “correct” one.
 
-**Why It Matters**: Being able to quote a concept can create the illusion of Mastery. To test modelling Skill, ask the person to apply the concept to an unfamiliar situation. If they cannot, they have memorized it, not mastered it (see PD.FAIL.070, Conceptualization Without Grounding).
+**Why It Matters**: People often mistake the ability to recite a definition for mastery of a concept. To test modeling, ask them to apply the concept to an unfamiliar situation. If they cannot, they have memorized the concept rather than mastered it (see PD.FAIL.070, Conceptualization Without Grounding).
 
 **Related Items**:
 - Formalization: [PD.FORM.102](../02-domain-entities/formalizations/PD.FORM.102-thinking-as-modeling.md) — detailed formalization
-- Formalization: [PD.FORM.097](../02-domain-entities/formalizations/PD.FORM.097-worldview-as-executable-code.md) §1 — worldview as the primary model
+- Formalization: [PD.FORM.097](../02-domain-entities/formalizations/PD.FORM.097-worldview-as-executable-code.md) §1 — Worldview as Executable Code treats the worldview as the primary model
 - Failure Mode: [PD.FAIL.070](../05-failure-modes/PD.FAIL.070-conceptualization-without-grounding.md) — Conceptualization Without Grounding
 - Method: [PD.METHOD.035](../03-methods/PD.METHOD.035-description-of-what.md) — Anchor Question "Description of What?"
-- Source: Seminar on 4D Ontology, 16 May 2026
 
 ## [D.159] Material Object ≠ Description (4D Ontology) {#d159-material-object-vs-description}
 
-**Definition**: Everything we work with falls into one of two categories: a material object that occupies space-time, or a description, such as a model, document, or diagram, that represents something else. There is no third category. This Distinction brings Discipline to formal thinking.
+**Definition**: Everything we deal with falls into one of two categories: a material object that occupies space-time or a description that refers to something else, such as a model, document, or diagram. There is no third category. This distinction provides a rule for formal thinking.
 
-| Material Object | | Description |
+| Material object | | Description |
 |---|---|---|
 | Exists in space-time (4D) | ≠ | Exists as a sign, text, or model |
 | You can point to it or measure it with an instrument | | You can read it silently or aloud |
-| A specific person, building, device, or Work Product | | A drawing of the building, a biography of the person, or a specification for the device |
+| A specific person, building, instrument, or work product | | A drawing of that building, a person's biography, or an instrument specification |
 | Changes through physical action | | Changes when someone rewrites it |
 
-**Distinction Test**: Can you connect it to an object in the physical world by pointing to it or measuring it with an instrument? Yes → material object. No → description, including a classification or theory. As the author puts it: “If you cannot connect the System's name to an object in the physical world, you are not working with a System. You are working with a classification, a theory, a description, or another mental entity.” For a document, the medium is an object and the content is a description.
+**Distinction Test**: Can you link the name to something in the physical world that you can point to or measure? Yes → material object. No → description, such as a classification or theory. If you cannot link a system name to a physical object, you are working with a classification, theory, description, or other mental entity, not with the system itself. A document has two aspects: the carrier is an object, and the content is a description.
 
-**Boundary cases**: A document's medium, such as a sheet of paper or a file on a disk, is a material object. Its content is a description. A book and its text are distinct entities. A program on disk and the program's behavior are distinct entities. A score is a physical medium that carries a description. Music is a sounding System: vibrations in the air during performance. The score describes what should happen; the music occurs during the performance.
+**Boundary cases**: A document's carrier, such as a sheet of paper or a file on disk, is a material object. Its content is a description. A book and its text are different entities. A program on disk and its behavior are different entities. A musical score is a material carrier with a description; the music is a system of air vibrations during a performance. The score describes what should happen. The music occurs when someone performs it.
 
-**Why It Matters**: When discussing Systems, be clear whether you mean the System itself or its model. Confusing the two leads to false conclusions: “I changed the specification, so I changed the System.” No, you changed only its description. Apply the Anchor Question "**Description of What?**" (PD.METHOD.035) to check whether a claim refers to an object or to a description of it.
+**Why It Matters**: When discussing a system, distinguish the system from its model. Changing a specification does not change the system; it changes only the description. Use PD.METHOD.035, Anchor Question "**Description of What?**", to check whether a claim concerns the object or its description.
 
 **Related Items**:
-- Distinction: [D.005](#d005-work-product-vs-description) — Work Product vs. Description (a specific case: Artifact vs. an account of the work)
-- Distinction: [D.160](#d160-product-vs-work-product) — Product ≠ Work Product (applies this Distinction)
+- Distinction: [D.005](#d005-work-product-vs-description) — Work Product vs. Description (a specific case: an artifact vs. an account of the work)
+- Distinction: [D.160](#d160-product-vs-work-product) — Product ≠ Work Product (uses this distinction)
 - Method: [PD.METHOD.035](../03-methods/PD.METHOD.035-description-of-what.md) — Anchor Question "Description of What?"
-- Source: Seminar on 4D Ontology, 16 May 2026, on 4D Ontology as the basis of Systems Thinking
 
 ## [D.160] Product ≠ Work Product {#d160-product-vs-work-product}
 
-**Definition**: A product is always a System, either a material object or its behavior. The team delivers it to a Supersystem to meet a Need. A Work Product is an Artifact of work, such as a document, model, report, diagram, or prototype. A Work Product can be a System or a description. A product is always a System.
+**Definition**: A product is always a system: a material object or its behavior. The team delivers it to the supersystem to meet a need. A work product is an artifact of the work, such as a document, model, report, diagram, or prototype. A work product can be a system or a description. A product is always a system.
 
-| Product | | Work Product |
+| Product | | Work product |
 |---|---|---|
-| Always a System (a 4D object or the Service it provides) | ≠ | Can be a document or model (description), or a prototype or tool (object) |
-| The team delivers it to the Supersystem | | The team creates it while doing the work |
-| Meets a Need of the Supersystem | | Records an intermediate result |
-| “Car for a buyer,” “building for a resident,” “educational Service for a Learner” | | “Car drawing,” “building requirements,” “course syllabus” |
+| Always a system (a 4D object or its service) | ≠ | Can be a document or model (a description), or a prototype or tool (an object) |
+| The team delivers it to the supersystem | | The team creates it as it works |
+| Meets a need of the supersystem | | Records an intermediate result |
+| “A car for a buyer,” “a building for a resident,” “an educational service for a learner” | | “A car drawing,” “a building specification,” “a course syllabus” |
 
-**Distinction Test**: “Who receives this outside the development team?” If it provides value to the Supersystem → product. If it circulates within the team as material for the work → Work Product.
+**Distinction Test**: “Who receives it outside the development team?” If the team delivers it to the supersystem to meet a need, it is a product. If it circulates within the team as working material, it is a work product.
 
-**Boundary**: The same Artifact can be a product or a Work Product, depending on who it is for. A specification is a Work Product for developers. It is the product for a consulting client who buys the specification itself.
+**Boundary**: The same artifact can be a product or a work product, depending on whom it is for. A specification is a work product for developers. It is a product for a consulting client who specifically buys the specification.
 
-**Why It Matters**: Confusing the two leads to false reporting: “We delivered the product” means “We delivered the requirements document.” The customer received a description of the System, not the System. These are different promises (see D.005). In the Personal Development Program, a Learner's notes, Reflections, and weekly summaries are Work Products that show traces of thinking. They are not the product. The Learner as a System produces a revised lifestyle and a set of masteries for their own use.
+**Why It Matters**: Confusing the two leads to false reporting: “We delivered the product” does not mean “We delivered the specification.” The customer received a description of the system, not the system itself. These are different promises (see D.005). In LR, the learner's work products, such as notes, reflections, and weekly reviews, are traces of thinking, not the product. The learner, as a system, produces a changed lifestyle and a new set of masteries for themselves.
 
 **Related Items**:
-- Distinction: [D.005](#d005-work-product-vs-description) — Work Product vs. Description (a related Distinction on the same axis)
-- Distinction: [D.159](#d159-material-object-vs-description) — Material Object ≠ Description (general 4D Ontology)
-- Work Product Registry: [04-work-products/](../04-work-products/) — catalog of Learner Work Products
-- Source: Seminar on 4D Ontology, 16 May 2026 (the pattern of external Roles and product delivery to the Supersystem)
+- Distinction: [D.005](#d005-work-product-vs-description) — Work Product vs. Description (a neighboring distinction on the same axis)
+- Distinction: [D.159](#d159-material-object-vs-description) — Material Object ≠ Description (the broader 4D ontology)
+- Work product registry: [04-work-products/](../04-work-products/) — catalog of learner work products
 
 ## [D.161] PACK-personal (Person) ≠ PACK-digital-platform (IWE) {#d161-pack-personal-vs-pack-digital-platform}
 
-**Definition**: Creator = person + IWE (PD.FORM.088, PD.FORM.091). A separate Pack covers each Component. PACK-personal records Knowledge about the person: Roles, stages, Mastery, worldview, and development programs. PACK-digital-platform records Knowledge about IWE (Intellectual Work Environment) as an Environment for thinking and work. The Packs cover different Components rather than duplicating each other.
+**Definition**: Creator = person + IWE (PD.FORM.088, PD.FORM.091). Each component has its own pack. PACK-personal records knowledge about the person: roles, stages, mastery, worldview, and development programs. PACK-digital-platform records knowledge about the Intellectual Work Environment (IWE) as an environment for thinking and working. The packs cover separate components rather than duplicate each other.
 
 | PACK-personal | | PACK-digital-platform |
 |---|---|---|
-| Object: the person as a developing System | ≠ | Object: IWE as a work Environment |
-| Contains the Role Trajectory, stages, RCS, and development Methods | | Contains IWE Architecture, MCP, the Knowledge graph, and the Exocortex |
-| Contains LR, RR, and Research Development Program content | | Contains Platform Services (DP.SC.* and DP.ROLE.*) |
-| Knowledge gate: “Is this about the person?” | | Knowledge gate: “Is this about IWE as a System?” |
+| Object: the person as a developing system | ≠ | Object: IWE as a work environment |
+| Contains the role trajectory, stages, RCS, and development methods | | Contains IWE architecture, MCP, the knowledge graph, and the exocortex |
+| Contains the development content for Personal Development (LR), Work Development (RR), and Research Development (IR) | | Contains platform services and roles (DP.SC.*, DP.ROLE.*) |
+| Knowledge gate: “Is this about the person?” | | Knowledge gate: “Is this about IWE as a system?” |
 
-**Distinction Test**: “If the person switches from IWE to another tool, does the Knowledge still apply?” Yes → PACK-personal. No, it depends on IWE → PACK-digital-platform.
+**Distinction Test**: “Would the knowledge still apply if the person switched from IWE to another tool?” Yes → PACK-personal. No, it depends on IWE → PACK-digital-platform.
 
-**Boundary**: The eight levels of the ShSM Qualification Scale (Learner → Revolutionary) measure the **person's** Mastery and belong in PACK-personal. The Architecture of the MCP tools that measure qualification is part of **IWE** and belongs in PACK-digital-platform.
+**Boundary**: The eight qualification degrees of the School of Systems Management (ShSM), from learner to revolutionary, measure the **person's** mastery, so they belong in PACK-personal. The architecture of the MCP tools that measure qualification is part of **IWE**, so it belongs in PACK-digital-platform.
 
-**Why It Matters**: When you create an Artifact, the Routing Gate (DP.KR.001 §5) requires you to identify the Domain. The Distinction between PACK-personal and PACK-digital-platform guides routing within the Creator Domain. Mixing the Packs causes drift. For example, Roles of the Community of Engineer-Managers that support Platform Learning Services can get confused with Creator Roles (Learner, Intellectual, Professional). They belong to different axes.
+**Why It Matters**: When creating a new artifact, the Routing Gate (DP.KR.001 §5) requires you to identify the domain. The distinction between PACK-personal and PACK-digital-platform guides routing within the creator domain. Mixing the two leads to drift. For example, roles in the Community of Engineer-Managers' learning services can get confused with creator roles such as learner, intellectual, and professional. They belong to different axes.
 
 **Related Items**:
-- Formalization: [PD.FORM.088](../02-domain-entities/formalizations/PD.FORM.088-human-potential.md) — Creator as a composite object
+- Formalization: [PD.FORM.088](../02-domain-entities/formalizations/PD.FORM.088-human-potential.md) — the creator as a composite object
 - Formalization: [PD.FORM.091](../02-domain-entities/formalizations/PD.FORM.091-creator-growth-map.md) — Creator Growth Map (person + IWE)
-- External: PACK-digital-platform — IWE System profile
+- External: PACK-digital-platform — IWE system profile
 
 ## [D.162] Qualification ≠ Creator Role {#d162-qualification-vs-role}
 
-**Definition**: A qualification is a ranked Mastery level that an external body recognizes through a defense, a Case Review, or a methodology council decision. A Role is a Functional Position that a person fills in an activity. The two axes are independent: people can perform the same Role at different qualification levels, and one qualification can cover several Roles.
+**Definition**: A qualification is a rank on a mastery scale that external assessment recognizes through a defense, a review, or a Methods Council decision. A role is a functional position that a person performs in an activity. These axes are independent: a person can perform the same role at different qualification degrees, and one qualification can cover several roles.
 
 | Qualification | | Role |
 |---|---|---|
-| Ranked level (1, 2, ..., 8) | ≠ | Functional Position (Learner, Intellectual, Professional, …) |
-| An external Assessment recognizes it (defense, Case Review) | | The person takes it on by choice and demonstrates it in their behavior |
-| Valid for a limited period (three years, with reconfirmation, under ShSM) | | Always available, although the person's investment in each Role shifts |
-| ShSM scale: Learner / Worker / Strategist / Specialist / Practician / Master / Reformer / Revolutionary | | FORM.087 Trajectory: Learner / Intellectual / Professional / Researcher / Educator |
+| Rank on a scale (1, 2, ..., 8) | ≠ | Functional position (learner, intellectual, professional, ...) |
+| External assessment recognizes it through a defense or review | | A person takes it on by choice and demonstrates it through behavior |
+| ShSM qualifications last three years and require renewal | | Roles remain available as people shift how much they invest in each |
+| ShSM scale: learner / worker / strategist / specialist / practitioner / master / reformer / revolutionary | | FORM.087 trajectory: learner / intellectual / professional / researcher / educator |
 
-**Distinction Test**: “Does a panel or methodology council award this Assessment?” Yes → qualification. No, it describes the position the person takes while doing the work → Role.
+**Distinction Test**: “Does a panel or the Methods Council grant this recognition?” Yes → qualification. No, it is a position the person takes while performing an activity → role.
 
-**Mapping the axes** (working hypothesis):
-- Learner qualification ≈ Learner Role at stages 1–5 of LR (FORM.003)
-- Worker → Strategist → Specialist qualifications ≈ Intellectual Role (the person starts to exercise Thinking Mastery)
-- Practician → Master qualifications ≈ Professional Role (Applied Mastery in a Domain)
-- Reformer / Revolutionary qualifications ≈ Researcher / Educator Roles
+**Mapping between axes** (working hypothesis):
+- Learner qualification ≈ learner role at stages 1–5 of LR (FORM.003)
+- Worker → strategist → specialist qualifications ≈ intellectual role, with a growing emphasis on thinking mastery
+- Practitioner → master qualifications ≈ professional role, with applied mastery in a domain
+- Reformer / revolutionary qualifications ≈ researcher / educator roles
 
-This is **not a fixed mapping**. It shows where the focus shifts. A qualification indicates the level of recognition; a Role indicates the Functional Position in the activity.
+This is **not a strict mapping**. It shows how the focus shifts. A qualification gives a level of recognition. A role gives a functional position in an activity.
 
-**Why It Matters**: Confusing the terms produces two symptoms: (a) a person waits to receive a Role as a title, even though they can start performing the Role on their own; (b) a person calls themselves a Professional (Role) without a qualification defense and misses external calibration. The Professional Development Program takes a person through five qualification levels (Learner → Practician) while developing the Intellectual and Professional Roles.
+**Why It Matters**: The confusion has two symptoms: (a) a person waits for someone to grant them a role as a title, when they can take on the role themselves; (b) a person identifies as a professional without defending a qualification and misses out on external calibration. RR takes people through five qualification degrees, from learner to practitioner, while developing the intellectual and professional roles.
 
 **Related Items**:
-- Formalization: [PD.FORM.105](../02-domain-entities/formalizations/PD.FORM.105-msh-qualifications.md) — ShSM Qualification Scale: Eight Levels of Creator Mastery
+- Formalization: [PD.FORM.105](../02-domain-entities/formalizations/PD.FORM.105-msh-qualifications.md) — eight ShSM qualification degrees
 - Formalization: [PD.FORM.087](../02-domain-entities/formalizations/PD.FORM.087-creator-role-trajectory.md) — Creator Role Trajectory Model
-- External: MIM.M.004 — three-axis qualification Assessment framework (Agency × Scale × Discipline)
-- External: MIM.R.004 — Master as a functional qualification in the Community of Engineer-Managers
+- External: MIM.M.004 — three-axis qualification assessment framework (agency × scope × discipline)
+- External: MIM.R.004 — master as a functional qualification in the Community of Engineer-Managers
 
-## [D.163] Culture (Prerequisite) ≠ Mastery (Result) {#d163-culture-as-access-vs-mastery-as-result}
+## [D.163] Culture (Admission) ≠ Mastery (Result) {#d163-culture-as-access-vs-mastery-as-result}
 
-**Definition**: Culture consists of basic Practices and routines that are **prerequisites** for complex work: protected work slots, rhythm, attention hygiene, and recovery. Mastery results from regular Practice of Methods and shows up in the Artifacts a person produces. Culture alone does not make someone a Master, but they cannot achieve Mastery without it.
+**Definition**: Culture consists of the basic practices and routines that are prerequisites for **admission** to complex activity: protected slots, rhythm, attention hygiene, and recovery. Mastery results from regular practice of methods. You measure it through the artifacts a person produces. Culture alone does not make someone a master, but mastery is unattainable without it.
 
-| Culture (Prerequisite) | | Mastery (Result) |
+| Culture (admission) | | Mastery (result) |
 |---|---|---|
-| Basic Practices and routines | ≠ | Degree of proficiency with Methods |
-| Enables complex work | | Produces Work Products |
-| Universal across Domains | | Specific to a Domain |
-| Examples: handwashing in medicine, warm-ups in sports, adherence to procedures in the military | | Examples: surgical technique, athletic technique, combat tactics |
-| Measured by routines, rhythm, and protection of work slots | | Measured by output and by passing gates |
-| Restored as a habit | | Developed through increasingly complex material |
+| Basic practices and routines | ≠ | Degree of command of methods |
+| Makes complex work possible | | Produces work products |
+| Applies across domains | | Is domain-specific |
+| Analogies: handwashing in medicine, warming up in sports, following procedures in military work | | Analogies: surgical technique, sports technique, combat tactics |
+| Assess it through routines, rhythm, and protection of slots | | Assess it through what the person produces and which gates they pass |
+| Rebuild it as a habit | | Develop it with increasingly challenging material |
 
-**Distinction Test**: “Is this something the person does regularly regardless of the task?” Yes → culture. “Is this about what the person can produce in a specific Domain?” Yes → Mastery.
+**Distinction Test**: “Is this about what a person does regularly, regardless of the task?” Yes → culture. “Is this about what the person can produce in a specific domain?” Yes → mastery.
 
-**Psychological barrier (Semmelweis Effect)**: It is harder to adopt a culture than to adopt a Method. A new Method adds a Skill. A new culture requires people to admit that their old way of living fell short. That challenges their identity, which is why Method Collecting Without Culture (Semmelweis Effect) is a common failure mode (PD.FAIL.071, see below).
+**Psychological barrier (Semmelweis effect)**: Accepting a culture is harder than adopting a method. A new method adds a skill. A new culture can mean admitting that your previous lifestyle fell short. That challenges your identity, which is why Method Collecting Without Culture (Semmelweis Effect) is a typical anti-pattern (PD.FAIL.071, see below).
 
-**Why It Matters**: The Professional Development Program requires an established Learner culture as a **Hygiene Minimum of Development** on entry (six LR outcomes; see PD.FORM.001 §3). Without that culture, all six RR guides become a collection of Methods that people know but do not apply in daily life. For Semmelweis's peers, washing their hands meant admitting that they had contributed to deaths. Changing habits and assumptions is harder than learning a Method.
+**Why It Matters**: RR requires learners to establish a **hygiene minimum** before entry (the six LR outcomes in PD.FORM.001 §3). Without that culture, all six RR guides become a collection of methods learners know but do not use in daily life. The Semmelweis example illustrates the barrier: accepting handwashing meant accepting that one's own actions had contributed to deaths. Changing how you live is harder than learning a new method.
 
 **Related Items**:
-- Distinction: [D.142](#d142-self-development-methods-vs-work-culture-elements) — Self-Development Methods ≠ Elements of Work Culture (a related axis)
-- Formalization: [PD.FORM.001](../02-domain-entities/formalizations/PD.FORM.001-development-programs.md) §3 — Hygiene Minimum of Development
+- Distinction: [D.142](#d142-self-development-methods-vs-work-culture-elements) — Self-Development Methods ≠ Elements of Work Culture (a neighboring axis)
+- Formalization: [PD.FORM.001](../02-domain-entities/formalizations/PD.FORM.001-development-programs.md) §3 — hygiene minimum
 - Failure Mode: PD.FAIL.071 — Method Collecting Without Culture (Semmelweis Effect)
-- Source: systemsworld.club, “Culture Is a Universal Prerequisite for Complexity” and “Semmelweis”
+- Source: “Culture Is the Universal Rule for Admission to Complexity,” “Semmelweis”
 
-## [D.164] Learner Stage ≠ Qualification Level {#d164-stage-of-learner-vs-qualification-level}
+## [D.164] Learner Stage ≠ Qualification Degree {#d164-stage-of-learner-vs-qualification-level}
 
-**Definition**: A Learner stage applies only to the Learner Role. It is an **internal characteristic** of Progress through the Personal Development Program (five stages in PD.FORM.003: Occasional → Practitioner → Systematic → Disciplined → Proactive). A qualification level applies to all Creator Roles. It is **external recognition** of Mastery on the normative ShSM Qualification Scale (eight levels in PD.FORM.105: Learner → Worker → Strategist → Specialist → Practician → Master → Reformer → Revolutionary). Learner is both a Role (PD.ROLE.001) and the **first qualification level**.
+**Definition**: A learner stage applies only to the learner role. It is an **internal characteristic** of progress in LR (five stages in PD.FORM.003: incidental → practitioner → systematic → disciplined → proactive). A qualification degree applies to all creator roles. It is **external recognition** of mastery according to the ShSM scale (eight degrees in PD.FORM.105: learner → worker → strategist → specialist → practitioner → master → reformer → revolutionary). Learner is both a role (PD.ROLE.001) and the **first qualification degree**.
 
-| Learner Stage | | Qualification Level |
+| Learner stage | | Qualification degree |
 |---|---|---|
-| Applies only to the Learner Role | ≠ | Applies to all Creator Roles, including Learner |
-| Five stages (FORM.003) | | Eight levels (FORM.105) |
-| Internal characteristic that shows up in behavior | | External recognition (defense, Case Review, methodology council) |
-| For stages 1–4, the Assessor assigns the stage based on confirmed actions, or a Mentor or Diagnostician assigns it under PD.FORM.089 §5.1 | | The methodology council awards the qualification, and the learning System reports the confirmed result |
-| Does not expire; the person advances and the System records the stage | | Valid for three years and requires reconfirmation |
+| Applies only to the learner role | ≠ | Applies to all creator roles, including the learner |
+| Five levels (FORM.003) | | Eight levels (FORM.105) |
+| Internal characteristic that shows in behavior | | External recognition through a defense, review, or Methods Council decision |
+| For stages 1–4, the Assessor uses recorded actions, the Diagnostic Assessor uses a survey, and the mentor uses direct observations (see PD.FORM.089 §5.1). Only a human mentor assigns stage 5. | | The Methods Council awards the degree. The learning system communicates the confirmed result. |
+| Does not expire; the learner progresses, and the system records the stage | | Valid for three years and requires renewal |
 | Source: PD.FORM.003 | | Source: PD.FORM.105 |
 
-**Distinction Test**: “Is this about internal Progress in a Role or external recognition of Mastery?” The first is a Learner stage (Learner only). The second is a qualification level (all Roles).
+**Distinction Test**: “Does this describe progress within the role or external recognition of a level of mastery?” Progress within the role → learner stage (learner only). External recognition → qualification degree (all roles).
 
-**Boundary**: A person receives a stage in the Learner Role. A person without an awarded qualification or a First-Year Student with confirmed work actions can receive stage 1. For Worker and above, indicators for the corresponding qualification describe current Progress (PD.FORM.107, PD.FORM.108). See the [qualification system description](../02-domain-entities/qualification/PD.QUAL.001-qualification-system.md#initial-platform-statuses) for the mapping between initial Platform statuses and the qualification scale.
+**Boundary**: A person receives a stage in the learner role. A person without a qualification degree or a First-Year Student with verified work activity can receive stage 1. For worker and higher degrees, the indicators for the respective degree describe current progress (PD.FORM.107, PD.FORM.108). The [qualification system description](../02-domain-entities/qualification/PD.QUAL.001-qualification-system.md#initial-platform-statuses) maps the initial platform statuses to the qualification scale.
 
-**Why It Matters**: Mixing the terms produces two symptoms: (a) a person assumes that completing all five Learner stages makes them a Worker. It does not: the Worker qualification requires a defense. (b) A person expects “five Strategist stages” like the Learner stages. Qualification levels such as Strategist and Specialist do not have internal stages in the same sense; they have their own indicators. The Professional Development Program takes people through **qualification levels**, not “RR stages.”
+**Why It Matters**: Confusing the two produces two mistakes: (a) “I completed five learner stages, so I am a worker.” Completing the stages does not confer the worker degree: that requires a qualification defense. (b) “I should expect five strategist stages, just as for the learner.” Qualification degrees such as strategist and specialist have their own indicators, not internal stages in the same sense as the learner role. RR takes people through **qualification degrees**, not “RR stages.”
 
 **Related Items**:
-- Formalization: [PD.FORM.003](../02-domain-entities/formalizations/PD.FORM.003-learner-maturity.md) — five Learner stages
+- Formalization: [PD.FORM.003](../02-domain-entities/formalizations/PD.FORM.003-learner-maturity.md) — five learner stages
 - Formalization: [PD.FORM.089 §5.1](../02-domain-entities/formalizations/PD.FORM.089-learner-rcs.md#51-stage-assignment-based-on-mandatory-requirements) — stage assignment procedure
-- Formalization: [PD.FORM.105](../02-domain-entities/formalizations/PD.FORM.105-msh-qualifications.md) — eight levels of the ShSM Qualification Scale
-- Formalization: [PD.FORM.106](../02-domain-entities/formalizations/PD.FORM.106-worker-stages.md) — qualification levels in the Professional Development Program
-- Distinction: [D.162](#d162-qualification-vs-role) — Qualification ≠ Creator Role (a related axis)
+- Formalization: [PD.FORM.105](../02-domain-entities/formalizations/PD.FORM.105-msh-qualifications.md) — eight ShSM qualification degrees
+- Formalization: [PD.FORM.106](../02-domain-entities/formalizations/PD.FORM.106-worker-stages.md) — qualification degrees in RR
+- Distinction: [D.162](#d162-qualification-vs-role) — Qualification ≠ Creator Role (a neighboring axis)
 
 ## [D.165] Informational ≠ Mandatory Indicator {#d165-informational-vs-mandatory-indicator}
 
-**Definition:** A System of Progress indicators, such as an RCS, scorecard, or set of OKRs, distinguishes informational indicators from mandatory indicators. Mandatory indicators fall into two groups:
+**Definition:** Progress indicator systems such as an RCS, a scorecard, or a set of OKRs use two classes of indicators. Mandatory indicators have two subtypes:
 
-- **Core mandatory** — counts toward `core_cp_floor`, which, together with the behavioral characteristics, constrains `recommended_stage` for the 1→2, 2→3, and 3→4 transitions. A core slice below the threshold blocks the relevant gate.
-- **Special mandatory** — does not count toward `core_cp_floor`. The System checks it at a specific transition. In the current model, `cp.agt` is a separate condition only for the special triple gate from 4→5, alongside the FORM.093 Profile.
-- **Informational** — appears in the Profile. The Tailor and other Roles use it for adaptive recommendations, but it **does not block** a gate. A low score triggers a recommendation instead.
+- **Core mandatory** — contributes to `core_cp_floor`, which works with behavioral characteristics to constrain `recommended_stage` for the 1→2, 2→3, and 3→4 transitions. A core slice below its threshold blocks the corresponding transition.
+- **Special mandatory** — does not contribute to `core_cp_floor`. The model checks it only in its designated transition. In the current model, `cp.agt` is a separate condition only for the special 4→5 triple gate, which also requires the FORM.093 profile.
+- **Informational** — appears in the profile and informs adaptive recommendations from the Tailor and other roles, **but does not block** a transition. A lower value triggers a recommendation, not a block.
 
-**Distinction Test:** “If this indicator drops by one point, does it block the stage or level?”
-- Yes → core mandatory or special mandatory. Identify the specific gate.
+**Distinction Test:** “If the indicator drops by one point, does it block the stage or level?”
+- Yes → core mandatory or special mandatory. Specify which gate it blocks.
 - No, it only triggers a recommendation → informational.
 
-**Boundary:** An indicator can change classes when the model changes. This is a breaking Change and requires a new version of the formalization. For example, FORM.089 v5.0 moved `cp.iwe` from mandatory (§5.2 in v4.2) to informational (§5.4). A hard gate on `cp.iwe` had conflated the narrative axis (Learner stage) with the operational axis (IWE Mastery stages).
+**Boundary:** The same indicator can change class when the model changes. This is a breaking change and requires a new formalization version. For example, FORM.089 moved `cp.iwe` from mandatory (§5.2) in v4.2 to informational (§5.4) in v5.0. A hard gate on `cp.iwe` conflated the narrative axis (learner stage) with the operational axis (IWE mastery stages).
 
-**Why It Matters:** Informational indicators let you measure independent axes without coupling them. If all indicators are mandatory, one low indicator hides Progress on the others. If all indicators are informational, the transition gate is nominal: nothing can block it.
+**Why It Matters:** Informational indicators let you measure independent axes without coupling them. If every indicator is mandatory, one low score can hide progress on the others. If every indicator is informational, no criterion can block a transition, and the gate has no effect.
 
-**Principle:** Use no more than four or five mandatory indicators. Keep the rest informational. Make an indicator mandatory only if the behavioral mode cannot exist without it.
+**Principle:** Limit mandatory indicators to four or five. Keep the rest informational. Make an indicator mandatory only if the behavioral mode cannot exist without it.
 
 **Related Items:**
-- Formalization: FORM.089 §5.2 (core indicators), §5.4 (informational indicators)
-- Distinction: [D.140](#d140-characteristic-vs-measure-vs-value-vs-potential) — separates the two types of indicators by whether they are required.
-- Applies to: product characteristics, OKR indicators, health metrics, caliber scoring, and any composite indicator model.
+- Reference: FORM.089 §5.2 (core indicators) and §5.4 (informational indicators).
+- Distinction: [D.140](#d140-characteristic-vs-measure-vs-value-vs-potential) — distinguishes the two kinds of indicators by whether they are mandatory.
+- Applies to: product characteristics, OKR indicators, health metrics, caliber scoring, and other composite indicator models.
 
-## [D.166] Narrative-stage ≠ Operational-mastery-stage {#d166-narrative-vs-operational-stage}
+## [D.166] Narrative Stage ≠ Operational Mastery Stage {#d166-narrative-vs-operational-stage}
 
-**Definition:** A composite Progress model with two axes distinguishes between:
+**Definition:** A composite progress model can have two axes:
 
-- **Narrative-stage** — the primary development axis. For example, Learner stages 1–5 describe a Trajectory of worldview and maturity. The primary stage sets the names and expectations for the secondary axes.
-- **Operational-mastery-stage** — a stage of proficiency with a tool or Domain. For example, User-1/2/3 and Developer-1/2/3 describe operational stages of IWE Mastery. The operational stage name **comes from the narrative stage**, not from the operational axis's own `cp` index.
+- **Narrative stage** — the primary development axis. For example, learner stages 1–5 trace changes in worldview and maturity. The narrative stage sets the names and expectations for all secondary axes.
+- **Operational mastery stage** — a stage on an axis for using a tool or working in a domain. Examples include User 1/2/3 and Developer 1/2/3 for IWE mastery. The name **comes from the narrative stage**, not from the `cp` index of the operational axis.
 
 **Distinction Test:** “Does the model have a primary narrative axis and a subordinate operational axis?”
-- Yes → derive the operational stage name from the primary narrative stage, not from the operational axis's own `cp` index.
+- Yes → the narrative stage determines the operational stage name. The operational axis's own `cp` index does not determine it.
 
-**Ladder principle:** The operational axis follows the primary narrative axis. A pilot cannot be “User-5 at stage 2”: the names follow the Learner stage. The operational axis's `cp` index measures actual Mastery; the primary stage determines the stage name.
+**Ladder Principle:** The operational axis follows the primary narrative axis. A practitioner cannot be “User 5 at stage 2” because the model aligns names with the learner stage. The operational `cp` index measures mastery. The learner stage supplies the name.
 
-**Boundary:** If the two axes are independent peers, this Distinction does not apply. Derive the names independently. It applies only when the operational axis is subordinate to the narrative axis.
+**Boundary:** This distinction does not apply to two independent axes of equal standing. In that case, each axis sets its own names. It applies only when the operational axis is subordinate to the narrative axis.
 
-**Why It Matters:** Without this Distinction, stage names can fall out of sync, as in “User-5 at stage 2” or “Developer-3 at stage 1.” Those labels fail the test “Does the operational stage name match the expectations for the current stage?” The Distinction also simplifies Pack-derived naming (AR.206): the helper `iwe_stage_name(narrative_stage)` takes the narrative stage as input and does not depend on the `cp` index.
+**Why It Matters:** Without this distinction, labels such as “User 5 at stage 2” or “Developer 3 at stage 1” do not match the expectations for the current learner stage. It also simplifies pack-derived naming (AR.206): the `iwe_stage_name(narrative_stage)` helper takes the narrative stage as input and does not depend on the `cp` index.
 
 **Related Items:**
-- Formalization: FORM.089 §6.3 (stage names), §4 (structure of the two axes)
-- Distinction: [D.154](#d154-iwe-operation-vs-iwe-creation) — the two nodes on the operational axis: IWE Operation and IWE Creation.
-- Rule: AR.206 (Pack-derived naming via helper) — derive the operational stage name through `*_stage_name(narrative_stage)`.
-- Applies to: professional, thinking, and Role Mastery models with a primary narrative axis, and other multi-axis Progress models.
+- Reference: FORM.089 §6.3 (stage name table) and §4 (two-axis structure).
+- Distinction: [D.154](#d154-iwe-operation-vs-iwe-creation) — the two nodes on the operational axis (operation and creation).
+- Rule: AR.206 (pack-derived naming via a helper) — get the operational stage name from `*_stage_name(narrative_stage)`.
+- Applies to: professional, thinking, and role mastery models with a primary narrative axis, and other multi-axis progress models with the same hierarchy.
 
 
 ---
 
-## [D.167] Special Triple Gate LR 4→5 ≠ Double Gate RR Master {#d167-two-gate-vs-three-gate-graduation}
+## [D.167] Special Triple Gate for LR 4→5 ≠ Double Gate for the RR Master Degree {#d167-two-gate-vs-three-gate-graduation}
 
-**Triple gate for LR 4→5:** (1) a composite RCS gate `bh + cp` with four current core `cp` slices and conditional `cp.agt`; (2) a metric Profile no more than eight days old with five mandatory characteristics, each ≥4, at medium confidence or higher; (3) a confirmed change in scope of ≥2 at medium confidence or higher, with both the Change and its diagnosis no more than three months old.
+**Triple gate for LR 4→5:** (1) the composite `bh + cp` RCS gate with four current core `cp` slices and the `cp.agt` condition; (2) a metric profile no more than 8 days old, with scores of at least 4 on each of the five mandatory characteristics and confidence of at least medium; (3) a verified change in scope of at least 2, with confidence of at least medium. Both the change and its assessment must be no more than 3 months old.
 
-**Double gate for graduation as an RR Master (PD.FORM.109 §4):** (1) `metric_gate_master`, which already includes a presented Masterpiece and the other mandatory characteristics; (2) `formal_defense_gate`, which includes a completed Residency and the methodology council's decision.
+**Double graduation gate for the RR master degree (PD.FORM.109 §4):** (1) `metric_gate_master`, which already includes the submitted masterpiece and the other mandatory characteristics; (2) `formal_defense_gate`, which includes a completed residency and a Methods Council decision.
 
 ### Context
 
-No single transition gate formula applies across development programs. The number of top-level conditions depends on how each program groups its evidence.
+There is no universal gate formula for transitions in development programs. The number of conditions that must be satisfied separately depends on how the program groups the evidence.
 
-| Program | Transition | Gate model | Conditions |
+| Program | Transition | Gate model | Components |
 |---|---|---|---|
-| LR | 4→5 (Disciplined → Proactive) | **Triple** | RCS `bh + cp`; Profile of five characteristics; real change in scope of ≥2 |
-| RR Master | Professional → Master | **Double** | `metric_gate_master`; `formal_defense_gate` |
+| LR | 4→5 (disciplined → proactive) | **Triple** | `bh + cp` RCS; profile of five characteristics; actual change in scope of at least 2 |
+| RR master degree | Professional → master | **Double** | `metric_gate_master`; `formal_defense_gate` |
 
 ### Distinction Test
 
-First name the program and the exact transition. Then check what each condition requires and whether the evidence is current. Shared words such as “metrics,” “Artifact,” and “defense” do not make the gates interchangeable. In RR, the Masterpiece already belongs to the metric gate and the Residency belongs to the formal defense. In LR, a change in scope of ≥2 remains a separate condition.
+First, identify the program and the exact transition. Then check what each condition requires and how recent the evidence must be. Shared words such as “metrics,” “artifact,” or “defense” do not make the gates interchangeable. RR includes the masterpiece in the metric gate and residency in the formal defense gate. LR checks the change in scope of at least 2 as a separate condition.
 
-### Failure modes
+### Failure Modes
 
-| Incomplete check | Error |
+| Incomplete or incorrect check | Error |
 |---|---|
-| RCS only | The System incorrectly assigns stage 5 without a complete transition Profile and an external Change |
-| Profile only | The System mistakes sustained performance for a transition without a confirmed Change |
-| Real Change only | The System mistakes a one-off success for a mature Proactive Profile |
-| Importing the Masterpiece or Residency from RR into LR | An unrelated gate needlessly blocks Progress in LR |
+| RCS only | Awards stage 5 without the full transition profile and external change |
+| Profile only | Mistakes sustained performance for a transition without a verified change |
+| Actual change only | Mistakes a one-off success for a mature proactive profile |
+| Importing the masterpiece or residency requirement from RR into LR | Creates an unnecessary barrier in LR |
 
 ### Relationships
 
 - **uses:** [PD.FORM.080](../02-domain-entities/formalizations/PD.FORM.080-stage-direction-normative-matrix.md) §7.1, [PD.FORM.089](../02-domain-entities/formalizations/PD.FORM.089-learner-rcs.md) §5.2, and [PD.FORM.093](../02-domain-entities/formalizations/PD.FORM.093-graduate-characteristics-catalog.md) §7 — LR 4→5 gate
-- **uses:** [PD.FORM.109](../02-domain-entities/formalizations/PD.FORM.109-professional-graduate.md) §4 — double gate for graduation as an RR Master
-- **see_also:** MIM.WP.002 (Masterpiece) and MIM.FMT.003 (Residency)
+- **uses:** [PD.FORM.109](../02-domain-entities/formalizations/PD.FORM.109-professional-graduate.md) §4 — double graduation gate for the RR master degree
+- **see_also:** MIM.WP.002 (masterpiece) and MIM.FMT.003 (residency)
 - **related_distinctions:** D.018 (Mastery Level vs. Learning Stage), D.162 (Qualification ≠ Creator Role)
 
-**SoTA:** `current` — matches the active formulas in PD.FORM.089/.093/.109 as of 25 August 2026.
-- Revision criterion: Revise this Distinction if the corresponding formalization changes the conditions of either gate.
+**SoTA:** `current` — consistent with the active formulas in PD.FORM.089, PD.FORM.093, and PD.FORM.109 as of 25 August 2026.
+- Revision criterion: Revise if the corresponding formalization changes either gate's active conditions.
 
 
 ---
 
 ## [D.168] Prompt ≠ Thought {#d168-prompt-vs-thought}
 
-**Prompt** — the external form of a thought: an Artifact that instructs an AI or a person.
-**Thought** — an internal mental action: asking a question, breaking down a task, or keeping track of context.
+A **prompt** is the external expression of a thought: an artifact that instructs an AI or a person.  
+**Thought** is internal mental action: asking a question, breaking down a task, and keeping its context in mind.
 
 ### Context
 
-A common misconception is that getting good results from AI requires learning to write good prompts. This reverses cause and effect.
+A common misconception is that getting good AI results starts with learning to write good prompts. This reverses cause and effect.
 
-A prompt is the **output** of thinking, not a substitute for it. The quality of a prompt depends on the quality of the thinking behind it. You cannot write a precise request without understanding the task. You cannot break down a prompt if you cannot break down the task.
+A prompt is an **output** of thinking, not a substitute for it. The quality of a prompt depends on the quality of the thinking behind it. You cannot write a precise request if you do not understand the task. You cannot break down a prompt if you cannot break down the task.
 
 | | Prompt | Thought |
 |--|--------|-------|
 | **What it is** | Artifact, text | Process, action |
-| **Where it comes from** | Thinking produces it | It is an internal mental action |
-| **Can a Template replace it?** | You can learn Prompt Templates | A Template cannot replace thought |
-| **AI's X-ray effect** | Vague Prompt → vague result | AI reflects the thinking you bring to it |
+| **Where it comes from** | Results from thinking | Internal mental action |
+| **Can a template substitute for it?** | Templates can guide the wording | Templates cannot substitute for thinking |
+| **AI's X-ray effect** | A vague prompt yields a vague result | AI reflects the thinking you bring to it |
 
-### AI's X-ray Effect
+### AI's X-Ray Effect
 
-AI does not do the thinking for you. It amplifies what you bring. Bring structure and a clear Understanding of the task, and you get a structured result. Bring confusion, and you get five times as much confusion back.
+AI amplifies what you bring to the task rather than doing your thinking for you. Give it structure and a clear understanding of the task, and you get a structured result. Give it a vague request, and you get five times as much vague output.
 
-This makes AI a useful diagnostic tool. A “magic prompt” cannot help if you have not formed a clear thought. AI makes these symptoms of weak thinking visible (see PD.CHR.011):
-1. Inability to formulate a task (describing why you are stuck instead of stating what needs to be done)
-2. Inability to break down a task (handing it over as one undifferentiated request)
-3. Inability to retain context (starting from scratch in every Session)
+This makes AI a diagnostic tool. A “magic prompt” does not help if you have not formed the thought. PD.CHR.011 lists three signs of weak thinking that AI makes visible:
+1. Inability to formulate the task: the person describes how stuck they feel instead of stating what they need to do.
+2. Inability to break down the task: the person hands over the entire task as an undifferentiated whole.
+3. Inability to retain context: each session starts from scratch.
 
-### The Model as a Mirror of Your Worldview
+### The Model as a Mirror of the Worldview (PD.METHOD.024 §11.12)
 
-The quality of interaction with a language model is directly proportional to the quality of the user's thinking in that Domain. This is not a metaphor. Here is the mechanism.
+The quality of interaction with a language model is directly proportional to the quality of the user's thinking in that domain. This is a mechanism, not just a metaphor.
 
-**Why it works this way:**
-- An LLM generates a statistically likely continuation of the given context. The user's thinking shapes the context, and the context guides the response.
-- Questions that blur ontological categories produce answers that blur them too. If users do not distinguish a System from a Role, they mix both meanings in the question, and the model responds to that confusion.
-- Systems Thinking improves wording without a separate “prompting Skill”: the question itself becomes more precise.
+**Why this happens:**
+- A large language model generates a statistically likely continuation of the given context. The context sets the direction, and the user's thinking shapes that context.
+- Questions that conflate different kinds yield answers that do the same. If the user does not distinguish a system from a role, their question mixes the two, and the model responds to that mixture.
+- Systems Thinking improves the wording of questions by making them more precise. It does not require a separate prompting skill.
 
-**Practical implication:**
-When an AI response is unsatisfactory, ask “Do I understand this area clearly enough?” before asking “How should I reword the prompt?”
+**Practical implication:**  
+When an AI answer is unsatisfactory, the first question to ask is not “How should I rephrase the prompt?” but “Do I understand this domain clearly enough?”
 
 **How to use it:**
-- After an unsatisfactory answer, ask: “What do I not understand well enough in this area to ask a precise question?”
-- To diagnose your thinking, notice where the interaction stalls. Look for a gap in Understanding rather than a flaw in Prompt technique.
-- To track growth, look at how your interactions with AI change after three to six months of Practice. A qualitative change indicates development in your thinking.
+- After an unsatisfactory answer, ask: “What do I not understand well enough in this domain to ask a precise question?”
+- To assess your thinking, look at where an interaction stalls. Check for a gap in understanding before assuming the problem is technique.
+- To track growth, compare how you work with AI after three to six months of practice. A change in the quality of the interaction indicates a change in your thinking.
 
-**Trap:** “The model understands everything. It just gives a poor answer.” This interpretation removes the user's responsibility for the interaction and blocks development. Ask instead: “How can I ask a more precise question and get a useful answer?”
+**Trap:** “The model understands everything; it just answers poorly.” This shifts responsibility for the interaction away from the user and blocks improvement. Ask instead: “How can I make my question more precise so I get a useful answer?”
 
-### Applies to
+### Applies To
 
-- Personal Development Program design — teaching prompts vs. developing thinking
-- Bottleneck diagnosis: when AI results are weak, check the thinking before the prompt
-- Assessment of AI interaction quality (PD.CHR.011, PD.CHR.012)
+- LR program design: teaching prompts vs. developing thinking
+- Bottleneck diagnosis: when AI results are weak, check the thinking before revising the prompt
+- Assessment of the quality of work with AI (PD.CHR.011, PD.CHR.012)
 
 ### Relationships
 
@@ -4611,432 +4607,439 @@ When an AI response is unsatisfactory, ask “Do I understand this area clearly 
 - **see_also:** PD.CHR.012 (Awareness of AI Delegation Boundaries)
 - **see_also:** DP.D.046 (Exoskeleton ≠ Autopilot)
 
-**SoTA:** `current` — Distinction based on observation
-- Revision criterion: Revise this Distinction if evidence shows that prompt engineering Skill leads to better thinking, rather than the other way around.
+**SoTA:** `current` — based on observation.
+- Revision criterion: Revise if evidence shows that prompt engineering skill drives thinking quality rather than the other way around.
 
 ---
 
-## [D.169] Easy-Life Trap ≠ Genuine Fatigue {#d169-easy-life-trap-vs-genuine-fatigue}
+## [D.169] Easy Life Trap ≠ Genuine Fatigue {#d169-easy-life-trap-vs-genuine-fatigue}
 
-**Essence:** The desire to make life easier can signal (A) a preference for comfort or (B) genuine fatigue. Confusing the two leads to the wrong response: reframe the choice in (A) and prioritize recovery in (B).
+**Essence:** Wanting to simplify things and “take it easier” can signal either (A) the easy life trap or (B) genuine fatigue. Confusing them leads to the wrong response. Reframe the choice in case A. Prioritize recovery in case B.
 
 **Distinction Test:**
-- **Comfort trap (A):** There are no physical or cognitive symptoms of exhaustion. The desire appears at a choice between difficulty that promotes growth and convenience that offers comfort. A pilot might say, “I want something easier,” “I do not feel like it,” or “Maybe I do not need to do this.”
-- **Genuine fatigue (B):** The quality of work drops, physical symptoms appear, or missed recovery accumulates. A person says “I am tired” and can point to specific signs.
+- **Easy life trap (A):** There are no physical or cognitive signs of exhaustion. The desire to take it easy appears when the person must choose between a difficult option that promotes growth and a comfortable one. Typical phrases: “I want something easier,” “I do not feel like it,” or “Maybe I do not need to do this.”
+- **Genuine fatigue (B):** Work quality declines, physical symptoms appear, and recovery has not kept up with the workload. A person says “I am tired” and can point to specific signs.
 
-**Narrative frame (Navigator R27, SS.3 + SS.6):** “Creators choose the harder path not because they enjoy suffering, but because sticking with what is comfortable does not change the world.” Use this only for (A). For (B), prioritize recovery without reframing.
+**Narrative frame (Navigator R27, SS.3 + SS.6):** “Creators choose the difficult path not because they enjoy suffering, but because comfort does not change the world.” Use this frame only for case A. In case B, prioritize recovery without reframing.
 
-**Relationship to DP.D.046:** With AI, the desire for an easier life can tempt a person to run on Autopilot: hand thinking over to an agent instead of developing their own. An Exoskeleton amplifies thinking; Autopilot replaces it.
+**Relationship to DP.D.046:** The easy life trap can make autopilot tempting: hand thinking over to an AI agent instead of developing your own. An exoskeleton extends your thinking. Autopilot replaces it.
 
-- **related:** D.148 (Worldview Maturity ≠ Worldview), DP.D.046 (Exoskeleton ≠ Autopilot)
+**Related:**
+- D.148 (Worldview Maturity ≠ Worldview), DP.D.046 (Exoskeleton ≠ Autopilot)
 
 ---
 
 ## [D.170] Forecast ≠ Plan ≠ Goal {#d170-forecast-vs-plan-vs-goal}
 
-**Essence:** A forecast is a hypothesis about the future based on current data. A plan is an intention backed by resources, a deadline, and a responsible person. A goal is a desired state of the System. Confusing the three leads to “My plan does not work” when the actual problem is a bad forecast or an unclear goal.
+**Essence:** A forecast is a hypothesis about the future based on current data. A plan states what you intend to do, with resources, a deadline, and a person responsible. A goal describes a desired system state. Confusing them can lead you to conclude that “my plan is not working” when the forecast is wrong or the goal is unclear.
 
 **Distinction Test:**
-- **Forecast:** External events can change it without action from the person who made it.
-- **Plan:** It identifies resources, a responsible person, and execution criteria.
-- **Goal:** It describes the desired state, not the Steps to get there.
+- **Forecast:** External events can change it even if its author takes no action.
+- **Plan:** It specifies resources, a person responsible, and completion criteria.
+- **Goal:** It describes the desired state, not the steps to reach it.
 
-**Typical Confusion:** “My plan does not work” usually reflects a forecasting error (an incorrect expectation) or an unclear goal rather than a flaw in the plan itself.
+**Typical Confusion:** “My plan is not working” usually points to a forecast error or an unclear goal, not a defect in the plan itself.
 
-**Application (Navigator R27, SS.5):** During Week Planning and Review, treat a gap between the plan and actual results as a signal to update the forecast, not as a rating of the plan's quality.
+**Application (Navigator R27, SS.5):** In a weekly review, treat a gap between planned and actual results as a signal to update the forecast, not as a verdict on the quality of the plan.
 
-- **related:** D.171 (Deviation ≠ Failure)
+**Related:**
+- PD.METHOD.009 (Planning), D.171 (Deviation ≠ Failure)
 
 ---
 
 ## [D.171] Deviation ≠ Failure {#d171-deviation-vs-failure}
 
-**Essence:** A deviation is the gap between plan and actual results. Use it to correct course. Failure is an evaluative judgment that implies a loss of value. Confusing the two leads to self-criticism instead of correction.
+**Essence:** A deviation is a difference between planned and actual results that helps you correct course. Failure is a judgment that something of value has been lost. Confusing the two leads to self-criticism instead of corrective action.
 
 **Distinction Test:**
-- **Deviation:** A corrective Step is available. The person can describe the result as “N% off plan.”
-- **Failure:** The judgment targets the person. The next Step is unclear or blocked.
+- **Deviation:** You can name the next corrective step and describe the result as “N% of the plan.”
+- **Failure:** The judgment targets the person, and the next step is unclear or blocked.
 
-**Application (Navigator R27, SS.5):** During Week Planning and Review, remind the person that a deviation helps them navigate. It is not a reason for self-criticism.
+**Application (Navigator R27, SS.5):** In a weekly review, use deviations to navigate, not as a reason for self-criticism.
 
-- **related:** D.170 (Forecast ≠ Plan ≠ Goal), D.133 (Disappointment-as-Telemetry)
+**Related:**
+- PD.METHOD.009 (Planning), D.170 (Forecast ≠ Plan ≠ Goal), D.133 (Disappointment-as-Telemetry)
 
-## [D.172] U.Episteme (Machine Code of the Person) ≠ U.Method (Thinking Tool) {#d172-episteme-vs-method}
+## [D.172] U.Episteme (Personal Machine Code) ≠ U.Method (Thinking Tool) {#d172-episteme-vs-method}
 
-- **U.Episteme (A):** Stable beliefs, attitudes, and values act like firmware. They guide reactions automatically, without the person recognizing them as rules. They change slowly and infrequently, but changing them affects behavior broadly.
-- **U.Method (B):** A Method is a declarative structure (if X, then Y) that a person applies deliberately. It does not run automatically; the person calls on it. Learning a Method is faster than changing U.Episteme.
-- **Why it matters for development programs:** Work on Methods (U.Method) produces quick results, but they do not stick unless underlying beliefs (U.Episteme) change. Design separate interventions: deliberate Practice → U.Method; W-reflection and cases that challenge a paradigm → U.Episteme.
-- **related:** D.148 (Worldview ≠ Opinion), D.170 (Forecast ≠ Plan)
+- **U.Episteme (A):** Stable beliefs, assumptions, and values work like firmware. They guide reactions automatically, without the person recognizing them as rules. They change slowly and infrequently, but a change affects behavior broadly.
+- **U.Method (B):** A method has a declarative structure (“if X, then Y”) that a person applies deliberately. The person must choose to use it. Learning a method takes less time than changing an episteme.
+- **Why it matters for development programs:** Working with methods (U.Method) produces quick results, but those methods do not take hold if the underlying beliefs (U.Episteme) stay the same. Design separate interventions: use deliberate practice for U.Method, and W-reflection and paradigm cases for U.Episteme.
+- **related:** D.148 (Worldview Maturity ≠ Worldview), D.170 (Forecast ≠ Plan ≠ Goal)
 
 ## [D.173] Fleeting Note ≠ Post {#d173-fleeting-note-vs-post}
 
-- **Fleeting note (A):** A brief, spontaneous record of a thought as it occurs, usually one to three sentences. Its purpose is to keep the idea from getting lost. It needs no formatting or structure when you capture it.
-- **Post / developed entry (B):** A piece for other readers with a thesis, a developed argument, and a conclusion. It requires editing and structure.
+- **Fleeting note (A):** Capture a thought as it comes, in one to three sentences. The goal is to keep the idea from getting lost. The note does not need formatting or structure at the point of capture.
+- **Post or developed entry (B):** A piece for other readers that states a point, develops it, and draws a conclusion. It requires structure and editing.
 
-**Distinction Test:** Do you need to write it for a reader at the point of capture? No → Fleeting note. Yes → post or developed entry.
+**Distinction Test:** Does the writer need to shape the text for a reader while capturing it? No → fleeting note. Yes → post or developed entry.
 
-**Why It Matters:** Trying to turn each thought into a post as you capture it creates a barrier that costs you most ideas. The reverse mistake is to treat a Fleeting note as a finished post and publish raw material.
+**Why It Matters:** Trying to turn every thought into a post as you capture it creates enough friction that most ideas go unrecorded. The opposite mistake is treating a fleeting note as a finished post and publishing raw material.
 
-- **related:** D.026 (Draft vs. Publication), PD.METHOD.004 (Thinking in Writing)
+**Related:**
+- D.026 (Draft vs. Publication), PD.METHOD.004 (Thinking in Writing)
 
 ## [D.174] Interference ≠ Attention Depletion (Two Mechanisms of Information Noise) {#d174-noise-interference-vs-attention-depletion}
 
-- **Interference (A):** Noise directly disrupts an ongoing action. It distracts you or breaks your flow. Remove the source of the noise to resolve it.
-- **Attention depletion (B):** Your ability to resist noise declines over time as your attention filter tires. Restore and strengthen your ability to filter; removing the noise alone is not enough.
+- **Interference (A):** Noise interrupts what you are doing and breaks your flow. Remove the source of the noise to address it.
+- **Attention depletion (B):** The ability to filter out noise weakens over time. Strengthen that ability rather than just removing noise.
 
-**Distinction Test:** Does the Problem disappear when you remove the noise source? Yes → interference (A). No, or it quickly returns → attention depletion (B). Work on your ability to filter distractions.
+**Distinction Test:** Does the problem go away when you remove the source of noise? Yes → interference (A). No, or it returns quickly → attention depletion (B). Work on the ability to filter noise.
 
-**Why It Matters:** If you assume all noise problems are interference, you may adopt an information diet without improving your ability to filter distractions. With attention depletion, a diet alone does not help unless you also build resilience. Use this Distinction when designing cognitive hygiene Practices.
+**Why It Matters:** Diagnosing only interference leads to an “information diet” that reduces noise without improving filtering. For attention depletion, reducing noise does not help unless you also build resilience. This distinction guides the design of cognitive hygiene practices.
 
-- **related:** D.054 (Composure vs. Concentration), D.091 (Anti-Entropy Practice vs. Willpower)
+**Related:**
+- D.054 (Composure vs. Concentration), D.091 (Anti-Entropy Practice vs. Willpower)
 
-## [D.175] Stop-moment as Awareness ≠ Scheduled Pause {#d175-stop-moment-as-awareness-vs-scheduled-pause}
+## [D.175] Stop-Moment as Awareness ≠ Scheduled Pause {#d175-stop-moment-as-awareness-vs-scheduled-pause}
 
-- **Stop-moment as awareness (A):** A brief internal pause that lets you notice yourself in action: what you are doing, what state you are in, and what purpose you are serving. A trigger, such as an internal signal, an event, or discomfort, prompts it rather than a schedule. The goal is to step out of Autopilot for a moment.
-- **Scheduled pause (B):** A regular interval in a schedule, such as a Pomodoro break, a break between tasks, or a daily review. The goal is to rest or switch activities, not to observe yourself. You can take the pause without noticing anything about your state.
+- **Stop-moment as awareness (A):** A brief internal pause to notice yourself in action: What am I doing? What state am I in? What purpose does this serve? A trigger prompts it, such as an internal signal, an event, or discomfort. It does not follow a schedule. The goal is to step out of autopilot for a moment.
+- **Scheduled pause (B):** A regular break in the schedule, such as a Pomodoro break, a break between tasks, or a daily review. The goal is to rest or switch activities, not to observe yourself. You can take the break without noticing how you are acting.
 
-**Distinction Test:** “Is the main purpose to notice what I am doing or to switch activities?” Notice → stop-moment. Switch → scheduled pause.
+**Distinction Test:** “Is the main point to notice what I am doing or to switch activities?” Notice → stop-moment. Switch → scheduled pause.
 
-**Why It Matters:** Replacing a stop-moment with a scheduled pause removes its function. The pilot sets a timer and takes a break but stays on Autopilot. The reverse mistake is waiting for the “right moment” of awareness instead of practicing how to stop when a trigger occurs.
+**Why It Matters:** Replacing a stop-moment with a scheduled pause removes its purpose. The practitioner sets a timer and takes a break but stays on autopilot. The opposite mistake is waiting for the “right moment” to become aware instead of practicing how to stop when a trigger occurs.
 
-- **related:** D.054 (Composure vs. Concentration), FORM.078 (Practice of Self-Observation)
+**Related:**
+- D.054 (Composure vs. Concentration), FORM.078 (Practice of Self-Observation)
 
 ## [D.176] Rest ≠ Timely Rest (Burnout Cycle) {#d176-rest-vs-timely-rest}
 
-- **Rest (A):** Any break from exertion, such as sleep, a change of activity, or recreation. It relieves current overload but is not tied to a Phase of the cycle.
-- **Timely rest (B):** Rest that takes place **before** overload turns into burnout. An early sign of depletion prompts it, not a collapse.
+- **Rest (A):** Any break from the workload, including sleep, switching activities, or entertainment. It relieves immediate overload. It does not depend on a particular phase of the cycle.
+- **Timely rest (B):** Rest that occurs **before** overload turns into burnout. An early sign of depletion prompts it, not a collapse.
 
 **Cycle of states:**
 
 | Phase | Signal | What helps |
 |------|--------|-------------|
-| Overload | Fatigue, irritability, lower quality of work | Rest (A) can reverse overload |
-| Burnout | Apathy, cynicism, loss of meaning | Rest alone is no longer enough; change the rhythm |
-| Setback | Abandoned Practices, regression by one stage | Rest is not enough; rebuild and reintegrate Practices |
+| Overload | Fatigue, irritability, lower work quality | Rest (A) can reverse overload |
+| Burnout | Apathy, cynicism, loss of meaning | Rest alone no longer suffices; change the rhythm |
+| Regression | Dropping practices, falling back a stage | Rest alone no longer suffices; reintegrate the practices |
 
-**Distinction Test:** “Did the rest take place before or after the transition to burnout?” Before → timely rest (B); it interrupts the cycle. After → rest (A), but the cycle has already progressed.
+**Distinction Test:** “Did you rest before or after overload turned into burnout?” Before → timely rest (B), which interrupts the cycle. After → rest (A), but the cycle has already progressed.
 
-**Why It Matters:** “I rest on weekends” does not prevent burnout if the workweek already pushes you into Phase 2. The reverse mistake is taking breaks “just in case” despite no signs of overload. This disrupts the work rhythm without providing a benefit.
+**Why It Matters:** Resting on weekends does not prevent burnout if the workweek already pushes you into phase 2. The opposite mistake is taking breaks “just in case” when there are no signs of overload. This can disrupt your work rhythm without a benefit.
 
-- **related:** D.091 (Anti-Entropy Practice vs. Willpower), PD.METHOD.001 (Time Accounting — Monitoring signals)
+**Related:**
+- D.091 (Anti-Entropy Practice vs. Willpower), PD.METHOD.001 (Time Accounting — monitoring signals)
 
 ---
 
 ## [D.177] Motivating Context ≠ Verbatim Method Description (cp Semantics) {#d177-motivating-context-vs-method-description}
 
-**Definition**: **Motivating Context** explains *why* a Method matters to a specific pilot given their cp profile (stage and bottleneck). The **Verbatim Method Description** comes from the Pack and stays the same for every pilot.
+**Definition**: **Motivating context** explains *why* a method matters to a particular practitioner given their cp profile (stage and bottleneck). The **verbatim method description** comes from the pack and does not change from one practitioner to another.
 
-**Rule**: In a personal guide, tailor the Motivating Context to the pilot's cp profile (stage and bottleneck). Do not quote it verbatim from the Pack.
+**Rule**: In a personal guide, tailor the motivating context to the practitioner's cp profile (stage and bottleneck). Do not quote it verbatim from the pack.
 
-**Typical error**: Displaying `method.description` as the Motivating Context. That field describes the Method for its author, not for a pilot at a specific stage.
+**Typical mistake**: Display `method.description` as motivating context. This field serves the method author, not a practitioner at a particular stage.
 
-**Test**: “Does this text change when the pilot's cp profile changes?” No → it is a Method description, not Motivating Context. Yes → the Motivating Context is correctly tailored.
+**Test**: "Does this text change when the practitioner's cp profile changes?" No → it is the method description, not the motivating context. Yes → the motivating context is tailored to the profile.
 
-**Related items**: D.018 (Mastery Level vs. Learning Stage), PD.METHOD.001 (Time Accounting)
+**Related items**: D.018 (Mastery Level vs. Learning Stage), PD.METHOD.001
 
 ---
 
 ## [D.178] Specific Self-Praise ≠ General Self-Praise {#d178-specific-self-praise}
 
-**Definition**: **Specific self-praise** names concrete accomplishments (“I developed X,” “I closed Y,” “I ran Z”). **General self-praise** uses abstract statements (“Good job,” “I am developing,” “I am making progress”).
+**Definition**: **Specific self-praise** names completed work ("I developed X," "I closed Y," "I ran Z"). **General self-praise** relies on broad statements ("Well done," "I am developing," "I am making progress").
 
-**Rule**: When reviewing the week or day, base self-praise on a list of concrete accomplishments rather than on general statements about development.
+**Rule**: When you review your week or day, self-praise works better when you list what you actually completed rather than make broad statements about your development.
 
-**Mechanism**: Specific accomplishments → tangible Progress → reinforcement. General statements → no link to actual events → weak signal.
+**Mechanism**: Specific accomplishments → tangible progress → reinforcement. General statements → no link to actual events → weak signal.
 
-**Test**: “Can I verify this claim in the Git log, tasks, or Artifacts?” Yes → specific. No → general.
+**Test**: "Can I verify the claim in the Git log, task records, or artifacts?" Yes → specific. No → general.
 
-**Clarification (16 December 2026)**: “Good job” does not make praise general by itself. “Good job” for a named, verifiable Work Product is specific self-praise. “Good job” without a named accomplishment is general. At Day Close, the author recommends: “Recall how many Work Products you completed during the day. Then tell yourself, ‘Good job’ …” (*Systematic Self-Development*, section 9).
+**Clarification (16 December 2026)**: The phrase "Well done" does not make praise general on its own. Saying "Well done" for a named, verifiable work product is specific self-praise. Saying it without naming an accomplishment is general. The author describes this at Day Close: "Recall how many work products you completed during the day. Then tell yourself, 'Well done' …" (*Systemic Self-Development*, section 9).
 
-**Related items**: PD.METHOD.008 (Strategizing, week review), PD.METHOD.012 (Day Rhythm, Day Close, step 3: praise yourself for the day's Work Products), W-reflection
+**Related items**: PD.METHOD.008 (Strategizing, week review), PD.METHOD.012 (Day Rhythm, Day Close, step 3: praise yourself for the day's work products), W-reflection
 
 ---
 
 ## [D.179] Progress as a Trajectory ≠ Accumulation of Qualities {#d179-progress-as-trajectory}
 
-**Definition**: **Progress as a Trajectory** is measurable movement in a specific area, with measurements taken over time. **Accumulation of Qualities** is a general sense of “I am getting better,” without a specific area or a series of measurements.
+**Definition**: **Progress as a trajectory** is change in a specific area that you track by taking measurements over time. **Accumulation of qualities** is a general sense that "I am getting better," without a specific area or a series of measurements over time.
 
-**Rule**: To measure personal Progress, you need (1) a specific area, (2) a baseline measurement, and (3) repeated measurements over time.
+**Rule**: You can measure personal progress only if you have (1) a specific area, (2) a baseline measurement, and (3) follow-up measurements.
 
-**Test**: “Can I plot this Progress on a graph?” Yes → Trajectory. No → accumulation of qualities (not measurable).
+**Test**: "Can I plot this progress on a graph?" Yes → trajectory. No → accumulation of qualities (not measurable).
 
-**Application**: When setting development goals or reviewing a period, use dimensions you can track, such as cp slices, hours invested, or specific Artifacts. Do not settle for “I got better.”
+**Application**: When you set development goals or review a period, use dimensions you can track (cp profile dimensions, hours invested, specific artifacts) instead of "I got better."
 
-**Related items**: PD.FORM.089 (the cp profile as an example of a system for tracking a Trajectory), D.178 (Specific Self-Praise)
+**Related items**: PD.FORM.089 (the cp profile as an example of trajectory tracking), D.178 (specific self-praise)
 
 ---
 
-## [D.173] Mastery (Role) ≠ Degree of Mastery (Characteristic) {#d173-mastery-role-vs-degree}
+## [D.173] Mastery (Role) ≠ Mastery Degree (Characteristic) {#d173-mastery-role-vs-degree}
 
-- **Mastery::Role (A):** The functional Role of part of the organism or Exocortex in an activity. It describes *who or what* enables the Method to be performed. Example: “writing Mastery” is the Role that the Skill of writing plays in the activity.
-- **Degree of Mastery::Characteristic (B):** A measurable characteristic of performance quality, such as a proficiency level, score, or stage from 1 to 5. It describes *how well* someone or something performs the Role.
-- **Why this matters for development programs:** “Develop Mastery” is not a meaningful goal if Mastery denotes a Role. “Increase the Degree of Mastery” is measurable and manageable. You can develop the characteristic. You can learn to perform the Role or establish it as a Functional Position.
-- **Pattern test:** “Does X describe who or what performs the function (Role), or how well it performs it (characteristic)?”
+- **Mastery::role (A):** The functional role that part of the body or exocortex plays in an activity. It describes *who or what* enables the performance of a method. Example: "writing mastery" is the role that the skill of expressing ideas in writing plays in an activity.
+- **Mastery degree::characteristic (B):** A measurable characteristic of performance quality (level of mastery, score, or stage on a scale of 1–5). It describes *how well* the role is performed.
+- **Why this matters for development programs:** "Develop mastery" does not make sense as a goal if mastery names a role. "Raise the mastery degree" names a change you can measure and manage. You develop the characteristic. You learn to perform the role or establish it as a functional position.
+- **Pattern test:** "Does X describe who or what performs the function (role), or how well it is performed (characteristic)?"
 - **Source:** FPF A.2, R9
-- **Related items:** D.141 (System ≠ Role), distinctions.md § Original Distinctions (IWE level)
+- **Related items:** D.141 (System ≠ Role), the author's distinctions in `distinctions.md` (at the IWE level)
 
 
-### D.143: Role Boundary by Program ≠ Role Boundary by Mastery Level {#d143-role-boundary-by-program-vs-mastery}
+### D.143: Role Boundary by Program ≠ Role Boundary by Mastery Level (Use the Program Behind the Request, Not the Mastery Level) {#d143-role-boundary-by-program-vs-mastery}
 
-**Incorrect initial hypothesis:** The boundary between two support Roles (R27 Navigator vs. Organizational Development Manager, Consultant vs. Trainer, Coach vs. Mentor) depends on the participant's Mastery level: one Role for juniors and another for seniors.
+**Incorrect initial hypothesis:** The boundary between two support roles (R27 Navigator vs. Organizational Development Manager, Consultant vs. Trainer, Coach vs. Mentor) depends on the person's mastery level (one role for junior participants, another for senior participants).
 
-**Why it fails:** A participant can be a beginner in one program and advanced in another. Mastery level alone does not tell you which Role handles the request.
+**Why it fails:** A person can be a beginner in one program and advanced in another. The mastery level alone does not tell you which role handles the request.
 
-**Correct boundary: route by the program or source of the request.**
+**Correct boundary: use the program or the source of the request.**
 
 | Request | Program | Role |
-|--------|-----------|------|
-| “Help me work on myself” (personal development, worldview, “what is my purpose?”) | Personal Development Program | R27 Navigator |
-| “Help me with my team” (professional development, organizational structure, chaos at work) | Professional Development Program | Organizational Development Manager |
+|---------|---------|------|
+| "Help me work on myself" (Personal Development (LR), worldview, "What is my purpose?") | Personal Development | R27 Navigator |
+| "Help me with my team" (Work Development (RR), organizational structure, chaos at work) | Work Development | Organizational Development Manager |
 
-**Program** = a set of Methods, promises, and Artifacts with its own entry condition. Participants can ask for help with work or use individual Professional Development Program Methods earlier. Formal enrollment and the start of the program require a confirmed stage 5 and a new readiness check under PD.FORM.089 §5.2.
+**Program** = a set of methods, promises, and artifacts with its own entry condition. Participants can bring work-related requests and use individual RR methods earlier. Formal enrollment and the start of RR require confirmation of stage 5 and a second readiness check under PD.FORM.089 §5.2.
 
-**Routing:** Trigger phrase in the request → Role prefix → appropriate Role. At stages 3–4, both support Roles can help with current work, but this is early support, not enrollment in the Professional Development Program. After admission at stage 5, the pilot records the program start separately.
+**Routing:** Trigger phrase in the request → role prefix → appropriate role. At stages 3–4, both support roles may be relevant to the current work. This is early support, not enrollment in RR. Once admitted at stage 5, the practitioner records the start of the program separately.
 
-**Boundary test:** “If the participant asks for something different tomorrow, does the same Role handle it or does another Role take over?”
-- Another Role → the boundary follows the program, not the Mastery level.
-- The same Role → there is only one Role, or the boundary follows another axis.
+**Boundary test:** "If the person asks for something different tomorrow, does the same role handle the request or does another role take it?"
+- A different role → the boundary depends on the program, not the mastery level.
+- The same role → there is one role, or the boundary lies along another axis.
 
-**Applicability:** Designing Role routers for IDE agents, learning management systems, and coaching platforms.
+**Application:** Design role routers for IDE agents, learning management systems, and coaching platforms.
 
 ---
 
-### D.180: Race Car (2 Components: Pilot + Machine) ≠ Race Car (3 Components: Pilot + Machine + Mastery) {#d180-bolid-two-components}
+### D.180: Race Car (2 Components: Driver + Machine) ≠ Race Car (3 Components: Driver + Machine + Mastery) {#d180-bolid-two-components}
 
 **Date:** 5 June 2026
 
-**Race Car = exactly 2 Components:** Pilot (the person and their driving Mastery) + Machine (IWE/Exocortex).
+**Race car = exactly 2 components:** the driver (the person, including their driving mastery) + the machine (IWE or the exocortex).
 
-**Mastery** describes how well the Pilot operates the Machine. It is a characteristic of the Pilot, not a separate physical Component of the System.
+**Mastery** describes how well the driver operates the machine. It is a characteristic of the driver, not a separate physical component of the system.
 
 #### Distinction Test
 
-“Can you pick up Mastery and put it next to the Pilot as a separate object?” No → Mastery belongs to the Pilot.
+"Can you take mastery and place it next to the driver as a separate object?" No → mastery is a characteristic of the driver.
 
 #### Context
 
-The formulation “Race Car = Pilot + Machine + Mastery” appeared in guides and Pack files on 18 May 2026. The correction followed on 5 June 2026.
+The formula "race car = driver + machine + mastery" appeared in guides and pack files on 18 May 2026. The pack corrected it on 5 June 2026.
 
-Additional Distinction: **Creator ≠ Race Car.** The Creator is an agent of technological evolution (a Role). The Race Car is a transport System (a tool). Confusing the agent with the tool is a Role-versus-bearer error.
+Additional distinction: **Creator ≠ race car.** The creator is an agent of technological evolution (a role). The race car is a transport system (a tool). Confusing the agent with the tool is a role–bearer conflation.
 
 #### Applies To
 
-- Descriptions of IWE and Seminar materials
+- IWE descriptions and seminar materials
 - Onboarding metaphors
 - PD.FORM.133 (Race Car Audit)
 
 #### Related Items
 
-- **Refines:** [D.172] U.Episteme (Machine Code of Personality) ≠ U.Method
+- **Clarifies:** [D.172] U.Episteme (Machine Code of the Person) ≠ U.Method
 - **Related to:** PD.FORM.133, PD.FORM.087 §3.01
 
 ---
 
-## [D.180] Style = a Set of Methods for a Comfortable, Interesting, and Convenient Life (Definition)
+## [D.180] Style = a Set of Methods for Comfort, Interest, and Convenience in Life (Definition)
 
-**Definition**: **Style of Life and Work** is the set of Methods a person chooses to sustain and develop themselves, taking comfort, interest, and convenience into account in their circumstances. Style is NOT the same as habits. Habits are automatic routines. Style means choosing a Method deliberately to serve a goal.
+**Definition**: **Life and work style** is a personal set of methods you choose to sustain and develop yourself while accounting for comfort, interest, and convenience in your circumstances. Style is not the same as habits. A habit persists automatically, while style involves deliberately choosing a method that serves a goal.
 
 **Distinctions from related concepts**:
-- **Style ≠ Habits.** Style combines selected Methods (M001-M008) with adjustments to fit the person's context. A habit is a recurring pattern that does not involve a deliberate choice of Method.
-- **Style ≠ Self-Discipline.** Build a style by choosing from a catalog of Methods, not by forcing yourself through willpower.
-- **Style requires knowing what Methods are available.** You cannot build a style if you do not know your options.
+- **Style ≠ Habits.** Style = the methods you choose (M001-M008) and adapt to your circumstances. A habit = a recurring pattern without a deliberate choice of method.
+- **Style ≠ Self-Discipline.** Build a style by choosing from a catalog of methods, not by forcing yourself to act.
+- **Style = the result of exploring available methods.** You cannot build a style without knowing what methods exist.
 
 **Test**:
-“I do it this way because I am used to it” → habit.
-“I do it this way because this Method works in my context” → style.
+"I do this because I am used to it" → habit.
+"I do this because this method works in my circumstances" → style.
 
-**Relation to PD.FORM.098:** Style of Life and Work is central to the Personal Development Program. PD.FORM.098 explains that chaos at work gives you material for building a style, not a reason to postpone development.
+**Connection to FORM.098:** Life and work style is a central concept in Personal Development (LR). PD.FORM.098 explains that chaos at work gives you material for building your style. It is not a reason to postpone development.
 
-**Related Distinctions:**
+**Related distinctions:**
 - [D.143] Unified Style vs. Fragmented Style
 - [D.144] False Opposition "Clear Chaos First"
 - [D.091] Anti-Entropy Practice vs. Willpower
 
 **Related principles and failure modes:**
-- [PD.PRINC.039](../02-domain-entities/principles/PD.PRINC.039-lifestyle-as-method-set.md) — lifestyle as an engineered set of Methods
-- [PD.FAIL.071](../05-failure-modes/PD.FAIL.071-method-collecting-without-culture.md) — Method Collecting Without Culture (Semmelweis Effect): collecting Methods without changing your style is the opposite extreme.
+- [PD.PRINC.039](../02-domain-entities/principles/PD.PRINC.039-lifestyle-as-method-set.md) — style as an engineered set of methods
+- [PD.FAIL.071](../05-failure-modes/PD.FAIL.071-method-collecting-without-culture.md) — Method Collecting Without Culture (Semmelweis Effect): collecting methods without changing your style is the opposite extreme
 
 ---
 
-## [D.181] Experience ≠ Method Proficiency + SoTA {#d181-experience-vs-professional}
+## [D.181] Experience ≠ Method Proficiency + SOTA {#d181-experience-vs-professional}
 
-- **Experience (A):** A person repeatedly performs a task without knowing which Method they use. They can reproduce the result in familiar conditions, but they may be stuck with an outdated craft, like “the best carriage driver when everyone switches to cars.”
-- **Method Proficiency + SoTA (B):** A person knows which Method they use, knows the current state of the art in the Domain, and switches Methods when the standard changes.
-- **The gap:** An experienced participant may not be able to name the Method they use. A Professional both performs and formalizes the Method: “I use Method X, version Y.”
-- **Expertise trap:** Extensive Experience creates the illusion of Mastery. No amount of Experience using an outdated Method makes up for its obsolescence.
+- **Experience (A):** A person repeatedly performs a task without knowing which method they use. They can reproduce the result in familiar conditions, but they may get stuck with an outdated craft ("the best horse-drawn cab driver when everyone is switching to cars").
+- **Method proficiency + SOTA (B):** A person knows they are using a method. They know the current state of the art (SOTA) in the field and adopt it when the standard changes.
+- **Gap:** An experienced participant may not be able to name the method they actually use. A professional both performs and formalizes it: "I use version Y of method X."
+- **Expertise trap:** Extensive experience creates an illusion of mastery. When a method becomes outdated, no amount of experience using it makes up for that.
 
-**Pattern test:** “Can the person name their current Method and the state of the art for it?”
-- No → Experience without Method Proficiency.
-- Yes → Method Proficiency, regardless of the amount of Experience.
+**Pattern test:** "Can the person name their current method and the state of the art in that area?"
+- No → experience without explicit knowledge of the method.
+- Yes → method proficiency, regardless of how much experience the person has.
 
-**Related Distinctions:**
+**Related distinctions:**
 - [D.007] Method vs. Skill
-- [D.173] Mastery (Role) ≠ Degree of Mastery (Characteristic)
+- [D.173] Mastery (Role) ≠ Mastery Degree (Characteristic)
 
 ---
 
-## [D.182] Personal Development ≠ Professional Development ≠ Research Development {#d182-personal-vs-work-vs-research-development}
+## [D.182] Personal Development ≠ Work Development ≠ Research Development {#d182-personal-vs-work-vs-research-development}
 
-The three types of development differ in how they relate to SoTA:
+The three types of development differ in how they relate to the state of the art (SOTA):
 
-| Type | Relation to SoTA | Description | Program |
-|-----|-----------------|----------|-----------|
-| **Personal** | SoTA is optional | Take conscious control of your own activity using available Methods. The goal is to eliminate Chaos and build a style. | Personal Development Program |
-| **Professional** | Master the current SoTA | Find and apply the best existing Method in a competitive Environment. | Professional Development Program |
-| **Research** | Create a new SoTA | Work at the frontier and put your own interests on the line. The risk of error is inherent. | Research Development Program |
+| Type | Relationship to SOTA | Description | Program |
+|------|----------------------|-------------|---------|
+| **Personal Development (LR)** | SOTA is optional | Take deliberate control of your own activities using available methods. The goal is to reduce chaos and build a style. | LR |
+| **Work Development (RR)** | Master the current SOTA | Find and apply the best existing method in a competitive environment. | RR |
+| **Research Development (IR)** | Advance the SOTA | Work at the frontier, put skin in the game, and accept that the risk of error is inherent. | IR |
 
-**Key point:** The three types do not form a hierarchy in which personal development always comes before professional development. They are different activities and relate to Knowledge differently. A person can pursue personal and research development at the same time.
+**Key point:** The three types do not form a hierarchy in which personal development comes first and work development follows. They are different activities with different relationships to knowledge. A person can pursue personal development and research development at the same time.
 
-**Pattern test:** “Am I organizing my own activity with an available Method, finding the best existing Method, or creating a Method that does not yet exist?”
+**Pattern test:** "Am I organizing my own activities with an available method, finding the best existing method, or creating a method that does not yet exist?"
 
-**Related Distinctions:**
-- [D.181] Experience ≠ Method Proficiency + SoTA
-- [PD.FORM.087] Personal Development Program Narrative Arc
+**Related distinctions:**
+- [D.181] Experience ≠ Method Proficiency + SOTA
+- [PD.FORM.087] LR Program Narrative Arc
 
 ---
 
-## [D.183] “I Know, but I Do Not Do It” ≠ “I Can, but I Do Not Do It” {#d183-know-but-dont-vs-can-but-dont}
+## [D.183] "I Know How, but I Do Not Do It" ≠ "I Can Do It, but I Do Not" {#d183-know-but-dont-vs-can-but-dont}
 
-The same complaint, “I do not do it,” has two different causes and two different remedies. Confusing them leads to the wrong remedy.
+The same complaint, "I do not do it," has two different causes and calls for two different responses. Confusing them leads to the wrong intervention.
 
-| | “I know, but I do not do it” | “I can, but I do not do it” |
+| | "I Know How, but I Do Not Do It" | "I Can Do It, but I Do Not" |
 |---|---|---|
-| **What you have** | Declarative Knowledge (I read and understood it) | Skill (I can do it if I sit down and try) |
-| **What is missing** | Skill: I cannot actually do it | Regularity: it is not part of my routine |
-| **Root cause** | Knowledge has not been compiled into Mastery | The action is not part of the person's Style of Life and Work and has not become automatic (S1) |
-| **Remedy** | Practice: deliberate (S2) repetition → Skill | Build the action into the person's rhythm and Environment: repeat until it moves from S2 to S1 |
-| **Related items in the Pack** | PD.FAIL.055 (Knowledge Without Compilation) | PD.PRINC.039 (lifestyle as a set of Methods); the S2 → S1 transition (D.061) |
+| **What you have** | Declarative knowledge (you read it and understand it) | A skill (you can do it if you sit down and try) |
+| **What is missing** | Skill: you cannot actually do it | Regularity: it is not part of your routine |
+| **Root cause** | You have not compiled the knowledge into mastery | You have not built the action into your life or work style (it is not automatic at S1) |
+| **What helps** | Practice: deliberate repetitions (S2) → skill | Build it into your rhythm and environment: repeat until it moves from S2 → S1 |
+| **Pack counterpart** | PD.FAIL.055 (Knowledge Without Compilation) | PD.PRINC.039 (lifestyle as a set of methods); migration from S2 → S1 (D.061) |
 
-**Distinction Test:** If someone asks you to do it right now, can you?
-- No → “I know, but I do not do it”: you lack the Skill.
-- Yes, but you still do not do it in daily life → “I can, but I do not do it”: the action is not part of your lifestyle.
+**Distinction test:** If someone asks you to do it right now, can you?
+- No → "I know how, but I do not do it": you lack the skill.
+- Yes, but you still do not do it in everyday life → "I can do it, but I do not": the action is not part of your lifestyle.
 
-**Why It Matters:** A wrong diagnosis is costly. A regular schedule does not solve a lack of Skill: there is nothing yet to make automatic. A new course does not solve a problem of routine: you already have the Skill. For example, if you know how to ride a bicycle but do not ride, the issue is that riding is not part of your lifestyle, not that you cannot ride.
+**Why it matters:** A wrong diagnosis costs time. A rhythm cannot fix a missing skill because there is nothing to make automatic. Another course cannot fix an action that is missing from your lifestyle because you already have the skill. For example, if you can ride a bicycle but never ride one, the issue is "I can do it, but I do not," not "I cannot do it."
 
-**Related Distinctions:**
+**Related distinctions:**
 - [D.061] Automatic Attention (S1) vs. Conceptual Attention (S2)
 - [PD.FAIL.055] Knowledge Without Compilation
 - [PD.PRINC.039] Lifestyle as a Set of Methods
 - [PD.FORM.042] Compilation as Building Neural Pathways
 
 **SoTA**: `current`
-- Revision criterion: A more accurate way to diagnose “I do not do it” replaces the two-level model of Skill versus routine.
+- Revision criterion: A more accurate way to diagnose why people do not act replaces the two-part model of skill and routine use.
 
 ---
 
 ## [D.184] Accounted Time ≠ Invested Time {#d184-accounted-vs-invested-time}
 
-The tracker records a physical fact: how much time you spent. Classifying that time as an investment or an expense requires a separate analysis.
+A tracker records a fact: how much time you spent. Deciding whether you invested that time or simply spent it is a separate layer of analysis.
 
 | | Accounted Time | Invested Time |
 |---|---|---|
-| **What it is** | A physical fact: the number of minutes spent on activity X | An Assessment: did the time create future value? |
-| **Who records it** | The tracker, automatically or through manual entry | The agent, through Reflection or data analysis |
-| **When** | During the activity | Afterward, based on the activity's results |
-| **Test** | “How much time did I spend on X?” | “Was X an investment or an expense?” |
+| **What it records** | A fact: X minutes spent on an activity | An assessment: did this time create future value? |
+| **Who records it** | A tracker, automatically or through manual input | An agent, through reflection or data analysis |
+| **When** | During the activity | Afterward, based on the results the activity produces |
+| **Test** | "How much time did I spend on X?" | "Was X an investment or an expense?" |
 
-**Key implication:** Once you master a Method, including a SoTA Method, the time you spend applying it counts as time spent, not time invested. You invest time while learning. Once you compile the Skill, you are using it.
+**Key implication:** When you use a method you have already mastered, including a state-of-the-art method, you spend time applying an existing skill rather than investing time in learning it. The investment takes place while you learn. After you compile the skill, you are putting it to use.
 
-**Related Distinctions:**
-- [PD.METHOD.001] Time Accounting — the Method; Accounted Time is its output.
-- [D.183] “I Know, but I Do Not Do It” ≠ “I Can, but I Do Not Do It”
+**Related distinctions:**
+- [PD.METHOD.001] Time Accounting — the accounting method; accounted time is its output
+- [D.183] "I Know How, but I Do Not Do It" ≠ "I Can Do It, but I Do Not"
 
 **SoTA**: `current`
-- Revision criterion: A more precise, empirically validated way to distinguish investing in a Skill from applying it becomes available.
+- Revision criterion: An empirically validated criterion distinguishes more precisely between investing in a skill and applying it.
 
 ---
 
-## [D.185] Storage ≠ Execution Method ≠ Display (Three Independent Guide Axes) {#d185-storage-execution-display}
+## [D.185] Storage ≠ Assembly Method ≠ Display (Three Independent Axes of a Guide) {#d185-storage-execution-display}
 
 The personal guide (PD.WP.019) has three independent axes:
 
-1. **Storage**: Where the source data lives (PACK-personal is the source of truth).
-2. **Execution Method**: How the system assembles the guide (a local or cloud rendering engine).
-3. **Display surface**: Where the pilot sees the result (the personal guide Repository, the guide showcase, or the dashboard).
+1. **Storage**: Where the source data lives (PACK-personal as the source of truth)
+2. **Assembly method**: How the render engine assembles the guide (locally or in the cloud)
+3. **Display surface**: Where the practitioner sees the result (the personal guide repository, the guide catalog, or a dashboard)
 
-**Implication:** Storing in a Pack is not the same as processing in a Pack or displaying through a Pack. Each axis can independently use a sovereign, hybrid, or cloud topology. This applies to any Knowledge Infrastructure that produces, stores, and delivers Knowledge.
+**Implication:** Storing data in a pack is not the same as processing it in a pack or displaying it through a pack. Each axis can have its own topology: self-controlled, hybrid, or cloud-based. This applies to any knowledge infrastructure that produces, stores, and delivers knowledge.
 
-**Test:** “Can I change the display surface without changing where the data is stored?” Yes → the axes are independent.
+**Test:** "Can you change how the guide is displayed without changing where the data is stored?" Yes → the axes are independent.
 
-**Related Distinctions:**
+**Related distinctions:**
 - DP.D.172 (platform version of the three-axis model, PACK-digital-platform, pending)
-- DP.D.176 (learning content ≠ operational content: a related Distinction about content, not the three axes)
+- DP.D.176 (Learning Content ≠ Operational Content — a related distinction about content, not the three axes)
 
 **SoTA**: `current`
-- Revision criterion: A unified rendering platform makes Storage, Execution Method, and Display no longer independently configurable.
+- Revision criterion: A unified rendering platform makes storage, assembly, and display no longer independently configurable.
 
 ---
 
-## [D.186] “At Least N” in a Normative Profile ≠ Point Target {#d186-not-below-n-vs-point-target}
+## [D.186] "At Least N" in a Normative Profile ≠ Exact Target {#d186-not-below-n-vs-point-target}
 
-A qualification level's Normative Profile sets a lower bound (“at least N”), not a Point Target (“exactly N”) or a range.
+The normative profile for a qualification degree sets a lower bound ("at least N"), not an exact target ("exactly N") or a range.
 
-| | “At least N” (lower bound) | “Exactly N” (Point Target) |
+| | "At Least N" (Lower Bound) | "Exactly N" (Exact Target) |
 |---|---|---|
-| **Upper bound** | None: higher values are acceptable | Fixed: higher values trigger a Review |
+| **Upper bound** | None: higher values are acceptable | Fixed: exceeding it calls for review |
 | **Meaning** | Minimum sufficiency | Exact match |
 | **Application** | Qualification matrices, SLOs | Standards with a strict upper bound |
-| **Test** | “Result ≥ N → meets the Profile” | “Result = N → meets the Profile” |
+| **Test** | "Result ≥ N → meets the profile" | "Result = N → meets the profile" |
 
-**Implication:** A person whose characteristic exceeds N does not require a Profile Review. “At least” does not mean “at most.” The Constraint applies only to the lower bound.
+**Implication:** A person's characteristic can exceed N without triggering a profile review. "At least" does not mean "at most." It sets a lower bound only.
 
-**Applies to:** SLA/SLO matrices, qualification matrices (PD.FORM.107), and Onboarding checklists with minimum passing Requirements.
+**Applies to:** SLA and SLO matrices, qualification matrices (PD.FORM.107), and onboarding checklists with minimum passing requirements.
 
-**Related Distinctions:**
-- [D.187] Reliability ≠ “Sometimes Good” — a related concept about consistent results.
-- PD.FORM.107 — a normative matrix that applies this Distinction.
+**Related distinctions:**
+- [D.187] Reliability ≠ "Sometimes Good" — a related concept about consistent results
+- PD.FORM.107 — the normative matrix that applies this distinction
 
 **SoTA**: `current`
-- Revision criterion: A context emerges where a Normative Profile needs a two-sided range rather than a one-sided lower bound.
+- Revision criterion: A use case requires a normative profile with a range rather than a lower bound alone.
 
 ---
 
-## [D.187] Reliability ≠ “Sometimes Good”: Reliability = Low Variance {#d187-reliability-vs-occasional-excellence}
+## [D.187] Reliability ≠ "Sometimes Good": Reliability = Low Variance {#d187-reliability-vs-occasional-excellence}
 
-Reliability marks the Practitioner qualification level. Reliability is not about reaching a high peak. It means consistently producing results at or above the standard, with low variance.
+Reliability marks the Practitioner degree. It is not about the best result. It is about consistently meeting or exceeding the standard with low variance.
 
-| | Reliability | “Sometimes good” (oscillation) |
+| | Reliability | "Sometimes Good" (Fluctuation) |
 |---|---|---|
-| **Indicator** | Consistently meets or exceeds the standard | Excellent peaks and dips below the standard |
-| **Variance** | Low: variation stays within acceptable limits | High: values vary widely |
-| **Test** | “Are 9 out of 10 cases within the acceptable range?” | “Are results sometimes excellent and sometimes poor?” |
+| **Indicator** | Consistent results at or above the standard | Excellent results interspersed with results below the standard |
+| **Variance** | Low: results vary within acceptable limits | High: results cover a wide range |
+| **Test** | "Are 9 out of 10 results within the acceptable range?" | "Are the results sometimes excellent and sometimes poor?" |
 | **Qualification status** | Practitioner | Inconsistent performer with high peak performance |
 
-**Distinction Test:**
-- “The person produces the required result in 9 out of 10 cases, but results vary widely” → not a Practitioner: performance is not reliable.
-- “The person produces the required result in 9 out of 10 cases, and variation stays within acceptable limits” → Practitioner.
+**Distinction test:**
+- "The person produces the required result in 9 out of 10 cases, but the results vary widely" → not a Practitioner (the performance is not reliable).
+- "The person produces the required result in 9 out of 10 cases, and variation stays within acceptable limits" → Practitioner.
 
-**SRE analogy:** Reliability means low variance, not peak performance. High maximum uptime with frequent outages does not make a reliable System.
+**SRE analogy:** Reliability means low variance, not peak performance. A long peak uptime does not make a system reliable if it frequently goes down.
 
-**Related Distinctions:**
-- [D.186] “At least N” sets the lower bound of the Normative Profile. D.187 adds that performance must clear that bound with low variance.
-- PD.FORM.003 — Learner stages (Reliability as a marker of the Practitioner).
-- PD.FORM.105 — qualification levels.
+**Related distinctions:**
+- [D.186] "At Least N" sets the lower bound of a normative profile. D.187 adds that results need to meet that bound with low variance.
+- PD.FORM.003 — learner stages (reliability as a mark of a Practitioner)
+- PD.FORM.105 — qualification degrees
 
 **SoTA**: `current`
 - Revision criterion: A maturity model sets separate standards for the mean and variance. D.186 and D.187 currently distinguish them only qualitatively.
 
 ---
 
-## [D.188] Genre Hypothesis ≠ Audience Hypothesis (Diagnosing Poor Publication Performance) {#d188-genre-vs-audience-diagnosis}
+## [D.188] Genre Hypothesis ≠ Audience Hypothesis (Diagnosing an Underperforming Publication) {#d188-genre-vs-audience-diagnosis}
 
-Two independent hypotheses explain low engagement with a publication. The Audience Hypothesis changes who sees the post. The Genre Hypothesis changes how the post presents the idea.
+Two independent hypotheses explain low engagement with a publication. The audience hypothesis calls for changes to targeting (who sees it). The genre hypothesis calls for changes to the structure (how you present the idea).
 
 | | Audience Hypothesis | Genre Hypothesis |
 |---|---|---|
-| **Explanation** | “The wrong audience sees it” | “The right audience sees it but does not respond” |
+| **What it explains** | "The wrong audience sees it" | "The right audience sees it but does not respond" |
 | **Signal** | Low impressions | Adequate impressions, low engagement |
-| **Remedy** | Improve targeting or distribution | Redesign the post format |
-| **Test** | “Would a different audience respond?” | “Would presenting the same idea in a different format change the response?” |
+| **Response** | Change targeting or distribution | Redesign the post format |
+| **Test** | "Would a different audience respond?" | "Would a different format for the same idea change the response?" |
 
 **Diagnostic procedure:**
 - Low impressions → audience problem.
 - Adequate impressions and zero engagement → genre problem.
 
-**Typical error:** Changing the audience as soon as engagement reaches zero, without checking whether the post's genre matches readers' expectations.
+**Typical mistake:** Change the audience as soon as engagement drops to zero, without checking whether the genre of the post matches readers' expectations.
 
-**Related Distinctions:**
-- [PD.METHOD.051] “The Dish, Not the Kitchen”: Explain the Result, Not the Infrastructure — a related Method about how format affects perception.
+**Related distinctions:**
+- [PD.METHOD.051] “The Dish, Not the Kitchen”: Explain the Result, Not the Infrastructure — a related method about how format affects perception
 
 **SoTA**: `current`
 - Revision criterion: An empirical model quantifies how much genre and audience each contribute to engagement.
@@ -5045,108 +5048,108 @@ Two independent hypotheses explain low engagement with a publication. The Audien
 
 ## [D.189] Lifestyle Change Is a Separate Skill (≠ Resolve or Willpower) {#d189-lifestyle-change-as-skill}
 
-**Definition**: The **Lifestyle Change Skill** is a meta-Skill: notice your automatic routines, record missed actions, excuses, and Methods used, then use those records to replace one Method with another (see D.180). **Resolve** is a one-time act of will (“I will change everything on Monday”). You expend effort without gathering data.
+**Definition**: The **skill of changing your lifestyle** is a meta-skill. You notice what you do automatically, record missed actions, excuses, and the methods you use, then use those records to replace one method with another (see D.180). **Resolve** is a one-off effort of will ("I will change everything on Monday"). It uses up a resource without collecting any data.
 
-**Distinction Test**:
-- Does behavior change through observation and records? → Skill. Through strain and promises to yourself? → resolve.
-- After a lapse, do you have data on what happened, when, and what excuse you made? → Skill. Do you have only guilt? → resolve.
+**Distinction test**:
+- Does behavior change through observation and record-keeping? → skill. Through effort and promises to yourself? → resolve.
+- Does a lapse leave you with data (what happened, when, and what excuse you used)? → skill. Does it leave you with only guilt? → resolve.
 
-**Typical confusion:** “I lacked willpower” attributes a lapse to character instead of a missing Skill. “I just need to get used to it” also points to the wrong model. The goal is not to force a habit through repetition, but to replace a Method (see D.180).
+**Typical confusion:** "I did not have enough willpower" explains the lapse as a character trait rather than a missing skill. "I just need to get used to it" signals the wrong model. The point is to replace a method, not to force a habit through repetition (see D.180).
 
-**Why It Matters:** The absence of this Skill is a blind spot: it takes the Skill itself to notice that it is missing. Without it, you have to force a Practice, and it does not last. With it, even a glass of water can become a training exercise. The ideal result of a Marathon is to learn how to build any Skill.
+**Why it matters:** Not having this skill creates a blind spot: you need the skill itself to notice it is missing. Without it, you force yourself to practice and eventually stop. With it, even something as simple as a glass of water becomes a training exercise. As the practitioner put it on 8 July 2026: "The ideal outcome of the marathon is that you learn how to develop any skill."
 
-**Related Distinctions:**
-- [D.093] Lifestyle as Architecture vs. Habits — the Lifestyle Change Skill builds on this Distinction (see the Dynamics section of D.093).
-- [D.155] Diagnosis Precedes Action — the same principle at the state level.
-- [D.180] Style = a Set of Methods — the Lifestyle Change Skill lets you change which Methods you use.
-- [PD.METHOD.042] Stop Cycle for Anxious Thoughts — a response to a loop of anxious thoughts. Noticing the loop is Self-Observation in the Moment (PD.METHOD.016).
+**Related distinctions:**
+- [D.093] Lifestyle as Architecture vs. Habits — the skill of changing your lifestyle builds on this distinction (see the Dynamics section in D.093)
+- [D.155] Diagnosis Precedes Action — the same principle applied to states
+- [D.180] Style = a set of methods — the skill of changing your style means being able to change which methods you use
+- [PD.METHOD.042] Stop Cycle for Anxious Thoughts — a response to an anxious thought loop; noticing the loop is Self-Observation in the Moment (PD.METHOD.016)
 
 **SoTA**: `current`
-- Revision criterion: Evidence shows that Environment design alone can reliably change a lifestyle without self-observation.
+- Revision criterion: Evidence shows that environmental design alone can reliably change a lifestyle without self-observation.
 
 ---
 
 ## [D.190] Iron Human Mindset ≠ Driver Mindset {#d190-ironman-vs-driver-mindset}
 
-**Definition**: Two ways of relating to a tool (AI or an Exocortex). They differ not in what you do (see HD #56), but in how you perceive the tool's boundaries:
-- **Iron Human Mindset** — You treat the tool as an extension of your thinking. Its boundaries are something you can redesign, not the limit of what you can do.
-- **Driver Mindset** — You treat the tool as a finished product. You go where the road leads and may not notice when you mistake the tool's limits for your own.
+**Definition**: These are two ways of thinking about a tool (AI or an exocortex). They differ not in what you do (see HD #56), but in how you perceive the tool's limits:
+- **Iron Human mindset** — you see the tool as an extension of your thinking. A limit of the tool is something you can redesign around, not a limit on what you can do.
+- **Driver mindset** — you see the tool as a finished product. You drive where the road takes you and may take the tool's limits for your own without noticing.
 
-**Difference from HD #56 (AI User ≠ Developer of Own Agents):** HD #56 describes the person's Role: using an existing tool or building their own. D.190 describes a mindset that can differ from the Role. A person who formally acts as a developer can think like a driver, following a Template without changing its boundaries, and vice versa.
+**Difference from HD #56 (AI User ≠ Developer of Their Own Agents):** HD #56 describes a role: you either use a ready-made tool or build your own. D.190 describes a mindset that does not necessarily match that role. Someone who is formally a developer can think like a driver (follow a template without challenging its limits), and vice versa.
 
-**Distinction Test**: “When I reach a tool's limit, do I look for a way to extend it, or do I accept it as part of the route?” Extend it → Iron Human Mindset. Accept it → Driver Mindset.
+**Distinction test**: "When I hit a limit of the tool, do I look for a way to extend it, or do I accept it as part of the route?" Extend it → Iron Human mindset. Accept it → driver mindset.
 
-**Related Distinctions:**
-- HD #56 (`~/IWE/.claude/rules/distinctions.md`): AI User ≠ Developer of Own Agents — D.190 adds a mindset dimension to these two Roles.
-- PD.FORM.137 §2–3: the “Iron Human suit” as a level 2 narrative metaphor.
+**Related distinctions:**
+- HD #56 (`~/IWE/.claude/rules/distinctions.md`): AI User ≠ Developer of Their Own Agents — the pair of roles to which D.190 adds a mindset distinction
+- PD.FORM.137 §2–3: the "Iron Human suit" as a metaphor in level 2 of the narrative
 
-**Do not confuse:** A Driver Mindset is not a bad mindset. It is normal and sufficient for most uses. The problem arises only when you mistake the tool's limit for the task's limit.
+**Do not confuse:** A driver mindset is not a bad mindset. It is normal and sufficient for most uses of a tool. The problem arises only when you mistake a limit of the tool for a limit of the task.
 
 ---
 
-## [D.191] Small Action as Training Exercise ≠ Small Action as State Sensor {#d191-trainer-vs-sensor}
+## [D.191] Small Action as a Training Exercise ≠ Small Action as a State Sensor {#d191-trainer-vs-sensor}
 
-**Definition**: A **Training Exercise** is a small daily action that gradually strengthens attention or the ability to think about a System. The value lies in performing the action. A **State Sensor** is the same action viewed as a signal about the System's current state. The action takes so little effort that it normally survives both quiet periods and hyperfocus. If it stops, the signal is “something is wrong,” not “I did not try hard enough.”
+**Definition**: As a **training exercise**, a small daily action gradually strengthens your "attention muscle" or your ability to think about a system. Doing the action is valuable in itself. As a **state sensor**, the same action signals the system's current state. It takes so little effort that you can do it both during quiet periods and during hyperfocus. If you miss it, that means "something is off," not "I did not try hard enough."
 
-**Distinction Test**:
-- Do you explain the lapse as “I have not trained enough” or “I lacked willpower”? → Training Exercise.
-- Do you ask “The sensor flashed; what broke?” or “What changed in the System?” → State Sensor.
-- Is the action valuable as an exercise or as an observation? → Training Exercise or State Sensor, respectively.
+**Distinction test**:
+- Do you explain missing the action as "I have not practiced enough" or "I did not have enough willpower"? → training exercise.
+- Do you explain it as "The sensor flashed. What broke?" or "What changed in the system?" → state sensor.
+- Is the action valuable in itself, or is the fact that it happened valuable? → training exercise or state sensor, respectively.
 
-**Typical confusion:** Giving all participants the same explanation. For Type A, starting is easy, but the action falls away once work settles into a rhythm. The Training Exercise explanation resonates. For Type B, large tasks go well in hyperfocus, but small daily actions fall away. Applying the same explanation reverses the diagnosis. Ask the group, “Who found the large tasks easy but stopped doing the small ones?” The answers separate the types and help you give each group the appropriate explanation.
+**Typical confusion:** Give all participants the same explanation. Type A starts easily but falters once the routine settles in; the training exercise explanation resonates with them. Type B gets big things done in hyperfocus but drops small daily actions; the same explanation falls flat because it reverses the diagnosis. Ask the group, "Who found the big things easy but kept dropping the small ones?" The answers separate the two types and help you give each a useful framing.
 
-**Related Distinctions:**
-- [D.189] Lifestyle Change Is a Separate Skill — a glass of water as a Training Exercise for learning how to build a Skill.
-- [D.180] Style = a Set of Methods — a State Sensor can tell you something about the Methods you use.
+**Related distinctions:**
+- [D.189] Lifestyle change ≠ resolve — a glass of water as an exercise for learning how to build a skill
+- [D.180] Style = a set of methods — the context for treating a missed action as a signal about your methods
 
 **SoTA**: `current`
-- Revision criterion: Evidence identifies a third audience type for which neither the Training Exercise nor the State Sensor interpretation works.
+- Revision criterion: Evidence identifies a third type of participant for whom neither the training exercise nor the state sensor interpretation works.
 
 ---
 
-## [D.192] “Doing a Lot of Thinking” ≠ “Doing a Lot of Preparation” {#d192-mnogo-dumat-vs-mnogo-gotovitsya}
+## [D.192] "Thinking a Lot" ≠ "Preparing a Lot" {#d192-mnogo-dumat-vs-mnogo-gotovitsya}
 
-**Definition**: **“Doing a lot of thinking”** can disguise what is happening. Instead of acting, a person endlessly tunes a tool, compares options, or improves a System without testing anything in the world. **“Doing a lot of preparation”** names the activity accurately: readiness increases, but the person still does not test the hypothesis against reality.
+**Definition**: **"Thinking a lot"** can hide what is happening. What looks like thinking is endless preparation for action: fine-tuning a tool, cycling through options, or improving a system instead of putting a result into the world. **"Preparing a lot"** names the same activity accurately. You become more prepared, but you do not test the hypothesis against reality.
 
-**“Preparing to prepare” antipattern**: Fine-tuning a tool, System, or group of agents instead of releasing a Work Product and getting feedback. Signs include tuning instead of testing a hypothesis, cycling through models or tools in case one is better even though the current one works, and ending the period with “I did a lot of work, but it did not move me toward the goal.”
+**"Preparing to prepare" antipattern**: Fine-tune a tool, system, or group of agents instead of releasing a work product and getting feedback. Signs include tuning instead of testing a hypothesis, trying other models or tools "in case they are better" when the current one works, and ending the period with "I did a lot of work, but it did not move me toward the goal."
 
-**Distinction Test**:
-- Does a real Constraint drive the tuning or search, such as a token limit, a block, or a task the current tool failed? → Legitimate Improvement.
-- Does “What if another tool is closer to ideal?” drive it even though the current tool works? → Preparing to prepare.
+**Distinction test**:
+- Does a real constraint drive the tuning or search (a token limit, a block, or a task the current tool fails to perform)? → justified improvement.
+- Does the tuning or search come from wondering whether another tool might be closer to ideal, even though the current one works? → preparing to prepare.
 
-**Related observation**: Information quality matters more than tool or model quality. Available tools suffice for most tasks. The breakthrough comes from better data about the specific situation, not from choosing another tool.
+**Related observation**: Information quality matters more than tool or model quality. The tools you already have are sufficient for most tasks. A breakthrough usually comes from better data about the specific situation, not from choosing a different tool.
 
-**Related Distinctions:**
-- [PD.FAIL.070](../05-failure-modes/PD.FAIL.070-conceptualization-without-grounding.md) Conceptualization Without Grounding — the same class of failure, substituting the right words or settings for action and testing, but at the level of learning concepts rather than running work cycles.
-- [PD.FAIL.071](../05-failure-modes/PD.FAIL.071-method-collecting-without-culture.md) Method Collecting Without Culture (Semmelweis Effect) — a related form of avoidance: the toolkit grows, but the lifestyle does not change.
+**Related distinctions:**
+- [PD.FAIL.070](../05-failure-modes/PD.FAIL.070-conceptualization-without-grounding.md) Conceptualization Without Grounding — the same kind of failure, substituting the right words or settings for action and testing, but in learning concepts rather than in work cycles
+- [PD.FAIL.071](../05-failure-modes/PD.FAIL.071-method-collecting-without-culture.md) Method Collecting Without Culture (Semmelweis Effect) — a related form of avoidance: the toolkit grows, but the lifestyle does not change
 
 **SoTA**: `current`
-- Revision criterion: A case shows that systematic tool tuning without external validation produces a better result than a cycle of hypothesis → test → feedback.
+- Revision criterion: A case shows that systematically fine-tuning a tool without testing a hypothesis externally produces a better result than a hypothesis → test → feedback cycle.
 
 ---
 
-## [D.193] Developing a Resource ≠ Knowing How to Apply It {#d193-developing-resource-vs-applying-it}
+## [D.193] Developing a Resource ≠ Being Able to Apply It {#d193-developing-resource-vs-applying-it}
 
-Practice X develops ability or resource Y. Developing Y does not automatically teach you to apply it to a task. You still need an intermediate step Z: a technique, Method, or Skill for using it.
+Practice X develops capability or resource Y. Having a well-developed Y does not automatically mean you can apply it to a task. You need an intermediate step Z: an application technique, method, or skill.
 
 **Examples:**
 
-| Practice X | Develops Y | Does not guarantee Z |
-|------------|-------------|-----------------|
-| Meditation | Sustained attention | Ability to direct attention to the right thing at the right time |
-| Bench press | Chest strength | Ability to use that strength in wrestling or lifting |
-| Reading books | A stock of concepts and models | Ability to think with those models in real situations |
-| Running | Aerobic endurance | Ability to pace a Marathon |
+| Practice X | Develops Y | Does Not Guarantee Z |
+|------------|------------|----------------------|
+| Meditation | Sustained attention | The ability to direct attention to the right thing at the right time |
+| Bench press | Chest muscle strength | The ability to apply that strength in wrestling or lifting |
+| Reading books | A repertoire of concepts and models | The ability to think with those models in real situations |
+| Running | Aerobic endurance | The ability to pace yourself in a marathon |
 
-**Structure:** “X trains Y. To use Y in a task, you need Z: a technique for applying it.”
+**Structure:** "X trains Y. You use Y in task Z through an intermediate step: [application technique]."
 
-**Second-order question:** Ask not only “Which Method am I using?” but also “What share of my time or resources goes to developing Y versus applying it?” Training without application builds potential without getting a return.
+**Second-order question:** Ask not only "Which method am I using?" but also "What share of my time and resources goes to developing Y versus applying it?" Training without application builds potential without producing a return.
 
-**Application:** When critiquing a Practice, distinguish “the Practice does not develop Y” (weak Practice) from “the Practice develops Y but does not teach you to apply it” (missing step Z). The second critique identifies a problem with application, not with the training itself.
+**Application:** When you evaluate a practice, distinguish "The practice does not develop Y" (weak practice) from "The practice develops Y but does not teach you how to apply it" (missing step Z). The second critique identifies a problem with applying the results of training that otherwise works.
 
-**Related Distinctions:**
-- [D.007] Method vs. Skill — a Method is a way of acting. A Skill is the developed ability to carry it out. The Skill of applying Y is step Z.
-- [D.181] Experience ≠ Method Proficiency + SoTA — Experience can include Practice without deliberate application.
+**Related distinctions:**
+- [D.007] Method vs. Skill — a method is a way of acting; a skill is a developed ability to perform it. The skill of applying Y is step Z.
+- [D.181] Experience ≠ Method Proficiency + SOTA — experience can include practice without deliberate application
 
 **SoTA**: `current`
 - Revision criterion: Empirical evidence shows that developing certain resources automatically gives people the ability to apply them, without an intermediate step Z.
@@ -5155,361 +5158,379 @@ Practice X develops ability or resource Y. Developing Y does not automatically t
 
 ## [D.194] Thinking Mastery vs. Applied Mastery — by Work-Product Kind {#d194-thinking-vs-applied-mastery-work-product}
 
-**Definition**: Thinking Mastery and Applied Mastery both produce Work Products, but of different kinds. **Thinking Mastery** turns a Problem with no known Method into a Task or Work Formulation (DP.D.053). Its Work Product is a hypothesis, task description, or solution description. It may exist only in the author's head or as a short note, without yet being realized in the world. **Applied Mastery** takes an already defined Task or Work Formulation and uses a specific applied Method (front crawl, bookkeeping, DevOps) to perform the Work (DP.D.053). It produces a document, a System, or a change in a System's state in the physical or digital world. Applied Mastery includes professional Mastery (for work tasks), everyday or household Mastery (for example, cooking an omelet for yourself), and self-care Mastery.
+**Definition**: Both thinking mastery and applied mastery produce a work product, but of different kinds. **Thinking mastery** turns a problem (no known method) into a task or work formulation (DP.D.053). Its work product is a hypothesis, task description, or solution description. It may exist only in the author's head or in a brief note and is not yet realized in the world. **Applied mastery** uses a specific applied method (front-crawl swimming technique, bookkeeping, or DevOps) to execute an already defined task or work formulation as an instance of work (DP.D.053). It produces a document, a system, or a change in a system's state in the physical or digital world. Applied mastery includes professional mastery (for tasks at work), everyday or household mastery (such as cooking yourself an omelet), and self-care mastery.
 
-**Distinction Test**:
-- Is the Work Product still a description of what to do, such as a task, hypothesis, or specification, possibly still in the author's head? → Thinking Mastery.
-- Is the Work Product the thing itself, such as the finished document, running System, or changed state? → Applied Mastery.
-- Where do you use the applied Method: at work, at home, or on yourself? Work → professional Mastery. Home or self-directed activity → everyday or self-care Mastery. Both are forms of Applied Mastery.
+**Distinction test**:
+- Is the work product still a description of what to do (a task, hypothesis, or specification), possibly not yet expressed outside the author's head? → thinking mastery.
+- Is the work product the result itself (the finished document, the running system, or the changed state)? → applied mastery.
+- Do you use the applied method at work, at home, or for self-care? (Work → professional mastery; home or self-care → everyday or self-care mastery. All are applied mastery.)
 
 | Thinking Mastery | vs. | Applied Mastery |
 |---|---|---|
-| Turns a Problem into a Task or Work Formulation (DP.D.053) | | Performs the Work defined by a Task or Work Formulation (DP.D.053) |
-| Work Product: hypothesis, task description, or solution description | | Work Product: a completed document, a functioning System, or a realized System state |
+| Turns a problem into a task or work formulation (DP.D.053) | | Executes a task or work formulation as an instance of work (DP.D.053) |
+| Work product: hypothesis, task description, or solution description | | Work product: the realized document, system, or system state |
 | May stay entirely in the author's head | | Always produces a result outside the author's head |
-| Develops through the transdisciplines of the Intelligence Stack | | Develops through a specific applied Method (front crawl, bookkeeping, DevOps) |
-| Transfers across Domains | | Applies within a Domain: professional, household or everyday, or self-care |
+| Develops through the transdisciplines of the intelligence stack | | Develops through a specific applied method (front crawl, bookkeeping, or DevOps) |
+| Transfers across domains | | Applies to a specific domain: professional, household or everyday, or self-care |
 
-**Typical Confusion**: Treating “no visible output yet” as “no Work Product at all.” A hypothesis in the author's head is still a Work Product of Thinking Mastery. Another mistake is to infer Applied Mastery Domains from behavioral data. Sleep quality or sustained focus describes how an activity went, not which Applied Mastery Domain the pilot is developing. The pilot must name the Domain explicitly (see PD.CAT.006).
+**Typical confusion**: Treat "no visible output yet" as "no work product at all." A hypothesis you hold in your head is still a work product of thinking mastery, even if you have not recorded it. Another mistake is to infer the applied mastery domain automatically from behavioral data. Sleep quality and sustained focus describe how an activity went, not which domain the practitioner is developing. The practitioner must name the applied mastery domain explicitly (see PD.CAT.006).
 
-**Why It Matters**: A personal development guide needs to distinguish “produce a plan or hypothesis” (Thinking Mastery and the Intelligence Stack) from “apply a known Method to produce a finished result” (Applied Mastery and a specific discipline). Otherwise, the guide may coach the wrong kind of Mastery.
+**Why it matters**: A personal development guide needs to distinguish "produce a plan or hypothesis" (thinking mastery and the intelligence stack) from "execute a known method and produce a finished result" (applied mastery and a specific discipline). Otherwise, it risks coaching the wrong kind of mastery.
 
-**Related Items**:
+**Related items**:
 - Formalization: PD.FORM.019 (Intelligence Stack) §5, §6
-- Distinctions: D.046 (Transdiscipline vs. Discipline), D.047 (Education vs. Professionalism), D.195 (Problem ≠ Task ≠ Work Formulation ≠ Work)
+- Distinctions: D.046 (Transdiscipline vs. Discipline), D.047 (Education vs. Professionalism), D.195 (Problem ≠ Task ≠ Work Formulation ≠ Instance of Work)
 - Catalog: PD.CAT.006 (Applied Mastery Focus)
 
 **SoTA**: `current`
-- Revision criterion: Thinking Mastery alone proves sufficient to produce a finished document or System in the world, without an applied Method.
+- Revision criterion: Thinking mastery alone produces a work product realized in the world, such as a finished document or system, without an applied method.
 
 ---
 
-## [D.195] Problem ≠ Task ≠ Work Formulation ≠ Work {#d195-problem-task-formulation-work}
+## [D.195] Problem ≠ Task ≠ Work Formulation ≠ Instance of Work {#d195-problem-task-formulation-work}
 
-Pattern A: This entry points to the source of truth in an external Pack without duplicating the full definition.
+Pattern: A (pointer to the source of truth in another pack, without duplicating its text).
 
 > Definition: `DP.D.053-problem-task-workflow.md` (source of truth: PACK-digital-platform, `pack/digital-platform/01-domain-contract/DP.D.053-problem-task-workflow.md`)
 
-**Four levels** (see the source of truth for the full definition): Problem (you are stuck; the Method is unknown) → Task (the Method is known; the result is not) → Work Formulation (a specification with the performer, Method, deadline, and Work Product) → Work (execution in the physical world).
+**Four levels** (see the source of truth for the full definitions): Problem (you are stuck because you do not know the method) → task (you know the method but do not have the result) → work formulation (specification: performer, method, deadline, work product) → instance of work (execution in the physical world).
 
-**Application to personal development:** Thinking Mastery (D.194) applies to the transition from Problem to Task and partly to the transition from Task to Work Formulation. Applied Mastery (D.194) applies to the transition from Task or Work Formulation to Work. The level the Work Product reaches is the operational test for D.194. If it is still a description or hypothesis (Task or Work Formulation), it comes from Thinking Mastery. If it is the realized result (Work), it comes from Applied Mastery.
+**Application in personal development:** Thinking mastery (D.194) turns a problem into a task and partly supports the transition from task to work formulation. Applied mastery (D.194) turns a task or work formulation into an instance of work. The level at which the work product stops is the operational test in D.194. If the product is still a description or hypothesis (a task or work formulation), it is a product of thinking mastery. If it is the realized result of the work, it is a product of applied mastery.
 
-**Related Items**:
+**Related items**:
 - Distinction: D.194 (Thinking Mastery vs. Applied Mastery)
-- External source of truth: DP.D.053 (PACK-digital-platform). The pack author's catalog points to the same Distinction through PD.CAT.005 → PD.IC.001 (public content context, not an operational formalization).
+- External source of truth: DP.D.053 (PACK-digital-platform). The pack author's catalog already points to the same distinction through PD.CAT.005 → PD.IC.001 for public content, not for operational formalization.
 
-**SoTA**: `current` (inherits the revision from the external source of truth, DP.D.053)
-- Revision criterion: See DP.D.053. For this entry, revisit if Work Formulation and Work no longer differ in their relation to Applied Mastery.
+**SoTA**: `current` (follows the revision of the external source of truth, DP.D.053)
+- Revision criterion: See DP.D.053. Locally, revisit if work formulation and an instance of work cease to be distinct for applied mastery.
 
 ---
 
 ## [D.196] SPF Mentor (R.003) ≠ Mentor of the Community of Engineer-Managers (MIM.R.001) {#d196-spf-mentor-vs-mim-nastavnik}
 
-**Definition**: Two concepts share the English name “Mentor” in two different Packs. The names are homonyms. Neither concept is equivalent to or a specialization of the other.
+**Definition**: Two different concepts in two different packs share the English word "Mentor." The terms are homonyms. The concepts are not equivalent, and neither is a specialization of the other.
 
 | SPF `R.003 Mentor` ([02A-roles.md](../02-domain-entities/02A-roles.md#mentor)) | vs. | Mentor (`MIM.R.001`, the Community of Engineer-Managers pack (not published in English)) |
 |---|---|---|
-| Experienced Practitioner who gives feedback based on their own Mastery of the Method | | Composite Service Role (Diagnostician ⊗ Navigator ⊗ Lead Instructor ⊗ Subject Instructor) |
-| Reactive, ad hoc, and tied to a specific Method | | Always available: diagnoses the current state and gives a recommendation on request, at any time and in any Domain covered by the practicum |
-| Defined as a scaffold: all Methods are marked `(future)` and none have an implementation | | The Role handler runs on `pilot` (36 of 36 tests pass). The grounding gate follows `DP.M.386`, whose specification has `status: draft`. |
+| An experienced practitioner who gives feedback based on their own mastery of a method | | A composite service role (Diagnostician ⊗ Navigator ⊗ Lead Instructor ⊗ Subject Instructor) |
+| Responds as needed and focuses on a specific method | | Always available: assesses the current state and recommends an action on request, at any time and in any domain of the practicum |
+| Has a formal scaffold: the methods carry the label `(future)`, and none are implemented | | The role handler runs in `pilot` and passes 36/36 tests. `DP.M.386` specifies the grounding gate and has `status: draft`. |
 
-**Distinction Test**: Can you substitute one definition for the other without losing meaning? No. The SPF Mentor is neither composite nor always available. The Mentor of the Community of Engineer-Managers does not require a specific Practitioner to have mastered the Method personally.
+**Distinction test**: Can you substitute one definition for the other without losing meaning? No. The SPF mentor is not a composite role and is not always available. The Community of Engineer-Managers mentor does not require a particular practitioner to have personally mastered the method.
 
-**Typical Confusion**: Searching for “Mentor” across PACK-personal and the Community of Engineer-Managers pack (not published in English) returns both concepts without making the difference explicit.
+**Typical confusion**: Searching for "Mentor" in PACK-personal and in the Community of Engineer-Managers pack (not published in English) returns both concepts without explicitly distinguishing them.
 
-**Why It Matters**: An agent or person who encounters “R.003 Mentor” in PACK-personal may assume it provides some or all of the functionality of the always-available Mentor. This can lead to duplicated work or to attributing capabilities to the SPF Role that it does not have.
+**Why it matters**: A person or agent who finds `R.003 Mentor` in PACK-personal may assume it provides some or all of the same functions as the implemented, always-available mentor. They may duplicate work or attribute capabilities to the SPF role that it does not have.
 
-**Related Items**:
+**Related items**:
 - Roles: [02A-roles.md#mentor](../02-domain-entities/02A-roles.md#mentor)
-- External Role: `MIM.R.001`, mode 2, in the Community of Engineer-Managers pack (not published in English).
+- External role: `MIM.R.001`, Mode 2, in the Community of Engineer-Managers pack (not published in English)
 
 **SoTA**: `current`
-- Revision criterion: If SPF `R.003` gains concrete Methods or Work Products, check whether the two Roles now overlap in practice.
+- Revision criterion: If SPF `R.003` gains concrete methods or work products, check whether the two roles now overlap in part rather than merely sharing a name.
 
 ---
 
 ## [D.197] Derived Signal Presented as a Characteristic ≠ Independent Characteristic {#d197-derived-signal-vs-independent-characteristic}
 
-**Definition**: A proposed characteristic or counter has no data of its own if its formula relies entirely on the same signals that already feed another metric, with no independent evidence. The candidate does not merely share some inputs; it uses the same inputs throughout. It repackages an existing metric under a new name, potentially using it to gate a separate sequence of decisions, rather than measuring a distinct property.
+**Definition**: If a proposed characteristic or counter derives its entire value from the same signals that already feed another metric, it has no data of its own. The inputs do not merely overlap: they are the same, with no additional independent evidence. The proposal repackages an existing metric under a new name and may control a separate set of decisions, but it does not measure a separate property.
 
-**Distinction Test**: “Does this characteristic have at least one data source that the similar metric does not have? Or can you reconstruct it entirely from signals the other metric already collects?” If it has an independent source, it is a separate characteristic, even if it correlates strongly with the other metric. If it has no independent source and its value is fully derivable from the other metric's signals, treat it as an aspect or repackaging of the existing metric, not a separate counter.
+**Distinction test**: "Does this characteristic have at least one data source that the similar metric does not use? Or can we reconstruct its value entirely from signals that the other metric already collects?" An independent source → a separate characteristic, even if the two metrics are highly correlated. No independent source and a fully derivable value → an aspect or repackaging of the existing metric, not a separate counter.
 
-**Typical Confusion**: People mistake a difference in subject matter or a high correlation for evidence that a new metric is independent. “It looks like a separate ability, so it deserves its own counter.” A check of the formulas shows that both metrics read exactly the same underlying event signals.
+**Typical confusion**: Treat a different subject or a high correlation as proof that a metric is independent. A proposal may look like a separate capability that deserves a counter, but a check of both formulas shows that they read exactly the same raw event signals.
 
-**Example**: The candidate characteristic “Ability to Produce” used the same signals as Composure (`bh.inv` + `bh.met`, PD.FORM.089 §12). It had no independent source and only gated a separate progression through qualification levels. The decision was to treat it as the “in the result” aspect of Composure, not as a tenth characteristic. An earlier revision likewise treated Regularity as an aspect of Composure rather than as a separate characteristic.
+**Case (revision v6 of the creator characteristic model)**: The proposed "ability to produce" characteristic relied on the same signals as composure (`bh.inv` + `bh.met`, PD.FORM.089 §12). It had no independent source and only gated a separate progression, the qualification degree. The decision was to treat it as an aspect of composure ("composure in results"), not add a tenth characteristic. An earlier revision likewise made regularity an aspect of composure rather than a separate characteristic.
 
-**Why It Matters**: Without this test, the metrics system accumulates counters that add no information. Each extra counter creates another reporting line, another threshold to calibrate, and the false impression that the system measures more than it does.
+**Why it matters**: Without this test, the metrics system accumulates counters that add no information. Each extra counter adds a reporting line, another threshold to calibrate, and the false impression that the system measures more than it does.
 
-**Open question** (this Distinction does not resolve it): A different aggregation window for the same signals does not necessarily fail the independent-source test. For example, PD.FORM.093 §3.2 treats Composure (`bh.sys` + `bh.stb`, current-week window; state before 17 November 2026, with PD.FORM.145 as the target model) and Regularity (the same signals over 12 weeks) as two separate gating characteristics. The aggregation window is what distinguishes them. This is not a contradiction: the second metric does more than read the same signal without transformation. The Distinction does not specify when a different aggregation window is enough to make a metric independent. It does rule out independence when both the window and the signal are identical and no new evidence is added.
+**Open question**: Different **aggregation windows** for the same signals do not necessarily fall under the rule "no independent source → no separate characteristic." For example, PD.FORM.093 §3.2 keeps Composure (signals `bh.sys` + `bh.stb`, current-week window; model as it stood before 17 November 2026, with PD.FORM.145 as the target model) and Regularity (the same `bh.sys` + `bh.stb` signals over 12 weeks) as two separate characteristics for gating decisions. The aggregation window distinguishes them. That does not contradict the rule: the metrics do not simply read the same signal without transforming it. This distinction does not specify when a different window is sufficient to make a metric independent.
 
-**Related Items**:
-- Precedent: An earlier model revision treats Regularity as an aspect of Composure.
-- Related, not a duplicate: PD.FORM.093 §3.1/§4.1, the catalog of eight characteristics of the Proactive. See the Regularity versus Composure case in the open question above.
-- Signals: PD.FORM.089 §12 (`bh.inv` measures whether time is invested; `bh.met` measures methodical practice). These are basic RCS signals for the Assessor.
+**Related items**:
+- Earlier use of the same approach: regularity becomes an aspect of composure (revision before v6)
+- Related characteristic catalog: PD.FORM.093 §3.1 and §4.1 (eight characteristics of the Proactive degree), including the borderline case of Regularity vs. Composure described above
+- Signals: PD.FORM.089 §12 (`bh.inv` measures whether time is invested, and `bh.met` measures how methodically the person works; both are baseline RCS signals for the Attestor)
 
 ---
 
-## [D.198] Assessment Formula Change ≠ Personal Development {#d198-formula-change-vs-development}
+## [D.198] Change in the Assessment Formula ≠ Personal Development {#d198-formula-change-vs-development}
 
-**Definition**: A change in stage or Assessment that results from switching models or formulas does not count as personal development. It reflects a change to the measurement tool, not a new fact about the person.
+**Definition**: A change in stage or assessment when the system adopts a new model or formula for measuring characteristics does not count as personal development. The measurement tool changed. That does not establish a change in the person.
 
-**Rule:** Version each Assessment and record its version, provenance, date, and confidence. When the formula changes, retain the old Assessment and its supporting evidence. Do not overwrite them. Count a change as development only when new evidence supports it under the current formula. If there is not enough evidence, do not assign a new stage. Keep the existing stage and identify its version explicitly, for example, v5.
+**Rule:** Record the version, provenance, date, and confidence of each assessment. When the formula changes, keep the old assessment and its original evidence. Do not overwrite them. Count a change as development only when **new evidence** supports it under the current version of the formula. If the signal is insufficient, do not assign a new stage. Keep the current version and label it explicitly (for example, v5).
 
-**Distinction Test**: Does the stage change because of new observations about the person, such as Progress in Practice or new evidence, or because the formula or model that calculates the stage changes? The latter is a measurement artifact, not development.
+**Distinction test**: Did the person's stage change because you observed progress in their practice or collected other new evidence? Or did it change because the formula or model used to calculate it changed? The latter is a measurement-version artifact, not development.
 
-**Typical Confusion**: Recalculating Profiles with a new formula shifts the stages of some people even when none of them has changed their Practice. Unless you identify what caused the shift, it can look like a sudden improvement or decline across the cohort, even though only the measurement tool changed.
+**Typical confusion**: Recalculating profiles with a new formula shifts some people's stages even though nothing in their practice changes. If you do not distinguish the causes, it looks as if the cohort suddenly improved or regressed, when only the measurement tool changed.
 
-**Why It Matters**: Without this Distinction, the Assessment System cannot separate observed development from a change in the model. Every formula Review can lead to false conclusions about a cohort's progress or regression.
+**Why it matters**: The assessment system needs to separate observed personal development from the effects of changing the model. Otherwise, every formula revision can produce false conclusions about the progress or regression of an entire cohort.
 
-**Related Items**:
-- Formalization: PD.FORM.089 (Learner RCS, stage diagnosis). D.198 keeps Assessments comparable when the formula version changes.
-- The Community of Engineer-Managers pack (not published in English) covers related questions about measurement. No specific entity has been confirmed.
+**Related items**:
+- Formalization: PD.FORM.089 (Learner RCS, stage diagnosis) — D.198 keeps assessments comparable across formula versions.
+- The Community of Engineer-Managers pack (not published in English) — related material on measurement itself
 
 **SoTA**: `current`
-- Revision criterion: A counterexample shows that a change in the Assessment formula, without any new evidence about the person, correctly counts as development.
+- Revision criterion: A counterexample shows that a formula change can legitimately count as development without new evidence about the person.
 
 ---
 
-## [D.199] Work Name “⟨Method⟩ ⟨Result⟩” ≠ “⟨Method⟩ ⟨Process⟩” {#d199-work-name-method-result-vs-method-process}
+## [D.199] Work Name "⟨Method⟩ ⟨Result⟩" ≠ "⟨Method⟩ ⟨Process⟩" {#d199-work-name-method-result-vs-method-process}
 
-**Definition**: Name a work item or project with one “⟨Method⟩ ⟨Result⟩” pair. The Method answers “How do we do it?” Use an action noun with its object. The result answers “What do we get?” Name a finished Artifact, such as a System, document, or mechanism. If the result slot contains another process without an object, such as bare “importing,” “accounting,” or “parsing,” the name no longer identifies the result. Adding a second Method–result pair with “for” or “in order to” turns the name of one work item into a description of a two-item chain.
+**Definition**: Name an instance of work or a project using the formula "⟨method⟩ ⟨result⟩." The method answers "How do we do it?" Use a noun derived from a verb, with an object. The result answers "What do we get?" Use a noun that names the finished artifact: a system, a document, or a mechanism you build. The formula holds exactly one method–result pair. If the result slot contains a bare process term ("import," "accounting," or "review"), or if you attach a second method–result pair using "for" or "so that," the name describes a chain of two instances of work instead of one.
 
-**Example (four versions of one name)**:
+**Example (how one name evolved):**
 
-| Name | Analysis | Works? |
+| Name | Assessment | Works? |
 |---|---|---|
-| “Project to automate income and expense accounting” | “Accounting” names a process, not a verifiable Artifact. | No |
-| “Project to automate parsing bank statements for a personal budget dashboard” | “Automate” and “parsing” duplicate the Method. “For” puts the result in a second pair. | No |
-| “Project to import bank statements into a personal budget dashboard” | One Method (“import bank statements”) and one result Artifact (“personal budget dashboard”). | Yes |
-| “Project to automate the bank statement import pipeline” | The Method is automation. The result is the pipeline, a mechanism you build, not the ongoing import process. Compare “Project to build a car assembly pipeline.” | Yes |
+| "Project to Automate Income and Expense Accounting" | The result, "accounting," names a process, not an identifiable artifact. | No |
+| "Project to Automate Bank Statement Parsing for a Personal Budget Dashboard" | The name gives two methods ("automate" and "parse") and attaches the result in a second pair with "for." | No |
+| "Project to Import Bank Statements into a Personal Budget Dashboard" | One method ("import bank statements") and one resulting artifact ("personal budget dashboard"). | Yes |
+| "Project to Automate the Bank Statement Import Pipeline" | The method is automation. The result is the pipeline, a mechanism you build, not the ongoing import process. Compare "Project to Build a Car Assembly Pipeline." | Yes |
 
-**Distinction Test**: “Does the result have a verifiable output, or does it only name another process without an object?” A bare action noun makes the name incomplete. A finished Artifact, including a mechanism such as a pipeline, makes it complete. Second test: “Does the name have exactly one Method–result pair, or does ‘for’ or ‘in order to’ attach a second one?” If there is a second pair, move it to the work description.
+**Distinction test**: "Does the result have a verifiable output, or is it another process without an object?" A process without an object (a bare noun derived from a verb) → incomplete name. A finished artifact, including a mechanism you build, such as a pipeline → complete name. Second test: "Does the name contain exactly one method–result pair, or does a second pair follow 'for' or 'so that'?" Move the second pair into the work description.
 
-**Typical Confusion**: Mistaking a built mechanism (a pipeline, dashboard, or System that keeps running after you build it) for an ongoing process (importing, accounting, or parsing that names no output). A noun can evoke either, but only the mechanism fits the result slot.
+**Typical confusion**: Confuse a mechanism you build once and then use (a pipeline, dashboard, or system) with an ongoing process (importing, accounting, or reviewing). Both can be expressed as nouns derived from verbs, but only the mechanism belongs in the result slot.
 
-**Why It Matters**: Without the formula, the name either omits the result and names only the activity, or it buries the result after “for.” In both cases, readers cannot readily tell what the work builds.
+**Why it matters**: Without the formula, a name either loses the result and names only the activity, or hides the result after "for" and puts something other than the intended artifact first. Both problems occurred in successive versions of the same name.
 
-**Related Items**:
-- Distinction: D.195 (Problem ≠ Task ≠ Work Formulation ≠ Work). A Work Formulation already includes Method and Work Product as two of its four fields. D.199 shows how to put them together in a single name.
-
-**SoTA**: `current`
-- Revision criterion: A legitimate work item has two equally important results that the one-Method, one-result formula cannot express without losing meaning.
-
----
-
-## [D.200] Low Completion Rate ≠ a Diagnosis of “Too Much Work in Progress” {#d200-low-completion-rate-vs-diagnosed-cause}
-
-**Definition**: A low completion rate or a large pool of work in progress (WIP) shows a symptom, not its cause. The same number is consistent with several causes: inflated in-progress status (items remain in progress even though they are blocked or waiting for a pilot decision), large items that cannot be split, systematic underestimation, or an incorrect definition of done. Applying a WIP limit before distinguishing these causes risks treating the wrong problem.
-
-**Distinction Test**: “Did I measure actual movement, such as cycle time and throughput, over a period before naming the cause? Or did I infer a cause from one aggregate, such as completion rate or pool size?” A diagnosis requires both measuring movement and comparing alternative causes. Measuring movement alone does not rule out alternatives. Without that comparison, the cause remains a hypothesis.
-
-**Typical Confusion**: Reading a low completion rate as obvious proof that the team took on too much work at once, then imposing a WIP limit without checking for status inflation, large unsplit items, low estimates, or a faulty definition of done.
-
-**Why It Matters**: If the underlying cause is status inflation or a faulty definition of done rather than too much parallel work, a WIP limit does not solve the problem. It can hide it: the pool looks smaller, but the cause is still unknown.
-
-**Related Items**:
-- Method: [PD.METHOD.008 Strategizing](../03-methods/PD.METHOD.008-strategizing.md), part 4 of the weekly Session, where you select the week's priority projects and tasks. Apply this Distinction when checking whether the pool is actually too large, before imposing a limit.
-- Example: A 3% completion rate (1 of 34) suggested an oversized pool, but at least four other causes fit the same number.
-- Example with a confirmed cause: In the 16 November 2026 Review, 1 of 34 items was completed, 19 advanced, and 54 hours went into the work. The Review identified large, multi-phase items as the cause by examining actual movement and comparing alternatives, not by counting completions alone.
-- Implication for the weekly plan: Plan a phase with a finished result, not just “make progress on the item.” For long-running, multi-phase work, counting completed items tells you little without also counting completed phases.
+**Related items**:
+- Distinction: D.195 (Problem ≠ Task ≠ Work Formulation ≠ Instance of Work) — a work formulation already includes the method and work product as two of its four fields. D.199 shows how to put those two fields on one line as a name.
 
 **SoTA**: `current`
-- Revision criterion: A counterexample shows that completion rate or WIP alone reliably identifies too much parallel work as the cause, without measuring cycle time or throughput.
+- Revision criterion: A valid case requires two equally important results that the one-method, one-result formula cannot express without losing meaning.
 
 ---
 
-## [D.201] Deviation from a Personal Baseline ≠ Absolute Value {#d201-deviation-vs-absolute-value}
+## [D.200] Low Completion Rate ≠ a Diagnosis of Too Much Work in Progress {#d200-low-completion-rate-vs-diagnosed-cause}
 
-**Definition**: Wearables such as the Oura Ring often report only the deviation from a personal baseline, not the absolute value. Labeling a deviation as an absolute value, such as displaying `temperature_deviation` as “temperature,” misleads the user. If their baseline shifts, for example after a flight, they may read a relative value as an absolute measurement.
+**Definition**: A low completion rate or an apparently large pool of work in progress (WIP) shows a symptom, not a diagnosis. Several causes can produce the same number: items marked "in progress" even though they are blocked or awaiting a practitioner's decision, large indivisible items, systematically low estimates, or a poor definition of done. If you impose a WIP limit without distinguishing these causes, you may address the wrong one.
 
-**Distinction Test**: “Does the device report an absolute value or only a deviation from the user's calculated baseline?” For an absolute value, the metric can name the quantity directly. For a deviation, the metric name must name the deviation, not the corresponding absolute quantity.
+**Distinction test**: "Did I measure how work moved over the period (cycle time and throughput) before naming the cause, or did I infer the cause directly from an aggregate number (completion rate or pool size)?" Measure how the work moves and compare alternative explanations to substantiate the cause. Measuring movement alone does not distinguish the alternatives. Until you compare them, the cause remains a hypothesis, not a diagnosis.
 
-**Typical Confusion**: A display labels a deviation as if it were the measured quantity itself, such as “temperature” instead of “temperature deviation.” This obscures the effect of a shifted baseline after travel or illness. Another mistake is applying a single absolute-magnitude threshold, |Δ|, to deviations in both directions. Increases and decreases can mean different things physiologically. For example, an increase in temperature may indicate inflammation, while a decrease may indicate incomplete recovery.
+**Typical confusion**: Treat a low completion rate as obvious proof that too many items are in progress and reflexively apply a WIP limit. First check for inflated statuses, large items that have not been broken down, low estimates, and a poor definition of done.
 
-**Why It Matters**: A UI or report can mislead users by presenting a relative value as absolute or by applying one threshold to signals that point in opposite directions. Both errors can distort users' Assessment of their state.
+**Why it matters**: Applying a WIP limit blindly can hide the problem. If the real cause is an inflated "in progress" count or a poor definition of done, the limit shrinks the pool on paper without addressing the cause.
 
-**Related Items**:
-- Related Distinction: D.197 (Derived Signal Presented as a Characteristic ≠ Independent Characteristic) says not to present one metric as a second independent characteristic. D.201 says not to present a deviation as the absolute value of the same quantity.
-- External, not a duplicate: `DP.M.503` (PACK-digital-platform, metric normalization contract) defines how the Platform rounds any metric and compares it with a threshold. D.201 addresses the Domain meaning of a particular metric, such as what a deviation in temperature or HRV means for a person.
-- Implications for display: (1) Name the metric after what the device actually measures or reports. (2) Use directional alert thresholds rather than a single absolute-magnitude threshold. (3) Make the threshold configurable and label it as empirical, allowing personal calibration. (4) A normalized score (0–100) and a raw measurement in its original unit give different levels of detail. They are not duplicates.
-
-**SoTA**: `hypothesis`
-- Revision criterion: Implement the display and compare live HRV and temperature deviation readings with the device's own app.
-
----
-
-## [D.202] S1 “Composure” Practicum ≠ S2 “Agency” Practicum — Boundary by Learning Task {#d202-s1-sobrannost-vs-s2-agentnost-practicum-boundary}
-
-**Terminological homonymy:** “S1/S2” here refers to the practicum numbers: Practicum 1, Composure, and Practicum 2, Agency. These labels do not refer to Automatic Attention and Conceptual Attention in [D.061] and [D.111].
-
-**Definition**: The boundary between the S1 Composure practicum and the S2 Agency practicum depends on the learning task: what participants deliberately learn and demonstrate. It does not depend on the project's topic or Domain or on the participant's profession. In S1, the participant establishes a sustainable personal rhythm and follows through on steps in one project they control. In S2, the participant deliberately selects and tests work Methods while managing commitments across several activities. The same practice project, such as a job search, can serve either practicum. Classify it by the Skill the participant deliberately practices, not by the project itself.
-
-**Distinction Test**: “Does the participant practice keeping a sustainable rhythm and bringing one project they control to a result, or do they deliberately select and test work Methods while managing several activities at once?” The first is S1 regardless of the project topic. The second is S2 and can use the same project.
-
-**Typical Confusion**: Classifying a practicum by the practice project's topic or Domain (“The example is a job search, so this must be a career track”) instead of asking which Skill the material deliberately develops and tests.
-
-**Why It Matters**: Without this Distinction, the two practica can use the same material without a clear difference in learning focus. Someone may overestimate S2 Progress when the participant is actually practicing the S1 Skill of keeping a rhythm, or vice versa.
-
-**Related Items**:
-- Related, not a duplicate: [PD.FORM.089](../02-domain-entities/formalizations/PD.FORM.089-learner-rcs.md) §13.5 describes the deliberate cumulative design in which the practicum name differs from its actual diagnostic focus (`cp.wld`/`cp.skl`). That observation compares the name with the diagnostic axis. This Distinction gives a criterion for assigning specific material to one of the two practica.
+**Related items**:
+- Method: [PD.METHOD.008 Strategizing](../03-methods/PD.METHOD.008-strategizing.md), part 4 of the weekly session, where you select priority projects and tasks for the week. Use this distinction to check whether the pool really is too large before imposing a limit.
+- Case: A completion rate of 3% (1 of 34 items) was initially interpreted as an oversized WIP pool. At least four alternative explanations fit the same figure.
+- Case with a confirmed cause: In week W46, 1 of 34 work items closed, 19 moved forward, and the work took 54 hours. Comparing the movement of the work against alternative explanations showed that the items were large and had multiple phases. The closure count alone did not establish the cause.
+- Implication for the weekly plan: Plan a phase that produces a finished result instead of "move the work item forward." For long-running work items with multiple phases, counting closed items tells you little unless you also count closed phases.
 
 **SoTA**: `current`
-- Revision criterion: A third practicum (S3) requires revisiting the two-way boundary, or an actual example cannot be classified unambiguously by its Learning Task.
+- Revision criterion: A counterexample shows that completion rate or WIP alone, without cycle time or throughput measurements, reliably identifies too much simultaneous work as the cause.
+
+---
+
+## [D.201] Deviation from a Personal Baseline ≠ Absolute Measurement {#d201-deviation-vs-absolute-value}
+
+**Definition**: Wearables such as the Oura Ring often only report deviation from a personal baseline, not the absolute value. Labeling `temperature_deviation` as "temperature," for example, misleads users. They may read the deviation as an absolute measurement even when the baseline itself has shifted, such as after a flight.
+
+**Distinction test**: "Does the device provide an absolute measurement, or only the deviation from its estimated baseline for the user?" Absolute measurement → the metric name can name it directly. Deviation → the name must say that it is a deviation, not call it the absolute measurement of the same phenomenon.
+
+**Typical confusion**: Display and read a deviation as the measurement itself (for example, "temperature" instead of "temperature deviation"). This carries a potentially shifted baseline, such as after a flight or illness, into an absolute interpretation. It can also lead to using one threshold for the magnitude |Δ|, even if positive and negative deviations have different physiological meanings. For example, a rise in temperature may indicate inflammation, while a fall may indicate incomplete recovery.
+
+**Why it matters**: An interface or report that confuses relative and absolute values leads users to misread their state. Using one threshold for deviations in opposite directions can also obscure distinct physiological signals.
+
+**Related items**:
+- Related distinction: D.197 (Derived Signal Presented as a Characteristic ≠ Independent Characteristic) explains why one metric should not look like a second, independent characteristic. D.201 explains why a deviation should not look like an absolute measurement.
+- External contract: `DP.M.503` (PACK-digital-platform, metric normalization contract) specifies platform mechanics for rounding and comparing any metric against a threshold. D.201 addresses the domain meaning of a particular indicator, such as what a temperature or HRV deviation means for a person.
+- Display implications: (1) Name the metric for what the device actually measures. (2) Make alert thresholds directional rather than based on absolute magnitude. (3) Keep the exact threshold configurable, label it as empirical, and allow personal calibration. (4) A normalized score (0–100) and a reading in its original unit provide different levels of detail; they are not duplicates.
+
+**SoTA**: `hypothesis`
+- Revision criterion: After implementation, compare HRV and temperature deviation against the device's own app using live data.
+
+---
+
+## [D.202] S1 Composure Practicum ≠ S2 Agency Practicum — the Learning Task Sets the Boundary {#d202-s1-sobrannost-vs-s2-agentnost-practicum-boundary}
+
+**Terminology note:** "S1/S2" here identifies Practicum 1 (Composure) and Practicum 2 (Agency). It does not refer to automatic and conceptual attention as in [D.061] and [D.111]. The labels are the same, but the concepts differ.
+
+**Definition**: The boundary between the S1 Composure practicum and the S2 Agency practicum depends on what participants deliberately practice and what the practicum assesses. It does not depend on the project domain or the participant's profession. In S1, the participant builds a sustainable personal rhythm and completes steps that produce a result in one project they control. In S2, the participant deliberately chooses and tests work methods while managing commitments across several activities. The same practice project, such as a job search, can serve either practicum. What matters is the skill that the participant deliberately practices through it.
+
+**Distinction test**: "Does the participant practice keeping a sustainable rhythm and completing one project they control, or do they deliberately choose and test work methods while managing several activities at once?" The former → S1 material, regardless of the project topic. The latter → S2 material, even if the project is the same.
+
+**Typical confusion**: Classify a practicum by the practice project's topic (for example, "It is a job search, so it belongs in the career track") instead of asking which skill the material helps participants practice and demonstrate.
+
+**Why it matters**: The two practicums can use the same material. If they do not distinguish the learning task, they lose their focus. Participants may receive credit for S2 progress when they are practicing the S1 skill of maintaining a rhythm, or vice versa.
+
+**Related items**:
+- [PD.FORM.089](../02-domain-entities/formalizations/PD.FORM.089-learner-rcs.md) §13.5 describes the difference between a practicum's name and its actual diagnostic focus (`cp.wld`/`cp.skl`) as an intentional part of the cumulative design. That distinction compares the name with the diagnostic axis. D.202 gives a criterion for assigning specific material to one practicum or the other. The two distinctions address different questions.
+
+**SoTA**: `current`
+- Revision criterion: A third practicum (S3) in the same series calls for a new boundary, or actual material yields an ambiguous result when classified by its learning task.
 
 ---
 
 
-## [D.203] Phenomenon ≠ Regularity Rule ≠ Practice Instance {#d203-phenomenon-vs-regularity-vs-practice-instance}
+## [D.203] General Phenomenon ≠ Regularity Rule ≠ Specific Practice Instance {#d203-phenomenon-vs-regularity-vs-practice-instance}
 
-**Definition**: One word often names three levels of the same concept: (1) the phenomenon itself, meaning a deliberate activity of a given kind without specifying frequency or format; (2) the Regularity Rule, meaning a baseline rule about how often or when to do the activity, not the activity itself; and (3) a Practice Instance, meaning a specific technique or format that puts the activity into practice here and now. For example, self-development in general (deliberately doing things differently) ≠ daily development slots (a Regularity Rule that belongs to development hygiene) ≠ the 25+25 slot (a specific core Practice: Own Understanding Before AI Check (25+25)).
+**Definition**: One term often names three different levels of a concept: (1) the general phenomenon, a deliberate activity of a particular type, without specifying its frequency or format; (2) the regularity rule, a hygiene requirement that specifies how often or when the activity happens; and (3) a specific practice instance, the technique or format someone uses here and now. For example: self-development in general (deliberately doing things differently) ≠ the Daily development slot (a regularity rule, part of hygiene) ≠ the 25 + 25 slot (a specific core practice: establish your own understanding first, then use AI).
 
-**Distinction Test**: “Does the statement describe the activity itself, without frequency or format? Does it specify the required frequency or rhythm? Or does it describe a particular way to do the activity?” The first is the phenomenon, the second is regularity, and the third is the specific Practice.
+**Distinction test**: "Does the statement concern the activity itself, without specifying frequency or format? Does it specify the required frequency or rhythm? Or does it name a specific technique or format?" The first → general phenomenon. The second → regularity (hygiene). The third → specific practice.
 
-**Typical Confusion**: Using one word for several levels, such as describing the whole phenomenon as a requirement for frequency (“Self-development means having a slot every day”) or defining it as one technique (“Self-development is 25+25”). Readers cannot tell whether the statement is about the activity itself, its required frequency, or a technique.
+**Typical confusion**: Use one term for several levels. For example, describe the general phenomenon as a hygiene requirement ("Self-development means having a slot every day"), or present one technique as the definition of the entire phenomenon ("Self-development is 25 + 25"). A reviewer can reasonably question either statement because it is unclear whether the claim concerns the activity itself, its required rhythm, or the technique.
 
-**Why It Matters**: Mixing the levels leads to false disagreements and the wrong remedy. If someone cannot keep a rhythm, the issue is regularity. Treating it as a problem with the technique or questioning the entire activity does not address the issue. Keeping the levels separate lets you replace a Practice Instance without changing the Regularity Rule, or discuss regularity without questioning the activity itself.
+**Why it matters**: Confusing the levels creates unnecessary arguments and leads to the wrong response. If the rhythm is hard to maintain, treating the issue as a problem with the technique or with self-development itself sends the diagnosis in the wrong direction. Separate the levels so you can change the specific practice without changing the regularity rule and discuss regularity without questioning the activity itself.
 
-**Related Items**:
-- Related, not a duplicate: [D.142](#d142-self-development-methods-vs-work-culture-elements) (Self-Development Layer ≠ Work Layer) distinguishes two layers of activity, self-development and work, across Mastery, culture, Methods, and Work Products. D.203 distinguishes three abstraction levels within a single layer: phenomenon, regularity, and Practice.
-- Related, not a duplicate: `PD.PRINC.044` (Self-Development as a Hygiene Standard) treats a development slot as a baseline Practice that should not be dropped. That claim concerns level 2, the Regularity Rule. It does not define all three levels.
-- Related, not a duplicate: [D.202](#d202-s1-sobrannost-vs-s2-agentnost-practicum-boundary) distinguishes the practica by Learning Task rather than distinguishing abstraction levels of a term.
+**Related items**:
+- [D.142](#d142-self-development-methods-vs-work-culture-elements) (Self-Development Layer ≠ Work Layer) distinguishes two layers of activity (self-development and work) across four levels (mastery, culture, methods, and work products). D.203 distinguishes three levels of abstraction within one layer (phenomenon, regularity, and practice).
+- `PD.PRINC.044` (Self-Development as a Hygiene Requirement) treats the development slot as a hygiene requirement you cannot omit. That claim belongs to level 2 of this distinction (the regularity rule). It does not define all three levels.
+- [D.202](#d202-s1-sobrannost-vs-s2-agentnost-practicum-boundary) addresses a different question: how the learning task distinguishes practicums, not how one term names different levels of abstraction.
 
 **SoTA**: `hypothesis`
-- Revision criterion: A third example from outside self-development lets you test the three-level boundary independently of this case.
+- Revision criterion: A third example from outside self-development provides an independent test of the boundaries between the three levels.
 
-**Scope**: This is a Domain-specific Distinction illustrated by self-development, not a universal Ontology of activity. The regular development slot and the 25+25 format are examples from the model, not Requirements for everyone.
+**Scope**: This distinction uses self-development as its example. It is not a universal ontology of activities. The regular slot and the 25 + 25 format are elements of the model, not requirements for everyone.
 
 
 ---
 
 
-## [D.204] S0 “Rhythm” Practicum ≠ S1 “Composure” Practicum — Boundary by Object of Work (Task ≠ Project) {#d204-s0-task-vs-s1-project-object-of-work}
+## [D.204] S0 Rhythmicity Practicum ≠ S1 Composure Practicum — the Object of Work Sets the Boundary (Action or Task ≠ Project) {#d204-s0-task-vs-s1-project-object-of-work}
 
-**Terminological homonymy:** “S0/S1” here refers to practicum numbers, not to Automatic Attention or Conceptual Attention in [D.061] and [D.111].
+**Terminology note:** "S0/S1" here identifies two practicums. It does not refer to automatic and conceptual attention as in [D.061] and [D.111].
 
-**Definition**: At entry stage S0, a Marathon without a Mentor, the participant's goal is to get unstuck and establish a rhythm. The Object of Work is an **action item or Task** the participant brings. A **project** becomes the Object of Work at S1, where the participant has a Mentor and a first verifiable result from a personal trial project. The Object of Work scales up with the stage (action item → project → System). Stage materials should use terms that match the current object.
+**Definition**: At the entry stage, S0, the participant brings an **action or task** as their object of work. S0 is a marathon without a mentor, designed to help the participant get unstuck and establish a rhythm. A **project** becomes the object of work at the next stage, S1. That stage has a mentor and a first verifiable result from a personal trial project. The object of work grows with the stage (action → project → system). Use vocabulary that fits the current stage.
 
-**Distinction Test**: “Does the stage provide a Mentor and require a verifiable result for the Object of Work?” No → the Object of Work is an action item or Task. Use those terms in the materials. Yes → the Object of Work is a project.
+**Distinction test**: "Does this stage have a mentor and a verifiable result for the object of work?" No → the object of work is an action or task; use "action" or "task" in the materials. Yes → the object of work is a project.
 
-**Typical Confusion**: Asking an entry-stage participant to bring a project sets the framing too early. The participant is still establishing a rhythm but first has to define and formalize a project, which raises the entry threshold unnecessarily.
+**Typical confusion**: Ask an entry-stage participant to bring a project. A person who is still establishing a rhythm now has to define and structure a project before starting. That makes entry harder than necessary.
 
-**Why It Matters**: Using “project” in S0 materials raises the entry threshold and confuses the S0 Learning Task (establish a rhythm) with the S1 Learning Task (complete one project the participant controls, with a verifiable result; see [D.202]).
+**Why it matters**: Using "project" in S0 materials raises the entry barrier and confuses the S0 learning task (establish a rhythm) with the S1 learning task (bring one project you control to a verifiable result; see [D.202]).
 
-**Condition of applicability:** This applies to a program's entry stage where there is no Mentor and no verifiable result. It is not a rule for all programs.
+**Scope**: Applies to an entry stage with no mentor and no verifiable result. It is not a general rule for all programs.
 
-**Related Items**:
-- [D.202](#d202-s1-sobrannost-vs-s2-agentnost-practicum-boundary) — the adjacent S1/S2 boundary in the same series, based on the Learning Task.
-- The Community of Engineer-Managers pack (not published in English): `MIM.FMT.005` (Marathon), `MIM.M.033` (systematic practice as the primary result of a short program).
+**Related items**:
+- [D.202](#d202-s1-sobrannost-vs-s2-agentnost-practicum-boundary) — an adjacent boundary in the same series, between S1 and S2, based on the learning task
+- The Community of Engineer-Managers pack (not published in English): `MIM.FMT.005` (marathon), `MIM.M.033` (systematic practice as the primary result of a short program)
+- Program documentation: Programs S0/README.md
 
 **SoTA**: `hypothesis`
-- Revision criterion: An action item or Task proves insufficient for some S0 participants, or S0 gains a Mentor.
+- Revision criterion: Participants join S0 for whom an action or task is too small a unit, or S0 adds a mentor.
 
 ---
 
 
-## [D.205] Running a Pipeline ≠ Developing the Pipeline {#d205-work-on-pipeline-vs-pipeline-development}
+## [D.205] Running a Pipeline ≠ Developing a Pipeline {#d205-work-on-pipeline-vs-pipeline-development}
 
-**Definition**: **Running a Pipeline** means producing an output through an established process: closing the week, holding a strategy Session, or producing a plan. **Developing the Pipeline** means changing the process itself, including its steps, Scripts, or checks. Both activities are work of the same kind and may share a name, such as “strategy pipeline,” but they belong to different work items.
+**Definition**: **Running a pipeline** means using an existing process to produce something: close the week, run a strategy session, or produce a plan. **Developing a pipeline** means changing the process itself, including its steps, scripts, or checks. Both are instances of the same kind of work and often share a name ("strategy pipeline"), but they belong under different work products.
 
-**Distinction Test**: “Am I producing an output with the Pipeline, or am I changing the Pipeline itself?” If the Session produces another instance of the output, such as a plan or weekly report, you are running the Pipeline. If it produces a changed step, Script, or check, you are developing the Pipeline.
+**Distinction test**: "Am I using the pipeline to produce something, or am I changing the pipeline itself?" The session produces another instance of the product (a plan or WeekReport) → running the pipeline. The session changes a step, script, or check → developing the pipeline.
 
-**Typical Confusion**: Starting a production Session under the Pipeline development work item because its title mentions the output, as in “Strategy Development Pipeline.” The Registry of concepts and kinds does not distinguish them: both are work. The error occurs when the pilot selects the work item.
+**Typical confusion**: Open a production session under the work product for developing the pipeline because the name includes a word that also names the product ("Strategy Development Pipeline"). The registry of concepts and kinds does not distinguish them: both are instances of work. The mistake occurs when you select the work product.
 
-**Why It Matters**: The wrong association distorts Time Accounting. The time spent producing an output counts as process development, while the production work looks idle. It also makes it tempting to change the Pipeline during a production Session without a separate decision.
+**Why it matters**: A wrong association distorts accounting. You log production time as process development, and the production work product appears idle. It also makes it easier to change the pipeline during a production session without a separate decision.
 
-**Example**: A W45 strategy Session covered week close, the plan, and the monthly framework. The Session was assigned to the Strategy Development Pipeline work, although producing a plan with the existing Pipeline belonged to a different work item. The pilot caught the error during approval on 2 November 2026.
+**Example**: In week W45, the strategy session covered Week Close, the plan, and the outline for the month. It ran under Strategy Development Pipeline, even though producing a plan with the existing pipeline belonged under a separate work product. The practitioner caught the mistake at approval on 2 November 2026.
 
-**Related Items**:
-- Related, not a duplicate: [D.199](#d199-work-name-method-result-vs-method-process) distinguishes a built mechanism from an ongoing process when naming work. D.205 distinguishes which work item a Session belongs to.
-- `PD.METHOD.008` (Strategizing), part 4 of the weekly Session: apply the test when selecting the week's work.
-- Cross-Pack: AS 01A-bounded-context — improvement loop ≠ execution loop, the same Distinction for an agent.
+**Related items**:
+- [D.199](#d199-work-name-method-result-vs-method-process) distinguishes a mechanism you build from an ongoing process in the name of the work. D.205 determines which work product the session belongs under.
+- `PD.METHOD.008` (Strategizing), part 4 of the weekly session: apply the test when selecting the week's tasks.
+- Cross-pack: AS 01A-bounded-context — improvement loop ≠ execution loop (the same distinction for an agent).
 
 **SoTA**: `hypothesis`
-- Revision criterion: A Session shows that producing the output and changing the process are inseparable, because every run changes the process and the test gives no clear answer.
+- Revision criterion: A session unavoidably combines product delivery with process change (every release changes the process), and the test cannot classify it unambiguously.
 
 ---
 
-## [D.206] Assisted Method Application ≠ Mastery {#d206-assisted-run-report-vs-independent-capability}
+## [D.206] Assisted Application of a Method ≠ Mastery {#d206-assisted-run-report-vs-independent-capability}
 
-**Definition**: In **Assisted Method Application**, a person applies a Method to their own situation while a facilitator (a Mentor or an AI agent) guides them through the Steps. The Work Product, such as a written analysis or a decision, is a **report on assisted work**. **Independent Capability** is the ability to apply the Method under specified conditions, including without support. Here, Mastery means capability at any level in PD.CAT.003, not just the highest level. A report documents the work but does not by itself prove capability.
+**Definition**: **Assisted application of a method** means that a person applies a method to their own situation while a facilitator (a mentor or an AI agent) prompts them through the steps. The work product, such as a written analysis or a decision, is an **assisted work report**. **Independent capability** is the ability to apply the method under specified conditions, including without support. Mastery here means capability at any degree in PD.CAT.003, not just the highest. A work report is not the same as capability and does not prove it on its own.
 
-**Distinction Test**: “What does this Work Product show: that someone did the work, or that the person can do it on their own under specified conditions?” If a facilitator helps and no one checks whether the person can repeat the work independently → it is a report on assisted work. If the person applies the Method independently under specified conditions and someone checks the result → it is evidence of Independent Capability at that level.
+**Distinction Test**: “What does this product show: that the person did the work, or that they can do it on their own under the specified conditions?” If a facilitator helped and no one verified an independent repeat → this is an assisted work report. If the person applied the method independently under the specified conditions and someone verified it → this is evidence of independent capability at that degree.
 
-**Typical Confusion**: A Session, course, or Case Review with an AI Mentor produces a good analysis, so its output is described as “a person with new Mastery.” The quality of the report reflects the work they did together. It does not show that the person can repeat it alone.
+**Typical Confusion**: A session, course, or review with an AI mentor produces a good analysis, so people describe its product as “a person with new mastery.” The quality of the report reflects the work they did together. It does not show that the person can do it alone.
 
-**Why It Matters**: Inferring Mastery from Assisted Method Application inflates the assessed level (D.018, PD.CAT.003), leads to a next Step that does not match the person's level, and leaves the product promise untested. The Distinction also exposes a gap: someone needs to check the result, and that Role needs a Role Performer.
+**Why It Matters**: Inferring mastery from assisted application inflates the assessment of the mastery degree (D.018, PD.CAT.003). The next step then targets the wrong level, and no one verifies the product promise. The distinction also exposes a gap: someone must verify the result, and that role needs a role performer.
 
-**Wording Rule**: Describe the output as “application of the Method to one's own situation with support.” State explicitly that this work does not test whether the person can repeat it independently. Do not call the application a “Mastery stage.” PD.CAT.003 defines the Mastery levels (Explanation → Ability → Skill → Mastery), and Assisted Method Application is not one of them.
+**Wording rule**: Describe the product as “assisted application of the method to the person's own situation.” State explicitly that the work does not verify whether the person can repeat it independently. Do not call assisted application a “stage.” PD.CAT.003 defines the mastery degrees (Explanation → Ability → Skill → Mastery), and assisted application is not one of them.
 
-**Example**: On 12 November 2026, a Session description for a Case Review with the Method Library initially named the output as “a person with new Mastery.” An FPF critique led to a correction: “The person applied the Method to their own situation with AI support. This does not yet show that the person can apply the Method again on their own. The Session does not test that.”
+**Example**: On 12 November 2026, the description of a review session with the Method Library initially named its product as “a person with new mastery.” After an FPF critique, the wording changed to: “The person applied the method to their own situation with AI support. … This does not yet show that the person can repeat the method independently. The session does not check that.”
 
 **Related Items**:
-- Clarifies rather than duplicates [D.018](#d018-mastery-level-vs-learning-stage): “Completing a learning stage ≠ Mastery.” D.206 distinguishes a report on assisted work from capability under specified conditions.
-- `PD.CAT.003` — Mastery levels and Assessment for progression between levels.
-- Cross-Pack: the Community of Engineer-Managers pack (not published in English), `01B-distinctions.md` — MIM.D.017 (formative ≠ summative Assessment) and MIM.D.014 (valuing work ≠ valuing titles). Both are related, but neither states this Distinction.
-- Cross-Pack: PACK-digital-platform, `concept-kinds-registry.md`, “Session” row — the Case Review Session output follows this rule. The pilot made this decision on 5 December 2026.
+- Clarification, not a duplicate: [D.018](#d018-mastery-degree-vs-learning-stage) distinguishes “a completed learning stage ≠ mastery”; D.206 distinguishes “an assisted work report ≠ capability under specified conditions.”
+- `PD.CAT.003` — mastery degrees and assessment for progression between them.
+- Cross-pack: the Community of Engineer-Managers pack (not published in English), `01B-distinctions.md` — MIM.D.017 (formative ≠ summative assessment) and MIM.D.014 (valuing work ≠ valuing titles). Both are related, but the pack does not record this distinction.
+- Cross-pack: PACK-digital-platform, `concept-kinds-registry.md`, “session” row — the pilot decided on 5 December 2026 to describe the review session's output using this rule.
 
 **SoTA**: `hypothesis`
-- Revision criterion: Revisit if evidence shows that Assisted Method Application under specified conditions reliably predicts independent application. The report could then count as indirect evidence of capability.
+- Revision criterion: Revisit this distinction if evidence shows that assisted application under specified conditions reliably predicts independent application. The report can then count as indirect evidence of capability.
 
 ---
 
 ## [D.207] What AI Equalizes ≠ What AI Does Not Equalize {#d207-what-ai-equalizes-vs-what-it-does-not}
 
-**Definition**: AI **equalizes** access to resources. It gives people specialist-level explanations without consultants or years of study, speeds up the production of first versions (text drafts, data structures, and routine code), and lowers language and communication barriers. AI **does not equalize** the quality of thinking, the ability to formulate a task from a Problem (D.195), the ability to assess a result, or the judgment people build through Experience. All four remain with the person. AI amplifies what the person brings to the work (D.168).
+**Definition**: AI **equalizes** access to resources: it makes specialist-level explanations available without consultants or years of study, speeds up production of first versions (draft text, data structures, standard code), and lowers language and communication barriers. AI **does not equalize** thinking quality, the ability to formulate a task (turn a problem into a task, D.195), the ability to assess the result, or experience in making judgments. The person still brings all four, and AI amplifies what they bring (D.168).
 
-**Distinction Test**: “Does this gap between two people disappear if both get the same AI?” If it disappears → AI equalizes it (access, speed, language). If it persists or widens → AI does not equalize it (thinking, task formulation, Assessment, judgment built through Experience).
+**Distinction Test**: “Does this gap between two people disappear if they both use the same AI?” If it disappears → AI equalizes it (access, speed, language). If it persists or widens → AI does not equalize it (thinking, task formulation, assessment, experience in making judgments).
 
-**Typical Confusion**: “With AI, everyone is equal now.” This assumes that equal access to a tool produces equal results.
+**Typical Confusion**: “With AI, everyone is equal now.” Equal access to a tool does not mean equal results.
 
-**Why It Matters**: If people assume AI equalizes everything, investing in their own thinking seems unnecessary. This Distinction shows that the advantage shifts from resources to thinking (CAT.001 meme M-078, “The smarter the AI, the less you need to think”).
+**Why It Matters**: If AI seems to equalize everything, improving your own thinking seems unnecessary. This distinction shows that the advantage shifts from resources to thinking (CAT.001 meme M-078, “The smarter the AI, the less you need to think”).
 
 **Related Items**:
 - Distinction: [D.168](#d168-prompt-vs-thought), [D.107](#d107-prosthesis-vs-exoskeleton), [D.195](#d195-problem-task-formulation-work)
-- Method: [PD.METHOD.024](../03-methods/PD.METHOD.024-ai-interaction-mastery.md) — the pilot decided on 11 December 2026 to separate “AI as an equalizer” from Addressing AI.
+- Method: [PD.METHOD.024](../03-methods/PD.METHOD.024-ai-interaction-mastery.md) — the pilot decided on 11 December 2026 to separate “AI as an equalizer” from the Addressing AI card.
 
 **SoTA**: `hypothesis`
-- Basis: The program author's Experience. No empirical evidence confirms the hypothesis.
-- Revision criterion: Revisit if evidence shows that access to the same AI narrows the gap in the quality of results between people who differ in the quality of their thinking.
+- Basis: The program author's experience. No empirical study verifies the claim.
+- Revision criterion: Revisit this distinction if evidence shows that access to the same AI narrows the gap in result quality between people with different levels of thinking quality.
 
-**Original Text**:
+**Original text**:
 
-AI levels the starting positions in several ways. This is not a marketing claim. It is a concrete mechanism.
+AI puts people on a more equal footing in several ways. This is not a marketing claim. It is a concrete mechanism.
 
-**What AI Equalizes**
+**What AI equalizes**
 
-**Access to Knowledge.** Deep expertise in a Domain once required expensive consultants, professional networks, or years of study. AI lowers that barrier: anyone can get a specialist-level explanation.
+**Access to knowledge.** In the past, getting access to deep expertise in a domain required expensive consultants, professional networks, or years of study. AI lowers that barrier: anyone can get a specialist-level explanation.
 
-**Speed of producing Artifacts.** Writing a first draft, structuring data, or generating code for a routine task takes a fraction of the time. A small team can now do work that once required far more resources.
+**Speed of artifact production.** Writing a first draft, structuring data, or generating code for a standard task now takes a fraction of the time. A small team can now do what once took much greater resources.
 
-**Language and communication barriers.** AI makes it easier for people to work in a language other than their own or to work with others whose writing Skills differ from theirs.
+**Language and communication barriers.** AI makes it easier for people to work in a language other than their first or to work together when their writing skills differ.
 
-**What AI Does NOT Equalize**
+**What AI does NOT equalize**
 
-**Quality of thinking.** AI amplifies what is already there. Two people can use the same tool, but if only one applies Systems Thinking, their results can differ sharply. The more powerful the AI, the wider the gap (→ antipattern M-078).
+**Thinking quality.** AI amplifies what is already there. Two people can use the same tool, but the results differ sharply if only one uses systems thinking. The more powerful the AI, the wider this gap (→ antipattern M-078).
 
-**Ability to formulate a task.** Turning a Problem into a task (DP.D.053) is a Skill that AI does not replace. A vague task produces a vague result, regardless of the model.
+**Ability to formulate a task.** Turning a problem into a task (DP.D.053) is a skill that AI does not replace. A vague task produces a vague result, regardless of the model.
 
-**Ability to assess the result.** “AI gave an answer” ≠ “The answer is correct.” The person, not the tool, needs the expertise to assess the result.
+**Ability to assess the result.** “AI gave an answer” ≠ “the answer is correct.” The person, not the tool, brings the expertise needed to assess the result.
 
-**Judgment built through Experience.** A Domain expert develops intuition through thousands of decisions with feedback. AI does not create that Experience. It only speeds up production in areas where the person already has it.
+**Experience in making judgments.** A domain expert builds intuition through thousands of decisions and the feedback those decisions generate. AI does not create that experience. It only speeds up production in areas where the person already has experience.
 
-**Conclusion:** AI equalizes access to resources but shifts the competitive advantage from resources to thinking. Investing in the quality of your thinking matters more in the AI era, not less.
+**Conclusion:** AI equalizes access to resources but shifts the competitive advantage from resources to thinking. In the age of AI, investing in better thinking matters more, not less.
 
 ---
 
-## [D.208] Systems Mastery ≠ Methodological Mastery {#d208-systemic-vs-methodological-mastery}
+## [D.208] Systemic Mastery ≠ Methodological Mastery {#d208-systemic-vs-methodological-mastery}
 
-**Definition**: **Systems Mastery** is the ability to apply Systems Thinking Distinctions to your own tasks, such as distinguishing a Role from its Role Performer or a System from its description. **Methodological Mastery** is the ability to choose a Method that fits the situation, explain the choice, and know the Method's limits.
+**Definition**: **Systemic mastery** is the ability to apply systemic distinctions to your own tasks, such as distinguishing a role from its role performer or a system from its description. **Methodological mastery** is the ability to choose a method that fits the situation, explain the choice, and recognize the method's limits.
 
-**Distinction Test**: “Does the check test whether the person can apply a Distinction to a task, or whether they can choose a Method and explain its limits?” These are different capabilities. Success in one does not prove the other.
+**Distinction Test**: “What does the assessment check: whether the person can apply a distinction to a task, or whether they can choose a method and explain its limits?” These are different capabilities. Success in one does not prove the other.
 
-**Typical Confusion**: “I know Systems Thinking, so I know how to choose a Method.” Applying Distinctions to a task does not tell you when a Method will fail.
+**Typical Confusion**: “I am good at systems thinking, so I can choose the right method.” Applying distinctions to a task does not tell you when a method fails.
 
-**Why It Matters**: Train and assess the two kinds of Mastery separately. Otherwise, the ability to apply Systems Thinking Distinctions can hide an inability to choose a suitable Method.
+**Why It Matters**: Train and assess the two kinds of mastery separately. Otherwise, a person's ability to apply systemic distinctions can hide an inability to choose a suitable method.
 
 **Related Items**:
-- [D.194](#d194-thinking-vs-applied-mastery-work-product) — thinking Mastery and applied Mastery differ by the kind of Work Product. This Distinction separates two capabilities involved in working with Methods.
-- PD.FORM.041 — levels at which Problems originate; PD.FORM.139 — matrix of who exercises Mastery and in what mode. Both formalizations define different axes.
+- [D.194](#d194-thinking-vs-applied-mastery-work-product) — distinguishes thinking mastery from applied mastery by the kind of work product. This entry distinguishes two capabilities involved in working with methods.
+- PD.FORM.041 — levels at which problems originate; PD.FORM.139 — matrix of the subject and mode of mastery. Both use different axes.
 
 **SoTA**: `hypothesis`
+
+## [D.209] What the Text Shows ≠ What You Infer About the Author's Work and Mastery {#d209-observed-text-vs-author-work-mastery}
+
+**Definition**: **What the text shows** includes concepts, relationships, and possible conflations that you can point to in a quotation. **An inference about the author's work and mastery** is a claim about how the person reached the result or what they can do consistently. Claims that the person dictated or used Thinking by Speaking are inferences about their work, not properties you can read from a single final text.
+
+**Distinction Test**: “Can you support the claim with a quotation from the text without assuming anything about the author's process?” If yes, it is an observation. If the claim is about how the work proceeded, how consistently the person works a certain way, or what they have mastered, you need more evidence: further observations, a series of statements or edits, or an independent application in a new situation.
+
+**Typical Confusion**: A polished text leads the observer to infer dictation, while a contradiction or self-correction leads them to infer thinking. The text shows the result as worded but does not prove how the author produced it. One episode does not prove a lasting ability.
+
+**Why It Matters**: The observer substitutes judgment for observation ([D.008](#d008-observation-vs-judgment)) and draws an unsupported conclusion about the person. When reviewing verbalization, you can offer an observation, quote the text, and ask a clarifying question. Assessing the person's stage is a separate task.
+
+**Related Items**:
+- [PD.METHOD.005](../03-methods/PD.METHOD.005-thinking-by-speaking.md) — the practice whose review this example concerns.
+- [PD.SOTA.013](../06-sota/PD.SOTA.013-verbalization-explanation-vs-think-aloud.md) — limits on applying findings from research on verbalization and explanation.
+- [D.206](#d206-assisted-run-report-vs-independent-capability) — one instance of assisted work does not prove independent capability.
+
+**SoTA**: `current`

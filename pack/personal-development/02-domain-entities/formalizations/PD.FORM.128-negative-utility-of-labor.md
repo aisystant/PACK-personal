@@ -6,8 +6,8 @@ related:
   uses: []
 status: draft
 subtype: formalization
-summary: 'Economic theory of behavior: explaining procrastination with a "benefit
-  vs. cost" equation'
+summary: 'Behavioral economics: explaining procrastination with a gain-versus-cost
+  equation'
 type: domain-entity
 ---
 
@@ -15,7 +15,7 @@ type: domain-entity
 
 ## 1. Definition
 
-Disutility of Labor is an economic principle that explains procrastination: people prefer leisure to work when the benefit of taking action seems too small to justify the cost. It is neither laziness nor a lack of motivation. Parent concept: U.Episteme.
+The disutility of labor is an economic principle that explains procrastination: people prefer leisure to work when the gain from taking action seems too small. ≠ laziness, ≠ lack of motivation. Parent concept: U.Episteme.
 
 ## 2. Related Documents
 

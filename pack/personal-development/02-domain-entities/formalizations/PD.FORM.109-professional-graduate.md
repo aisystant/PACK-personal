@@ -30,13 +30,13 @@ schema_version: 1
 source: PD.FORM.093, PD.FORM.107
 status: draft
 subtype: formalization
-summary: 'Catalog of Master-Graduate Characteristics for the Professional Development
-  Program at the Master qualification level (ShSM Level 6). It describes eight observable
-  characteristics of the Professional at graduation, with target baseline indices,
-  data sources, and links to the Masterpiece (MIM.WP.002) and Residency (MIM.FMT.003).
-  Graduation requires passing two gates: meeting the metrics and presenting a Masterpiece,
-  then passing the formal defense. This catalog is the counterpart to PD.FORM.093
-  for the Professional role.'
+summary: '"Catalog of Master-Graduate Characteristics for Work Development (RR) at
+  the Master qualification degree (School of Systems Management, ShSM, degree 6).
+  It describes eight observable characteristics of the Professional at graduation,
+  with target baseline indices, data sources, and links to the masterpiece (MIM.WP.002)
+  and residency (MIM.FMT.003). Graduation requires passing two gates: meeting the
+  metric targets, including presenting a masterpiece, and successfully defending it.
+  This catalog is the counterpart to PD.FORM.093 for the Professional role."'
 type: domain-entity
 valid_from: 2026-05-18
 ---
@@ -45,133 +45,133 @@ valid_from: 2026-05-18
 
 ## 1. Purpose
 
-**Problem:** The Professional Development Program awards the Master qualification (ShSM Level 6). At graduation, the Mentor needs to answer: “Is this person ready to graduate as a Master?” Without clear criteria, the answer is subjective.
+**Problem:** The Work Development (RR) program awards the Master qualification (degree 6 on the School of Systems Management (ShSM) scale). For each graduation decision, the mentor must answer: “Is this person ready to graduate from RR as a Master?” Without explicit criteria, the answer is subjective.
 
 **Solution:** A catalog of eight characteristics with target baselines and two graduation gates.
 
 **Three functions of the catalog:**
 
-1. **Graduation standard.** Each characteristic has a target baseline index for the Master qualification level.
-2. **Intervention routing for the Tailor.** When a characteristic falls below its target, the Tailor selects an intervention from the six Professional Development Program guides.
-3. **Measurement Architecture.** The catalog specifies data sources: events, Artifacts, and Case Reviews.
+1. **Graduation standard.** Each characteristic has a target baseline index for the Master qualification degree.
+2. **Intervention routing for the Tailor.** When a characteristic falls below its target, the Tailor selects an intervention from the six RR guides.
+3. **Measurement architecture.** The catalog identifies data sources: events, artifacts, and reviews.
 
-**Distinction from FORM.093 (for the Personal Development Program):**
-- FORM.093 describes the characteristics of a Proactive Learner at entry to the Professional Development Program.
-- FORM.109 describes the characteristics of a Master at graduation from the Professional Development Program, before entering the Research Development Program or continuing in the Professional role.
+**Distinction from FORM.093 for Personal Development (LR):**
+- FORM.093 describes the Proactive Learner at the end of LR, ready to enter RR.
+- FORM.109 describes the Master at the end of RR, ready to enter Research Development (IR) or continue developing in the Professional role.
 
 ---
 
-## 2. Catalog Principle
+## 2. Catalog principle
 
-All eight characteristics **are observable from the outside** (Object ≠ Description, FPF A.7). Do not confuse them with levers: FORM.108 RCS describes levers, while FORM.109 describes outcomes.
+All eight characteristics are **externally observable** (Object ≠ Description, FPF A.7). Do not confuse them with levers: RCS in FORM.108 describes levers, while FORM.109 describes characteristics at graduation.
 
-| Characteristic | Category | Target baseline for the Master qualification level |
+| Characteristic | Category | Target baseline for the Master qualification degree |
 |---|---|---|
-| 1. **Masterpiece presented** | gate (binary) | yes |
-| 2. **Applied Mastery in the Domain** | gate | ≥4 |
-| 3. **Team uses engineering Methods** | gate | ≥4 |
-| 4. **Work culture changes** | gate | ≥4 |
-| 5. **Mentoring beginners** | gate | ≥1 Intellectual learner passes their own defense |
-| 6. **Systems Thinking** | supporting | ≥4 |
-| 7. **Company-scale capability** | supporting | ≥4 |
-| 8. **Practice regularity** | supporting | ≥3 |
+| 1. **Presents a masterpiece** | gate (binary) | yes |
+| 2. **Applied mastery in the domain** | gate | ≥4 |
+| 3. **Team uses engineering methods** | gate | ≥4 |
+| 4. **Changes own work culture** | gate | ≥4 |
+| 5. **Mentors beginners** | gate | ≥1 learner in the Intellectual role has passed their own defense |
+| 6. **Systems thinking** | supporting | ≥4 |
+| 7. **Operates at company scale** | supporting | ≥4 |
+| 8. **Practices regularly** | supporting | ≥3 |
 
 **Categories:**
-- **gate (five characteristics: 1–5)** — required for the Master qualification
-- **supporting (three characteristics: 6–8)** — desirable; a shortfall calls for a support plan, not a rejection
+- **gate (5 characteristics: 1–5)** — required for the Master qualification.
+- **supporting (3 characteristics: 6–8)** — desirable. A shortfall calls for a support plan, not a refusal.
 
 ---
 
-## 3. Characteristic Cards
+## 3. Characteristic cards
 
-### 3.1. Masterpiece presented (gate, binary)
+### 3.1. Presents a masterpiece (gate, binary)
 
-**Definition.** An Artifact of exceptional quality (MIM.WP.002) that demonstrates Mastery in a real task. Completing the Residency is not enough. The candidate **presents a specific Artifact** that the council accepts through a collective review.
+**Definition.** The candidate presents an artifact of exceptional quality (MIM.WP.002) that demonstrates mastery on a real task. Completing a residency is not enough. The candidate **presents a specific artifact**, and a panel accepts it.
 
-**Observable evidence:**
-- The Artifact physically exists and can be handed over or shown.
-- The Methodological Council of the Community of Engineer-Managers accepts the Artifact through a collective Case Review.
-- The Artifact is a **product** delivered to the Supersystem, not just a Work Product (D.160).
+**What to observe:**
+- The artifact exists and can be handed over or shown.
+- The Methods Council of the Community of Engineer-Managers accepts the artifact after a panel review.
+- The artifact is a **product** delivered to the supersystem, not just a work product (D.160).
 
-**Data source:** The registered Artifact (MIM.WP.002) and the minutes of the council's Case Review.
+**Data source:** The artifact registered under MIM.WP.002 and the record of the Methods Council review.
 
-### 3.2. Applied Mastery in the Domain (gate, ≥4)
+### 3.2. Applied mastery in the domain (gate, ≥4)
 
-**Definition.** The ability to produce Work Products in a specific Domain at a predictable level of quality and speed.
+**Definition.** The candidate can produce work products in a specific domain at a predictable level of quality and pace.
 
-| Idx | Indicator |
+| Idx | Observable indicator |
 |---|---|
-| 1 | Selects a Domain but has not mastered its Methods. |
-| 2 | Applies Methods to routine tasks with guidance. |
-| 3 | Applies SoTA to familiar tasks. The draft Pack covers ≥10 concepts. |
-| 4 | Masters SoTA and consistently completes ≥3 Work Products per month. The Pack passes peer review. |
-| 5 | Creates new Methods in the Domain and influences SoTA. |
+| 1 | Selects a domain but has not mastered its methods. |
+| 2 | Applies methods to routine tasks with guidance. |
+| 3 | Applies state-of-the-art (SoTA) methods to familiar tasks and has a draft pack with ≥10 concepts. |
+| 4 | Has mastered SoTA methods, consistently completes ≥3 work products per month, and has a peer-reviewed pack. |
+| 5 | Creates new methods in the domain and advances the state of the art. |
 
-**Data source:** Work Product completion rate (WP-context), Pack metrics (peer review status), and Git activity across projects.
+**Data source:** Work product completion rate (WP context), pack metrics (peer review status), and Git activity across projects.
 
-### 3.3. Team uses engineering Methods (gate, ≥4)
+### 3.3. Team uses engineering methods (gate, ≥4)
 
-**Definition.** A team of around 10 people or more uses engineering Methods in its daily work: working rationally, applying Systems Thinking, and separating work Roles.
+**Definition.** A team of up to 10 or more people uses engineering methods in its daily work. These include rational work practices, systems thinking, and a clear division of roles.
 
-| Idx | Indicator |
+| Idx | Observable indicator |
 |---|---|
-| 1 | The team formally exists but does not use the Methods. |
-| 2 | The team uses one or two Methods occasionally. |
-| 3 | The team uses ≥3 Methods regularly and has observable rituals. |
-| 4 | The team follows an engineering process and shows visible productivity gains. |
-| 5 | The team sets an example for others in the company. Its members become Mentors. |
+| 1 | The team formally exists but does not use the methods. |
+| 2 | The team uses 1–2 methods occasionally. |
+| 3 | The team uses ≥3 methods regularly and has observable rituals. |
+| 4 | The team follows an engineering process and shows measurable gains in productivity. |
+| 5 | The team sets an example for others in the company, and its members mentor others. |
 
-**Data source:** Interviews with team members and analysis of team Artifacts, including plans, Retrospectives, and rituals.
+**Data source:** Interviews with team members and analysis of team artifacts, including plans, retrospectives, and rituals.
 
-### 3.4. Work culture changes (gate, ≥4)
+### 3.4. Changes own work culture (gate, ≥4)
 
-**Definition.** An observable change in how the candidate works compared with how they worked before the Professional Development Program.
+**Definition.** The candidate's work culture shows a visible change from before the RR program.
 
-| Idx | Indicator |
+| Idx | Observable indicator |
 |---|---|
-| 1 | No visible change. |
-| 2 | One or two new habits emerge but do not stick. |
-| 3 | Observable rituals and Artifacts persist for ≥3 months. |
-| 4 | The culture changes systemically across work rhythm, Methods, Artifacts, and mentoring. |
-| 5 | The changes hold under stress and spread to others. |
+| 1 | Shows no visible change. |
+| 2 | Has 1–2 new habits but does not sustain them consistently. |
+| 3 | Maintains visible rituals and artifacts for ≥3 months. |
+| 4 | Changes work culture systemically: rhythm, methods, artifacts, and mentoring. |
+| 5 | Sustains the changes under stress and passes them on to others. |
 
 **Data source:** Before-and-after documentation and testimony from people close to the candidate (D.163: culture is externally observable).
 
-### 3.5. Mentoring beginners (gate, binary)
+### 3.5. Mentors beginners (gate, binary)
 
-**Definition.** At least one Intellectual learner passes their own defense at the Specialist or Strategist level on the ShSM Qualification Scale under the Master's mentorship.
+**Definition.** At least one learner in the Intellectual role passes their own defense for the ShSM Specialist or Strategist qualification degree under the Master's mentorship.
 
-**Data source:** Case Review records and minutes of the learners' defenses.
+**Data source:** Review records and the learners' defense records.
 
-### 3.6. Systems Thinking (supporting, ≥4)
+### 3.6. Systems thinking (supporting, ≥4)
 
-**Definition.** The M4 lever (FORM.094) reaches the Skill level: the candidate automatically applies a systems approach to Case Reviews.
+**Definition.** The M4 lever (FORM.094) is at the skill level: the candidate applies systems analysis automatically.
 
-### 3.7. Company-scale capability (supporting, ≥4)
+### 3.7. Operates at company scale (supporting, ≥4)
 
-**Definition.** The ability to act at company scale (approximately 100–1,000 people), not just at team scale.
+**Definition.** The candidate can act across a company of about 100–1,000 people, not just within a team.
 
-| Idx | Indicator |
+| Idx | Observable indicator |
 |---|---|
 | 1 | Acts only within their own team. |
 | 2 | Occasionally initiates cross-team projects. |
-| 3 | Regularly influences adjacent teams. |
+| 3 | Regularly influences related teams. |
 | 4 | Initiates company-wide organizational development projects. |
-| 5 | Gains company-wide recognition as an organizational development expert. |
+| 5 | Gains recognition across the company as an organizational development expert. |
 
 **Data source:** A log of the projects the candidate initiates and the scale of each project.
 
-### 3.8. Practice regularity (supporting, ≥3)
+### 3.8. Practices regularly (supporting, ≥3)
 
-**Definition.** Maintaining a steady work rhythm with the Methods the candidate has mastered after earning the qualification. This relates to MIM.R.004: “If you do not practice, you are not a Master.”
+**Definition.** The graduate maintains a steady rhythm of work using the methods they master, even after earning the qualification. This reflects MIM.R.004: “If you do not practice, you are not a master.”
 
-**Data source:** WakaTime / Activity Hub data for the 12 months after the defense, and evidence that work continues to produce Artifacts.
+**Data source:** WakaTime or Activity Hub data for the 12 months after the defense, and evidence of consistent production of artifacts.
 
-**Why the baseline is lower:** At the Master qualification level, the team and its culture sustain regular Practice. Individual regularity matters but does not block qualification, so the target is ≥3 rather than ≥4.
+**Why the target is lower:** The baseline is ≥3, not ≥4. At the Master qualification degree, the team and its culture sustain regular practice. Individual regularity matters but does not block graduation.
 
 ---
 
-## 4. Two Graduation Gates for the Master Qualification
+## 4. Two graduation gates for RR (Master)
 
 ```
 metric_gate_master = (
@@ -193,52 +193,48 @@ formal_defense_gate = (
 master_ready = metric_gate_master AND formal_defense_gate
 ```
 
-**Qualification validity:** Three years. Renew the qualification through another Case Review. If you do not practice, you are not a Master (MIM.R.004).
+**Qualification validity:** Three years. The graduate renews the qualification through another review. If you do not practice, you are not a master (MIM.R.004).
 
 ---
 
-## 5. Intervention Routing (for the Tailor)
+## 5. Intervention routing for the Tailor
 
 | Characteristic below target | Main intervention |
 |---|---|
-| Applied Mastery | Deepen understanding of SoTA in the Domain and arrange a Pack peer review. |
-| Team uses engineering Methods | Use Professional Development Program Guides 5 and 6 (Personal Engineering and Systems Management) and coach the team. |
-| Work culture | Embed Methods in daily life (METHOD.034) and establish an Epistemic Rhythm. |
-| Mentoring | Find an Intellectual learner to mentor and hold regular Case Reviews. |
-| Systems Thinking | Return to Guide 2 (Systems Thinking) and consult the Intellectual RCS in FORM.108. |
-| Company-scale capability | Initiate cross-team projects and find an external Mentor who works at company scale. |
-| Practice regularity | Maintain the Hygiene Minimum of Development from the Personal Development Program and invest time on a regular schedule. |
+| Applied mastery | Study the domain's SoTA methods in more depth and get the pack peer-reviewed. |
+| Team uses engineering methods | Use RR Guides 5 and 6 (Personality Engineering and Systems Management) and coach the team. |
+| Work culture | Ground the methods in daily life (METHOD.034) and establish an epistemic rhythm. |
+| Mentoring | Find a learner in the Intellectual role and hold regular reviews. |
+| Systems thinking | Revisit Guide 2 (Systems Thinking) and the Intellectual RCS in FORM.108. |
+| Company scale | Start cross-team projects and find an external mentor with company-wide experience. |
+| Regular practice | Maintain the Hygiene Minimum of Development from LR and invest time on a regular schedule. |
 
 ---
 
-## 6. Related Formalizations
+## 6. Related formalizations
 
-- [PD.FORM.093 Personal Development Program Graduate Characteristics](PD.FORM.093-graduate-characteristics-catalog.md) — the model for this Professional Development Program counterpart
-- [PD.FORM.105 ShSM Qualification Scale: Eight Levels of Creator Mastery](PD.FORM.105-msh-qualifications.md) — the position of Master on the scale
-- [PD.FORM.106 Worker Development Program Qualification Levels](PD.FORM.106-worker-stages.md) — Master as the program's graduation qualification
-- [PD.FORM.107 Worker Development Qualification-Level × Direction Normative Matrix](PD.FORM.107-worker-stage-matrix.md) — standards for the five qualification levels
-- [PD.FORM.108 Intellectual RCS: Diagnostic Slices of Thinking Mastery](PD.FORM.108-intellectual-rcs.md) — diagnostic slices
-- [PD.ROLE.003 Professional](../roles/PD.ROLE.003-professional.md) — the graduate's Role
+- [PD.FORM.093 LR Graduate Characteristics](PD.FORM.093-graduate-characteristics-catalog.md) — the model for this RR catalog
+- [PD.FORM.105 ShSM Qualification Scale](PD.FORM.105-msh-qualifications.md) — the Master's place on the scale
+- [PD.FORM.106 RR Stages](PD.FORM.106-worker-stages.md) — Master as the program's graduation qualification
+- [PD.FORM.107 RR Normative Matrix](PD.FORM.107-worker-stage-matrix.md) — standards for five qualification degrees
+- [PD.FORM.108 Intellectual RCS](PD.FORM.108-intellectual-rcs.md) — diagnostic slices
+- [PD.ROLE.003 Professional](../roles/PD.ROLE.003-professional.md) — the graduate's role
 
-### External References
-- MIM.R.004 Master — functional Role
+### External references
+- MIM.R.004 Master — a functional role
 - MIM.WP.002 Masterpiece
 - MIM.FMT.003 Residency
-- MIM.M.004 Qualification Framework: Three Scales
+- MIM.M.004 Three-Axis Framework
 
 ---
 
-## 7. Open Questions
+## 7. Open questions
 
-1. **Calibrating gate strictness.** Requiring all five gate characteristics and all three supporting characteristics gives a rough passing probability of 5% over a standard Professional Development Program cycle. If this is too strict and most participants stall at the Practitioner level, lower the supporting thresholds to ≥2.
+1. **Calibrating gate strictness.** Requiring all five gate characteristics and all three supporting characteristics gives an estimated pass rate of about 5% in a standard RR cycle. If this is too strict and most participants stall at the Practitioner qualification degree, lower the supporting thresholds to ≥2.
 
-2. **Renewing the qualification every three years.** What does renewal measure? The same characteristics or a subset? The renewal procedure needs its own formalization.
+2. **Renewing the qualification every three years.** What does the renewal review measure? Does it cover all the same characteristics or only some of them? The renewal procedure needs its own formalization.
 
-3. **Defining “company” in characteristic 3.7.** In small companies of 10–30 people, company scale and team scale can be equivalent. The measure needs to account for organization size.
+3. **Defining company scale** in characteristic 3.7. In small companies of 10–30 people, company scale and team scale are equivalent in headcount. Normalize the measure by organization size.
 
-4. **Relating the Masterpiece to the Domain.** What qualifies as a Masterpiece in work that spans Domains, such as organizational development? MIM.WP.002 gives a general definition but does not specify Domain-specific criteria.
-
----
-
-*Created: 18 May 2026 | Catalog of Master-Graduate Characteristics (Professional Development Program counterpart to PD.FORM.093)*
+4. **Relating the masterpiece to its domain.** What counts as a masterpiece in cross-domain work such as organizational development? MIM.WP.002 gives a general definition but does not specify how it applies in particular domains.
 

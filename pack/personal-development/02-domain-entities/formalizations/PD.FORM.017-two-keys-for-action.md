@@ -8,8 +8,8 @@ related:
   - PD.D.049
 status: active
 subtype: formalization
-summary: 'Formalization of the two keys for human action: the Environment (external
-  context) and the internal state (Dissatisfaction, motivation, and intentions)'
+summary: 'Formalizes two keys for human action: environment (external context) + internal
+  state (dissatisfactions, motivation, intentions)'
 type: domain-entity
 ---
 
@@ -17,44 +17,44 @@ type: domain-entity
 
 ## 1. Definition
 
-For an agent to act meaningfully, two factors must align: external conditions (the Environment) and internal factors (Dissatisfaction, motivation, intentions, Emotions, and Feelings). Neither key is sufficient on its own.
+For an agent to act, two factors must align: external conditions (environment) and internal factors (dissatisfactions, motivation, intentions, emotions, and feelings). Neither key alone is enough for meaningful action.
 
 ## 2. Two Keys
 
 | Key | What It Includes | Analogy | Role |
 |------|-----------|----------|------|
-| **Key 1: Environment** | Physical space, social surroundings, deadlines, and other people's expectations | A Prompt for the agent | Sets the boundaries and context and provides the initial push to act |
-| **Key 2: Internal State** | Dissatisfaction, motivation, intentions, Emotions, and Feelings | An internal engine | Determines the direction, intensity, and purpose of the action |
+| **Key 1: Environment** | Physical space, social surroundings, deadlines, and other people's expectations | A "prompt" for the agent | Sets the boundaries and context and gives the first push to act |
+| **Key 2: Internal State** | Dissatisfactions, motivation, intentions, emotions, and feelings | An internal "engine" | Determines the direction, intensity, and meaning of the action |
 
 ## 3. From Motivation to Action
 
 ```
 Dissatisfaction → Motivation → Intention → Action
        ↑                                      ↑
-Worldview                               Environment
-(mental model)                           (context)
+  View of the world                      Environment
+  (worldview)                            (context)
 ```
 
-- **Dissatisfaction** signals a gap between the current and desired states.
-- **Motivation** is the energy associated with the principle of minimizing free energy (Active Inference).
-- **Intention** is a deliberate strategy that connects motives to actions. The agent uses its intelligence to form an intention by selecting Methods and resources.
-- **Action** can be deliberate or automatic, as when acting out of habit.
+- **Dissatisfaction** — signals a gap between the current and desired states
+- **Motivation** — energy associated with the principle of minimizing free energy (Active Inference)
+- **Intention** — a deliberate strategy that bridges motives and actions; intelligence shapes it by selecting methods and resources
+- **Action** — can be deliberate or automatic, as with a habit
 
 ## 4. How Human Agents Differ from AI
 
 | Aspect | Human | AI |
 |--------|---------|-----|
-| Key 1 (Environment) | Gathers context independently through multimodal attention | Receives a Prompt from the user |
-| Key 2 (Internal State) | Experiences Dissatisfaction, motivation, and intentions at multiple levels | Does not typically exhibit these factors today |
-| Multi-Level Optimization | Accounts for interests at different System levels (organism, family, organization, and society) | Optimizes within a single context |
-| Action Under Pressure | Works poorly: pressure suppresses internal factors and leaves negative impressions | Not applicable |
+| Key 1 (environment) | Gathers context independently through multimodal attention | Receives a prompt from the user |
+| Key 2 (internal state) | Has dissatisfactions, motivation, and intentions at multiple levels | Does not typically have these yet |
+| Multilevel optimization | Considers interests at different system levels (organism, family, organization, society) | Optimizes within one context |
+| Acting under pressure | Acts less effectively: pressure suppresses internal factors and leaves negative impressions | Not applicable |
 
 ## 5. Key Rules
 
-- The Environment provides only the initial push. It does not determine how the action plays out.
-- To act deliberately more often, build a habit of pausing to direct your attention in the moment.
-- Which sources of Dissatisfaction take priority depends on the person's worldview, personal caliber, and agency.
-- The greater a person's intelligence and the wider their range of applied Methods, the better they can analyze the situation and choose the best solution.
+- The environment gives only the first push to act. It does not determine how the action is carried through.
+- To act deliberately more often, make a habit of taking a "pause moment" to direct your attention in the moment.
+- Which dissatisfactions take priority depends on how you see the world: your worldview, personal caliber, and agency.
+- The greater your intelligence and the wider your range of applied methods, the better you can assess the situation and choose the best course of action.
 
 ## 6. Related Documents
 

@@ -19,10 +19,10 @@ related:
 status: draft
 summary: 'Catalog of seven Internal Markers of Intellectual Development: clarity,
   cognitive resilience, calibrated confidence, sense of mismatch, ease of switching
-  abstraction levels, sense of the scale of one''s own ignorance, and curiosity as
-  a baseline. These markers provide a third measurement lens alongside auto-collected
-  events and Work Products in PD.FORM.093. Only the person can observe them directly,
-  and they do not duplicate graduate characteristics.'
+  between levels of abstraction, sense of the scale of one''s own ignorance, and curiosity
+  as a baseline. These markers provide a third measurement perspective alongside the
+  automatically collected events and work products in PD.FORM.093. Only the person
+  experiencing them can observe them, and they do not duplicate graduate characteristics.'
 type: domain-entity
 updated: 2026-08-25
 valid_from: 2026-05-11
@@ -32,235 +32,235 @@ valid_from: 2026-05-11
 
 ## 1. Purpose
 
-This catalog records **seven indicators that only the person can observe directly**. They help the person tell whether their thinking is actually changing and complement the two established measurement modes:
+This catalog defines **seven indicators that only the person experiencing them can observe**. They help the person tell whether their thinking is actually changing. They complement two established measurement modes:
 
-| Mode | What it measures | Where it is formalized |
+| Measurement mode | What it measures | Where it is formalized |
 |---|---|---|
-| Auto-collected events | Externally observable behavior (work slots, commits, Exocortex activity) | PD.FORM.093 §5 formulas |
-| Work Products | Peer-reviewed Artifacts | PD.FORM.093 §3.2 #5 “Ability to Produce” |
-| **Internal Markers (this document)** | What thinking feels like to the person | PD.FORM.099 |
+| Automatically collected events | Externally observable behavior (slots, commits, exocortex activity) | PD.FORM.093 §5, formulas |
+| Work products | Peer-reviewed artifacts | PD.FORM.093 §3.2 #5, “capacity to produce” |
+| **Internal markers (this document)** | How thinking feels to the person doing it | PD.FORM.099 |
 
-**Important: a marker is not a characteristic.** A graduate characteristic (PD.FORM.093 §3.2) is an externally observable property. A marker is an internal indicator. A person can meet the metrics for the PD.FORM.093 gate without having calibrated markers. This happens when the person optimizes for the questionnaire (Goodhart's law). The markers do not replace the metrics. They **help protect the graduation gate against Goodhart's law**.
+**Important: a marker is not a characteristic.** A graduate characteristic (PD.FORM.093 §3.2) is a property that others can observe. A marker is an indicator that the person observes from within. A person can meet the PD.FORM.093 gate metrics without showing calibrated markers. This can happen when the person optimizes for the questionnaire (Goodhart's law). Markers do not replace metrics. They **protect the graduation gate against Goodhart's law**.
 
 ---
 
-## 2. Key Distinctions
+## 2. Key distinctions
 
-### 2.1 A marker is not a goal (A.7 Strict Distinction)
+### 2.1 Marker ≠ target (A.7 Strict Distinction)
 
-Markers are **state indicators**, not targets for action. If a person aims for the feeling of clarity itself, they quickly find a shortcut: simplify their view of the world until everything seems clear. That simulates the marker rather than producing it.
+Markers are **state indicators**, not goals. If a person aims for a “feeling of clarity” in its own right, they can take a shortcut: simplify their view of the world until everything seems to “make sense.” This mimics clarity; it does not indicate it.
 
-**What to aim for instead:** develop intellectual capacity by working on the characteristics (PD.FORM.093) and using the levers (PD.FORM.089). Markers emerge as a **side effect of the work**. Use them for Verification, not as an objective function.
+**Recommended approach:** use the characteristics (PD.FORM.093) and levers (PD.FORM.089) to guide intellectual development. Markers emerge as **a by-product of the work**. Use them for verification, not as an objective function.
 
-### 2.2 Calibrated is not the same as illusory (B.3 F-G-R)
+### 2.2 Calibrated ≠ illusory (B.3 F-G-R)
 
-Each marker can take three forms on the FPF B.3 scale:
+Each marker has three forms on the FPF B.3 scale:
 
-| Level | Marker | Source |
+| Level | Marker | Basis |
 |---|---|---|
-| **F (Fact)** | A completed Artifact and real-world feedback confirm it | The person completes and checks the work |
-| **G (Guess)** | It comes from theoretical analysis without a test in practice | The person learns the theory but does not apply it |
-| **R (Rumor)** | It comes from content consumption, simplification, or self-persuasion | “I feel this way because it is easier to think this way” |
+| **F (Fact)** | An artifact and real-world feedback confirm the marker | The person completes and checks the work |
+| **G (Guess)** | The marker comes from theoretical analysis without a check in practice | The person understands the theory but does not apply it |
+| **R (Rumor)** | The marker comes from consuming content, oversimplifying, or convincing oneself | “I feel this way because it is easier to think this way” |
 
-**Double criterion for downgrading F→G:** if Calibrated Confidence is at F but the person stops noticing new mismatches (see marker #4), downgrade it to G. A stable state with no new mismatches indicates illusory clarity.
+**Dual criterion for downgrading from F to G:** if the confidence marker is present at F but the person stops finding new mismatches (see marker #4), downgrade it to G. A steady sense of clarity with no new mismatches indicates illusory clarity.
 
-### 2.3 Mastery confidence is not the same as personal confidence
+### 2.3 Confidence in one's mastery ≠ confidence in oneself
 
-Calibrated confidence in a specific Domain (“I know how to write Python”) is **mastery confidence**. It belongs in the PD.FORM.096 3×3 matrix for the Professional Development Program.
+Calibrated confidence in a particular domain (“I can write Python code”) is **confidence in one's mastery**. It belongs in the PD.FORM.096 3×3 matrix for the Work Development (RR) program.
 
-Calibrated confidence as a disposition (“I have worked through uncertainty before, so I can work through this too”) is **personal confidence**. It belongs in the Personal Development Program.
+Calibrated confidence as a disposition (“I have worked through uncertainty before, so I can work through this too”) is **confidence in oneself**. It belongs in the Personal Development (LR) program.
 
-The PD.FORM.099 markers concern the second type. The Personal Development Program builds the foundation, and the Professional Development Program adapts it to a specific Domain. The Professional Development Program does not duplicate the catalog. It uses the same seven markers but calibrates them against Domain-specific material.
+PD.FORM.099 covers the second kind. LR builds the foundation, and RR adapts it to a particular domain. RR does not need a separate catalog. It uses the same seven markers but calibrates them against domain-specific work.
 
 ---
 
-## 3. Catalog of Seven Markers
+## 3. Catalog of seven markers
 
 ### 3.1 Summary table
 
-| # | Marker | Entity kind | Link to PD.FORM.093 §3.2 | Time to emerge (C.27) |
+| # | Marker | Kind | Relation to §3.2 | Time to emerge (C.27) |
 |---|---|---|---|---|
-| 1 | Clarity | Epistemic state | #1 Clarity (gate) — a complementary lens | Days to the first few weeks (first layer) |
-| 2 | Cognitive Resilience | Functional capacity | #8 Resilience (different meaning) | One year or more |
-| 3 | Calibrated Confidence | Disposition | Precursor to #2 Agency | Six months to a year |
-| 4 | Sense of Mismatch | Epistemic precursor | Precursor to #1 Clarity | First few months |
-| 5 | Ease of Switching Abstraction Levels | Metacognitive Skill | Proxy for a mature M4 lever | Six months to a year |
-| 6 | Sense of the Scale of One's Own Ignorance | Metacognitive calibration | Counterbalance to #1 Clarity | First few months (Dunning–Kruger dip) |
-| 7 | Curiosity as a Baseline | Default disposition | Long-term precursor to §3.2 #5 Ability to Produce | Years |
+| 1 | Clarity | Epistemic state | #1 Clarity (gate) — internal view of the same characteristic | Days to the first few weeks (first layer) |
+| 2 | Cognitive resilience | Functional capacity | #8 Resilience (different meaning) | A year or more |
+| 3 | Calibrated confidence | Disposition | Precursor to #2 Agency | Six months to a year |
+| 4 | Sense of mismatch | Epistemic precursor | Precursor to #1 Clarity | First few months |
+| 5 | Ease of switching between levels of abstraction | Metacognitive skill | Proxy for maturity of the M4 lever | Six months to a year |
+| 6 | Sense of the scale of one's own ignorance | Metacognitive calibration | Counterbalance to #1 Clarity | First few months (Dunning–Kruger dip) |
+| 7 | Curiosity as a baseline | Default disposition | Long-term precursor to §3.2 #5 Capacity to Produce | Years |
 
 ### 3.2 Marker cards
 
 #### 1. Clarity
 
-**Definition.** The feeling that you see how a situation works rather than floundering in it. You distinguish the System from its Environment and the Problem from the task. You see which parts depend on which others.
+**Definition.** You feel that you can see how the situation fits together instead of feeling lost in it. You distinguish the system from its environment and the problem from the task. You can tell which parts depend on which others.
 
-**Calibrated (F) form.** You recognize the boundaries: “I see how this part works. I do not see how that part works. This other part is outside my Domain.” You apply these Distinctions in a real task rather than reciting them from Memory.
+**Calibrated (F) form.** You see the limits of your understanding: “I see what is happening here, but not there. That other area is outside my domain.” You apply distinctions in a real task rather than reciting them from memory.
 
-**Illusory (R) form.** “Everything is clear,” but you cannot identify the boundaries. This comes from consuming an oversimplified account or discarding anything that does not fit your current model.
+**Illusory (R) form.** “It all makes sense.” You do not see the limits of your understanding. This can come from consuming an oversimplified account or discarding anything that does not fit your current model.
 
-**Antipattern.** Passing off Knowledge of Systems Thinking terminology as Clarity.
+**Antipattern.** Passing off knowledge of systems thinking terminology as clarity.
 
-**Calibration Method.** Test in a real task: does the person apply the Distinctions without prompting? Also check for mismatches (see marker #4). If Clarity is present, the person keeps finding mismatches in old texts.
+**Calibration method.** Test it in a real task: does the person apply the distinctions without prompting? Also check for mismatches (see marker #4). If clarity is genuine, the person continues to find mismatches in older texts.
 
-**Link to PD.FORM.093 §3.2.** Marker #1 and PD.FORM.093 §3.2 #1 offer two views of the same characteristic. The latter checks behavior: can the person explain why and state testable Assumptions? The marker captures what the person notices from within.
+**Relation to §3.2.** PD.FORM.093 §3.2 #1 and marker #1 offer two views of the same characteristic. The former checks observable behavior: can the person articulate the purpose and state testable assumptions? The latter captures what the person observes from within.
 
 **Source:** PD.FORM.080 §3, PD.FORM.022.
 
-#### 2. Cognitive Resilience
+#### 2. Cognitive resilience
 
-**Definition.** The capacity to keep thinking under uncertainty and overload. This is not about whether your nervous system holds up. It is about continuing to think and work when you are afraid or unsure.
+**Definition.** The capacity to keep thinking under uncertainty and overload. This is not about whether your nervous system holds up. It is about whether you can keep thinking and working when you feel afraid or do not know what to do.
 
-**Calibrated (F) form.** You sustain it by repeatedly working through the cycle “I did not know → I figured it out” on different material. It is an active state.
+**Calibrated (F) form.** You sustain this capacity by repeatedly going from “I did not know” to “I figured it out” with different material. This is an active state.
 
-**Illusory (R) form.** “I can take it” is a story you tell yourself without testing it under uncertainty. It often masks avoidance of difficult tasks.
+**Illusory (R) form.** “I can handle anything” is a story you tell yourself without testing it under uncertainty. It often masks avoidance of difficult tasks.
 
-**Antipattern.** Treating a heroic effort under stress as proof of resilience. Calibrated Cognitive Resilience means consistency, not peak performance.
+**Antipattern.** Treating one heroic effort under stress as proof of resilience. Calibrated resilience shows up in regular performance, not at a peak.
 
-**Calibration Method.** Observe behavior under real uncertainty instead of relying on the claim “I am resilient.” Examples include a new topic, failing Assumptions, or a Conflict. Metric: the person recovers their ability to think within one day of a stressful episode.
+**Calibration method.** Instead of declaring yourself resilient, observe what you do under real uncertainty: a new topic, assumptions that no longer hold, or a conflict. Metric: thinking capacity returns within one day of a stressful episode.
 
-**Link to PD.FORM.093 §3.2.** The meanings differ. PD.FORM.093 §3.2 #8 uses the roly-poly toy model: it concerns emotional recovery. Marker #2 concerns the ability to keep thinking. They look at the same underlying capacity from two sides. These sides do not diverge at the Stage 5 gate. At intermediate stages, a person may recover emotionally while their thinking still deteriorates under stress, or vice versa.
+**Relation to §3.2.** PD.FORM.093 §3.2 #8 and marker #2 use resilience in different senses. The former uses a bounce-back model to describe emotional recovery. The latter describes the ability to keep thinking. They look at the same underlying capacity from different angles. At the stage 5 gate, the two align. At intermediate stages, a person can recover emotionally but think less effectively under stress, or vice versa.
 
 **Source:** PD.CHR.002, PD.FORM.024.
 
-#### 3. Calibrated Confidence
+#### 3. Calibrated confidence
 
-**Definition.** A stable disposition: “I have worked through uncertainty before, so I can work through this too.” The confidence applies to the **way you work**, not to a specific outcome.
+**Definition.** A stable disposition: “I have worked through uncertainty before, so I can work through this too.” This is confidence in **how you work**, not in a particular outcome.
 
-**Calibrated (F) form.** It emerges after repeated cycles of working from uncertainty, producing an Artifact, and getting feedback. Instead of “I know the answer,” the person thinks, “I have tools to get started.”
+**Calibrated (F) form.** It develops after repeated cycles of starting from uncertainty, producing an artifact, and getting feedback. It is not “I know the answer,” but “I have tools to get started.”
 
-**Illusory (R) form.** Confidence from reading, theoretical analysis, or the Dunning–Kruger effect at Stage 1, when the person is new to the material and cannot yet see how much they do not know.
+**Illusory (R) form.** Confidence comes from reading, theoretical analysis, or the Dunning–Kruger effect at stage 1, when the person is just getting started and cannot see how much they do not know.
 
-**Antipattern.** Confusing mastery confidence in a Domain with personal confidence as a disposition (see §2.3).
+**Antipattern.** Confusing confidence in one's mastery of a domain with confidence in oneself as a disposition (see §2.3).
 
-**Calibration Method.** Check for the Dunning–Kruger dip: does confidence fall after the initial learning period and then return in calibrated form? If confidence rises steadily through Stages 1–2 without a dip, it is almost always R.
+**Calibration method.** Use the Dunning–Kruger test: does confidence dip after the initial gains and then return in calibrated form? If confidence rises steadily through stages 1–2 without a dip, it is almost always R.
 
-**Link to PD.FORM.093 §3.2.** Calibrated Confidence is an epistemic precursor to PD.FORM.093 §3.2 #2 Agency. Confidence helps a person initiate action, but the two are distinct. A person can feel confident and not act if they lack the energy or resources. They can also act without confidence through willpower, but that pattern is unstable.
+**Relation to §3.2.** This is an epistemic precursor to agency (PD.FORM.093 §3.2 #2). Confidence makes a person more willing to initiate action. The two are not interchangeable. A person can feel confident but lack the resources to act. They can also act without confidence through willpower, but that pattern is unstable.
 
 **Source:** Dunning & Kruger 1999, PD.FORM.080 §7.
 
-#### 4. Sense of Mismatch
+#### 4. Sense of mismatch
 
-**Definition.** The ability to notice that something does not add up in your own reasoning, other people's texts, or familiar explanations.
+**Definition.** The ability to notice that “something does not add up” in your own reasoning, other people's writing, or familiar explanations.
 
-**Calibrated (F) form.** You record mismatches through thinking in writing or note-taking. You then refine your model or explicitly flag an open question. As Clarity grows, you notice more mismatches, not fewer.
+**Calibrated (F) form.** You record mismatches through Thinking in Writing or note-taking. You use them to refine your model or explicitly flag an open question. As clarity grows, you notice more mismatches, not fewer.
 
-**Illusory (R) form.** There is none. This is **the only one of the seven markers that is hard to simulate**: illusory clarity makes mismatches go unnoticed.
+**Illusory (R) form.** None. This is **the only one of the seven markers that is difficult to fake**: illusory clarity leaves mismatches unnoticed.
 
-**Antipattern.** You record a mismatch but rationalize it away rather than turning it into an open question or making a correction.
+**Antipattern.** You record a mismatch but rationalize it away instead of turning it into an open question or a correction.
 
-**Calibration Method.** Revisit your old notes after 3–6 months. Do you notice any mismatches? If not, either your thinking has stalled or you have not used the notes as working material.
+**Calibration method.** Revisit your notes after 3–6 months. Do you notice mismatches? If not, either your thinking has stagnated or you have not used the notes as material for further work.
 
-**Link to PD.FORM.093 §3.2.** Sense of Mismatch is an epistemic precursor to PD.FORM.093 §3.2 #1 Clarity. The more mismatches you notice, the deeper your Clarity. The two do not duplicate each other: noticing a mismatch is an Operation, and Clarity is the resulting state.
+**Relation to §3.2.** This is an epistemic precursor to clarity (PD.FORM.093 §3.2 #1). The more mismatches you notice, the deeper your clarity. The two do not duplicate each other: noticing a mismatch is an operation, while clarity is a state that follows such operations.
 
 **Source:** PD.METHOD.014
 
-#### 5. Ease of Switching Abstraction Levels
+#### 5. Ease of switching between levels of abstraction
 
-**Definition.** A felt sense that you can move freely from a specific case to a principle, then from that principle to a new case.
+**Definition.** A felt sense that you can move easily from a specific case to a principle and back down from that principle to a new case.
 
-**Calibrated (F) form.** You switch automatically, without deliberate effort. When reviewing a Work Product, you hold three things in mind at once: what you are doing, what principle you are applying, and what business goal it serves.
+**Calibrated (F) form.** Switching becomes automatic and takes no deliberate effort. When you review a work product, you can keep three things in mind at once: what you do hands-on, what principle you apply, and what business objective you serve.
 
-**Illusory (R) form.** You can speak in both abstract and concrete terms, but you cannot link the two. Ask for the next level in the hierarchy. If the person gets stuck after two or three levels, they are not switching freely.
+**Illusory (R) form.** You can speak in both abstract and concrete terms, but you do not connect the two. Ask for the next level in the hierarchy. If you get stuck at the same two or three levels, you are not switching freely.
 
-**Antipattern.** Staying at the abstract level without returning to specifics.
+**Antipattern.** Staying at the abstract level without returning to concrete cases.
 
-**Calibration Method.** Ask an observer to listen during a Work Product Review. Does the speaker move naturally between levels, or does someone have to ask, “How exactly?”
+**Calibration method.** Ask an independent listener to observe a work product review. Does the speaker move naturally between levels, or does the listener have to ask how it works in practice?
 
-**Link to PD.FORM.093 §3.2.** This marker is a proxy for the maturity of M4, the Systems Thinking lever. M4 is the lever (FPF Methods, FORM.040); marker #5 is what using a mature M4 feels like. This is analogous to the pair “#3 Composure ↔ M1 lever” (see the note about the shared name in PD.FORM.093 §3.2 #3).
+**Relation to §3.2.** This marker serves as a proxy for the maturity of M4, the systems thinking lever. M4 is the lever (FPF methods, FORM.040); marker #5 describes what it feels like when that lever matures. This parallels the pairing of #3 Composure with the M1 lever (see the note on homonymy in PD.FORM.093 §3.2 #3).
 
 **Source:** FPF Part A (A.1 Holon, A.7 Strict Distinction), PD.FORM.080 §3.
 
-#### 6. Sense of the Scale of One's Own Ignorance
+#### 6. Sense of the scale of one's own ignorance
 
-**Definition.** You see how much you do not know in an area you previously could not make out. This sense grows as you develop. It is the other side of Clarity.
+**Definition.** You can see the extent of what you did not previously realize you were missing. This sense grows with development. It is the other side of clarity.
 
-**Calibrated (F) form.** You have passed through the Dunning–Kruger dip. The feeling is useful rather than paralyzing: “Now I see what I do not know, so I can plan what to learn.”
+**Calibrated (F) form.** Recognizing what you do not know gives you direction rather than leaving you stuck: “Now I can see what I do not know, so I can plan what to learn.” You are past the Dunning–Kruger dip.
 
-**Illusory (R) form.** “I know nothing” is a story you tell yourself without specifics. The opposite, “I know everything,” reflects the first stage of the Dunning–Kruger effect, before the marker emerges.
+**Illusory (R) form.** “I do not know anything” is a story you tell yourself without naming specifics. The opposite is “I know everything” (the first phase of the Dunning–Kruger effect, when the marker is not yet active).
 
-**Antipattern.** Mistaking a growing awareness of ignorance for regression: “I am learning, but I feel less capable.” This is calibration, not regression.
+**Antipattern.** Mistaking a growing awareness of your ignorance for regression: “I keep learning, but I feel less capable.” This is calibration, not regression.
 
-**Calibration Method.** Can the person name specific areas they do not know and estimate the extent of each gap? If so, rate the marker F. If the person can only say “I still have so much to learn,” rate it G or R.
+**Calibration method.** Can the person name specific areas they do not know and estimate the scope of each? If so, rate the marker F. If they can only say “I still have so much to learn,” rate it G or R.
 
-**Link to PD.FORM.093 §3.2.** This marker counterbalances #1 Clarity. Without a sense of the scale of one's own ignorance, Clarity becomes illusory. FPF A.7 makes a parallel point: keep confidence levels distinct so that F does not blur into R.
+**Relation to §3.2.** This marker counterbalances #1 Clarity. Without a sense of the scale of what you do not know, clarity becomes illusory. FPF A.7 draws a parallel: keep trust levels distinct so that F does not blur into R.
 
 **Source:** Dunning & Kruger 1999, PD.FORM.022.
 
-#### 7. Curiosity as a Baseline
+#### 7. Curiosity as a baseline
 
-**Definition.** A steady urge to figure things out, not an occasional burst of interest. Unfamiliar things stop feeling threatening and become material to work with.
+**Definition.** A steady desire to figure things out, not a passing burst of interest. New material feels like something to work with rather than a threat.
 
-**Calibrated (F) form.** Curiosity does not depend on a specific project. “I do not understand this” no longer triggers a defensive response. This form develops in an Environment where peers produce work together.
+**Calibrated (F) form.** It does not depend on a particular project. “I do not understand this” no longer triggers a defensive response. This form of curiosity develops among people who produce things together.
 
-**Illusory (R) form.** Curiosity becomes a ritual: “I read something new every morning.” Calibrated curiosity is where attention goes by default, not a scheduled activity.
+**Illusory (R) form.** Curiosity as a ritual: “I read something new every morning.” Calibrated curiosity is where attention goes by default, not a scheduled activity.
 
-**Antipattern.** Using curiosity to avoid work: you turn to new material because it is easier than the work you already committed to. The marker is not present. You explore without putting what you find to use.
+**Antipattern.** Using curiosity to avoid work: you turn to new material because it is easier than the work you already took on. The marker is not active. You explore without putting what you find to use.
 
-**Calibration Method.** Test what happens outside the peer group. Does curiosity persist after one month or more in isolation? If it fades, the Environment still sustains the C.19 exploration policy; the person has not internalized it.
+**Calibration method.** Test the effect of the environment: does curiosity persist after a month or more without a peer group? If it fades, the C.19 exploration policy still relies on external support.
 
-**Link to PD.FORM.093 §3.2.** This is a late-stage precursor to sustaining §3.2 #5 Ability to Produce. Without Curiosity as a Baseline, the ability lasts only for the short cycle of the current program. With it, the person can sustain production over a Trajectory of five years or more.
+**Relation to §3.2.** This is a late-stage precursor to the capacity to produce over the long term (§3.2 #5). Without curiosity as a baseline, the capacity to produce lasts only for the duration of the current program. With it, the person can sustain production over a trajectory of five years or more.
 
-**Source:** Csikszentmihalyi 1990 (Flow), FPF C.19 (Explore-Exploit Governor), PD.FORM.087.
+**Source:** Csikszentmihalyi 1990 (*Flow*), FPF C.19 (Explore-Exploit Governor), PD.FORM.087.
 
 ---
 
-## 4. Links to Other Pack Formalizations
+## 4. Relation to other pack formalizations
 
-### 4.1 Where each marker lives in Memory
+### 4.1 Where each marker lives in memory
 
-> In the Personal Development Program data model (HD #27, DP.D.052), the writer and owner determine the layer.
+> In the LR data model (HD #27, DP.D.052), the writer and owner determine the layer.
 
 | Marker | Collection | Storage | Writer |
 |---|---|---|---|
-| All seven | Weekly self-report through the bot or Exocortex | learning.inner_marker_report | The user, through the bot |
-| Calibration level (B.3) | Calculation from report history and comparison with auto-collected events | digital_twins.3_derived.marker_calibration | calc_engine (Derived layer of Memory) |
+| All seven | Weekly self-report (bot or exocortex) | learning.inner_marker_report | User via the bot |
+| Calibration level (B.3) | Calculation from report history and comparison with automatically collected events | digital_twins.3_derived.marker_calibration | calc_engine (derived memory layer) |
 
 See §5 for the self-report instrument.
 
-### 4.2 Link to PD.FORM.093 (eight graduate characteristics)
+### 4.2 Relation to PD.FORM.093 (eight graduate characteristics)
 
-See the table in §1. **The PD.FORM.099 markers neither replace nor duplicate the PD.FORM.093 characteristics.** They help protect the graduation gate against Goodhart's law.
+See the measurement table in §1. **PD.FORM.099 markers do not replace or duplicate PD.FORM.093 characteristics.** They protect the graduation gate against Goodhart's law.
 
-**Scope:** the markers provide evidence against optimization for the questionnaire, but **they do not add a fourth condition** to the three-part gate in PD.FORM.089 §5.2. If a marker self-report conflicts with Artifacts or answers, the Diagnostician lowers confidence in the corresponding `cp.*` slice, asks a clarifying question, or requests new evidence. The absence of a marker does not by itself block a transition beyond what the existing `bh.*`, `cp.*`, and PD.FORM.093 rules require.
+**Scope:** markers provide evidence against optimization for the questionnaire, but they **do not add a fourth condition** to the three-part gate in PD.FORM.089 §5.2. If the self-report contradicts artifacts or answers, the diagnostician lowers confidence in the relevant `cp.*`, asks a follow-up question, or requests new evidence. The absence of a marker alone does not block a transition beyond what the existing `bh.*`, `cp.*`, and PD.FORM.093 rules require.
 
-Recommended supporting profile: the person reports all seven markers at F or G, and the recent log shows evidence of marker #4, Sense of Mismatch. This guards against optimization for the questionnaire. It is not a separate gate. See PD.FAIL.055 and PD.FAIL.040.
+Recommended supporting profile: all seven markers appear at level F or G, and the log contains a recent instance of marker #4, the sense of mismatch. This guards against optimization for the questionnaire. It does not create a separate graduation requirement. See PD.FAIL.055 and PD.FAIL.040.
 
-### 4.3 Link to PD.FORM.089 (current cp slices)
+### 4.3 Relation to PD.FORM.089 (current cp slices)
 
-The PD.FORM.099 markers are **indicators that only the person can observe directly**. They help calibrate the current `cp.*` slices. The relationship is observational and many-to-many. The markers do not replace the Diagnostician's rubrics:
+PD.FORM.099 markers are **indicators** that only the person can observe. They help calibrate the current `cp.*` slices. This is an observational, many-to-many relationship. The markers do not replace the diagnostician's rubrics:
 
 | Marker | cp slices it helps calibrate |
 |---|---|
 | #1 Clarity | `cp.wld`, `cp.int` |
-| #2 Cognitive Resilience | `cp.rhy`, `cp.skl` |
-| #3 Calibrated Confidence | `cp.agt`, `cp.traj` |
-| #4 Sense of Mismatch | `cp.wld`, `cp.int` |
-| #5 Ease of Switching Abstraction Levels | `cp.int` |
-| #6 Sense of the Scale of One's Own Ignorance | `cp.wld`, `cp.knw` |
-| #7 Curiosity as a Baseline | `cp.wld`, `cp.env`, `cp.traj` |
+| #2 Cognitive resilience | `cp.rhy`, `cp.skl` |
+| #3 Calibrated confidence | `cp.agt`, `cp.traj` |
+| #4 Sense of mismatch | `cp.wld`, `cp.int` |
+| #5 Ease of switching between levels of abstraction | `cp.int` |
+| #6 Sense of the scale of one's own ignorance | `cp.wld`, `cp.knw` |
+| #7 Curiosity as a baseline | `cp.wld`, `cp.env`, `cp.traj` |
 
 ---
 
-## 5. Self-Report Instrument (Minimal)
+## 5. Minimal self-report instrument
 
-> **Artifact:** the pilot's weekly report. Collect it through the bot or Exocortex (Day Close + Week Close).
+> **Artifact:** weekly practitioner report. Collect it through the bot or exocortex (Day Close + Week Close).
 
 ### 5.1 Fields for each marker
 
 ```yaml
 marker: clarity | cognitive_resilience | calibrated_confidence | mismatch_sense | abstraction_switching | scale_of_ignorance | curiosity_as_baseline
 present: true | false
-material: "..."  # material in which the pilot observed the marker
+material: "..."  # material in which the marker appeared
 calibration_level: F | G | R  # from §2.2
-double_criterion_ok: true | false  # see §2.2 — only for F markers
+double_criterion_ok: true | false  # see §2.2; only for F markers
 notes: "..."  # optional
 ```
 
 ### 5.2 Downgrade algorithm
 
 1. Record every marker with `present: true` as an F candidate.
-2. Check the double criterion for each F candidate. For markers #1, #3, and #5, look for marker #4 entries in the reporting period. For marker #4 itself, look for at least one mismatch in the log over the last N weeks.
-3. If the candidate fails the double criterion, downgrade it from F to G.
+2. Check double_criterion for each F candidate. For markers 1, 3, and 5, check for marker #4 entries during the reporting period. For marker #4 itself, check for at least one mismatch in the log over N weeks.
+3. If the candidate fails double_criterion, downgrade it from F to G.
 4. If the material field is empty, downgrade the marker by one level.
 
 ### 5.3 Collection frequency
@@ -273,16 +273,16 @@ notes: "..."  # optional
 
 ---
 
-## 6. Failure Modes and Prevention
+## 6. Failure modes and prevention
 
-| Mode | Symptom | Source |
+| Mode | Symptom | Cause |
 |---|---|---|
-| **Marker-targeting** | The user starts working toward the feeling of clarity | Violates §2.1 (a marker is not a goal) |
-| **R-collapse** | All markers stay at F, and the user notices no new mismatches | Violates §2.2 (B.3 calibration) |
-| **Master ↔ Person confusion** | The user reports mastery confidence in a Domain as calibrated personal confidence | Violates §2.3 (foundation versus Domain) |
-| **Premature curiosity** | The user rates marker #7 as F at Stages 1–2 without at least three months in the Environment | Violates §3.2 #7 (the marker emerges late) |
+| **Marker-targeting** | The user starts aiming for a feeling of clarity | Ignores §2.1 (a marker is not a target) |
+| **R-collapse** | All markers stay at F, but the user finds no new mismatches | Ignores §2.2 (B.3 calibration) |
+| **Master ↔ Person confusion** | The user records confidence in a domain as calibrated confidence in themselves | Ignores §2.3 (foundation versus domain) |
+| **Premature curiosity** | The user records marker #7 as F at stages 1–2 without spending at least three months in the environment | Ignores §3.2 #7 (late emergence) |
 
-All four modes require the R27 Navigator (MIM.R.007) to intervene: redirect the person to work on the characteristics and record markers as side effects.
+In all four cases, the R27 navigator (MIM.R.007) redirects the user to work on the characteristics and record the markers as by-products.
 
 ---
 
@@ -290,20 +290,19 @@ All four modes require the R27 Navigator (MIM.R.007) to intervene: redirect the 
 
 **Status:** `hypothesis`.
 
-**Revision criterion:** after six months of using the self-report instrument in the Personal Development Program, check all three conditions:
+**Revision criterion:** after the LR program uses the self-report instrument for six months, check whether:
+1. F-level markers correlate with passing the actual graduation gate (PD.FORM.080 §7.1) at ≥ 0.5.
+2. In at least three cases, the metrics meet the gate, PD.FORM.099 markers show R, and the resulting decision is not to graduate the participant. A six-month follow-up confirms each decision by showing regression after the misleading result.
+3. No one in a sample of at least ten practitioners successfully fakes marker #4, the sense of mismatch.
 
-1. The correlation between F-level markers and passing the actual graduation gate (PD.FORM.080 §7.1) is at least 0.5.
-2. In at least three cases, a participant passes the metrics-based gate but the PD.FORM.099 markers come in at R. The program holds back graduation, and a follow-up six months after the misleading pass confirms regression.
-3. In a sample of at least 10 pilots, no one successfully simulates marker #4, Sense of Mismatch.
-
-If any condition fails, revise the formalization. Options include merging markers or removing #7 because it is too early to include.
+If any condition fails, revise the formalization. Options include merging markers or removing #7 if it is premature.
 
 ---
 
-## 8. Open Questions
+## 8. Open questions
 
 1. **Calibration scale granularity.** Is F-G-R enough, or does the scale need intermediate levels such as F-Strong and F-Weak?
-2. **Cognitive Resilience (#2) versus Resilience (PD.FORM.093 #8).** Should the two terms share a meaning or remain two views of the same underlying capacity? The decision depends on the calibration results.
-3. **Marker #7, Curiosity as a Baseline, and the C.19 exploration policy.** Can the rate at which new topics appear in a person's activity over the previous quarter serve as a formal definition of curiosity? If so, move it from an internal marker to an auto-collected behavioral measure.
-4. **Self-report frequency.** Reporting on seven markers takes 5–10 minutes a week. Does this burden burn pilots out? Test for 12 weeks and measure retention.
+2. **Resilience: #2 versus PD.FORM.093 #8.** Should the meanings merge or remain two views of the same underlying capacity? The decision depends on calibration results.
+3. **Marker #7, curiosity as a baseline, and the C.19 exploration policy.** Can the rate at which new topics appear in a person's activity over the previous quarter define curiosity formally? If so, it moves from an internal marker to an automatically collected behavioral measure.
+4. **Self-report frequency.** A weekly report on all seven markers takes 5–10 minutes. Can practitioners keep it up without burning out? Run a 12-week trial and measure retention.
 

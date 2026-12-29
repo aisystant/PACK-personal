@@ -10,9 +10,9 @@ related:
   see_also:
   - PD.WP.014
 status: draft
-summary: Minimum conditions for a work slot (device, access, quiet, and time), with
-  a record of when and where the checklist was used to set up a slot away from the
-  usual workplace
+summary: The minimum conditions for a work slot (device, access, quiet, and time),
+  with a record of when and where the checklist was used to set up a slot away from
+  the usual workplace
 ---
 
 
@@ -23,13 +23,13 @@ summary: Minimum conditions for a work slot (device, access, quiet, and time), w
 
 ## Definition
 
-**Environment Checklist** (workplace checklist) records the minimum conditions for a work slot: a device, access (network, accounts, and materials), quiet or a way to get it, and time. Every condition is essential. Leave out anything that is merely convenient. Include a verification record with the date and location where you used the checklist to set up a slot away from your usual workplace.
+The **Environment Checklist** (workplace checklist) records the minimum conditions a person needs for a work slot: a device, access (network, accounts, and materials), quiet or a way to get it, and time. Every condition on the checklist is essential. Leave out anything that is convenient but not essential. The checklist includes a record of the date and place where the person uses it to set up a slot away from their usual workplace.
 
-This document lists the conditions for a work slot. Use [PD.METHOD.085 Minimal Workplace Setup](../03-methods/PD.METHOD.085-minimal-workplace-setup.md) to create it.
+Its kind is a document that describes the conditions for a work slot. To create it, use [PD.METHOD.085](../03-methods/PD.METHOD.085-minimal-workplace-setup.md).
 
 The Environment Checklist is NOT:
-- A description of the ideal workplace or a shopping list: it includes only what the slot requires.
-- A list of digital sources to turn off: [PD.METHOD.084 Digital Environment Cleanup](../03-methods/PD.METHOD.084-digital-environment-cleanup.md) covers that.
+- A description of the ideal workplace or a shopping list: it lists only the conditions the slot cannot go ahead without.
+- A list of digital sources to disable: that is part of Digital Environment Cleanup ([PD.METHOD.084](../03-methods/PD.METHOD.084-digital-environment-cleanup.md)).
 
 ---
 
@@ -45,7 +45,7 @@ The Environment Checklist is NOT:
 
 | Consumer | How Used |
 |----------|----------|
-| [PD.METHOD.073 Daily Development Slot Protection](../03-methods/PD.METHOD.073-daily-development-slot-protection.md) | The checklist lets you set up a daily slot wherever you are. |
+| [PD.METHOD.073 Daily Development Slot Protection](../03-methods/PD.METHOD.073-daily-development-slot-protection.md) | The checklist makes the daily development slot possible anywhere. |
 
 ---
 
@@ -53,11 +53,11 @@ The Environment Checklist is NOT:
 
 | Criterion | Test |
 |-----------|------|
-| **Written down** | The checklist exists, and you can open it. |
+| **Written down** | The checklist exists and you can open it. |
 | **Minimal** | Every condition on the checklist is essential for the slot. |
-| **Verified** | A record shows the date and location where you used the checklist to set up a slot away from your usual workplace. |
+| **Tested** | A record gives the date and place where the person used the checklist to set up a slot away from their usual workplace. |
 
-**Existence check**: Can you use the checklist to set up a slot in an unfamiliar place without having to remember what else you need?
+**Existence check**: Can you use the checklist to set up a slot in an unfamiliar place without having to remember any other requirements?
 
 ---
 
@@ -65,7 +65,7 @@ The Environment Checklist is NOT:
 
 | Criterion | Description | How to Verify |
 |-----------|-------------|---------------|
-| **Updated after testing** | The checklist includes any conditions you found missing when you set up a slot elsewhere and excludes anything you found unnecessary. | Compare the checklist with the verification records. |
+| **Updated after testing** | Add anything that was missing when you set up the slot elsewhere. Remove anything you did not need. | Compare the checklist with the test records. |
 
-> 17 December 2026 — The author approved the text and removed the remaining “agent-written text” labels.
+> 17 December 2026 — The pack author confirmed the text, and the remaining “agent-written text” labels were removed.
 

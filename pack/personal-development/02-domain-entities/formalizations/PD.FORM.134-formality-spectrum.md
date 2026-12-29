@@ -6,7 +6,7 @@ related:
   uses: []
 status: draft
 subtype: formalization
-summary: Range from fast (S1) to slow (S2) thinking
+summary: The range from fast (S1) to slow (S2) thinking
 type: domain-entity
 ---
 
@@ -14,9 +14,9 @@ type: domain-entity
 
 ## 1. Definition
 
-The Formality Spectrum spans levels of abstraction in thinking, from fast (animal or intuitive) to slow (formal or machine-based). Formality in thinking is the ability to explain and pass on a Method. The spectrum is not an IQ scale or a classification of thinking styles. Parent concept: U.Episteme.
+The formality spectrum describes levels of abstraction in thinking, from fast (animal or intuitive) to slow (formal or machine-based). Formality in thinking is the ability to explain a method and pass it on. The spectrum measures neither IQ nor thinking style. Parent concept: U.Episteme.
 
-## 2. Related documents
+## 2. Related Documents
 
 - [ontology.md](../../../../ontology.md)
 

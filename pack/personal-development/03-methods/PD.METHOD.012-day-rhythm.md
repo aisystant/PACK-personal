@@ -2,13 +2,13 @@
 catalog_code: LMS.M.008
 created: 2026-03-14
 id: PD.METHOD.012
-last_updated: 2026-12-16
+last_updated: 2026-12-28
 name: Day Rhythm
 name_en: Day Rhythm (Open-Work-Close at Day and Session scale)
 related:
   prevents: []
   produces:
-  - PD.WP.014
+  - DP.WP.003
   see_also:
   - PD.METHOD.008
   - PD.METHOD.010
@@ -22,169 +22,167 @@ related:
   - D.076
   - D.077
 status: active
-summary: '"One sequence at two scales: Opening, Work, and Closing. At the start of
-  a day or work slot, review yesterday''s results and choose tasks with a result for
-  each. At the end, compare what you did with the plan, name what went well, and choose
-  what to do first tomorrow. Use a shorter version of the same sequence for each work
-  session."'
+summary: One Opening–Work–Closing routine at two scales. At the start of a workday
+  or work slot, review yesterday's results and choose tasks with clear outcomes. At
+  the end, compare what you did with the plan, note what went well, and choose what
+  to do first tomorrow. Use a shorter version of the same routine for each work session.
 type: method-card
 ---
 
 # [PD.METHOD.012] Day Rhythm
 
-> Code in the catalog of lifestyle and work methods for the AI era: **LMS.M.008**, “Day Rhythm.” This description and the catalog entry cover the same method. The catalog holds the cadence, requirement, dependency graph, and program mapping.
+> **LMS.M.008** is the code for Day Rhythm in the catalog of methods for life and work in the AI era. This document describes the same method. The catalog records its cadence, requirement, dependency graph, and program mapping.
 
 ## Definition
 
-**Day Rhythm** is a method that divides a workday or work slot into three stages: Opening (getting started), Work, and Closing (reviewing the result). Use the same sequence for individual work sessions during the day. This is the only description of the steps for opening and closing the day. Stages 3 and 5 of the Strategizing cascade ([PD.METHOD.008](PD.METHOD.008-strategizing.md)) refer to it.
+**Day Rhythm** is a method that divides a workday or work slot into three stages: Opening (getting started), Work, and Closing (reviewing the outcome). Each work session within the day follows the same sequence. This is the only description of the day Opening and Closing actions. Stages 3 and 5 of the [Strategizing](PD.METHOD.008-strategizing.md) cascade (PD.METHOD.008) refer to it.
 
-**Who uses it:** Learners from stage 1 onward, at the start and end of a workday or work slot.
+**Who uses it:** Learners at stage 1 and above, at the start and end of a workday or work slot.
 
 The method is NOT:
-- a fixed schedule (a schedule sets times; the method defines stages and the transitions between them);
-- Time Accounting (Time Accounting records how you spend your time; the method defines how you start and finish work);
-- a to-do list (a to-do list tracks tasks; the method governs transitions between stages).
+- a fixed schedule: a schedule sets times, while the method defines stages and transitions;
+- Time Accounting: Time Accounting records how you spend your time, while the method defines how you start and finish work;
+- a task list: a task list tracks tasks, while the method tracks transitions between stages.
 
 ## Purpose
 
-| Function | Benefit |
+| Function | What it provides |
 |---|---|
-| **A deliberate start** | You make a deliberate transition from not working to working instead of starting with whatever task happens to come up first |
-| **A daily recap** | You compare what you did with the plan, name what went well, and choose what to do first tomorrow |
-| **One sequence at two scales** | You open and close days and sessions the same way, so you build one habit instead of two |
+| **Starting work deliberately** | You make a conscious transition from not working to working, rather than starting with the first task you see. |
+| **Reviewing the day** | You compare what you did with the plan, note what went well, and choose what to do first tomorrow. |
+| **One routine at two scales** | You open and close the day and each session in the same way. You build one habit rather than two. |
 
-The claims that the method “prevents cold starts” and “prevents overwork and loss of attention” come **from the pack author's experience**. No data from other users supports them yet. The method adapts the work sequence of an AI agent in IWE to a person's day. Whether that sequence transfers well is a **hypothesis**.
+The claims that the method prevents cold starts, overwork, and loss of focus come from **the pack author's experience**. No data are available from other users. The method adapts an IWE agent's work routine to a person's workday. Whether this adaptation works is a **hypothesis**.
 
 ## Method steps
 
-### Day scale (or work slot)
+### Day or work slot
 
-| Stage | Trigger | What you do | What the AI Environment does (if available) | Completion criterion |
+| Stage | Trigger | What you do | What the AI environment does, if available | How you know the stage is complete |
 |---|---|---|---|---|
-| **Opening** | Start of the workday or slot | 1. Open the day record.<br>2. Review yesterday's completed record: what you did and what to do first today.<br>3. Choose 1–3 tasks for the day and name the intended result of each ([PD.METHOD.072](PD.METHOD.072-work-product-per-task.md)). If you have a weekly plan, choose from it. If not, choose one task of your own and name its intended result.<br>4. Put the development slot first ([PD.METHOD.073](PD.METHOD.073-daily-development-slot-protection.md)).<br>5. Check whether today is the day for the weekly Strategizing session ([PD.METHOD.008](PD.METHOD.008-strategizing.md)) | Shows yesterday's results, the weekly plan, the list of drafts, and calendar events. Maintains the day record | The day record lists the day's tasks and an intended result for each |
-| **Work** | Between Opening and Closing | Work on the day's tasks in 25–60-minute pomodoros. Do not work for more than 90 minutes without a break ([PD.METHOD.098](PD.METHOD.098-pomodoro-work.md)). Open and close each work session as described below. Check the daily plan between sessions | Reminds you to take a break at the end of a pomodoro and no later than after 90 minutes of continuous work. Reminds you to check the plan between sessions | — |
-| **Closing** | End of the workday or slot | 1. Compare what you did with the daily plan. Identify what is done and what is not. For each unfinished task, choose one of three options: close it, carry it over, or rephrase it.<br>2. Name what you learned and write it down.<br>3. Name one specific thing that went well, note where you can see the result, and write it down. Recall the Work Products you created during the day and tell yourself, “Well done,” for that work. You can do this in the evening before bed.<br>4. Check whether you forgot anything you promised to do today.<br>5. Choose what to do first tomorrow and write it down | Gathers what you did that day. Asks the Closing questions one at a time and records the answers in your own words. Suggests what to praise, but you decide | The day record states what you did and what to do first tomorrow |
+| **Opening** | Start of the workday or work slot | 1. Open the day record.<br>2. Review yesterday's completed record: what you did and what you chose to do first today.<br>3. Choose 1–3 tasks for the day and name the result for each ([PD.METHOD.072](PD.METHOD.072-work-product-per-task.md)). If you have a WeekPlan, choose tasks from it. Otherwise, choose one task of your own and name its result.<br>4. Put the daily development slot first ([PD.METHOD.073](PD.METHOD.073-daily-development-slot-protection.md)).<br>5. Check whether the weekly Strategizing session is due today ([PD.METHOD.008](PD.METHOD.008-strategizing.md)). | Shows yesterday's results, the WeekPlan, the Draft List, and calendar events. Maintains the day record. | The day record lists the day's tasks and a result for each. |
+| **Work** | Between Opening and Closing | Work on the day's tasks in pomodoros of 25–60 minutes. Do not work for more than 90 minutes without a break ([PD.METHOD.098](PD.METHOD.098-pomodoro-work.md)). Open and close each work session as described below. Check the DayPlan between sessions. | Reminds you to take a break based on the pomodoro length and no later than 90 minutes into uninterrupted work. Reminds you to check the DayPlan between sessions. | — |
+| **Closing** | End of the workday or work slot | 1. Compare what you did with the DayPlan. For each unfinished task, choose one option: close it, carry it over, or rephrase it.<br>2. Write down what you learned today.<br>3. Write down one specific thing that went well and where you can see the evidence. Praise yourself for the work products you created today: recall them and tell yourself, “Well done.” You can do this in the evening before bed.<br>4. Check whether you forgot anything you promised to do today.<br>5. Write down what you will do first tomorrow. | Gathers what you completed during the day. Asks the Closing questions one at a time and records your answers in your own words. Suggests what to praise, but you decide. | The day record says what you did and what you will do first tomorrow. |
 
-The praise in Closing step 3 comes from the pack author's texts: “Before bed, it is a good idea to praise yourself for the Work Products you created during the day” (*Self-Development Methods*, on organizing leisure time), and “Recall how many Work Products you created during the day. Tell yourself, ‘Well done’ …” (*Systematic Self-Development*, section 9). Praise yourself for the day's Work Products, not for staying busy. In terms of [D.178](../01-domain-contract/01B-distinctions.md#d178-specific-self-praise), saying “Well done” for a named Work Product is specific praise. Saying it without naming a Work Product is general praise.
+The self-praise in Closing step 3 follows two recommendations: “Before bed, praise yourself for the work products you created during the day” (*Self-Development Methods*, Leisure Organization) and “Recall how many work products you created during the day. Tell yourself, ‘Well done’ …” (*Systemic Self-Development*, section 9). Praise yourself for the day's work products, not for staying busy. “Well done” is specific praise when you name the work product and general praise when you do not. See [D.178](../01-domain-contract/01B-distinctions.md#d178-specific-self-praise).
 
-Daily Reflective Role-Product Review ([PD.METHOD.010](PD.METHOD.010-daily-reflective-review.md)) takes place **after** Closing, when time allows. Closing stays short. If the day yields no external Work Product, the review can add one to the task you already chose to do first tomorrow.
+Daily Reflective Role-Product Review ([PD.METHOD.010](PD.METHOD.010-daily-reflective-review.md)) takes place **after** Closing, when you have time. Keep Closing short. If you produced no external work product that day, use the review to specify one for the first task you already chose for tomorrow.
 
-The pack author's earlier text sets out six rules for the Work stage: put self-development first, open and close each session, work in pomodoros, take a break after 50 minutes of continuous work, check the plan between sessions, and set aside a day for Strategizing. On 17 December 2026, the pack author updated the break rule: work in 25–60-minute pomodoros and do not work for more than 90 minutes without a break ([PD.METHOD.098](PD.METHOD.098-pomodoro-work.md)). Daily Development Slot Protection is described in [PD.METHOD.073](PD.METHOD.073-daily-development-slot-protection.md).
+Six rules guide the Work stage: put self-development first, open and close each session, work in pomodoros, take breaks, check the DayPlan between sessions, and set aside a day for Strategizing. [PD.METHOD.098](PD.METHOD.098-pomodoro-work.md) sets the break interval, and [PD.METHOD.073](PD.METHOD.073-daily-development-slot-protection.md) explains how to protect the daily development slot.
 
-### Session scale (within the day)
+### Session within the day
 
-| Stage | Trigger | What you do | What the AI Environment does (if available) | Completion criterion |
+| Stage | Trigger | What you do | What the AI environment does, if available | How you know the stage is complete |
 |---|---|---|---|---|
-| **Opening** | Start of work on a task | Name the intended result of the session and the Role you take on | Loads the task notes | You name the intended result and the Role |
-| **Work** | After Opening | Work on the task. At Work milestones, write down what you learn | Saves the notes | — |
-| **Closing** | You finish the task or the session time runs out | Record the session result and what you learned. Mark the task status | Saves the record and status | The record shows the session result and task status |
+| **Opening** | Start of work on a task | Name the session result and the role you take on. | Loads the task records. | You name the session result and your role. |
+| **Work** | After Opening | Work on the task. At each work milestone, record what you learned. | Saves your notes. | — |
+| **Closing** | You finish the task or the session time runs out | Record the session result and what you learned. Update the task status. | Saves the record and the status. | The record shows the session result and the task status. |
 
-A self-development session follows the same sequence. The relevant methods guide what you do in it, such as Systematic Slow Reading ([PD.METHOD.003](PD.METHOD.003-systematic-slow-reading.md)), Thinking in Writing ([PD.METHOD.004](PD.METHOD.004-thinking-in-writing.md)), or work on drafts. Daily Development Slot Protection ([PD.METHOD.073](PD.METHOD.073-daily-development-slot-protection.md)) explains how to protect the slot.
+A self-development session follows the same routine. The relevant methods guide what you do in the session, such as Systematic Slow Reading ([PD.METHOD.003](PD.METHOD.003-systematic-slow-reading.md)), Thinking in Writing ([PD.METHOD.004](PD.METHOD.004-thinking-in-writing.md)), or working on drafts. [PD.METHOD.073](PD.METHOD.073-daily-development-slot-protection.md) explains how to protect the slot.
 
 ## When to use it
 
-- At the start and end of each workday.
-- At the start and end of each work slot if the day consists of separate slots.
-- At the session scale each time you start or resume a task during the day.
+- At the start and end of every workday.
+- At the start and end of every work slot, if you split the day into separate slots.
+- At the session scale, each time you start or resume a task during the day.
 
 ## When not to use it
 
-- On a rest day with no planned work.
-- On a day with just one short task (under 15 minutes). Opening and Closing the session is enough.
+- During leisure hours when you do not plan to work.
+- On a day with only one short task of less than 15 minutes. Opening and Closing the session is enough.
 
 ## Inputs
 
 | Input | Description | Required? |
 |---|---|---|
-| Yesterday's completed day record | What you did yesterday and what to do first today | No. You do not have one the first time you use the method |
-| Weekly plan | The week's tasks and their Priorities (Strategizing, [PD.METHOD.008](PD.METHOD.008-strategizing.md)) | No. Without one, choose one task of your own and name its intended result |
-| Notes on what you did yesterday | What you did, from notes or memory | No |
-| Day settings | Strategizing day and development slot | No |
+| Yesterday's completed day record | What you did and what you chose to do first today | No. You do not have one the first time. |
+| WeekPlan | The week's tasks and priorities ([PD.METHOD.008](PD.METHOD.008-strategizing.md)) | No. Without one, choose one task of your own and name its result. |
+| Notes on what you did yesterday | What you did, from your notes or memory | No |
+| Day settings | Strategizing day and daily development slot | No |
 
-## Result and how to check it
+## Output and how to check it
 
 | Output | Link | Description |
 |---|---|---|
-| Day record | [PD.WP.014](../04-work-products/PD.WP.014-daily-routine.md) Daily Routine | Yesterday's results, today's tasks and their intended results, and a daily recap: what you did, what went well, and what to do first tomorrow |
+| DayPlan with a review (day record) | [DP.WP.003](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/04-work-products/DP.WP.003-day-plan.md) | Yesterday's results, today's tasks and their intended results, and the end-of-day review: what you did, what went well, and what you will do first tomorrow |
 
-**Result check:** The day record has a morning section with tasks and their intended results, and an evening section that compares what you did with the plan and names what to do first tomorrow.
+**How to check the output:** The day record has a morning section with tasks and intended results, and an evening section that compares what you did with the plan and names what you will do first tomorrow.
 
-**First-use indicator (LMS.M.008).** A day record states what you did and what to do first tomorrow.
+**First-use criterion (LMS.M.008).** You have a day record that says what you did and what you will do first tomorrow.
 
-The method works without a Mentor or an AI Environment. You can do Opening and Closing on paper. The AI Environment only helps by showing information, asking questions, and recording answers. You make the decisions and choose the wording.
+You do not need a mentor or an AI environment to use this method. You can do Opening and Closing on paper. The AI environment only helps by showing information, asking questions, and recording answers. You make the decisions and choose the wording.
 
 ## Related methods
 
 | Method | Relationship |
 |---|---|
-| [PD.METHOD.008](PD.METHOD.008-strategizing.md) Strategizing | Day Rhythm covers stages 3 and 5 of the cascade. The weekly session follows Week Close |
-| [PD.METHOD.072](PD.METHOD.072-work-product-per-task.md) Work Product per Task | Supports the method by giving each task for the day a named intended result |
-| [PD.METHOD.073](PD.METHOD.073-daily-development-slot-protection.md) Daily Development Slot Protection | Complements the method by putting the development slot first in the day |
-| [PD.METHOD.010](PD.METHOD.010-daily-reflective-review.md) Daily Reflective Role-Product Review | Follows Day Close |
-| [PD.METHOD.009](PD.METHOD.009-planning.md) Planning | Schedules tasks. Day Open selects the tasks for the day |
-| [PD.METHOD.022](PD.METHOD.022-state-management.md) State Management | The morning state Assessment follows Day Open. It is not part of Day Open itself |
-| [PD.METHOD.088](PD.METHOD.088-physical-layer-check.md) Physical Condition Check | Record movement and energy around the time of Day Close. These checks are not part of Day Close itself |
-| [PD.METHOD.001](PD.METHOD.001-time-accounting.md) Time Accounting | Records how long work takes. Day Rhythm defines the transitions between stages |
-| [PD.METHOD.090](PD.METHOD.090-role-entry-ritual.md) Role Entry Ritual | Naming the session result and Role at Opening is the same action as entering the Role before a timed work interval. The ritual uses a task you select during Day Open |
-| [PD.METHOD.061](PD.METHOD.061-session-three-results-test.md) Session Three-Results Test | You can use this test to complete the “record the session result” step during session Closing |
-| [PD.METHOD.003](PD.METHOD.003-systematic-slow-reading.md) Systematic Slow Reading, [PD.METHOD.004](PD.METHOD.004-thinking-in-writing.md) Thinking in Writing | Use these methods during self-development sessions |
+| [PD.METHOD.008](PD.METHOD.008-strategizing.md) Strategizing | Day Rhythm supplies stages 3 and 5 of the Strategizing cascade. The weekly session follows Week Close. |
+| [PD.METHOD.072](PD.METHOD.072-work-product-per-task.md) Work Product per Task | Supports Day Rhythm by naming a result for each task of the day. |
+| [PD.METHOD.073](PD.METHOD.073-daily-development-slot-protection.md) Daily Development Slot Protection | Puts the daily development slot first. |
+| [PD.METHOD.010](PD.METHOD.010-daily-reflective-review.md) Daily Reflective Role-Product Review | Follows Closing at the day scale. |
+| [PD.METHOD.009](PD.METHOD.009-planning.md) Planning | Schedules tasks. Opening at the day scale selects the day's tasks. |
+| [PD.METHOD.022](PD.METHOD.022-state-management.md) State Management | The morning assessment of your state follows Opening. It is not part of Opening itself. |
+| [PD.METHOD.088](PD.METHOD.088-physical-layer-check.md) Physical Condition Check | You record movement and energy at the end of the day, around the same time as Closing. These checks are not part of Closing itself. |
+| [PD.METHOD.001](PD.METHOD.001-time-accounting.md) Time Accounting | Complements Day Rhythm: Time Accounting records duration, while Day Rhythm defines transitions. |
+| [PD.METHOD.090](PD.METHOD.090-role-entry-ritual.md) Role Entry Ritual | Naming the session result and your role at session Opening is the same action as the ritual before a timed work period. For the ritual, use one of the tasks you chose at day Opening. |
+| [PD.METHOD.061](PD.METHOD.061-session-three-results-test.md) Session Three-Results Test | You can use this test to record the session result during session Closing. |
+| [PD.METHOD.003](PD.METHOD.003-systematic-slow-reading.md), [PD.METHOD.004](PD.METHOD.004-thinking-in-writing.md) | You can use these methods during a self-development session. |
 
 ## Key distinctions
 
 | Distinction | Link | Why it matters |
 |---|---|---|
-| Deliberate Role performance ≠ automatic behavior | [D.076](../01-domain-contract/01B-distinctions.md#d076-conscious-role-execution-vs-automatic-behavior) | Opening makes the transition from not working to working deliberate |
-| Analytical work ≠ engineering work | [D.077](../01-domain-contract/01B-distinctions.md#d077-analytical-work-vs-engineering-work-agents-daily-split) | Closing shows the balance between the two kinds of work |
-| Day Close ≠ Daily Reflective Role-Product Review | [PD.METHOD.010](PD.METHOD.010-daily-reflective-review.md) | Day Close is a short recap. Daily Reflective Role-Product Review is a separate method that follows it |
+| Conscious role performance ≠ automatic behavior | [D.076](../01-domain-contract/01B-distinctions.md#d076-conscious-role-execution-vs-automatic-behavior) | Opening makes the transition from not working to working deliberate. |
+| Analytical work ≠ engineering work | [D.077](../01-domain-contract/01B-distinctions.md#d077-analytical-work-vs-engineering-work-agents-daily-split) | Closing shows the balance between the two kinds of work. |
+| Closing the day ≠ reviewing the day's roles and work products | [PD.METHOD.010](PD.METHOD.010-daily-reflective-review.md) | Closing is a short review of the day. Daily Reflective Role-Product Review is a separate method that follows it. |
 
 ## Forces
 
-| Strength | Tension |
+| Force | Tension |
 |---|---|
-| Simplicity ↔ completeness | Opening and Closing should take 5–10 minutes each. Together, they need to cover getting started, prioritizing self-development, and reviewing the day |
-| Self-development Priority ↔ urgent tasks | The development slot comes first, but urgent tasks compete for the same time in the morning |
-| One sequence ↔ two scales | The session sequence sits inside the daily sequence. Extra levels create overhead |
+| Simplicity ↔ completeness | Opening and Closing should take 5–10 minutes each. Together, they need to cover starting work, prioritizing self-development, and reviewing the day. |
+| Self-development priority ↔ urgent tasks | The daily development slot comes first, but urgent tasks compete for the same time in the morning. |
+| One routine ↔ two scales | The session routine sits inside the day routine. Adding more levels creates overhead. |
 
 ## Distortions
 
 | Distortion | How it develops |
 |---|---|
-| The stages disappear into the to-do list | Attention shifts from the Opening → Work → Closing sequence to the contents of the list. You lose track of your current stage before you start skipping stages |
-| Session Closing stands in for Day Close | The short session routine feels sufficient, so you skip comparing the day's work with the plan, naming what went well, and choosing what to do first tomorrow |
-| Two scales turn into two habits | You start treating days and sessions as unrelated routines |
+| The stages disappear into the task list | You focus on the list instead of the transition from Opening to Work to Closing. You lose track of the stage you are in before you start skipping stages. |
+| Session Closing passes for day Closing | The short session routine feels sufficient. You skip comparing the day against the plan, noting what went well, and choosing what to do first tomorrow. |
+| The two scales turn into two habits | You start treating the day and session routines as unrelated habits. |
 
 ## Common failures
 
 | Failure | Description |
 |---|---|
-| Skipping Opening | You start working without choosing tasks and end up working on the wrong Priorities |
-| Skipping Closing | The day ends without a recap. You lose what you learned and leave tomorrow unprepared |
-| Crowding out self-development | Urgent work pushes the slot to “later,” and later never comes |
-| An overly elaborate ritual | Opening and Closing take more and more effort, so you stop doing them |
+| Skipping Opening | You start work without choosing the day's tasks and end up working on the wrong priorities. |
+| Skipping Closing | The day ends without a review. You lose what you learned and leave tomorrow unplanned. |
+| Crowding out self-development | Urgent tasks push the development slot to later, and later never comes. |
+| Making the ritual too heavy | Opening and Closing take longer and longer until you stop doing them. |
 
 ## SoTA
 
 **Status:** `current`.
 
-**Basis:** The method applies the IWE platform's Opening–Work–Closing sequence to personal work at the day and session scales. Whether it transfers well to a person's day is a hypothesis (see “Purpose”). The catalog identifies no corresponding pattern in the Intelligence Development Ecosystem Principles.
+**Basis:** The method applies the Opening–Work–Closing routine from IWE to personal work at the day and session scales. Whether the routine transfers to a person's workday is a hypothesis (see “Purpose”). The catalog lists no matching pattern from the principles for this method.
 
-The work rhythm comes from the Pomodoro Technique. Pomodoro cycles and break reminders help you avoid overwork and maintain attention.
+The work rhythm comes from the Pomodoro Technique. Pomodoros and break reminders help limit overwork and loss of focus.
 
-**Revisit criterion:** A way to structure the day supports one sequence across scales better while keeping Opening and Closing just as easy.
+**Revisit criterion:** Revisit the method when a better way to structure the day supports one routine at multiple scales while keeping Opening and Closing just as simple.
 
 ## Status
 
-> 11 December 2026 — The revision separated the person's actions from the AI Environment's actions and removed the description of the IWE agent's work sequence. It moved Daily Reflective Role-Product Review (PD.METHOD.010) to after Closing. Decision No. 12 excluded inbox review and the three options for tomorrow's plan from PD.METHOD.008. The revision retained the three options for unfinished tasks at Closing: close, carry over, or rephrase. It restored the break after 50 minutes to the Work stage and specified that the method is for learners from stage 1 onward.
+> 11 December 2026 — The revision separated what the person does from what the AI environment does and removed the description of the IWE agent's work routine. It moved Daily Reflective Role-Product Review (PD.METHOD.010) after Closing and specified that learners use the method from stage 1. Decision No. 12 kept inbox review and the three options for tomorrow's plan in PD.METHOD.008. The revision adopted three options for unfinished tasks at Closing: close, carry over, or rephrase. It also restored the rule to take a break after 50 minutes of uninterrupted work.
 
-> 11 December 2026 — In decision No. 3, the pilot set the minimum for the Closing step on what went well: name one specific thing that went well and say where the result is visible. The full form used the list from Daily Self-Praise for Work Products (PD.METHOD.076) when the learner kept a Work Product List.
+> 11 December 2026 — In decision No. 3, the pilot set the minimum for “what went well” at Closing: name one specific thing and where to see the evidence. At the time, the full version was the list under PD.METHOD.076, for people who kept a Work Product List.
 
-> 15 December 2026 — The pack author confirmed the text.
+> 15 December 2026 — The pack author approved the text.
+> 16 December 2026 — The pack author approved replacing the reference to the retired PD.METHOD.048 with Physical Condition Check (PD.METHOD.088).
+> 16 December 2026 — The pack author approved adding Role Entry Ritual (PD.METHOD.090) and Session Three-Results Test (PD.METHOD.061) as related methods. The decision clarified that the test is one way to record the session result during Closing.
+> 16 December 2026 — The pack author retired Daily Self-Praise for Work Products (PD.METHOD.076) and approved adding self-praise for the day's work products to Closing step 3. The revision removed the reference to the full version under PD.METHOD.076 and did not add praise for meeting the time plan.
+> 17 December 2026 — The pack author clarified the pomodoro rule: 25–60 minutes per pomodoro and no more than 90 minutes without a break. This replaced the rule to take a break after 50 minutes. See PD.METHOD.098.
+> 26 December 2026 — The pack author replaced “rest day” with “leisure hours” in “When not to use it.”
 
-> 16 December 2026 — The pack author confirmed that Physical Condition Check (PD.METHOD.088) replaced the reference to the retired PD.METHOD.048.
-
-> 16 December 2026 — The pack author confirmed the links to Role Entry Ritual (PD.METHOD.090) for session Opening and Session Three-Results Test (PD.METHOD.061) for session Closing. The test can serve as the “record the session result” step.
-
-> 16 December 2026 — The pack author retired Daily Self-Praise for Work Products (PD.METHOD.076). The pack author confirmed the addition to Day Close step 3: praise yourself specifically for the Work Products you created that day. The change removed the reference to the full form from the pilot's 11 December 2026 decision and the entry for PD.METHOD.076 in the related methods. It did not add praise for following the time plan.
-
-> 17 December 2026 — The pack author replaced the break-after-50-minutes rule with 25–60-minute pomodoros and a limit of 90 minutes of continuous work without a break. See Working in Pomodoros (PD.METHOD.098).
+> 28 December 2026 — The pack author approved linking the day's output to DayPlan (DP.WP.003).
 

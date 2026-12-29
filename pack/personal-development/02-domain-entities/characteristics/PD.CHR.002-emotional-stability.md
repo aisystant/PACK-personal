@@ -9,9 +9,9 @@ related:
   - PD.FORM.029
 status: active
 subtype: characteristic
-summary: Emotional Stability is the ability to regain equilibrium after a disruption.
-  The Tumbler Model illustrates it. Composure, Thinking in Writing (TIW), and habits
-  help develop it.
+summary: '"Emotional Stability: the ability to regain equilibrium after a disruption.
+  The Tumbler Model illustrates this characteristic. Composure, Thinking in Writing
+  (TIW), and habit formation help develop it."'
 type: domain-entity
 ---
 
@@ -19,28 +19,28 @@ type: domain-entity
 
 ## 1. Definition
 
-Emotional Stability is an agent's ability to regain equilibrium after an emotional disruption, such as stress, failure, conflict, or disappointment. It measures how quickly and reliably the agent recovers, not whether the agent reacts emotionally.
+Emotional stability is an agent's ability to regain equilibrium after an emotional disruption, such as stress, failure, conflict, or disappointment. It measures how quickly and reliably the agent recovers, not whether the agent reacts emotionally.
 
 ## 2. Tumbler Model
 
 ```
-Equilibrium   Disruption    Recovery           Equilibrium
+Equilibrium    Disruption    Recovery           Equilibrium
     O          O              O                    O
    /|\   -->   \   -->       /|   -->             /|\
    / \         /\            / \                  / \
    ===         ===           ===                  ===
 
-Recovery speed = indicator of Emotional Stability
+Recovery speed indicates emotional stability.
 ```
 
 | Aspect | Tumbler | Agent |
 |--------|---------|-------|
-| Disruption | A push knocks it off vertical | Stress, failure, or conflict disrupts the agent's working state |
-| Recovery | Its center of gravity brings it upright | Practices and habits help the agent regain equilibrium |
-| Does not mean | Nothing can knock it over | Nothing can upset the agent |
-| Means | It reliably returns to an upright position | The agent reliably returns to a working state |
+| Disruption | A push tips it off vertical | Stress, failure, or conflict disrupts its working state |
+| Recovery | The center of gravity brings it back upright | Practices and habits restore equilibrium |
+| Does not mean | It cannot tip over | It cannot get upset |
+| Means | It reliably returns upright | It reliably returns to its working state |
 
-The key distinction is resilience, not rigidity. A hard blow breaks a rigid object, but a tumbler rights itself.
+The key distinction is that stability means resilience, not rigidity. A rigid object breaks under a hard blow. A tumbler rights itself.
 
 ## 3. CSLC Description (FPF A.18)
 
@@ -48,37 +48,37 @@ The key distinction is resilience, not rigidity. A hard blow breaks a rigid obje
 |-----------|-------|
 | **Characteristic** | Emotional Stability |
 | **Scale** | Ordinal |
-| **Levels** | 1–5 |
-| **Coordinates** | 1: "Any disruption leaves the agent unable to work for days." The pilot decided on 20 November 2026 (item 12) that "hours to a day" is level 2 and "hours" is level 3. The scale was clarified on 21 November 2026. 5: "The agent recovers within minutes after a serious disruption." |
+| **Levels** | 1-5 |
+| **Coordinates** | 1: "Any disruption puts the agent out of action for days" — 5: "The agent recovers within minutes after a serious disruption." On 20 November 2026, the pilot decided that "hours to a day" corresponds to level 2 and "hours" to level 3. This was clarified on 21 November 2026. |
 
-| Level | Description | Recovery time |
+| Level | Description | Recovery Time |
 |-------|-------------|---------------|
-| 1 | Any stress prevents the agent from functioning. The agent stays caught up in the emotional reaction for a long time. | Days |
+| 1 | Any stress brings work to a halt. The agent stays caught up in the emotional reaction. | Days |
 | 2 | The agent recovers slowly and may lose an entire day. | Hours to a day |
 | 3 | The agent notices the disruption and makes a deliberate effort to recover. | Hours |
-| 4 | The agent quickly gets back on track using Stop Moments and Methods. | Minutes to an hour |
-| 5 | Recovery is almost automatic. The disruption does not derail plans. | Minutes |
+| 4 | The agent recovers quickly by using stop moments and other methods. | Minutes to an hour |
+| 5 | The agent recovers almost automatically. The disruption does not derail plans. | Minutes |
 
-## 4. Methods for Developing Emotional Stability
+## 4. Development Methods
 
-| Method | How it supports Emotional Stability |
-|--------|-------------------------------------|
-| **Composure** (PD.FORM.024) | Five Composure Actions provide structure and reduce the impact of disruptions. |
-| **Thinking in Writing (TIW)** | Putting Emotions into words reduces their intensity and helps the agent understand what caused them. |
+| Method | How It Supports Stability |
+|--------|---------------------------|
+| **Composure** (PD.FORM.024) | Five composure actions provide a structure that makes disruptions less severe. |
+| **Thinking in Writing (TIW)** | Putting emotions into words reduces their intensity and helps identify their causes. |
 | **Habit Formation** | Making routines automatic reduces cognitive load and leaves fewer points of vulnerability. |
-| **Stop Moments** (PD.STATE.003) | Noticing a disruption early limits how far the agent moves away from equilibrium. |
-| **Role Separation** (PD.FORM.031) | Emotions from one Role do not spill over into another. |
+| **Stop Moments** (PD.STATE.003) | Noticing a disruption early limits how far the agent gets knocked off course. |
+| **Role Separation** (PD.FORM.031) | Emotions from one role do not carry over into another. |
 
 ## 5. Place in the Characteristic Hierarchy
 
-Emotional Stability ranks fourth in priority (PD.FORM.029):
-1. Agency (without it, the agent cannot get started)
+Emotional stability ranks fourth in priority (PD.FORM.029):
+1. Agency (without it, the agent does not get started)
 2. Mastery (without it, actions are ineffective)
-3. Resourcefulness (without it, the agent cannot put Mastery into practice)
-4. **Emotional Stability** (without it, results are inconsistent)
-5. Balance (without it, success in one area does not translate into overall success)
+3. Resourcefulness (without it, the agent cannot put mastery into practice)
+4. **Emotional stability** (without it, results are inconsistent)
+5. Balance (without it, success in one area can come at the expense of others)
 
-Emotional Stability helps the whole System withstand disruptions. Without it, one serious disruption can undo gains in Agency, Mastery, and Resourcefulness.
+Emotional stability makes the whole system resilient. Without it, one serious disruption can erase gains in agency, mastery, and resourcefulness.
 
 ## 6. Related Documents
 

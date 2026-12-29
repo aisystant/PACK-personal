@@ -1,21 +1,39 @@
 ---
-aliases: []
+id: PD.METHOD.042
+type: domain-entity
+subtype: method
+domain: personal-development
+name: Stop Cycle for Anxious Thoughts
+name_en: Stop Cycle for Anxious Thoughts
+aliases:
+- Stop Cycle for Anxious Thoughts Protocol
+- Stop Cycle
+status: active
+title: Stop Cycle for Anxious Thoughts
+summary: 'A person notices an anxious thought repeating without leading to a new action
+  and interrupts the loop with three steps: take a short breathing pause, record one
+  next step, and schedule a later worry window. At the scheduled time, if the thought
+  still bothers them, they spend one or two Pomodoros on Thinking in Writing. This
+  method helps restore energy, a resource for the streams of work products and internal
+  information. It is not self-observation, thought suppression, or a way to solve
+  the underlying problem'
 catalog_code: none
 created: 2026-05-18
-domain: personal-development
+last_updated: 2026-12-16
+valid_from: 2026-05-18
+epistemic_stage: hypothesis
 domains:
 - self-development
 - lr-program
-epistemic_stage: hypothesis
-id: PD.METHOD.042
-last_updated: 2026-12-16
-name: Stop Cycle for Anxious Thoughts
-name_en: Stop Cycle for Anxious Thoughts
 related:
-  follows:
-  - PD.METHOD.016
+  specializes:
+  - U.Method
   requires_role:
   - PD.ROLE.001
+  follows:
+  - PD.METHOD.016
+  uses:
+  - PD.METHOD.004
   see_also:
   - PD.METHOD.005
   - PD.METHOD.022
@@ -25,137 +43,131 @@ related:
   - PD.METHOD.080
   - PD.FORM.046
   - PD.STATE.003
-  specializes:
-  - U.Method
-  uses:
-  - PD.METHOD.004
-status: active
-subtype: method
-summary: 'When a person notices an anxious thought going in circles without leading
-  to a new action, they interrupt the loop with the author''s three steps: take a
-  brief breathing pause, record one next step, and schedule a later time to worry.
-  If the thought still bothers them at that time, they spend one or two Pomodoros
-  on Thinking in Writing. The method helps restore energy, a resource for the Work
-  Product and internal information streams. It is not Self-Observation in the Moment,
-  thought suppression, or a way to solve the underlying Problem.'
-tags: []
-title: Stop Cycle for Anxious Thoughts
-type: domain-entity
-valid_from: 2026-05-18
+tags:
+- anxiety
+- rumination
+- stop cycle
+- recovery
+- energy
+- Thinking in Writing
 ---
 
 # Stop Cycle for Anxious Thoughts (PD.METHOD.042)
 
-## What the Stop Cycle is
+## What the stop cycle is
 
-The Stop Cycle interrupts an anxious thought that goes in circles without leading to a new action. The person notices the loop, takes a brief breathing pause, records one next step, and schedules a time to return to the thought. If the thought still bothers them at the scheduled time, they work through it in writing. The author gives three steps: “the Stop Cycle protocol for anxious thoughts (brief breathing pause → record one next step → schedule a later time to worry)” (the post “Three Streams,” section “Internal Energy,” revision of 6 October 2025).
+The stop cycle interrupts an anxious thought that keeps repeating without leading to a new action. The person notices the loop, takes a short breathing pause, records one next step, and schedules a time to return to the thought. At that time, if the thought still bothers them, they work through it in writing. The post "Three Streams" gives the three-step sequence: "Stop Cycle protocol for anxious thoughts (short breathing pause → record one next step → schedule a later worry window)" (section "Internal Energy", revision of 6 October 2025).
 
-Why it matters. On 16 December 2026, the author decided to treat internal energy as a resource, not a Stream ([PD.FORM.046](../02-domain-entities/formalizations/PD.FORM.046-three-flows-of-creator.md)). In the post, the author calls it “fuel for two streams” (section “Internal Energy”): the stream of external Work Products and the stream of internal information. Among the things that drain this resource, the author lists “constant agitation and anxious rumination (a waste of energy).” The author lists the Stop Cycle as a way to restore energy. It does not raise a stream's Constraint; it stops wasting the resource. In [Weekly Identification and Removal of a Stream Bottleneck](PD.METHOD.023-flow-management.md), it is one option when the tank is empty.
+Why use it? On 16 December 2026, the pack author established that internal energy is a resource, not a stream ([PD.FORM.046](../02-domain-entities/formalizations/PD.FORM.046-three-flows-of-creator.md)). The post calls it "fuel for two streams": the stream of external work products and the stream of internal information. It identifies "constant agitation and anxious rumination" as a waste of that energy. The stop cycle helps restore energy. It does not remove a stream bottleneck; it stops wasting the resource. In [Weekly Identification and Removal of a Stream Bottleneck](PD.METHOD.023-flow-management.md) (PD.METHOD.023), it is one option when the tank is empty.
 
-Why write during the scheduled window instead of thinking it through in your head? The author writes: “If you need to reflect, start a Pomodoro timer and use Thinking in Writing. Do not reflect entirely in your head and without limits. This is likely to waste resources and turn into an entrenched habit” (*Systems Self-Development*, section 3, “Loss of Attention”).
+Why write during the window instead of thinking it through in your head? "If you need to reflect, start a Pomodoro timer and use Thinking in Writing. Do not reflect only in your head and without limits. You are likely to waste energy and turn that waste into a lasting habit" (*Systemic Self-Development*, section 3, "Loss of Attention").
 
-**Key Distinction:** Rumination ≠ solving the Problem. Rumination drains energy without producing a new action. Working toward a solution produces a written next step.
+**Key distinction:** rumination ≠ problem-solving. Rumination drains energy without leading to a new action. Problem-solving produces a written next step.
 
-The Stop Cycle is NOT:
-- Self-Observation in the Moment: [Self-Observation in the Moment](PD.METHOD.016-self-diagnostics.md) helps the person notice the loop. The Stop Cycle starts after they notice it and interrupts it.
-- Thought suppression: The person does not forbid the thought. They set a time to return to it.
-- Solving the underlying Problem: The person records only one next step in the moment. They work through the thought during the scheduled window and bring recurring Dissatisfaction to [Strategizing](PD.METHOD.008-strategizing.md).
+The stop cycle is NOT:
+- self-observation: noticing that a thought keeps repeating is Self-Observation in the Moment ([PD.METHOD.016](PD.METHOD.016-self-diagnostics.md)); the stop cycle starts after you notice the loop and interrupts it;
+- thought suppression: you do not forbid the thought; you schedule a time to return to it;
+- a way to solve the underlying problem: in the moment, you record only one next step. Work through the thought during the window and bring recurring dissatisfaction to Strategizing ([PD.METHOD.008](PD.METHOD.008-strategizing.md)).
 
-## When to apply
+## When to use it
 
-- An anxious thought keeps returning without leading to a new action.
-- “I cannot switch off my mind” before sleep or while resting.
-- Self-Observation in the Moment (016) reveals anxiety and a thought going in circles.
-- Physical signs include chest tightness, rapid breathing, or jaw tension.
-- Practical guideline added in this description, not specified by the author: Thoughts go in circles for more than 10 minutes.
+- An anxious thought keeps coming back, but it does not lead to a new action.
+- You think, "I cannot switch my mind off," before sleep or while trying to rest.
+- Self-Observation in the Moment (PD.METHOD.016) helps you notice anxiety and a repeating thought.
+- You notice physical signs such as chest tightness, faster breathing, or a tense jaw.
+- Practical guideline beyond the original method: the thought has been looping for more than 10 minutes.
 
-## When not to apply
+## When not to use it
 
-- The thought is new and there is something to work through. Use [Thinking in Writing](PD.METHOD.004-thinking-in-writing.md) right away.
-- The question is which task to take on in your current state. Use [State Management](PD.METHOD.022-state-management.md).
-- Anxiety from the same Dissatisfaction keeps returning for weeks. Work through the Dissatisfaction during [Strategizing](PD.METHOD.008-strategizing.md). The author writes: “To come out of difficult situations on top rather than drown in your worries, you need to learn the practice of Strategizing” (*Self-Development Methods*, section 8, “How to Handle Worry and Describe Dissatisfactions”).
-- Acute or persistent anxiety, panic attacks, or insomnia that lasts for weeks calls for professional help. The method does not replace it.
+- The thought is new and worth exploring: use Thinking in Writing ([PD.METHOD.004](PD.METHOD.004-thinking-in-writing.md)) right away.
+- You need to choose a task that fits your current state: use State Management ([PD.METHOD.022](PD.METHOD.022-state-management.md)).
+- The same dissatisfaction has triggered anxiety for weeks: review it during Strategizing ([PD.METHOD.008](PD.METHOD.008-strategizing.md)). "To come through difficult situations successfully rather than drown in worry, learn to practice Strategizing" (*Self-Development Methods*, section 8, "How to Cope with Worry and Describe Dissatisfactions").
+- If you experience acute or persistent anxiety, panic attacks, or insomnia that lasts for weeks, seek professional help. This method is not a substitute for it.
 
 ## Steps
 
-The first three steps come from the author's post “Three Streams.” This description adds details such as the threshold, breathing count, phrase, and next-step format. The table marks these additions. Step 4 follows the author's principle “In difficult situations, write.” Practical timing guideline added in this description, not specified by the author: Steps 1–3 take 3–5 minutes.
+The first three steps come from the post "Three Streams". The table labels practical details that go beyond the original description, including the breathing count, the phrase, and the format for recording the next step. Step 4 follows the principle "In difficult situations, write." As a practical guideline beyond the original description, allow 3–5 minutes for steps 1–3.
 
-| Step | What the person does | Completion criterion |
+| Step | What the person does | How to tell the step is complete |
 |---|---|---|
-| 1. Take a brief breathing pause | Stop the current activity and take a brief breathing pause. Added in this description, not specified by the author: Take 3–5 breaths over 30–60 seconds. Inhale for a count of 4, pause for 4, and exhale for 6. Say aloud or silently: “This is rumination, not problem-solving.” | The person takes the pause and identifies the thought as rumination. |
-| 2. Record one next step | Record **one** concrete next step for the thought on paper, on a phone, or in a voice note using [Thinking by Speaking](PD.METHOD.005-thinking-by-speaking.md). Format added in this description: “What I will do — when — how long it will take.” Use “Open the banking app and check the balance tomorrow at 10:00, 5 minutes,” not “Sort out my finances.” | The person records one action and a time. A step such as “sort it out” does not count. |
-| 3. Schedule a later time to worry | Set and record a time to return to the thought: “If this thought comes back, I will think about it [time].” For example: “tomorrow at 19:00 after work” or “on Sunday morning during Week Planning and Review.” Return to the activity you paused. | The person records a specific time for the window alongside the next step. |
-| 4. Work through the thought in writing | At the scheduled time, if the thought still bothers you, spend one or two Pomodoros on [Thinking in Writing](PD.METHOD.004-thinking-in-writing.md). Write down what you are dissatisfied with, several possible causes, possible solutions, and one next step. Follow the author's principle: “**In difficult situations, write.** […] Instead of wasting that time, invest a few Pomodoros in describing the current situation. Do not keep all your problems in your head. Try describing what you are dissatisfied with, list several causes, and note possible solutions to the problem” (*Self-Development Methods*, section 4, “Principles of Thinking in Writing,” point 15). If the thought no longer bothers you, mark the window “not needed.” If the same worry comes up in a window for the third time, bring it to the next Strategizing session as a Dissatisfaction. | The Stop Cycle record marks the window “worked through in writing,” with a link to the text, or “not needed.” |
+| 1. Take a short breathing pause | Stop what you are doing and take a short breathing pause. Practical details beyond the original description: take 3–5 breaths over 30–60 seconds. Breathe in for a count of 4, pause for 4, and breathe out for 6. Say to yourself, aloud or silently, "This is rumination, not problem-solving." | You pause and identify the thought as rumination. |
+| 2. Record one next step | Record **one** specific next step for this thought. Use paper, a phone, or a voice note using Thinking by Speaking ([PD.METHOD.005](PD.METHOD.005-thinking-by-speaking.md)). Practical format beyond the original description: "what I will do — when — how long it will take." Use "Open the banking app and check my balance at 10 a.m. tomorrow; 5 minutes," not "Sort out my finances." | You record one step with a specific action and time. A step such as "sort it out" does not count. |
+| 3. Schedule a later worry window | Pick and record a time to return to the thought: "If this thought comes back, I will think about it at [time]." For example, "tomorrow at 7 p.m. after work" or "on Sunday morning during Week Planning and Review." Return to what you were doing. | You record a specific time for the window next to the step. |
+| 4. Work through the thought in writing during the window | At the scheduled time, if the thought still bothers you, spend one or two Pomodoros on Thinking in Writing ([PD.METHOD.004](PD.METHOD.004-thinking-in-writing.md)). Write down what you are dissatisfied with, several possible causes, possible solutions, and one next step. The guiding principle is: "**In difficult situations, write.** […] Instead of wasting that time, invest a few Pomodoros in describing the current situation. Do not keep all your problems in your head. Try describing what you are dissatisfied with, then list several causes and possible solutions" (*Self-Development Methods*, section 4, "Principles of Thinking in Writing Practice", item 15). If the thought no longer bothers you by the scheduled time, mark the window "not needed." If you bring the same worry to a third window, add it as a dissatisfaction for your next Strategizing session. | The stop cycle record says either "worked through in writing" with a link to the text or "not needed." |
 
-Limit: Use one Stop Cycle per thought in the moment. If the thought returns within the same hour, do not repeat the breathing pause. Move the window earlier or start writing right away. The “more than 10 minutes” threshold under “When to apply” and the “3–5 minutes” estimate before the table are guidelines added in this description. The author does not specify them.
+Limit: use one stop cycle per thought in the moment. If the thought returns within the same hour, do not repeat the breathing pause. Move the window earlier or write right away. The "more than 10 minutes" threshold under "When to use it" and the "3–5 minutes" estimate above the table are practical guidelines beyond the original description.
 
 ## Result and how to check it
 
-**Result:** One Stop Cycle record with the date and time, the thought in one sentence, the next step (“what — when — how long”), and the scheduled time. After the window, add “worked through in writing” with a link to the text, or “not needed.” Keep the records with your state log and notes.
+**Result:** a record of one stop cycle: the date and time, the thought in one sentence, the next step in the format "what — when — how long," and the time scheduled for the window. Later, add the outcome: "worked through in writing" with a link to the text, or "not needed." Keep these records with your state log and notes.
 
-**Check the result:** The record includes the scheduled time and what happened during the window. The next step specifies an action and a time, not just “sort it out.” If the worry comes up in a window for the third time, it appears on the list of Dissatisfactions for Strategizing.
+**How to check the result:** the record includes the scheduled time and the outcome of the window. The step names a specific action and time, not just "sort it out." If the same worry reaches a third window, it appears in the Dissatisfaction List for Strategizing.
 
-**First-use indicator.** At least one Stop Cycle record includes a scheduled time and what happened during the window. A record without a scheduled time or with a step like “sort it out” does not count. Use the method only when an anxious thought goes in circles. If that does not happen on a given day, there is no indicator for that day.
+**Evidence of first use.** At least one stop cycle record includes a scheduled time and an outcome. A record without a scheduled time or with a step such as "sort it out" does not count. Use the method only when needed. If no anxious thought loops that day, there is no use to record.
 
-## The person and their AI environment
+## The person and the AI environment
 
-The person notices the loop, takes the pause, formulates the next step, and schedules the window. The AI environment keeps Stop Cycle records with the state log and reminds the person about the window on request. During the window, AI can ask Thinking in Writing questions, but the person writes the text and draws the conclusion. AI does not calm the person down or write the next step for them. Without an AI environment, the person can use paper. They do not need a Mentor. The same limit applies as in “When not to apply”: Seek professional help for acute or persistent anxiety.
+The person notices the loop, pauses, formulates the step, and schedules the window. The AI environment stores stop cycle records alongside the state log and sends a reminder on request. During the window, AI can ask questions to support Thinking in Writing, but the person writes the text and draws their own conclusions. AI does not take over the task of calming down or write the person's next step. Without an AI environment, the person can use paper. No mentor is needed. The same limit applies as in "When not to use it": seek professional help for acute or persistent anxiety.
 
 ## Place in the program
 
-The [Learner](../02-domain-entities/roles/PD.ROLE.001-learner.md) uses the method at stage S2, topic 5, “Load and Recovery.” It is a recovery measure alongside [Physical Condition Check](PD.METHOD.088-physical-layer-check.md) and [Weekly Identification and Removal of a Stream Bottleneck](PD.METHOD.023-flow-management.md). The topic calls for a recovery experiment, and the Stop Cycle is one measure the Learner can try. The stage S0 [Stop Moment](../02-domain-entities/states/PD.STATE.003-stop-moment.md) and Self-Observation in the Moment (016) help the Learner notice the loop. Thinking in Writing (004) helps them work through it during the window. On 16 December 2026, the author made the method available on the self-directed path without a Mentor.
+The learner ([PD.ROLE.001](../02-domain-entities/roles/PD.ROLE.001-learner.md)) uses the method in phase S2, topic 5, "Load and Recovery". It is a recovery option alongside [Physical Condition Check](PD.METHOD.088-physical-layer-check.md) (PD.METHOD.088) and [Weekly Identification and Removal of a Stream Bottleneck](PD.METHOD.023-flow-management.md) (PD.METHOD.023). The task for this topic is a recovery experiment, and the stop cycle is one option to try. The [stop moment](../02-domain-entities/states/PD.STATE.003-stop-moment.md) (PD.STATE.003) from phase S0 and Self-Observation in the Moment (PD.METHOD.016) help the learner notice the loop. Thinking in Writing (PD.METHOD.004) helps them work through the thought during the window. On 16 December 2026, the program author made the method available on the self-guided path without a mentor.
 
 ## Related methods
 
 | Method | Relationship |
 |---|---|
-| [PD.METHOD.016](PD.METHOD.016-self-diagnostics.md) Self-Observation in the Moment | Before: Notice that the thought is going in circles. |
-| [PD.METHOD.004](PD.METHOD.004-thinking-in-writing.md) Thinking in Writing | During the window (step 4). |
-| [PD.METHOD.005](PD.METHOD.005-thinking-by-speaking.md) Thinking by Speaking | Alongside: Record a voice note in step 2. |
-| [PD.METHOD.022](PD.METHOD.022-state-management.md) State Management | Instead: Use it when deciding which task fits your current state. |
-| [PD.METHOD.023](PD.METHOD.023-flow-management.md) Weekly Identification and Removal of a Stream Bottleneck | The Stop Cycle is one option when the tank is empty (step 1 of method 023). |
-| [PD.METHOD.008](PD.METHOD.008-strategizing.md) Strategizing | After: Use it if anxiety keeps returning because of the same Dissatisfaction. |
-| [PD.METHOD.088](PD.METHOD.088-physical-layer-check.md) Physical Condition Check, [PD.METHOD.080](PD.METHOD.080-sleep-regime-keeping.md) Sleep Regime Keeping | Alongside: Use them when lack of sleep contributes to anxiety. |
+| [PD.METHOD.016](PD.METHOD.016-self-diagnostics.md) Self-Observation in the Moment | Before: notice that the thought keeps repeating. |
+| [PD.METHOD.004](PD.METHOD.004-thinking-in-writing.md) Thinking in Writing | During the window: work through the thought in step 4. |
+| [PD.METHOD.005](PD.METHOD.005-thinking-by-speaking.md) Thinking by Speaking | Supports step 2: record a voice note. |
+| [PD.METHOD.022](PD.METHOD.022-state-management.md) State Management | Use instead when you need to choose a task that fits your current state. |
+| [PD.METHOD.023](PD.METHOD.023-flow-management.md) Weekly Identification and Removal of a Stream Bottleneck | The stop cycle is one option when the tank is empty (step 1 of PD.METHOD.023). |
+| [PD.METHOD.008](PD.METHOD.008-strategizing.md) Strategizing | After: use when the same dissatisfaction keeps triggering anxiety. |
+| [PD.METHOD.088](PD.METHOD.088-physical-layer-check.md) Physical Condition Check, [PD.METHOD.080](PD.METHOD.080-sleep-regime-keeping.md) Sleep Regime Keeping | Use alongside the stop cycle when lack of sleep contributes to anxiety. |
 
-## Strengths
+## Forces
 
-| Strength | Tension |
+| Force | Tension |
 |---|---|
-| Interrupting quickly ↔ working through the Problem fully | The method records only the next step rather than solving the underlying Problem in the moment. This saves time, but the Problem may feel unfinished. The person works through it during the window. |
-| Letting go of the thought now ↔ trusting that you will return to it | The method works only if the person follows through at the scheduled time. Otherwise, it amounts to “I will think about it later” without a time. |
-| Recording a specific action ↔ writing quickly while anxious | When anxious, it is easier to write a vague phrase like “sort out my finances” than to name an observable action. |
+| Interrupting quickly ↔ working through the problem fully | The method does not solve the underlying problem on the spot. You record only the next step. This saves time, but it can feel like leaving the problem unfinished. The window is for working through it. |
+| Letting go of the thought now ↔ trusting that you will return to it | The method works only if you honor the scheduled window. Otherwise, it becomes "I will think about it later" with no set time. |
+| Writing a specific step ↔ writing quickly while anxious | When you feel anxious, it is easier to write a vague phrase such as "sort out my finances" than to name an observable action. |
 
 ## Distortions
 
-| Distortion | How it shows up |
+| Distortion | How it changes the method |
 |---|---|
-| Recording the step matters more than pausing | Recording the step feels like “real work,” so the person skips the breathing pause. The thought keeps looping while they write. |
-| A phrase takes the place of a time | Saying “I will think about it later” feels like completing step 3, but the window needs a specific time. |
+| Recording the step matters more than pausing | Recording the step feels like "real work," so you skip the breathing pause. Without the pause, the thought keeps looping as you write. |
+| A phrase replaces a scheduled time | Saying "I will think about it later" feels like completing step 3, but the window needs a specific time. |
 
 ## Common failures
 
 | Failure | Description |
 |---|---|
-| Skipping the pause | The person records a step, but the thought keeps looping. |
-| Vague next step | The person writes “solve it” or “sort it out” without naming an action or a time. |
-| Window without a time | The person says, “I will think about it later,” but sets no time. The thought returns a few minutes later. |
-| Keeping the window in your head | At the scheduled time, the person lets the thought go in circles instead of working through it in writing. This is the “waste of resources” the author warns against. |
-| Repeating the Stop Cycle | The person repeats the pause and records a step for the same thought several times in an hour instead of moving the window earlier or writing right away. |
+| Skipping the pause | You record a step, but the thought keeps looping. |
+| Vague next step | You write "solve it" or "sort it out" without a specific action or time. |
+| No scheduled time | You say "I will think about it later" without setting a time. The thought comes back within minutes. |
+| Keeping the window in your head | At the scheduled time, you let the thought loop again instead of working through it in writing. This is the waste of energy that the guidance warns against. |
+| Repeating the stop cycle | You repeat the pause and record a step for the same thought several times in an hour instead of moving the window earlier or writing right away. |
 
 ## Basis and status
 
-**Status:** Active (`active`). The author confirmed the description on 16 December 2026. The Knowledge is at the hypothesis stage: there are no records of use.
+**Status:** active (`active`). The epistemic stage is hypothesis: there are no records of use.
 
 **Basis:**
-- The author's club post “Three Streams: What Flows, and Where Is the Blockage?” (systemsworld.club/t/31419, revision of 6 October 2025), section “3) Internal Energy (Resource Inflow and Recovery).” The post calls energy “fuel for two streams,” lists “anxious rumination (a waste of energy)” among the drains, and lists “the Stop Cycle protocol for anxious thoughts (brief breathing pause → record one next step → schedule a later time to worry)” among the methods. The post supplies the name, the first three steps, and the method's purpose: energy recovery.
-- *Systems Self-Development* guide (LMS version), section 3, “Loss of Attention”: “Do not reflect entirely in your head and without limits.”
-- *Self-Development Methods* guide (LMS version), section 4, “Principles of Thinking in Writing,” point 15, “In difficult situations, write,” which supports step 4; and section 8, “How to Handle Worry and Describe Dissatisfactions,” which directs recurring anxiety to Strategizing.
-- The method author is the Pack author.
-- Step 3 draws on worry postponement: Set a specific time to worry instead of trying to stop the thought now.
+- The pack author's club post "Three Streams: What Flows and Where Is the Bottleneck?" (systemsworld.club/t/31419, revision of 6 October 2025), section "3) Internal Energy (Resource Inflow and Recovery)". The post calls energy "fuel for two streams", identifies "anxious rumination" as a waste of energy, and gives the "Stop Cycle protocol for anxious thoughts (short breathing pause → record one next step → schedule a later worry window)". The post establishes the name, the first three steps, and the purpose of the method: restoring energy.
+- The *Systemic Self-Development* guide (LMS version), section 3, "Loss of Attention": "Do not reflect only in your head and without limits."
+- The *Self-Development Methods* guide (LMS version), section 4, "Principles of Thinking in Writing Practice", item 15, "In difficult situations, write" (basis for step 4), and section 8, "How to Cope with Worry and Describe Dissatisfactions" (take recurring worry to Strategizing).
+- Method author: the pack author.
+- The external basis for step 3 is worry postponement: set a time to worry rather than trying to stop the thought now.
 
-**Author's decisions on 16 December 2026:** Keep the step details marked as “added in this description”; use one or two Pomodoros of Thinking in Writing during the window; place the method in S2, topic 5, and make it available on the self-directed path without a Mentor; remove the link to Entropy Capitulation; and remove thought stopping as a psychotherapeutic basis for the method.
+**Pack author's decisions on 16 December 2026:** the pack author kept the practical details and marked them as additions to the original description, set the window at one or two Pomodoros of Thinking in Writing, and placed the method in S2, topic 5, with access on the self-guided path without a mentor. The pack author removed the link to Entropy Capitulation and removed the psychotherapeutic technique of thought stopping as a basis for the method.
 
-**Differences from the post:** The post does not specify the “more than 10 minutes” threshold, the 4–4–6 breathing count, the number of breaths, the phrase “This is rumination, not problem-solving,” the “what — when — how long” format, how long the steps take, step 4 as it appears in the table, or the rule to bring the worry to Strategizing on the third occurrence. These details are additions to this description, not instructions from the post. The description makes no unverified claims that the method activates the parasympathetic nervous system or reassures the brain that it will not forget the Problem. Step 3 postpones worry to a scheduled time. It does not stop the thought.
+**Differences from the post:** the original post does not specify the "more than 10 minutes" threshold, the 4–4–6 breathing count, the number of breaths, the phrase "This is rumination, not problem-solving," the "what — when — how long" format, the time estimate for the steps, the instructions for step 4 in the table, or the rule to take the worry to Strategizing after the third window. These are additions to the original description. The method makes no claim that it activates the parasympathetic nervous system or reassures the brain that it will not forget the problem. Step 3 postpones worry until a scheduled time; it does not try to stop the thought.
 
-**Revisit criterion:** Revisit steps 3–4 if several weeks of records from S2 participants show that they miss more windows than they use, or that the same worry repeatedly goes through the Stop Cycle without reaching Strategizing.
+**Review criterion:** revisit steps 3–4 if several weeks of records from S2 participants show that they miss more windows than they use, or that the same worry keeps going through the stop cycle without reaching Strategizing.
+
+---
+
+> 16 December 2026 — The pack author confirmed the description.
 

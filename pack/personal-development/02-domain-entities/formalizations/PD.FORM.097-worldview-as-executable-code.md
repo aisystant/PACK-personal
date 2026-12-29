@@ -29,8 +29,8 @@ related_forms:
 - PD.METHOD.088
 status: stable
 subtype: formalization
-summary: '"Worldview as an operating model: executable code, values as invariants,
-  a four-layer system, and full product mode at 10 hours and $10 per week"'
+summary: 'Worldview as an operating model: executable code, values as invariants,
+  a four-layer system, and full product mode at 10 hours and $10 per week'
 type: domain-entity
 updated: 2026-08-25
 valid_from: 2026-05-04
@@ -42,43 +42,43 @@ valid_from: 2026-05-04
 
 ### 1.1 Thesis
 
-**A worldview is not a set of stated beliefs. It is an operating model** that runs in the choices you make every day. Each choice is a function call. A faulty choice is a bug in the code. If the same fault recurs, the bug is in the architecture.
+**A worldview is not a set of professed beliefs. It is an operating model that runs through everyday choices.** Each choice is a function call. A bad choice is a bug in the code. A recurring bug points to a flaw in the architecture.
 
 The executable-code metaphor is not technical decoration. It gives us a precise working vocabulary:
 
-| Programming concept | Worldview equivalent |
-|---------------------|----------------------|
+| Programming concept | Worldview counterpart |
+|--------------------------|------------------------|
 | Program / executable code | The worldview as a whole |
 | Function call | A specific choice in a situation |
-| Bug (isolated) | An error in judgment |
+| Isolated bug | An error in a choice |
 | Systemic bug / architectural defect | A recurring pattern of errors |
 | Refactoring | Deliberately rewriting assumptions |
-| Compilation | A belief becoming automatic behavior (PD.FORM.094 §2.1) |
-| Debugging | Retrospective + feedback from your surroundings |
+| Compilation | Turning a belief into automatic behavior (PD.FORM.094 §2.1) |
+| Debugging | Retrospective and feedback from others |
 
-### 1.2 Key Distinctions
+### 1.2 Key distinctions
 
-**Declaration vs. execution.** What I say about my priorities is the declaration. What I do every day is the execution. My worldview lives in what I do, not in what I say.
+**Declaration vs. execution.** What I say about my priorities is a declaration. What I do every day is execution. A worldview shows up in what I do, not in what I say.
 
-**The one-week observer test.** What worldview would an outside observer infer from watching a person's actions for a week without hearing what they say about their beliefs? If the inferred worldview differs from the stated one, that is a bug. It is a diagnostic finding, not a moral judgment.
+**One-week observer test.** Suppose an outside observer sees only what a person does for a week and hears nothing they say. What worldview does the observer infer? If it differs from the stated worldview, that is a bug. It is a diagnostic finding, not a moral judgment.
 
 **Three ways to work with a worldview:**
-- **Read** — reconstruct it from behavior using retrospective audits, a journal, and feedback.
-- **Write** — deliberately form or change assumptions through memes, practices, and changes to your surroundings.
-- **Debug** — use retrospectives and weekly reviews to find and fix gaps between declaration and execution.
+- **Read** — reconstruct it from behavior using retrospectives, journal entries, and feedback
+- **Write** — deliberately create or change assumptions using memes, practices, or a change in social surroundings
+- **Debug** — find and fix gaps between declaration and execution using retrospectives and weekly reviews
 
-**A model depends on who builds it.** A worldview models the parts of the world that matter to the person using it (see PD.FORM.102, “Thinking as Modelling”). A general principle of modelling applies here: **different people build different models of the same thing**. This does not mean one person is right and another is wrong. Different modelling techniques and concepts reveal different aspects of the same thing.
+**The model depends on who builds it.** A worldview models the parts of the world that matter to the person's activities (see PD.FORM.102, “Thinking as Modeling”). A general principle of modeling applies here: **different people build different models of the same object**. This does not mean one is right and the other is wrong. Different modeling techniques and concepts reveal different aspects of the same object.
 
-For example, consider an early-stage startup. A finance specialist models it using cash flow, runway, burn rate, and unit economics. A marketer uses PMF, ICP, CAC/LTV, and retention. An engineer uses architecture, technical debt, and SLOs. These are three models of the same startup. The people involved get a fuller picture by **sharing models**, not by choosing one as canonical. A person's worldview uses a particular set of techniques and concepts. Another person's worldview is not necessarily wrong. It is different, and comparing the two reveals things neither model can show on its own.
+For example, consider an early-stage startup. A finance specialist models it through cash flow, runway, burn rate, and unit economics. A marketer looks at PMF, ICP, CAC/LTV, and retention. An engineer looks at architecture, technical debt, and SLOs. These are three models of the same object. A fuller picture comes from **sharing models**, not from choosing one as definitive. A person's worldview consists of a specific set of techniques and concepts. Another person's worldview is not wrong just because it differs. Comparing perspectives reveals things that no single model can show.
 
-### 1.3 Connections
+### 1.3 Related entries
 
-- **PD.FORM.094 §2.1** — explains how practice and Reflection compile beliefs into behavior. A belief that does not translate into behavior is not part of the worldview in the operational sense.
-- **PD.FORM.080 §3** — the Worldview Arc (Phases 1–5) is a sequence of code versions. Each new phase refactors the code instead of adding parameters to the old code.
-- **PD.FORM.102** — Thinking as Modelling explains the general mechanics. Building a worldview is one application. Section 3 explains how a model depends on who builds it (see §1.2 above).
-- **PD.FORM.101** — Grounding checks a model against the physical world. A worldview that does not show up in a person's actions is a declaration, not executable code.
-- **PD.FAIL.055** — Knowledge Without Compilation is a common failure mode: “I have the knowledge, but my behavior has not changed.” Diagnosis: the code does not compile.
-- **PD.FAIL.070** — Conceptualization Without Grounding extends the failure mode in PD.FAIL.055 to thinking as modelling.
+- **PD.FORM.094 §2.1** — explains how practice and reflection compile beliefs into behavior. A belief that does not translate into behavior is not part of the worldview in the operational sense.
+- **PD.FORM.080 §3** — the worldview arc (phases 1–5) is a series of code versions. Each new phase refactors the code rather than adding parameters to the old version.
+- **PD.FORM.102** — Thinking as Modeling explains the general process of which building a worldview is one example. Its §3 explains how the model depends on who builds it (see §1.2 above).
+- **PD.FORM.101** — grounding checks a model against the physical world. A worldview that is not grounded in the person's actions is a declaration, not executable code.
+- **PD.FAIL.055** — Knowledge Without Compilation is a common failure mode: the person has the knowledge, but their behavior does not change. The code does not compile.
+- **PD.FAIL.070** — Conceptualization Without Grounding extends PD.FAIL.055 to thinking as modeling.
 
 ---
 
@@ -86,25 +86,25 @@ For example, consider an early-stage startup. A finance specialist models it usi
 
 ### 2.1 Thesis
 
-**A value is an invariant that holds when circumstances change.** It is not “what I like when things are calm,” but “what I refuse to give up under pressure.” Conflict tests a value. Declaring it does not.
+**A value is an invariant that holds when circumstances change.** It is not what I like when things are easy, but what I refuse to give up under pressure. Conflict tests a value. A declaration does not.
 
-The analogy is precise. In physics, an invariant is a quantity that does not change under transformations of the reference frame. A value is a behavioral invariant: it holds when your role changes, when money is tight, when you are tired, or when people around you disagree.
+“Invariant” has a precise meaning here. In physics, an invariant is a quantity that does not change when the reference frame changes. A value is a behavioral invariant. It holds when a person changes roles, faces financial pressure, gets tired, or meets disagreement from others.
 
-### 2.2 Key Distinctions
+### 2.2 Key distinctions
 
-**Value ≠ preference.** A preference may change when the options or the context change. It may depend on what is convenient, cheap, or fashionable. A value holds when the context changes. Ask: “Would this change if the price, effort, or opinions of people around me changed?” If yes, it is a preference. If no, it may be a value.
+**Value ≠ preference.** A preference can change with the available options or the context. It may depend on what is convenient, cheap, or fashionable. A value holds when the context changes. Ask: “Would this change if the price, effort, or opinions of others changed?” If yes, it is a preference. If no, it may be a value.
 
-**Value ≠ goal.** You reach a goal and close it out. A value remains a principle for choosing goals. “Achieve financial independence” is a goal. “Build systems rather than depend on one employer” is the value behind it.
+**Value ≠ goal.** A goal is complete once you reach it. A value remains and guides which goals you choose. “Achieve financial independence” is a goal. “Build systems instead of depending on one employer” is a value that gives rise to that goal.
 
-**Test a value through conflict.** “Am I willing to give up X to preserve Y?” If Y is a value, giving up X hurts, but you still choose Y under pressure. If you are not willing to give up X, Y is a declaration or preference, not a value.
+**Testing a value through conflict.** “Am I willing to give up X to keep Y?” If Y is a value, giving up X hurts, but the person still chooses Y under pressure. If they are not willing to give up X, Y is a declaration or a preference, not a value.
 
-**Values compile goals.** Once values are compiled into behavior, they generate goals. You do not run through a list of values every time you make a decision. Your values filter and generate goals automatically. As in §1, they act as code, not as declarations.
+**Values as a compiler for goals.** Once values compile into behavior, they generate and filter goals automatically. A person does not have to review a list of values at every decision. As in §1, the values act as code, not as declarations.
 
-### 2.3 Connections
+### 2.3 Related entries
 
-- **PD.FORM.080 §3** — at stages 4–5, people recognize their values as invariants. In the phase “The World Is a System, and I Act Within It,” implicit patterns become explicit operating principles. At stages 1–2, values already shape behavior, but they remain implicit.
-- **PD.FORM.087 §5** (Creator Role Trajectory Model) — at each role transition (Learner → Intellectual → Professional), people reconsider their values. The values do not change, but people clarify how to act on them in the new context.
-- **§3 of this formalization** — values as invariants form the topmost layer, “Code,” in the four-layer architecture of the person.
+- **PD.FORM.080 §3** — at stages 4–5, people recognize their values as invariants. In the phase “The world is a system, and I act within it,” values shift from implicit patterns to explicit operating principles. At stages 1–2, values still guide behavior, but they do so implicitly.
+- **PD.FORM.087 §5** (Creator Role Trajectory Model) — at each role transition (learner → intellectual → professional), the person reexamines their values. The values do not change, but the person clarifies how to put them into practice in the new context.
+- **§3 of this formalization** — values as invariants form part of the top layer, “code,” in the four-layer architecture of the person.
 
 ---
 
@@ -112,118 +112,113 @@ The analogy is precise. In physics, an invariant is a quantity that does not cha
 
 ### 3.1 Thesis
 
-**A person is a four-layer computing system.** Each layer is necessary, and none is sufficient on its own. A failure in any layer points to a specific problem you can diagnose and address.
+**A person is a computing system with four layers.** Each layer is necessary, but none is sufficient on its own. A failure at any layer is a problem you can diagnose and address.
 
-The four layers, from most to least abstract:
+Four layers, from most to least abstract:
 
-| Layer | Computer equivalent | Contents |
-|-------|---------------------|----------|
-| **Code** | Program / application | Worldview + values + methods of thinking |
+| Layer | Computer counterpart | Contents |
+|------|---------------------|------------|
+| **Code** | Program / application | Worldview + values + thinking methods |
 | **OS** | Operating system | Composure + rituals + attention and context management |
 | **Processor** | Central processing unit | Biological organism (brain, physical condition, energy, sleep) |
-| **Environment** | Peripherals + network | IWE + surroundings + tools + community |
+| **Environment** | Peripherals + network | IWE + social surroundings + tools + community |
 
-### 3.2 How the Layers Interact
+### 3.2 How the layers interact
 
-**Code failure → the OS cannot help.** Good planning and discipline cannot make up for a faulty operating model of the world. If you have a strong OS and bad code, you do the wrong thing with great discipline.
+**Code failure → the OS cannot help.** Good planning and discipline do not help if the operating model of the world is wrong. A person with a strong OS and bad code does the wrong thing with great discipline.
 
-**OS failure → the code does not run.** A sound worldview and strong methods do not produce results without a rhythm, attention management, and regular practice. OS failure is the most common failure mode among people with the “right beliefs.”
+**OS failure → the code does not run.** A sound worldview and strong methods do not produce results without a steady rhythm, attention management, and regular practice. OS failure is the most common failure mode among people with the “right beliefs.”
 
-**Processor failure → the OS and code slow down.** Burnout, illness, and chronic sleep deprivation reduce computing capacity. Good code and a solid OS cannot run well on worn-out hardware.
+**Processor failure → the OS and code slow down.** Burnout, illness, and chronic sleep deprivation reduce computing power. Good code and a strong OS do not run on worn-out hardware.
 
-**Environment failure → the processor is overloaded.** Excessive context switching, toxic surroundings, and missing tools impose external demands that reduce the processor's available capacity.
+**Environment failure → the processor is overloaded.** Unnecessary context switching, toxic social surroundings, and missing tools add external demands that leave the processor with less usable capacity.
 
-**Cascading effects:** a failure in a lower layer affects every layer above it, but not the other way around. Editing the code does not repair a broken processor. Changing the Environment does not replace work on the Code.
+**Cascading effects:** a failure in a lower layer affects all layers above it, but not the other way around. Editing the code does not fix a broken processor. Changing the environment does not replace work on the code.
 
-### 3.3 The Personal Development Program Works on All Four Layers
+### 3.3 The Personal Development (LR) program works on all four layers
 
-| Layer | Personal Development Program tool | Method |
-|-------|-----------------------------------|--------|
-| Code | M4 — Systems Thinking, worldview memes | PD.FORM.022, PD.FORM.086 |
-| OS | M1 — composure, rituals, Work Rhythm (ORZ); Checking the Hygiene Minimum (six Personal Development Program outcomes, PD.FORM.001 §3) | PD.METHOD.020, PD.FORM.024 |
+| Layer | LR program tool | Method |
+|------|-------------------------|-------|
+| Code | M4 — systems thinking, worldview memes | PD.FORM.022, PD.FORM.086 |
+| OS | M1 — composure, rituals, Work Rhythm (ORZ); Checking the Hygiene Minimum (six LR outcomes, PD.FORM.001 §3) | PD.METHOD.020, PD.FORM.024 |
 | Processor | Physical condition: sleep, nutrition, movement, energy | PD.METHOD.088, PD.FORM.138 |
 | Environment | M2 — IWE/ORZ, community, tools | PD.FORM.081 |
 
-### 3.4 Diagnosis by Layer
+### 3.4 Diagnosing failures by layer
 
-**Symptoms:** when you do not get the result you want, ask which layer is failing.
+**Start with the symptom:** if you do not get the result, which layer is failing?
 
-| Symptom | Likely failure layer |
-|---------|----------------------|
-| “I am doing things right, but heading in the wrong direction” | Code (faulty operating model) |
-| “I know what to do, but I do not do it” | OS (no work rhythm or attention management) |
-| “I do the work, but I have no energy and the quality drops” | Processor (exhaustion, burnout) |
-| “I lose time to switching and noise” | Environment (excessive context switching) |
+| Symptom | Likely layer |
+|---------|---------------------|
+| “I do things right, but I am heading in the wrong direction.” | Code (incorrect operating model) |
+| “I know what to do, but I do not do it.” | OS (no steady rhythm or attention management) |
+| “I do the work, but I have no energy and the quality drops.” | Processor (exhaustion, burnout) |
+| “I lose time to switching tasks and dealing with noise.” | Environment (too much context switching) |
 
-### 3.5 Connections
+### 3.5 Related entries
 
-- **PD.FORM.094** (Two Development Tracks): worldview (track W) operates at the Code layer. M1 Mastery operates at the OS layer. M4 operates at the Code layer through Systems Thinking. The four layers explain the mechanism in more detail without replacing the two-track model.
-- **PD.FORM.081** (Five Areas of Development): the areas spell out what each layer contains.
-- **PD.METHOD.020** (Checking the Hygiene Minimum): once a week and after a setback, check whether all six Personal Development Program outcomes still hold (PD.FORM.001 §3). They are a condition for the OS layer to work properly. Use the Physical Condition Check to assess the Processor layer (PD.METHOD.088, PD.FORM.138).
-- **D.046** (Exoskeleton ≠ Autopilot): IWE strengthens the Creator's OS and Environment. It does not replace the Code or compensate for a broken Processor.
+- **PD.FORM.094** (two lines of development) — worldview (line W) operates at the code layer. M1 mastery operates at the OS layer, and M4 operates at the code layer through systems thinking. The four layers explain how the two-line model works. They do not replace it.
+- **PD.FORM.081** (five development areas) — the areas describe what each layer contains in more detail.
+- **PD.METHOD.020** (Checking the Hygiene Minimum) — use this method weekly and after a failure to check whether the six LR outcomes still hold (PD.FORM.001 §3). The OS layer depends on those outcomes. Use the Physical Condition Check for the processor layer (PD.METHOD.088, PD.FORM.138).
+- **D.046** (exoskeleton ≠ autopilot) — IWE supports the creator's OS and environment layers. It does not replace the code or compensate for a failed processor.
 
 ---
 
-## 4. Full Product Mode: 10 Hours + $10 per Week
+## 4. Full Product Mode: 10 Hours and $10 per Week
 
 ### 4.1 Thesis
 
-**The Personal Development Program sets a target access standard for full product mode.** This is not a gate for entering the Learner stage or a requirement for the first lesson. It is a **lifestyle norm** that participants build up to:
+**The full LR product mode has a target access standard.** This is neither an entry gate for the learner stage nor a requirement from the first session. It is a **lifestyle norm for mature participation**:
 
-> **10 hours and $10 per week** (the target affordable price for the full set of IWE services; the spending budget does not determine the Learner's stage).
+> **10 hours and $10 per week** ($10 is the target price for keeping the full set of IWE services affordable; the learner's budget does not determine their stage).
 
-Below the full standard, participants use a reduced mode and build up their time commitment by stage. This does not mean the Personal Development Program is ineffective. Only PD.FORM.089 defines the standard rhythms: 2 / 4 / 6 / 10 / 10 hours per week for stages 1–5.
+Below the full standard, participants use a reduced mode and increase their time commitment as they progress through the stages. This does not mean LR fails to work. Only PD.FORM.089 sets the standard rhythm for each stage: 2 / 4 / 6 / 10 / 10 hours per week for stages 1–5.
 
-### 4.2 Rationale for the Standard
+### 4.2 Rationale for the standard
 
-**10 hours per week is about 1.5 hours per day.** This is the target for full product mode and the standard for stages 4–5. It is not a universal physiological minimum for developing a Skill. In full mode, participants make time within the workday rather than extending it (PD.D.101). They reallocate time rather than make an exceptional effort.
+**10 hours per week = about 1.5 hours per day.** This is the target for the full product and the standard for stages 4–5, not a universal physiological minimum for building a skill. In mature practice, participants set aside these hours within the workday rather than adding them to it (PD.D.101). This is a reallocation of time, not a feat of endurance.
 
-**Rhythm by stage:**
+**Breakdown by stage:**
 
 | Stage | Target rhythm (hours/week) | Interpretation |
-|-------|----------------------------|----------------|
-| 1 Casual | 2 | Entry: any regular action |
-| 2 Practitioner | 4 | A habit takes shape |
+|---------|----------------------|---------------|
+| 1 Casual | 2 | Entry: any regular activity |
+| 2 Practitioner | 4 | A habit forms |
 | 3 Systematic | 6 | The rhythm is stable |
-| 4 Disciplined | 10 | The participant sustains the full rhythm for ≥12 weeks |
-| 5 Proactive | 10 | The participant sustains the rhythm for ≥24 weeks and meets all three gate criteria |
+| 4 Disciplined | 10 | The learner sustains the full rhythm for ≥12 weeks |
+| 5 Proactive | 10 | The learner sustains the rhythm for ≥24 weeks and meets all three gate criteria |
 
-10 hours per week is the full target standard for stages 4–5. Participants are ready for the Professional Development Program only when they confirm stage 5 and meet all three gate criteria. Enrollment and the actual start are separate steps.
+10 hours per week is the full target standard for stages 4–5. Learners are ready for Work Development (RR) only once they have reached stage 5 and met all three gate criteria. Enrollment and the actual start are separate steps.
 
-**$10 per week is about $520 per year.** This is the target price for the full set of tools, Environment, and services. It is not a minimum investment for participation. The idea is that full IWE mode should cost no more than one incidental purchase per week, such as a coffee or a book. At a higher price, the full set is no longer affordable for a broad audience. The reduced mode and the open methodology remain available separately.
+**$10 per week ≈ $520 per year.** This is the target price for the full set of tools, environment, and services. It is not a minimum investment for participation. The full IWE mode should cost no more than one incidental purchase per week, such as a coffee or a book. At a higher price, the full set is no longer affordable to a broad audience. The reduced mode and the open methodology remain available separately.
 
-### 4.3 Full-Mode Readiness Test
+### 4.3 Readiness test for full mode
 
-**“Can the Creator sustain 10 hours and $10 per week for at least three months?”**
+**“Can the creator sustain 10 hours and $10 per week for at least 3 months?”**
 
-If not, start with a reduced mode of the Personal Development Program and build up from there. Possible reasons:
+If not, start with the reduced LR mode and build up from there. Possible reasons:
+- No 10 hours per week available — start with a sustainable rhythm of 2–6 hours per week and review priorities
+- No $10 per week available — this limits access to tools, but the methodology remains available (the knowledge is open)
+- “I do not know if I am ready” — start with the entry mode of 2 hours per week; a diagnostic check determines the stage, not this answer
 
-- Fewer than 10 hours per week available — start at a sustainable rhythm of 2–6 hours per week and review your priorities.
-- Less than $10 per week available — you may have fewer tools, but the methodology is still available. The knowledge is open.
-- “I am not sure whether I am ready” — start with the entry rhythm of 2 hours per week. A diagnostic assessment, not this answer, determines your stage.
+**This is not a judgment of the participant.** Below the full standard, the participant uses a smaller portion of the product. It does not make them less valuable or automatically disqualify them from LR.
 
-**This is not a judgment.** Below the full standard, participants use less of the product. That says nothing about their worth as people and does not automatically rule out participation in the Personal Development Program.
+### 4.4 Related entries
 
-### 4.4 Connections
-
-- **PD.FORM.092 §3** (LR as Mass Program) — 10 hours and $10 per week describe the economics of the full product for a broad audience. They do not replace entry by stages.
-- **PD.FORM.089 §12.2–§12.3** — the only source for the numerical rhythms and time windows at each Learner stage. The table in §4.2 reproduces those figures.
-- **PD.FORM.065** (Learner Time Budgets) — shows how to build from entry mode to full mode on the calendar without redefining the Learner stages.
-
----
-
-## 5. How the Four Blocks Fit Together
-
-The four blocks are not independent claims. Together, they form an operating model of the Creator:
-
-1. **Worldview as Executable Code** — provides a diagnostic vocabulary: declaration vs. execution, bug vs. architectural defect.
-2. **Values as Invariants** — determine what goes into the code: what holds under pressure.
-3. **Four layers** — show where to look for the failure when the expected result does not materialize.
-4. **Full product standard** — sets the threshold for full mode at 10 hours and $10 per week. Reduced modes of 2–6 hours per week remain viable.
-
-For diagnosis, the Diagnostician (R28) uses the four layers to organize hypotheses about the Learner's bottleneck. When a Learner gets stuck, the Navigator (R27) first diagnoses the problem by layer, then recommends a Method.
+- **PD.FORM.092 §3** (LR as Mass Program) — 10 hours and $10 per week describe the economics of offering the full product to a broad audience. They do not replace entry by stages.
+- **PD.FORM.089 §12.2–§12.3** — the sole source of numerical targets for rhythms and time windows by learner stage. The table in §4.2 reproduces those targets.
+- **PD.FORM.065** (learner time budgets) — shows how to schedule the increase from entry mode to full mode without redefining the learner stages.
 
 ---
 
-> 16 December 2026 — Sections 3.3 and 3.5 clarified that the Hygiene Minimum of Development consists of the six Personal Development Program outcomes (PD.FORM.001 §3). PD.METHOD.020 checks them at the OS layer. The Processor layer covers sleep, nutrition, movement, and energy and uses the Physical Condition Check (PD.METHOD.088, PD.FORM.138).
+## 5. How the Four Parts Fit Together
+
+The four parts of this formalization are not independent claims. Together, they provide one operational model of the creator as a person:
+
+1. **Worldview as code** — gives us a vocabulary for diagnosis: declaration vs. execution, bug vs. architectural defect.
+2. **Values as invariants** — define what the code preserves when circumstances put it under pressure.
+3. **Four layers** — show where to look for a failure when the desired result does not follow.
+4. **Full product standard** — sets the target for mature participation at 10 hours and $10 per week. Reduced modes of 2–6 hours per week remain viable.
+
+For diagnosis, the Diagnostician (R28) uses the four layers to organize hypotheses about the learner's bottleneck. When a learner gets stuck, the Navigator (R27) first identifies the failing layer, then recommends a method.
 

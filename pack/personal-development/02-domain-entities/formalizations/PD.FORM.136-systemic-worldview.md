@@ -6,8 +6,8 @@ related:
   uses: []
 status: draft
 subtype: formalization
-summary: A strategy for seeing the world in terms of objects, relationships, boundaries,
-  and levels
+summary: 'A strategy for seeing the world in terms of systems: objects, relationships,
+  boundaries, and levels'
 type: domain-entity
 ---
 
@@ -15,7 +15,7 @@ type: domain-entity
 
 ## 1. Definition
 
-A systems worldview is a strategy for seeing the world through a connected system of concepts (objects, relationships, boundaries, and levels) rather than as a set of isolated facts. It is not the same as being systematic or analytical. Parent concept: U.Episteme.
+A systems worldview is a strategy for seeing the world through a coherent system of concepts (objects, relationships, boundaries, and levels) rather than as a collection of isolated facts. ≠ being systematic, ≠ being analytical. Parent concept: U.Episteme.
 
 ## 2. Related Documents
 

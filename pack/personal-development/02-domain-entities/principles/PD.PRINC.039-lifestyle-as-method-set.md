@@ -8,28 +8,28 @@ related:
   - PD.FORM.002
 status: active
 subtype: principle
-summary: Lifestyle as Method Set — a lifestyle is not a collection of habits but a
-  set of methods you design
+summary: 'Lifestyle as an engineered set of methods: lifestyle is not a set of habits,
+  but a set of methods you design'
 type: domain-entity
 ---
 
-# Principle: Lifestyle as Method Set
+# Principle: Lifestyle as an Engineered Set of Methods (Lifestyle as Method Set)
 
 ## 1. Statement
 
-**A lifestyle is not a collection of habits but a set of methods you design.**
+**Lifestyle is not a set of habits, but a set of methods you design.**
 
-A habit is an automatic behavior without Reflection. A Method is a deliberate Practice with criteria for correctness. A Creator's lifestyle is an Architecture of interconnected Methods. The Creator chooses each Method rather than inheriting it.
+A habit is an automatic action without reflection. A method is a deliberate practice with criteria for doing it correctly. A creator's lifestyle is an architecture of interconnected methods. The creator chooses each method rather than inheriting it.
 
 ## 2. Implication
 
-Changing your lifestyle means replacing some Methods with others, not “forming habits.” Each Method has a description, Work Products, and criteria for correctness.
+To change your lifestyle, replace some methods with others rather than “forming habits.” Each method has a description, work products, and criteria for doing it correctly.
 
 ## 3. Signs of Violation
 
-- “You just need to get used to it”
-- No explicit description of the Practices that make up the lifestyle
-- Relying on willpower to make a change without changing the Method
+- “You just need to get used to it.”
+- No explicit description of the practices that make up the lifestyle
+- Relying on willpower to change without changing the method
 
 ## 4. Related Documents
 

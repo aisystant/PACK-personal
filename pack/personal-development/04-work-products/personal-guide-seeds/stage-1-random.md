@@ -10,7 +10,7 @@ related:
 stage: 1 (Casual)
 status: draft
 summary: 'Guide draft for the Casual stage: a safe personal project, claude.ai in
-  the browser, and a note in your own words as the first working piece of IWE from
+  the browser, and the participant''s own note as the first working piece of IWE from
   day one'
 type: work-product-seed
 valid_from: 2026-05-15
@@ -18,7 +18,7 @@ valid_from: 2026-05-15
 
 # Draft: Casual (stage 1, PD.FORM.003)
 
-> The priority at this stage is to **start with real, safe material**. On day one, the participant chooses a small personal project, opens `claude.ai` in the browser, and saves a note in their own words. They do not build the full system yet. They use the first working piece of IWE on an external project.
+> At this stage, the priority is to **start with real material that is safe to use**. On day one, the participant chooses a small personal project, opens `claude.ai` in the browser, and saves a note in their own words. They do not build the full system yet. Instead, they put the first working piece of IWE to use on an external project.
 
 ---
 
@@ -26,21 +26,21 @@ valid_from: 2026-05-15
 
 ### RCS profile
 
-- **Mastery stage:** Casual (PD.FORM.003, stage 1).
+- **Stage:** Casual (PD.FORM.003, stage 1).
 - **RCS snapshot (FORM.089 §4):** cp.wld = `{RCS.cp.wld}`, cp.rhy = `{RCS.cp.rhy}`, cp.skl = `{RCS.cp.skl}`, cp.int = `{RCS.cp.int}`.
-- **Bottleneck:** `{bottleneck}` — this is what keeps the participant from starting.
-- **Initial Dissatisfaction:** `{dissatisfactions}`.
-- **Personal project:** One small, reversible project based on `{dissatisfactions}`. It does not involve other people's personal data, secrets, money transfers, or medical or legal decisions.
+- **Bottleneck:** `{bottleneck}` — this is what keeps the participant from getting started.
+- **Initial dissatisfaction:** `{dissatisfactions}`.
+- **Personal project:** one small, reversible project based on `{dissatisfactions}`. It does not involve other people's personal data, secrets, money transfers, or medical or legal decisions.
 
 ### Target rhythm
 
-- **Time invested:** About 2 hours per week (reference point for stage 1 in PD.FORM.003 §2).
-- **Slots:** 1–2 Pomodoro sessions (25+5 minutes) per week, on any day. The first slot produces an observable result for the personal project.
-- **Missed slots:** It is fine to miss any slot. What matters is resuming the rhythm with a new slot.
+- **Time investment:** about 2 hours per week (the stage 1 reference point in PD.FORM.003 §2).
+- **Slots:** 1–2 pomodoros (25+5 minutes) per week, on any day. The first slot produces an observable result for the personal project.
+- **Missed slots:** Any slot can be missed. What matters is resuming the rhythm with a new slot.
 
-### Success metric for the next 2–3 weeks
+### Success metric over 2–3 weeks
 
-The minimum evidence is at least 3 logged slots over 2 weeks, at least one observable result from the personal project, and at least one saved note in the participant's own words after a conversation in `claude.ai`. This shows that the participant has started. It does not establish the mastery stage on its own.
+The minimum evidence is a record of at least 3 slots over 2 weeks, at least one observable result from the personal project, and at least one note that the participant writes and saves after a conversation in `claude.ai`. This evidence shows that the participant has started. It does not establish the stage on its own.
 
 ---
 
@@ -48,41 +48,41 @@ The minimum evidence is at least 3 logged slots over 2 weeks, at least one obser
 
 ### Phase of the worldview arc
 
-**Phase: “{phase}” — “I can change.”**
+**Phase: "{phase}" — "I can change."**
 
-At stage 1, the key belief is “I cannot make time for this right now.” This is a mindset, not a fact. An argument does not change it. Completing one slot does: “I did it once, so I can do it again.”
+At stage 1, the key belief is "I have too much else going on right now." This is a mindset, not a fact. An argument does not change it. Finishing one slot gives the participant concrete evidence: "I did it once, so I can do it again."
 
-**What we reinforce now:**
-- “One completed slot is already an observable fact. It does not have to be perfect.”
-- “Missing a slot is not failure. Giving up is.”
-- “I started, so I can change” (a first piece of evidence, not a belief).
+**What to reinforce now:**
+- "One completed slot is already an observable fact. It does not need to be perfect."
+- "Missing a slot is not failure. Failure is deciding it is all over."
+- "I started, so I can change" (a first fact, not a belief).
 
-**What we leave alone for now:**
-- The full pipeline, multiple methods, and complex IWE architecture. At stage 1, all you need is the “person ↔ browser-based AI ↔ note in your own words” setup, applied to a personal project.
+**What NOT to tackle yet:**
+- The full pipeline, multiple methods, or a complex IWE architecture. At stage 1, the setup "person ↔ AI in the browser ↔ a note in the person's own words" is enough when applied to a personal project.
 
 ---
 
 ## Block → methods.md
 
-### One method for bottleneck `{bottleneck}`
+### One method for the bottleneck `{bottleneck}`
 
-At stage 1, use **one method** at one level of mastery.
+At stage 1, use **one method** at one mastery degree.
 
-**METHOD.001 — Time Investment and Tracking (CAT.003, level 1).**
-Can-do: Start the tracker before a slot and log the slot in the history. Nothing more is required.
+**METHOD.001 — Time Investment and Accounting (CAT.003, degree 1).**
+Can-do: Start the tracker before one slot and record the slot in the history. Nothing more is required.
 
-This method works regardless of the bottleneck. It provides a foundation for measuring all other methods.
+This method applies regardless of the bottleneck. It provides the basis for measuring all other methods.
 
-### First working piece of IWE from day one
+### The first working piece of IWE from day one
 
 - **Environment:** `claude.ai` in the browser, with one named conversation for the chosen personal project.
-- **Application:** Use the conversation to define one observable result for the next 25-minute slot. The project is where you apply IWE. It is not part of the person or IWE.
-- **Your own record:** After the conversation, save a note in your own words. Record the input, the decision, and the action you took or scheduled.
-- **Safety:** Keep other people's personal data, secrets, passwords, and access-restricted materials out of the conversation.
+- **Use:** The conversation helps define one observable result for the next 25-minute slot. The project is what the participant uses IWE for. It is not part of the participant or IWE.
+- **Personal record:** After the conversation, the participant saves a note in their own words: what the input was, what they decided, and what action they took or planned.
+- **Safety:** Keep other people's personal data, secrets, passwords, and access-restricted material out of the conversation.
 
-### Progression rule
+### Rule for adding a method
 
-Use one method at mastery level 1 (Knowledge/Ability). Add a second method only after at least 3 slots per week become routine for 2 or more weeks.
+Use one method at mastery degree 1 (knowledge/ability). Add a second method only after at least 3 slots per week become routine for at least 2 weeks.
 
 ---
 
@@ -90,88 +90,88 @@ Use one method at mastery level 1 (Knowledge/Ability). Add a second method only 
 
 ### Weekly hypothesis
 
-“If I complete one 25-minute slot on a safe personal project this week, use `claude.ai` in the browser, and save a note in my own words, I will have my first evidence about my rhythm, my project, and how this IWE setup works.”
+"If I complete one 25-minute slot this week on a safe personal project, use `claude.ai` in the browser, and save a note in my own words, I will have initial evidence about my rhythm, my project, and how this IWE setup works."
 
 ### Slots (draft)
 
-- 1 slot, at any time on any day.
-- Choose a place where you can open the tracker and `claude.ai` in the browser without disclosing access-restricted data.
+- One slot, at any time on any day.
+- Choose a place where you can open the tracker and use `claude.ai` in the browser without disclosing restricted data.
 
 ### Expected homework
 
-- Tracker entry: date + duration.
+- A tracker entry with the date and duration.
 - One observable result from the chosen personal project.
-- A note in your own words: “what went in / what I decided / what I did next.”
+- A note in your own words: "what the input was / what I decided / what I did next."
 
-### What we do NOT do in the first week
+### What NOT to do in the first week
 
 - Do not plan a system of methods.
-- Do not replace the personal project with content consumption or set a goal like “read a book” in place of a result.
+- Do not replace your personal project with content consumption. Do not set "read a book" as a goal in place of a project result.
 - Do not assess yourself. Just record what happened.
 
 ---
 
 ## Block → daily/<date>.md (first day)
 
-### Daily tactics
+### Tactics for the day
 
-- **Time window:** 25 minutes, at any time of day.
-- **Personal project:** Use `{dissatisfactions}` to choose one safe, reversible result you can realistically achieve or check in 25 minutes.
-- **Browser environment:** Open `claude.ai`, start a named conversation for the project, and use it to clarify the observable result for the slot.
-- **Action:** Start the tracker, take the project action, and save a note in your own words in `history/` without copying access-restricted data.
-- **Day completion criterion:** Stop the tracker, record the observable project result, and make sure the note includes the input, the decision, and the planned action.
+- **Window:** 25 minutes, at any time of day.
+- **Personal project:** Use `{dissatisfactions}` to choose one safe, reversible result that you can realistically achieve or verify in 25 minutes.
+- **Browser environment:** Open `claude.ai`, create a named conversation for the project, and use it to clarify the observable result for the slot.
+- **Action:** Start the tracker, carry out the project action, and save a note in your own words in `history/`. Do not copy restricted data.
+- **Criterion for closing the day:** You stop the tracker and record the observable project result. Your note includes the input, the decision, and the planned action.
 
-### End-of-day question for the browser chat
+### Question for the browser chat at the end of the day
 
-“What helped or got in the way of completing today's slot? Was it external (circumstances) or internal (my state)?” Save the answers in `history/` and use them to make adjustments.
+"What got in the way of completing today's slot, and what helped? Was it something external (circumstances) or internal (my state)?" Save your answers in `history/` and use them to adjust your approach.
 
 ---
 
 ## Criterion for moving to stage 2
 
-The move to stage 2 requires both checks in the two-part RCS gate in PD.FORM.089. The Assessor returns `recommended_stage ≥ 2` based on behavioral data, and the Diagnostician's up-to-date core profile returns `core_cp_floor ≥ 2`. Three slots per week and starting the tracker without prompting are useful evidence of rhythm, but they do not establish the mastery stage on their own.
+Moving to stage 2 requires both checks in the RCS gate in PD.FORM.089: the Attestor reports `recommended_stage ≥ 2` based on behavioral data, and a current core profile from the Diagnostician shows `core_cp_floor ≥ 2`. Three slots a week and starting the tracker independently provide useful evidence of rhythm, but they do not establish the stage on their own.
 
-Until both checks pass, the current stage remains 1. If the data is incomplete or out of date, mark the result `indeterminate` rather than guessing from a single signal.
+The participant stays at stage 1 until both checks pass. If the data is incomplete or out of date, mark the result `indeterminate` rather than inferring it from a single indicator.
 
 ---
 
-## Block → README.md (Onboarding)
+## Block → README.md (onboarding)
 
-> This block provides starter content for README.md in a new pilot's personal guide. It explains how to use IWE at stage 1.
+> This block provides starter content for the README.md of a new practitioner's personal guide. It explains how to use IWE at stage 1.
 
 ### Guide structure
 
-This Repository is your personal development Environment. It contains:
+This repository is your personal development environment. It contains:
 
-- **`daily/YYYY-MM-DD.md`** — today's guide: one action, one activity, and one Reflection question.
+- **`daily/YYYY-MM-DD.md`** — today's guide: one action, one practice session, and one reflection question.
 - **`weekly/W{N}.md`** — the weekly guide: rhythm, hypothesis, and slots.
-- **`history/`** — Reflection archive (`history/YYYY-MM/YYYY-MM-DD-reflection.txt`, with one folder per year and month).
-- **`profile.md`** — current RCS profile (mastery stage, bottleneck, and Dissatisfaction).
-- **`worldview.md`** — narrative arc: where you are now and where you are heading.
-- **`methods.md`** — active Methods for the current bottleneck.
+- **`history/`** — the reflection archive (files at `history/YYYY-MM/YYYY-MM-DD-reflection.txt`, organized by year and month).
+- **`profile.md`** — the current RCS profile: stage, bottleneck, and dissatisfaction.
+- **`worldview.md`** — the narrative arc: where you are now and where you are going.
+- **`methods.md`** — the active methods for the current bottleneck.
 
-### How to use the guide
+### Guide usage cycle
 
 **Every day** — open `daily/<today>.md`, read it, complete the slot, and add a line to `history/`.
 **Every week** (Monday morning) — the guide rebuilds automatically.
 
 ### Reflection
 
-Save each Reflection as a text file at `history/YYYY-MM/YYYY-MM-DD-reflection.txt` (in the folder for that year and month). One paragraph is enough:
-- What you completed today and what you did not
+Save each reflection as a text file at `history/YYYY-MM/YYYY-MM-DD-reflection.txt`, in the folder for that year and month. One paragraph is enough:
+- What you completed and what you did not complete today
 - What got in the way and what helped
 
-The Tailor reads the reflections when it next renders the guide and adapts the content accordingly.
+The Tailor reads the reflections when it next renders the guide and adjusts the content accordingly.
 
 ### Rebuilding the guide
 
-The `/personal-guide-render` command (in Claude Code) rebuilds all 6 guide files using the current RCS profile.
+The `/personal-guide-render` command in Claude Code rebuilds all 6 guide files using the current RCS profile.
 
 ---
 
 ## What the domain insert replaces
 
 The domain insert (`domain-knowledge-worker.md` or `domain-generic.md`) adds:
-- Language for describing the first slot in terms of actual work.
+- Wording that describes the first slot in terms of real work.
 - Examples of where to fit 25 minutes into a typical workday.
 

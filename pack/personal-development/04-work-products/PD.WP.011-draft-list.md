@@ -18,12 +18,12 @@ summary: A navigable collection of all drafts, with a priority subset for the cu
 
 ## Definition
 
-The **Draft List** collects all drafts and highlights a priority subset for the current period. It sits between fleeting notes and publications in the Creative Pipeline. Organize drafts by context of use, such as a project or concept, rather than by topic. Ask: "When would I want to find this?"
+The **Draft List** is a collection of all drafts, organized by context, project, or concept. It sits between Fleeting Notes and publications in the creative pipeline. It includes the full collection and a priority subset for the current period. Organize drafts by context of use ("When would I want to find this?"), not by topic.
 
-A draft list is NOT:
-- A fleeting notes inbox (which holds raw notes, not structured drafts)
+A draft list is not:
+- A Fleeting Notes inbox (which holds raw notes, not structured drafts)
 - A publication archive (which holds finished work, not work in progress)
-- A topic-based filing system (which groups items by subject, not by context of use)
+- A topic-based filing system (which groups drafts by subject, not by context of use)
 - A task list (which tracks actions, not creative artifacts)
 
 ---
@@ -32,10 +32,10 @@ A draft list is NOT:
 
 | Function | Description |
 |----------|-------------|
-| **Navigation** | Makes drafts easy to find by context of use |
-| **Priority selection** | Highlights the priority subset for the current period |
-| **Pipeline visibility** | Shows the state of the Creative Pipeline between capture and publication |
-| **Loss prevention** | Keeps drafts from getting lost across scattered locations |
+| **Navigation** | Makes every draft easy to find by context of use |
+| **Priority selection** | Highlights the drafts to focus on during the current period |
+| **Pipeline visibility** | Shows the state of the creative pipeline between capture and publication |
+| **Loss prevention** | Keeps drafts from being forgotten across multiple locations |
 
 ---
 
@@ -43,7 +43,7 @@ A draft list is NOT:
 
 | Method | Notes |
 |--------|-------|
-| [PD.METHOD.004 Thinking in Writing](../03-methods/PD.METHOD.004-thinking-in-writing.md) | Turns sorted fleeting notes into drafts during writing sessions |
+| [PD.METHOD.004 Thinking in Writing](../03-methods/PD.METHOD.004-thinking-in-writing.md) | Turns sorted Fleeting Notes into drafts during writing sessions |
 | [PD.METHOD.008 Strategizing](../03-methods/PD.METHOD.008-strategizing.md) | Selects the priority subset of drafts for the current period |
 
 ---
@@ -52,7 +52,7 @@ A draft list is NOT:
 
 | Consumer | How Used |
 |----------|----------|
-| [PD.METHOD.004 Thinking in Writing](../03-methods/PD.METHOD.004-thinking-in-writing.md) | Uses the list to pick drafts to develop in writing sessions |
+| [PD.METHOD.004 Thinking in Writing](../03-methods/PD.METHOD.004-thinking-in-writing.md) | Uses the list to select drafts to develop further during writing sessions |
 | [Learner](../02-domain-entities/02A-roles.md#learner) | Reviews the collection and selects what to publish next |
 
 ---
@@ -61,13 +61,13 @@ A draft list is NOT:
 
 | Criterion | Test |
 |-----------|------|
-| **Navigable collection** | Readers can browse and search the collection in one place |
-| **Drafts linked to projects or concepts** | Each draft has at least one context link |
-| **Priority subset marked** | Readers can see which drafts are current priorities |
-| **Organized by context of use** | The structure answers "When would I want to find this?" |
-| **Updated regularly** | New drafts appear in the list, and completed drafts leave it |
+| **Navigable collection** | Readers can browse and search all drafts in one place |
+| **Drafts linked to projects or concepts** | Each draft has at least one link to its context |
+| **Priority subset marked** | The list clearly marks the drafts that are current priorities |
+| **Organized by context of use** | The organization answers "When would I want to find this?" |
+| **Updated regularly** | The list includes new drafts and no longer includes completed ones |
 
-**Existence check**: Can another person browse the collection, find a specific draft by its context of use, and tell which drafts are priorities?
+**Existence check**: Can another person browse the collection, find a specific draft by its context of use, and distinguish priority drafts from the rest?
 
 ---
 
@@ -75,11 +75,11 @@ A draft list is NOT:
 
 | Criterion | Description | How to Verify |
 |-----------|-------------|---------------|
-| **Completeness** | The list includes all drafts | Audit for stray drafts |
-| **Context links** | Readers can find every draft by context of use, not just by title | Navigate by context |
+| **Completeness** | The list includes every draft, even if the files live elsewhere | Look for drafts that the list does not include |
+| **Context links** | Readers can find every draft by its context of use, not just its title | Navigate by context |
 | **Current priorities** | The priority subset reflects the current strategizing period | Check the date of the last priority review |
-| **No abandoned drafts left unmarked** | The list marks abandoned drafts explicitly or removes them | Audit for stale entries |
-| **Bounded priority** | The priority subset is small enough to act on (3–7 items) | Count priority items |
+| **No abandoned drafts left unmarked** | The list marks abandoned drafts or omits them | Check for stale entries |
+| **Limited priority subset** | The priority subset is small enough to act on (3–7 items) | Count priority items |
 
 ---
 
@@ -87,8 +87,8 @@ A draft list is NOT:
 
 | Form | Description |
 |------|-------------|
-| **Exocortex folder** | Folder with draft files tagged by project or concept |
-| **Index note** | Master note that lists all drafts with links, context, and priority marks |
+| **Exocortex folder** | A folder of draft files with project or concept tags |
+| **Index note** | A single note that lists all drafts with links, context, and priority markers |
 | **Kanban board** | Columns: idea, in progress, ready for review, published |
 
 ### Minimal Structure
@@ -110,13 +110,13 @@ A draft list is NOT:
 
 ## Anti-Patterns
 
-| Anti-Pattern | Why It Causes Problems |
+| Anti-Pattern | Why Problematic |
 |--------------|-----------------|
-| Scattered locations | Drafts spread across five apps leave no single collection to browse |
+| Scattered locations | Drafts live in five apps with no single list to navigate them |
 | Topic-based filing | A category like "Philosophy/Ethics/Kant" does not help you decide what to write next |
-| No priority marking | All drafts look equally important, so the list does not guide your next choice |
-| Unbounded growth | Hundreds of drafts make it harder to choose what to work on if you never prune the list |
-| Conflating drafts with fleeting notes | Mixing raw notes with structured drafts obscures their stage in the pipeline |
+| No priority markers | All drafts look equally important, so the list does not guide your next choice |
+| Unbounded growth | Hundreds of drafts accumulate without review, making it harder to choose one |
+| Mixing drafts with Fleeting Notes | Mixing raw notes with structured drafts obscures which items are ready to develop |
 
 ---
 
@@ -125,7 +125,7 @@ A draft list is NOT:
 | Work Product | Relationship |
 |--------------|--------------|
 | [PD.WP.004 Draft](./PD.WP.004-draft.md) | An individual item in the collection |
-| [PD.WP.010 Fleeting Notes](./PD.WP.010-fleeting-notes.md) | An earlier stage in the pipeline: sorted fleeting notes become drafts |
+| [PD.WP.010 Vanishing Notes](./PD.WP.010-fleeting-notes.md) | An earlier work product in the pipeline. Sorting these notes provides material for drafts. |
 
 ---
 
@@ -139,7 +139,7 @@ A draft list is NOT:
 
 ## References
 
-- Produced by: [PD.METHOD.004 Thinking in Writing](../03-methods/PD.METHOD.004-thinking-in-writing.md), [PD.METHOD.008 Strategizing](../03-methods/PD.METHOD.008-strategizing.md)
-- Creative Pipeline: [PD.FORM.005](../02-domain-entities/formalizations/PD.FORM.005-creative-pipeline.md) (stages 2–3)
-- Map: [PD.MAP.001 Pack Navigation Map](../07-map/PD.MAP.001.md)
+- Produced by: [PD.METHOD.004](../03-methods/PD.METHOD.004-thinking-in-writing.md), [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md)
+- Creative pipeline: [PD.FORM.005](../02-domain-entities/formalizations/PD.FORM.005-creative-pipeline.md) (stages 2–3)
+- Pack Navigation Map: [PD.MAP.001](../07-map/PD.MAP.001.md)
 

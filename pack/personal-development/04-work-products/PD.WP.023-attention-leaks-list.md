@@ -12,7 +12,7 @@ related:
 status: draft
 summary: A personal list of attention leaks based on a distraction log. It records
   how often each leak occurs per day, how long it lasts, and what it costs. It also
-  records the safeguard chosen for each of the biggest leaks.
+  records a chosen safeguard for each of the main leaks.
 ---
 
 # [PD.WP.023] Attention Leaks List
@@ -21,13 +21,13 @@ summary: A personal list of attention leaks based on a distraction log. It recor
 
 ## Definition
 
-The **Attention Leaks List** is a personal list of recurring distractions based on a distraction log. Each row records the source of the distraction (for example, chat notifications or an email tab), how often it occurs per day, how long it typically lasts, and what it costs. For the one or two biggest leaks, the list also records the chosen safeguard.
+The **Attention Leaks List** is a personal list of recurring distractions based on a distraction log. Each row records what distracts the person (for example, chat notifications or an email tab), how often it happens per day, how long it lasts, and what the person loses. For the one or two main leaks, the list also records the chosen safeguard.
 
-By kind, it is a document that describes a person's attention leaks. The person creates it using [PD.METHOD.082](../03-methods/PD.METHOD.082-attention-control.md). The S1 practicum calls it the Work Product for the week. The Pack's Work Products section lists it as an output of this work, following the same convention as for the Work Product List ([PD.WP.021](PD.WP.021-work-product-list.md)).
+Its kind is a document: it describes the person's attention leaks. Compiling it is an instance of work that follows [PD.METHOD.082](../03-methods/PD.METHOD.082-attention-control.md). The S1 practicum names it as the week's work product. The pack's work products section lists it as the output of that work, following the same convention as for the Work Product List ([PD.WP.021](PD.WP.021-work-product-list.md)).
 
 The Attention Leaks List is NOT:
-- A distraction log: the log records individual distractions as they occur. The list summarizes recurring leaks.
-- A list of prohibitions: the list identifies leaks and their costs. The person chooses safeguards only for the biggest leaks.
+- A distraction log: the log records individual distractions as they occur, while the list summarizes recurring leaks.
+- A list of things to ban: the list names the leaks and their costs. The person chooses safeguards only for the main leaks.
 
 ---
 
@@ -35,7 +35,7 @@ The Attention Leaks List is NOT:
 
 | Method | Notes |
 |--------|-------|
-| [PD.METHOD.082 Attention Control](../03-methods/PD.METHOD.082-attention-control.md) | The person uses the method to build the list from the log and choose safeguards. |
+| [PD.METHOD.082 Attention Control](../03-methods/PD.METHOD.082-attention-control.md) | The person uses the log to compile the list and chooses safeguards. |
 
 ---
 
@@ -43,7 +43,7 @@ The Attention Leaks List is NOT:
 
 | Consumer | How Used |
 |----------|----------|
-| [PD.METHOD.084 Digital Environment Cleanup](../03-methods/PD.METHOD.084-digital-environment-cleanup.md) | The attention leaks from digital sources serve as input for reviewing the Environment. |
+| [PD.METHOD.084 Digital Environment Cleanup](../03-methods/PD.METHOD.084-digital-environment-cleanup.md) | Digital distractions from the list serve as input for reviewing the digital environment. |
 
 ---
 
@@ -51,19 +51,19 @@ The Attention Leaks List is NOT:
 
 | Criterion | Test |
 |-----------|------|
-| **Recorded** | The list exists, and a reader can open it. |
-| **Based on observations** | The entries come from the distraction log, not from guesses. |
-| **Complete entries** | Each entry gives the frequency, duration, and cost of the leak. |
-| **Safeguards for the biggest leaks** | The list records a safeguard for each of the one or two biggest leaks. |
+| **Recorded** | The list exists and can be opened. |
+| **Based on observations** | Each row draws on log entries, not guesses. |
+| **Complete row** | Each row states how often the leak occurs, how long it lasts, and what it costs. |
+| **Safeguards for the main leaks** | The list records a safeguard for each of the one or two main leaks. |
 
-**Existence check**: Can another person read the list and tell which leaks are the biggest, what they cost, and what safeguards address them?
+**Existence check**: Can another person read the list and tell which leaks are the main ones, what they cost, and what safeguards the person chose?
 
 ---
 
 ## Quality Criteria
 
 | Criterion | Description | How to Verify |
-|-----------|-------------|---------------|
+|---------------|-------------|---------------|
 | **Up to date** | The person updates the list from the log at least once a week while using the method. | Check the date of the last update. |
-| **Specific** | Entries name specific sources of distraction ("work chat notifications") rather than broad ones ("my phone distracts me"). | Review the entries. |
+| **Specific** | The list names specific distractions ("work chat notifications") rather than general ones ("my phone distracts me"). | Review the rows. |
 

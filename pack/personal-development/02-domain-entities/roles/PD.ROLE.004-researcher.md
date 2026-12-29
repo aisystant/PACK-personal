@@ -1,15 +1,24 @@
 ---
-aliases:
-- researcher
+id: PD.ROLE.004
+type: role
+status: active
+summary: The role of a person who expands the boundaries of knowledge, creates new
+  methods, and conducts experiments
 created: 2026-02-07
+migrated_from: ecosystem-development/A2.2.Architecture/2.2.2.4
+trust:
+  F: 4
+  G: domain
+  R: 0.7
+epistemic_stage: formed
 depends_on:
 - PD.ROLE.003
 - PD.FORM.087
-epistemic_stage: formed
-id: PD.ROLE.004
-migrated_from: ecosystem-development/A2.2.Architecture/2.2.2.4
 provides_evidence_for:
 - PD.ROLE.005
+aliases:
+- researcher
+- scientist
 related:
   follows:
   - PD.ROLE.003
@@ -17,35 +26,27 @@ related:
   - PD.ROLE.005
   specializes:
   - U.RoleAssignment
-status: active
-summary: The role of a person who expands the frontiers of knowledge, develops new
-  methods, and conducts experiments
-trust:
-  F: 4
-  G: domain
-  R: 0.7
-type: role
 ---
 
 # Role: Researcher
 
 ## 1. Definition
 
-**Researcher** is the fourth role in the Creator's trajectory. Researchers expand the frontiers of knowledge and develop new methods.
+**Researcher** is the fourth role in the Creator Role Trajectory Model. A researcher expands the frontiers of knowledge and creates new methods.
 
-**What Researchers do:**
+**Core responsibilities:**
 - Expand the frontiers of knowledge
-- Develop new methods and approaches
+- Create new methods and approaches
 - Conduct experiments and test hypotheses
 - Contribute to the development of the discipline
 
-## 2. Core Mastery
+## 2. Key Mastery
 
 **Research mastery:**
-- Pursuing novel work at the edge of what is known
-- Critically analyzing existing approaches
-- Conducting experiments and testing hypotheses
-- Contributing to the development of the discipline
+- Novelty — working at the edge of what is known
+- Critical analysis of existing approaches
+- Experimentation and hypothesis testing
+- Contribution to the development of the discipline
 
 ## 3. Role Characteristics
 
@@ -61,21 +62,21 @@ type: role
 - Experimental projects
 - Scientific publications
 
-## 5. Criteria for Transitioning to Educator
+## 5. Criteria for Transition to the Educator Role
 
 | Criterion | Description |
 |----------|----------|
-| **Contribution** | The Researcher makes a significant contribution, such as a method, theory, or tool. |
-| **Recognition** | The professional community recognizes the Researcher's work. |
-| **Demand** | There is demand for the Researcher to share their knowledge with a wider audience. |
-| **Readiness** | The Researcher is ready to engage with the public. |
+| **Contribution** | You make a significant contribution in the form of a method, theory, or tool. |
+| **Recognition** | The professional community recognizes your contribution. |
+| **Demand** | There is demand for you to share your knowledge with a wider audience. |
+| **Readiness** | You are ready to engage with the public. |
 
 ## 6. Self-Assessment Questions
 
-- Have I created anything new?
-- Does the community recognize my contribution?
-- Do I publish my work?
-- Am I conducting experiments?
+- Have I created something new?
+- Does the community recognize it?
+- Do I publish my research?
+- Do I conduct experiments?
 
 ## 7. Related Documents
 

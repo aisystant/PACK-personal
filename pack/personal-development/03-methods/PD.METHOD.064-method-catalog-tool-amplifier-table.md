@@ -21,30 +21,30 @@ valid_from: 2026-10-19
 
 ## Inputs and outputs
 
-Input: a method catalog and a list of proposed ways to support the methods. Output: a mapping table that shows the operation, specific mechanism, evidence, version, and verified scope for each row. The table distinguishes unknowns from confirmed gaps in support.
+Input: a catalog of methods and a list of proposed ways to support them. Output: a mapping table that shows the operation, the specific mechanism, the evidence, the version, and the verified scope for each row. The table distinguishes unknown support from confirmed lack of support.
 
 ## Method
 
-1. For each method, identify the exact operation the tool or agent supports. Naming the tool is not enough.
-2. Distinguish three states: proposed, implemented, and verified within a specified scope. Record the evidence and the date or version. The presence of code does not prove that it has the intended effect.
-3. Classify each empty cell: no information, not verified, not applicable, or verified absence of support. Do not treat every blank as an implementation gap.
-4. Check the scope and numbering of the catalogs before calculating coverage. Decide whether to build missing support separately from filling in the table.
+1. For each method, identify the exact operation that the tool or agent supports. Naming the tool is not enough.
+2. Distinguish three statuses: proposed, implemented, and verified within a stated scope. Record the basis for the status and the date or version. The presence of code does not replace checking its effect.
+3. Classify each empty cell: no information, not checked, not applicable, or verified lack of support. Do not treat every blank as an implementation gap.
+4. Check the scope and numbering of the catalogs before calculating coverage. Decide whether to develop missing support separately from filling in the table.
 
 ## Historical example
 
-On 19 October 2026, a review found a table in a draft guide that listed nine methods using a reference catalog's numbering. That table did not justify subtracting nine from the 50 methods in a different catalog and concluding that 41 implementations were missing. A follow-up audit on 20 October 2026 checked 48 active codes and recorded 21 as “yes,” 9 as “partial,” and 18 as “no.” This example does not repeat that audit. The nine original rows do not describe current coverage.
+On 19 October 2026, a guide draft contained a table with nine methods numbered according to a reference guide. The table did not justify subtracting nine from the 50 methods in a different catalog and concluding that 41 implementations were missing. A follow-up review on 20 October 2026 checked 48 active codes: 21 “yes,” 9 “partial,” and 18 “no.” This document does not repeat that audit. The nine historical rows do not describe current coverage.
 
 ## Forces
 
-Specifying the mechanism in each row makes gaps verifiable, but gathering evidence and keeping the table current takes effort. Do not claim an unverified benefit just to fill a cell.
+Recording specifics for each row makes gaps verifiable, but gathering evidence and keeping it up to date takes effort. Do not fill a cell by attributing an unverified benefit to a tool.
 
 ## Bias-Annotation
 
-It is easy to mistake an agent's name for a working implementation or a completed table for proof of effectiveness. An empty cell can prompt unnecessary automation instead of a check for applicability.
+Readers may mistake an agent's name for a working implementation or a completed table for proof of effectiveness. A blank cell can prompt unnecessary automation when the first step is to check whether support applies.
 
 ## Related methods
 
-PD.METHOD.049 assesses the multiplier in aggregate. PD.METHOD.062 addresses how to keep the set minimal based on triggers. This method verifies the specific support mechanism in each row.
+PD.METHOD.049 assesses the multiplier in aggregate. PD.METHOD.062 checks whether the set is minimal given its triggers. This method verifies the specific support mechanism for each row.
 
 The pilot approved the corrections on 21 October 2026.
 

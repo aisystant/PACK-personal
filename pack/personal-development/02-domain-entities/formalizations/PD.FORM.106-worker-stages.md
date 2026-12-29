@@ -31,312 +31,308 @@ schema_version: 1
 source: PD.FORM.105, PD.FORM.080
 status: draft
 subtype: formalization
-summary: The Professional Development Program takes people from Learner, the exit
-  qualification of the Personal Development Program, through four qualification levels—Worker
-  → Strategist → Specialist → Applied Practitioner—to Master. The ten guides R1–R10
-  make up the program material, with no fixed mapping between guides and levels. The
-  program develops the Intellectual and Professional roles. Learner stages describe
-  development in the Learner role. Qualification levels describe recognized Mastery
-  across all roles, including Learner.
+summary: 'The Work Development (RR) program takes people from Learner, the Personal
+  Development (LR) outcome, to Master through four qualification degrees: Worker →
+  Strategist → Specialist → Practitioner. The program uses 10 guides, R1-R10, with
+  no fixed one-to-one mapping between guides and degrees. It develops the intellectual
+  and professional roles. Stages describe a person''s development in the learner role.
+  Qualification degrees describe recognized mastery across all roles, including the
+  learner role.'
 type: domain-entity
 updated: 2026-05-18
 valid_from: 2026-05-18
 ---
 
-# Formalization: Worker Development Program Qualification Levels
+# Formalization: Work Development Program Qualification Degrees
 
 ## 1. Purpose
 
-The Professional Development Program (PR) gives Creators a structured path from **Learner, the first qualification level** and exit point of the Personal Development Program (LR), to **Master** through four intermediate levels. This document specifies **what develops at each level** and **what material the program offers**.
+The Work Development (RR) program gives creators a structured path from **Learner, the first qualification degree** and the outcome of Personal Development (LR), through four intermediate degrees to **Master**. This document specifies **what people develop at each degree** and **what material** the program offers.
 
 **What this document covers:**
-- The four qualification levels that PR focuses on (Worker, Strategist, Specialist, Applied Practitioner) and its exit level (Master)
-- The focus of Mastery at each level
-- The ten guides R1–R10 that make up the program material (NOT a fixed guide-to-level mapping)
-- Parallel development of the Intellectual and Professional roles
+- The four qualification degrees that RR focuses on (Worker, Strategist, Specialist, Practitioner) and the exit degree (Master)
+- The objects of mastery at each degree
+- The 10 guides, R1-R10, that make up the program material (NOT a fixed one-to-one mapping between guides and degrees)
+- Parallel development in the intellectual and professional roles
 
-**What this document does NOT cover:**
-- The Catalog of Master-Graduate Characteristics (see [PD.FORM.107](PD.FORM.107-worker-stage-matrix.md) and [PD.FORM.109](PD.FORM.109-professional-graduate.md))
+**What it does NOT cover:**
+- The catalog of graduate characteristics (see [PD.FORM.107](PD.FORM.107-worker-stage-matrix.md) and [PD.FORM.109](PD.FORM.109-professional-graduate.md))
 - Diagnostic slices (see [PD.FORM.108](PD.FORM.108-intellectual-rcs.md))
-- Specific Methods (see [03-methods](../../03-methods/))
+- Specific methods (see [03-methods](../../03-methods/))
 
 ---
 
-## 2. Distinction: Learner Stage vs. Qualification Level
+## 2. Distinction between a stage and a qualification degree
 
-> **Key terminology clarification:** The pilot clarified this Distinction on 18 May 2026 (see D.164).
+> **Key terminology clarification:** The pilot clarified this distinction on 18 May 2026. See D.164.
 
-| Term | Application | Source |
+| Term | Where it applies | Source |
 |---|---|---|
-| **Learner stage** | Applies only to the Learner role. There are five stages: Casual, Practitioner, Systematic, Disciplined, and Proactive. | [PD.FORM.003](PD.FORM.003-learner-maturity.md), [PD.FORM.080](PD.FORM.080-stage-direction-normative-matrix.md) |
-| **Qualification level** | Applies to all Creator Roles, including Learner. The ShSM scale has eight levels, from Learner to Revolutionary. | [PD.FORM.105](PD.FORM.105-msh-qualifications.md), School of Systems Management qualification map |
+| **Learner stage** | Only in the learner role: five stages (Occasional/Practitioner/Systematic/Disciplined/Proactive) | [PD.FORM.003](PD.FORM.003-learner-maturity.md), [PD.FORM.080](PD.FORM.080-stage-direction-normative-matrix.md) |
+| **Qualification degree** | Across all creator roles, including the learner role: eight degrees in the School of Systems Management (ShSM), from Learner to Revolutionary | [PD.FORM.105](PD.FORM.105-msh-qualifications.md), School of Systems Management qualification map |
 
 **Key implications:**
-- **Learner** is both a Role (PD.ROLE.001) and the **first qualification level**.
-- In LR, the Learner progresses through five Learner stages while remaining at the first qualification level.
-- PR develops people from Worker through Applied Practitioner as **qualification levels**, not as “PR stages.”
-- At any qualification level, a person can be at a different Learner stage. Learner stage is a second axis.
+- **Learner** names both a role (PD.ROLE.001) and **the first qualification degree**.
+- In LR, learners progress through five learner stages while staying at the first qualification degree.
+- Worker through Practitioner are **qualification degrees** that RR develops, not "RR stages."
+- At any qualification degree, a person can be at any of several learner stages. Learner stage is a separate axis.
 
 ---
 
-## 3. Professional Development Program Context
+## 3. RR program context
 
-### 3.1. Program Parameters
+### 3.1. Program parameters
 
 | Parameter | Value |
 |---|---|
-| Audience | LR graduates: Learner qualification, Proactive stage (the fifth Learner stage) |
-| Entry qualification | Learner (ShSM level 1) |
-| Exit qualification | Master (ShSM level 6) |
-| Duration | Several years (four intermediate levels, with about one year of work per level) |
-| Components | Ten guides R1–R10, a Residency, and a defense |
-| Entry condition | Hygiene Minimum of Development (six LR outcomes; [PD.FORM.001](PD.FORM.001-development-programs.md) §3) |
+| Audience | LR graduates who hold the Learner qualification degree and are at Proactive, the fifth learner stage |
+| Entry degree | Learner (first ShSM degree) |
+| Exit degree | Master (sixth ShSM degree) |
+| Duration | Several years (four intermediate degrees × about one year of work each) |
+| Components | 10 guides, R1-R10, plus a residency and a qualification defense |
+| Entry requirement | Hygiene minimum (six LR outcomes, [PD.FORM.001](PD.FORM.001-development-programs.md) §3) |
 
-### 3.2. Program Material: Ten Guides R1–R10
+### 3.2. Program material: 10 guides, R1-R10
 
-> Source for the titles: `index.md` in each directory under [aisystant/docs/ru/professional](https://github.com/aisystant/docs/tree/main/docs/ru/professional), May 2025.
+> Source for the titles: `index.md` in each directory in [aisystant/docs/ru/professional](https://github.com/aisystant/docs/tree/main/docs/ru/professional), May 2025.
 
 | # | Guide | Directory | Key concepts |
 |---|---|---|---|
-| **R1** | Fire Prevention: How to Prevent Fires Instead of Fighting Them | `firefighting/` | Modelling, rationality, staying organized and focused, Ontology and logic, causal relationships, and operations management. Entry level, with no specialized preparation required. |
-| **R2** | Modelling as a Basis for Communication and Leadership | `modeling-1/` | Models as tools for collaboration, keeping attention on models, and presenting models. |
-| **R3** | Practical Modelling in Engineering and Management | `modeling-2/` | Languages and signs, model types, the Ontology of modelling, and using models in team work. |
-| **R4** | Causality, Interventions, and Counterfactuals in Engineering and Management | `counterfactuality/` | Causal relationships, types of causes, formal modelling, and counterfactual analysis for management decisions. |
-| **R5** | Systems Thinking | `systems-thinking/` | System of Interest, Supersystem, creation systems, functional and construction descriptions, scale independence, and the third generation of the systems approach. |
-| **R6** | Systems Modelling | `systems-modeling/` | Multi-Scale modelling, four aspects (function, construction, placement, and cost), emergence, and System levels. Builds on R5. |
-| **R7** | Methodology | `methodology/` | Method as a first-class object, Strategizing, checklists, and engineering processes. Prerequisites: R5 and rational work practices. |
-| **R8** | Systems Engineering | `systems-engineering/` | Engineering process, Creator and engineer Roles, division of engineering labor, evolutionary Architecture, and DevOps. |
-| **R9** | Mastery Engineering | `personality-engineering/` | Personal development through learning science, spreading cultural practices, authoring materials, learning Architecture, teaching, Assessment, and organizational culture. As of May 2025, `introduction.md` used the older title “Personality Engineering.” |
-| **R10** | Systems Management | `systems-management/` | Businessperson, organizational architect, organizer, and administrator as Roles; Strategizing, enterprise Architecture, organizational design, leadership, work management, and financial management. Systems Management is an example of Systems Engineering applied to organizations. |
+| **R1** | Fire Prevention at Work: How to Prevent Fires Instead of Fighting Them | `firefighting/` | Modeling, rationality, composure, ontology and logic, cause and effect, operations management. No prior training required |
+| **R2** | Modeling as the Basis for Communication and Leadership | `modeling-1/` | Models as tools for collaboration, keeping attention on models, presenting models |
+| **R3** | Modeling in Engineering and Management Practice | `modeling-2/` | Languages and signs, types of models, the ontology of modeling, using models in teamwork |
+| **R4** | Causality, Interventions, and Counterfactuals in Engineering and Management | `counterfactuality/` | Cause and effect, types of causes, formal modeling, counterfactual analysis for management decisions |
+| **R5** | Systems Thinking | `systems-thinking/` | System of interest, supersystem, creation systems, functional and constructional descriptions, scale invariance, the third generation of the systems approach |
+| **R6** | Systems Modeling | `systems-modeling/` | Multiscale modeling, four aspects (function, construction, placement, and cost), emergence, system levels. Builds on R5 |
+| **R7** | Methodology | `methodology/` | Methods as first-class objects, strategizing, checklists, engineering processes. Prerequisites: R5 and rational work |
+| **R8** | Systems Engineering | `systems-engineering/` | Engineering process, creator and engineer roles, division of engineering labor, evolutionary architecture, DevOps |
+| **R9** | Mastery Engineering | `personality-engineering/` | Personal development through learning (learning science), spreading culture, authoring materials, learning architecture, teaching, assessment, corporate culture. Note: As of May 2025, `introduction.md` still used the older title "Personality Engineering" |
+| **R10** | Systems Management | `systems-management/` | Businessperson, organizational architect, organizer, and administrator as roles; strategizing, enterprise architecture, organizational design, leadership, and management of work and finances. Systems management is an example of applying systems engineering to organizations |
 
-### 3.3. Guide Structure: No Fixed Mapping to Qualification Levels
+### 3.3. Program design: No fixed mapping from guides to qualification degrees
 
-> **The pilot clarified on 18 May 2026:** R1–R10 make up the program material. There is **no one-to-one mapping** between guides and qualification levels.
+> **Pilot clarification, 18 May 2026:** The pilot clarified that R1-R10 make up the program material and **do not map one-to-one to qualification degrees**.
 
 This means:
-- The same guide can support several qualification levels.
-- People work through the same guide at different depths. A Learner reads for an overview, a Strategist applies it in projects, and an Applied Practitioner uses it to change team culture.
-- A qualification defense depends on **demonstrating Mastery** through Artifacts, Case Reviews, and a Masterpiece, not on how many guides a person reads.
+- The same guide can support several qualification degrees.
+- People engage with a guide at different depths. A learner reads it for an overview, a strategist applies it in projects, and a practitioner uses it to change a team's culture.
+- To defend a qualification degree, candidates **demonstrate mastery** through artifacts, reviews, and a masterpiece, rather than reporting how many guides they read.
 
-**Guide themes** (for orientation, not a fixed mapping):
+**Guide themes** (for orientation, not as a fixed mapping):
 
 | Theme | Guides | What develops |
 |---|---|---|
-| Getting started and staying organized at work | R1 | Focus and organization at work, basic rationality, and operations management |
-| Modelling and causality | R2, R3, R4 | Using models to think, communicate, and make management decisions |
-| Systems Thinking and modelling | R5, R6 | Systems analysis and Multi-Scale modelling |
-| Method and engineering | R7, R8 | Method as an object, the engineering process, and division of labor |
-| Learning engineering and management | R9, R10 | Developing people through learning and developing organizations |
+| Getting started and staying composed at work | R1 | Composure at work, basic rationality, operations management |
+| Modeling and causality | R2, R3, R4 | Using models to think, communicate, and make management decisions |
+| Systems thinking and modeling | R5, R6 | Systems analysis, multiscale modeling |
+| Method and engineering | R7, R8 | Methods as objects, engineering processes, division of labor |
+| Learning engineering and management | R9, R10 | Developing people through learning, organizational development |
 
-### 3.4. Pace and Work Routine
+### 3.4. Pace and routine
 
-- **1.5 hours of high-quality work per day.** Do not count time spent in transit, lying down, or working while tired.
-- R1–R10 form a **multi-year cycle**. The first pass does not aim for Mastery.
-- **One pass is almost never enough.** Repeat the program in cycles.
-- **Learn during work hours** on real projects, not as a hobby.
-- Hold regular **Case Reviews with a Mentor**.
+- **1.5 hours of focused work per day**. Do not count time spent working while traveling, lying down, or tired.
+- Working through R1-R10 takes **several years**. The first pass does not establish mastery.
+- **One pass is almost never enough**. Participants revisit the material in cycles.
+- **Build mastery during working hours** on real projects, not as a hobby.
+- **Review work with a mentor** regularly.
 
 ---
 
-## 4. Four Qualification Levels at the Center of PR
+## 4. The four qualification degrees RR focuses on
 
-### 4.1. Summary Table
+### 4.1. Summary table
 
-| Level | What develops | Main Creator Role | Main guide themes |
+| Degree | What develops | Primary creator role | Main guide themes |
 |---|---|---|---|
-| **Worker** | Working rationally within the organization and reasoning about cause and effect | Learner, with the Intellectual role beginning to develop | R1 (starting point), parts of R2 (modelling as a tool) |
-| **Strategist** | Choosing a Method and deciding what to work on under uncertainty; Systems Thinking | Intellectual (main focus) | R5, R6 (Systems Thinking and modelling), R7 (Method), R2–R4 (modelling and causality) |
-| **Specialist** | Understanding the general engineering process and division of labor | Intellectual, with the Professional role beginning to develop | R7, R8 (Methodology and Systems Engineering); R3, R4 (practical modelling and counterfactuals) |
-| **Applied Practitioner** | Changing personal work culture and organizing a team of up to 10 people | Professional (main focus) | R9, R10 (Mastery Engineering and Systems Management); application of all earlier guides |
-| **Master** (program exit) | Organizational development at company scale; a Masterpiece | Mature Professional | Mastery of R9 and R10; a tailored combination of Methods for the person's Domain |
+| **Worker** | Working rationally within the organization and reasoning about cause and effect | Learner, with early development as an intellectual | R1 (getting started), parts of R2 (modeling as a tool) |
+| **Strategist** | Choosing a method and deciding what to work on under uncertainty; systems thinking | Intellectual (focus) | R5 and R6 (systems thinking and modeling), R7 (method), R2-R4 (modeling and causality) |
+| **Specialist** | Understanding the general engineering process and the division of labor | Intellectual, moving into the professional role | R7 and R8 (methodology and systems engineering); R3 and R4 (modeling in practice and counterfactuals) |
+| **Practitioner** | Changing one's own work culture and organizing a team of up to 10 people | Professional (focus) | R9 and R10 (mastery engineering and systems management), with practical application of all earlier guides |
+| **Master** (program outcome) | Company-wide organizational development; a masterpiece | Mature professional | Mastery of R9 and R10, combined with an approach tailored to one's domain |
 
-### 4.2. Qualification Level Cards
+### 4.2. Qualification degree cards
 
-#### Worker (ShSM qualification level 2)
+#### Worker (ShSM qualification degree 2)
 
-**What you can observe:** The person takes on an assignment, understands why it matters, and delivers a result. They distinguish important from urgent work in the Stream, use checklists, and remove unnecessary work from their own activities. They show basic focus and organization in real work.
+**Observable evidence:** The person accepts an assignment, understands its purpose, and delivers the result. They distinguish important work from urgent work, use checklists, eliminate unnecessary work from their own activities, and show basic composure on real tasks.
 
-**Main guides:** R1 “Fire Prevention” as the entry guide, with no specialized preparation required; parts of R2 on models as tools for collaboration.
+**Main guides:** R1, "Fire Prevention at Work," as the starting guide (no prior training required), and parts of R2 (models as tools for collaboration).
 
-**Focus of Mastery:** Bringing the focus and organization developed in LR into the organization's work.
+**Object of mastery:** Bringing the personal composure developed in LR into the organization's work context.
 
-**Artifacts for this level:** A log of unnecessary work the person eliminates, checklists for key processes, and initial examples of using models in work discussions.
+**Artifacts for the degree:** A log of unnecessary work eliminated, checklists for key processes, and first examples of using models in work discussions.
 
-**Defense Requirements:** Defend the application of R1, document at least three applications in real projects, and obtain an external Assessment from a Mentor or methodology panel.
+**Defense requirements:** Demonstrate mastery of R1, document at least three applications in real projects, and obtain external assessment from a mentor or the Methods Council.
 
-#### Strategist (ShSM qualification level 3)
+#### Strategist (ShSM qualification degree 3)
 
-**What you can observe:** The person identifies the System of Interest, the Supersystem, and creation systems. They distinguish functional descriptions from construction descriptions, choose a Method that fits the situation, and explain their choice. They maintain their pace under uncertainty. They use modelling to think, not just to communicate.
+**Observable evidence:** The person identifies the system of interest, supersystem, and creation systems. They distinguish functional from constructional descriptions, choose a method that fits the situation, and explain their choice. They keep work moving under uncertainty and use modeling to think, not just to communicate.
 
-**Main guides:** R5 “Systems Thinking,” R6 “Systems Modelling,” and relevant parts of R7 “Methodology” on Method as an object. Supporting guides: R2 (modelling in communication), R3 (practical modelling), and R4 (causality).
+**Main guides:** R5, "Systems Thinking"; R6, "Systems Modeling"; and parts of R7, "Methodology," on methods as objects. Supporting material comes from R2 (modeling in communication), R3 (modeling in practice), and R4 (causality).
 
-**Focus of Mastery:** Using Systems Thinking at work and choosing and justifying a Method.
+**Object of mastery:** Using systems thinking as a tool for work and choosing and justifying a method.
 
-**Artifacts for this level:** At least three system models of real work situations, documented Method choices for nonstandard tasks, and a case that shows how the person acts under uncertainty.
+**Artifacts for the degree:** At least three system models of real work situations, documented decisions about which methods to use for nonstandard tasks, and a case that shows how the person acted under uncertainty.
 
-**Defense Requirements:** Defend the application of R5, optionally including R6, and obtain an external Assessment of how the person applies Systems Thinking in their own projects.
+**Defense requirements:** Defend work based on R5, with R6 optional. Obtain an external assessment of how the person applies systems thinking in their own projects.
 
-#### Specialist (ShSM qualification level 4)
+#### Specialist (ShSM qualification degree 4)
 
-**What you can observe:** The person understands the general engineering process: vision-setting → Architecture → design → preparation → operations. They know three Roles in the work: entrepreneur, engineer, and manager. They transfer Methods across Domains and start structuring their own Domain in a draft Pack.
+**Observable evidence:** The person understands the general engineering process (vision setting → architecture → design → preparation → operations) and knows the three roles involved (entrepreneur, engineer, and manager). They transfer methods across domains and start formalizing their own domain in a draft pack.
 
-**Main guides:** R7 “Methodology” and R8 “Systems Engineering”; R4 “Causality, Interventions, and Counterfactuals in Engineering and Management” for management decisions; and parts of R3 “Practical Modelling in Engineering and Management.”
+**Main guides:** R7, "Methodology"; R8, "Systems Engineering"; R4 on applying causality to management decisions; and parts of R3 on modeling in practice.
 
-**Focus of Mastery:** The general engineering process and Transfer of Learning.
+**Object of mastery:** The general engineering process and putting theory into practice.
 
-**Artifacts for this level:** A description of the engineering process in the person's own project, a project strategy that separates Roles in the work, at least two documented cases of Method transfer across Domains, and a draft Pack for the person's own Domain with at least ten connected concepts.
+**Artifacts for the degree:** A description of the engineering process in one's own project, a project strategy that distinguishes the roles, at least two documented cases of method transfer across domains, and a draft pack for one's own domain with at least 10 linked concepts.
 
-**Defense Requirements:** Defend the application of R7 and R8 and obtain an external Assessment of how the person applies the engineering process.
+**Defense requirements:** Defend work based on R7 and R8, and obtain an external assessment of how the person applies the engineering process.
 
-**Known Constraint at this level** ([PD.FORM.105](PD.FORM.105-msh-qualifications.md) §3.4): The person “changes neither their own work culture nor that of others.” This is **Knowledge that does not yet shape behavior**. The transition to Applied Practitioner starts here.
+**Known limitation of the degree** ([PD.FORM.105](PD.FORM.105-msh-qualifications.md) §3.4): "The person has not changed their own work culture or anyone else's." This is **knowledge that has not changed behavior**. The transition to Practitioner starts here.
 
-#### Applied Practitioner (ShSM qualification level 5, the last level PR focuses on)
+#### Practitioner (ShSM qualification degree 5, the last degree RR focuses on)
 
-**What you can observe:** The person changes their own work culture, as shown by visible rituals, a regular rhythm, and Artifacts. They use engineering Methods to organize a team of up to 10 people. At least one of their Learners reaches the Intellectual level. They mentor beginners, and productivity and quality improve noticeably.
+**Observable evidence:** The person changes their own work culture, as seen in their rituals, rhythm, and artifacts. They organize the work of a team of up to 10 people using engineering methods, coach beginners, and have at least one learner who reaches the intellectual level. Productivity and quality improve noticeably.
 
-**Main guides:** R9 “Mastery Engineering” and R10 “Systems Management.” Apply all earlier guides to the team's real work.
+**Main guides:** R9, "Mastery Engineering," and R10, "Systems Management." The person applies all earlier guides to real team work.
 
-**Focus of Mastery:** Changing personal work culture and organizing team work.
+**Object of mastery:** Changing one's own work culture and organizing the team's work.
 
-**Artifacts for this level:** A before-and-after record of changes to personal work culture, a team of up to 10 people working with engineering Methods, and at least one Learner in the Intellectual role who passes their own defense.
+**Artifacts for the degree:** Before-and-after documentation of changes to one's own work culture, a team of up to 10 people using engineering methods, and at least one learner in the intellectual role who passes their own defense.
 
-**Defense Requirements:** Defend the application of R9 and R10, complete a Residency (MIM.FMT.003), and obtain an external Assessment of the change in team culture.
+**Defense requirements:** Defend work based on R9 and R10, complete a residency (MIM.FMT.003), and obtain an external assessment of the change in team culture.
 
-#### Master (ShSM qualification level 6, PR exit qualification)
+#### Master (ShSM qualification degree 6, RR program outcome)
 
-**What you can observe:** The person initiates and runs company-wide organizational development projects. They present a Masterpiece (MIM.WP.002) and can become a Mentor (MIM.R.001). They work at a scale of roughly 100–1,000 people. A panel Review confirms the qualification.
+**Observable evidence:** The person initiates and runs company-wide organizational development projects and presents a masterpiece (MIM.WP.002). They can become a mentor (MIM.R.001) and operate at a scale of roughly 100-1,000 people. A panel review confirms the qualification.
 
-**Beyond standard PR:** Continue developing through the Research Development Program (Intelligence Stack and fundamental thinking Methods) or the Public Education Program.
+**Beyond the standard RR program:** Continue developing through Research Development (IR), which covers the Intelligence Stack and fundamental thinking methods, or through the Outreach Program.
 
-**Validity:** Three years, with mandatory renewal. Without ongoing Practice, a person does not retain the Master qualification (MIM.R.004).
+**Validity:** Three years, with mandatory renewal. Without continued practice, a person does not retain the Master qualification (MIM.R.004).
 
 ---
 
-## 5. Worldview Across PR Qualification Levels
+## 5. How the worldview develops across RR
 
-> This section extends the worldview progression in [PD.FORM.087](PD.FORM.087-creator-role-trajectory.md) §5 to PR qualification levels.
+> This section extends the worldview progression in [PD.FORM.087](PD.FORM.087-creator-role-trajectory.md) §5 to the RR qualification degrees.
 
-| Qualification level | Worldview |
+| Qualification degree | Worldview |
 |---|---|
-| Worker | “I work rationally within the organization. I bring focus and organization to my work.” |
-| Strategist | “The world consists of systems. I distinguish their structures and choose a Method that fits the situation.” |
-| Specialist | “Engineering has a process and Roles. I find my place in it and transfer principles across Domains.” |
-| Applied Practitioner | “I change how I work and how my team works. We use engineering Methods.” |
-| Master (exit) | “I initiate company-wide changes. I present a Masterpiece and earn the panel's confirmation.” |
+| Worker | "I work rationally within the organization and bring composure to my work." |
+| Strategist | "The world consists of systems. I recognize their structure and choose a method that fits the situation." |
+| Specialist | "Engineering has a process and distinct roles. I know where I fit and transfer principles across domains." |
+| Practitioner | "I change how I work and how my team works. We use engineering methods." |
+| Master (outcome) | "I initiate company-wide change. I have presented my masterpiece and a panel has accepted it." |
 
-**Principle throughout:** “Work is material for Mastery, not a reason to put development off.” See [PD.FORM.098](PD.FORM.098-style-as-lr-material.md), which also applies to PR.
+**Guiding principle:** "Work gives you material for developing mastery. It is not a reason to put development off." See [PD.FORM.098](PD.FORM.098-style-as-lr-material.md), which also applies to RR.
 
 ---
 
-## 6. Parallel Development of the Intellectual and Professional Roles
+## 6. Parallel development in the intellectual and professional roles
 
-> Distinction D.162: A qualification level is a rank, not a Role (Functional Position).
+> Distinction D.162: A qualification degree is a place on a scale. A role is a functional position.
 
-PR develops the two Roles at different rates as the person advances:
+RR develops the two roles at different rates as people advance through the qualification degrees:
 
-| Level | Intellectual | Professional |
+| Degree | Intellectual | Professional |
 |---|---|---|
-| Worker | 30% — begins to develop | 0% — no Domain yet |
-| Strategist | **50% — main focus** | 10% — develops through projects |
-| Specialist | 60% — peaks | 30% — the person selects a Domain |
-| Applied Practitioner | 30% — supporting role | **50% — main focus** |
-| Master (exit) | 30% — background role | **50% — mature** |
+| Worker | 30% — starts to develop | 0% — no domain yet |
+| Strategist | **50% — in focus** | 10% — develops through projects |
+| Specialist | 60% — peaks | 30% — the person chooses a domain |
+| Practitioner | 30% — supports the professional role | **50% — in focus** |
+| Master (outcome) | 30% — in the background | **50% — mature** |
 
-**Key transition:** Moving from Specialist to Applied Practitioner shifts the focus from thinking Mastery to applied Mastery in a specific Domain.
+**Key transition:** The move from Specialist to Practitioner shifts the focus from thinking mastery to applied mastery in a specific domain.
 
 ---
 
-## 7. Qualification Defense Requirements
+## 7. Qualification defense requirements
 
-### 7.1. General Defense Structure
+### 7.1. General defense structure
 
-Every qualification defense has three components (see [PD.FORM.105](PD.FORM.105-msh-qualifications.md) §4):
+Each qualification defense has three components (see [PD.FORM.105](PD.FORM.105-msh-qualifications.md) §4):
 
-1. **Artifact demonstration** — Work Products that show application in real projects
-2. **Case Reviews with a Mentor** (MIM.FMT.004) — external calibration
-3. **Panel decision** — a methodology panel makes the decision through the defense
+1. **Presentation of artifacts** — work products that demonstrate application in real projects
+2. **Reviews with a mentor** (MIM.FMT.004) — external calibration
+3. **Panel decision** — a decision by the Methods Council or the defense panel
 
-**Validity of each qualification level:** Three years, with mandatory renewal.
+**Validity of each qualification degree:** Three years, with mandatory renewal.
 
-### 7.2. Common Defense Mistakes
+### 7.2. Common qualification defense mistakes
 
 | Mistake | Description | Remedy |
 |---|---|---|
-| **Skipping a level** | “I can already do this, so I will skip Worker.” | Do not skip the level. The defense requires Artifacts. |
-| **Defending without Artifacts** | The person reads the guides but does not apply them in projects. | Artifacts are mandatory. |
-| **Producing Artifacts without a defense** | The person applies the material at work but does not go through a formal defense. | External calibration is mandatory. The qualification lasts three years. |
-| **Compressing the schedule** | The person works through a guide in a month instead of a year. | Quality suffers. As the PR guide notes, “one pass is almost never enough.” |
-| **Treating each guide as a qualification level** | “I read R5, so I am a Strategist.” | R5 is program material. A defense based on Artifacts earns the qualification. |
+| **Skipping a degree** | "I already know how to do this, so I will skip Worker." | You cannot skip a degree. Each defense requires artifacts. |
+| **Defending without artifacts** | You read the guides but did not apply them in projects. | Bring artifacts. They are required. |
+| **Producing artifacts without a defense** | You apply the methods at work but do not formally defend the degree. | External calibration is mandatory. The degree is valid for three years. |
+| **Compressing the schedule** | You work through a guide in a month instead of a year. | Quality suffers. As the RR program guide notes, "One pass is almost never enough." |
+| **Treating guides and degrees as a fixed mapping** | "I read R5, so I am a Strategist." | R5 provides material. You earn the degree by defending it with artifacts. |
 
 ---
 
-## 8. Relationship to the Personal and Research Development Programs
+## 8. Relationship to the LR and IR programs
 
-### 8.1. Personal Development Program → Professional Development Program
+### 8.1. LR → RR
 
-PR starts with a Proactive Learner (the fifth Learner stage; [PD.FORM.003](PD.FORM.003-learner-maturity.md)). This is an LR graduate at the first qualification level, Learner.
+RR starts with a proactive learner at the fifth learner stage ([PD.FORM.003](PD.FORM.003-learner-maturity.md)). This is an LR graduate at the first qualification degree, Learner.
 
-PR depends on the six LR outcomes that make up the Hygiene Minimum of Development:
+RR requires all six outcomes of the LR hygiene minimum:
 
-| LR outcome | Why PR needs it |
+| LR outcome | Why RR needs it |
 |---|---|
-| A sustainable development rhythm without heroic effort | Without it, the person cannot sustain 1.5 hours a day for several years. |
-| Acting as your own client | This gives the person the agency to drive work projects. |
-| Balance and sufficient energy | Without these, the person burns out. |
-| Getting unstuck | Otherwise, the person gets stuck on guide sections. |
-| Organization and control of distractions | Otherwise, the work Environment disrupts development slots. |
-| Exocortex and modelling | Without these, the person cannot turn Knowledge into a Pack. |
+| Sustainable development rhythm without heroic effort | Without it, people cannot sustain 1.5 hours a day for several years. |
+| Acting as one's own customer | Without it, people lack the agency to drive their work projects. |
+| Balance and capacity | Without them, people burn out. |
+| Ability to get unstuck | Without it, people get stuck on sections of the guides. |
+| Organization and distraction control | Without them, the work environment disrupts development slots. |
+| Exocortex and modeling | Without them, people do not turn knowledge into a pack. |
 
-**Signs that a person is not ready for PR** (return to LR):
+**Signs a person is not ready for RR** (return to LR):
 - No protected development slot
 - Difficulty reading complex texts
-- Procrastination when working through guides
-- Reliance on enthusiasm to keep going, with setbacks under stress
+- Procrastination when working through the guides
+- Dependence on enthusiasm, with progress breaking down under stress
 
-### 8.2. Professional Development Program → Research Development Program
+### 8.2. RR → IR
 
-After reaching Master, a person can deepen their Mastery through the Research Development Program (the Intelligence Stack and 18 layers of fundamental thinking Methods) or move to the Public Education Program.
+After reaching Master, a person can deepen their mastery through IR (the Intelligence Stack, with 18 layers of fundamental thinking methods) or enter the Outreach Program.
 
-**Open Question** (see [PD.FORM.105](PD.FORM.105-msh-qualifications.md) §9.1): The Research Development Program guide says that it is a prerequisite for PR. This conflicts with the sequence in [PD.FORM.001](PD.FORM.001-development-programs.md) §6: Personal Development Program → Professional Development Program → Research Development Program. This document leaves the conflict unresolved.
-
----
-
-## 9. Open Questions (Check with the Program Author)
-
-1. **Mapping guides to qualification levels in §4.2** is a working hypothesis. The prerequisites across R1–R10 are not strictly linear. R7 refers to R5. R9 lists R8 and R10 as prerequisites, while R10 lists R9. Ask the program author to clarify this contradiction.
-
-2. **R9 “Mastery Engineering” vs. “Personality Engineering”:** The directory's `index.md` uses “Mastery Engineering,” while `introduction.md` uses “Personality Engineering.” The program documents use inconsistent terminology. This document uses “Mastery Engineering,” the more current title from `index.md`.
-
-3. **Qualification level × Role mapping** (§6) is a working hypothesis. Calibrate it on a pilot sample of 5–10 or more people with known qualification levels.
-
-4. **PR cp/bh vocabulary** ([PD.FORM.108](PD.FORM.108-intellectual-rcs.md)) extends FORM.089 with new diagnostic slices for the Intellectual. It needs calibration.
+**Open question** (see [PD.FORM.105](PD.FORM.105-msh-qualifications.md) §9.1): The IR program guide states that "IR is a prerequisite for mastering RR." This conflicts with the sequence "LR → RR → IR" in [PD.FORM.001](PD.FORM.001-development-programs.md) §6. This document does not resolve the conflict.
 
 ---
 
-## 10. Related Formalizations
+## 9. Open questions to verify with the program author
 
-- [PD.FORM.001](PD.FORM.001-development-programs.md) — framework for the Personal, Professional, and Research Development Programs
-- [PD.FORM.003](PD.FORM.003-learner-maturity.md) — the five Learner stages (not qualification levels)
-- [PD.FORM.080](PD.FORM.080-stage-direction-normative-matrix.md) — Normative State Matrix By Level for LR, organized by Learner stage
+1. **Mapping guides to qualification degrees in §4.2:** This is a working hypothesis. The prerequisites across R1-R10 are not strictly linear. R7 refers to R5, R9 lists R8 and R10 as prerequisites, and R10 lists R9 as a prerequisite. The last two claims conflict. Confirm the prerequisites with the program author.
+
+2. **R9 "Mastery Engineering" vs. "Personality Engineering":** The directory's `index.md` uses "Mastery Engineering," while `introduction.md` uses "Personality Engineering." The program documents use inconsistent terminology. This document uses the more current title from `index.md`.
+
+3. **Qualification degree × role mapping** (§6): This is a working hypothesis. Calibrate it on a pilot sample (≥5-10 people with a known qualification degree).
+
+4. **RR cp/bh vocabulary** ([PD.FORM.108](PD.FORM.108-intellectual-rcs.md)): This extends FORM.089 with new diagnostic slices for the intellectual role. It needs calibration.
+
+---
+
+## 10. Related formalizations
+
+- [PD.FORM.001](PD.FORM.001-development-programs.md) — framework for the three programs: LR, RR, and IR
+- [PD.FORM.003](PD.FORM.003-learner-maturity.md) — five learner stages (do NOT confuse them with qualification degrees)
+- [PD.FORM.080](PD.FORM.080-stage-direction-normative-matrix.md) — LR normative matrix by learner stage
 - [PD.FORM.087](PD.FORM.087-creator-role-trajectory.md) — Creator Role Trajectory Model
-- [PD.FORM.094](PD.FORM.094-development-directions.md) — two-track model M1–M4
-- [PD.FORM.096](PD.FORM.096-three-by-three-areas-and-roles.md) — 3 × 3 matrix of areas and Roles for PR, from Specialist onward
-- [PD.FORM.105](PD.FORM.105-msh-qualifications.md) — ShSM Qualification Scale: Eight Levels of Creator Mastery
-- [PD.FORM.107](PD.FORM.107-worker-stage-matrix.md) — Worker Development Qualification-Level × Direction Normative Matrix
-- [PD.FORM.108](PD.FORM.108-intellectual-rcs.md) — Intellectual RCS: Diagnostic Slices of Thinking Mastery
-- [PD.FORM.109](PD.FORM.109-professional-graduate.md) — Catalog of Master-Graduate Characteristics
+- [PD.FORM.094](PD.FORM.094-development-directions.md) — two-track M1-M4 model
+- [PD.FORM.096](PD.FORM.096-three-by-three-areas-and-roles.md) — 3×3 matrix of areas × roles (for RR at Specialist and above)
+- [PD.FORM.105](PD.FORM.105-msh-qualifications.md) — eight ShSM qualification degrees
+- [PD.FORM.107](PD.FORM.107-worker-stage-matrix.md) — RR normative matrix by qualification degree
+- [PD.FORM.108](PD.FORM.108-intellectual-rcs.md) — RCS for the intellectual role
+- [PD.FORM.109](PD.FORM.109-professional-graduate.md) — characteristics of graduates who reach Master
 
 ### Distinctions
 
-- [D.162](../../01-domain-contract/01B-distinctions.md#d162-qualification-vs-role) — Qualification ≠ Role
-- [D.164](../../01-domain-contract/01B-distinctions.md#d164-stage-of-learner-vs-qualification-level) — Learner stage ≠ Qualification level
+- [D.162](../../01-domain-contract/01B-distinctions.md#d162-qualification-vs-role) — Qualification ≠ role
+- [D.164](../../01-domain-contract/01B-distinctions.md#d164-stage-of-learner-vs-qualification-level) — Learner stage ≠ qualification degree
 
-### External References
+### External references
 
-- [Professional Development Program: Ten Guides R1–R10](https://github.com/aisystant/docs/tree/main/docs/ru/professional)
-- [Community of Engineer-Managers Guide to the Professional Development Program](https://systemsworld.club/t/pamyatka-po-programme-rabochego-razvitiya-inzhenerov-menedzherov-mim/25895)
-
----
-
-*Created: 18 May 2026 | Updated: 18 May 2026 — clarified the Distinction between qualification levels and Learner stages and corrected the list of R1–R10 guides.*
+- [RR program: 10 guides, R1-R10](https://github.com/aisystant/docs/tree/main/docs/ru/professional)
+- [Community of Engineer-Managers guide to the RR program](https://systemsworld.club/t/pamyatka-po-programme-rabochego-razvitiya-inzhenerov-menedzherov-mim/25895)
 

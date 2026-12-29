@@ -1,682 +1,682 @@
 # Ontology: Creator Characteristics and States
 
 > Domain ontology based on SPF.SPEC.002.
-> Complete registry of entity kinds, key concepts, and relations for Pack PD.
+> Complete registry of kinds, key concepts, and relationships for the PD pack.
 > Each concept maps to a parent concept in the base SPF ontology (SPF.SPEC.002, section 2).
 
 ---
 
-## 1. Entity Kinds
+## 1. Kinds
 
-> All kinds that this Pack uses: base kinds from SPF and extended kinds that this Pack defines.
-> **Required column: “FPF concept”** — the parent concept from the base SPF ontology.
+> This pack uses both base kinds from SPF and extended kinds defined in the pack.
+> The **required “FPF concept” column** gives the parent concept from the base SPF ontology.
 
-### 1.1. Base Kinds (from SPF)
-
-| Code | Kind | FPF concept | Definition | ≠ (what it is NOT) |
-|-----|-----|-------------|-------------|-----------------|
-| `M` | Method | U.Method | Description of a capability to produce a Work Product | ≠ tool (D.001), ≠ Skill (D.007) |
-| `WP` | Work Product | U.Work + U.Episteme | Observable result of applying a Method. It exists on a medium | ≠ description (D.005) |
-| `FAIL` | Failure Mode | — (SPF-specific) | Common misinterpretation with observable symptoms | ≠ human error, ≠ opinion |
-| `D` | Distinction | A.7 Strict Distinction | Conceptual boundary that causes irreducible confusion if crossed | ≠ fact, ≠ definition |
-| `MAP` | Map | U.Episteme | Structure for navigating relations between entities | ≠ content |
-| `CHR` | Characteristic | U.Characteristic | Measurable axis for assessing a Creator | ≠ indicator (observable sign) |
-| `SOTA` | SoTA Annotation | — (SPF-specific) | Status of a claim relative to current knowledge, plus a criterion for revisiting it | ≠ literature review |
-
-### 1.2. Extended Kinds (Defined by This Pack)
+### 1.1. Base kinds (from SPF)
 
 | Code | Kind | FPF concept | Definition | ≠ (what it is NOT) |
-|-----|-----|-------------|-------------|-----------------|
-| `ARCH` | Architecture | U.System + U.Episteme | Architectural description of the Creator model: layers and levels | ≠ implementation, ≠ methodology |
-| `ROLE` | Role | U.RoleAssignment | Function a Creator performs in a given activity context | ≠ job title, ≠ person (D.002) |
-| `STATE` | State | U.Flow | Temporary mode in which a Creator functions | ≠ stable Characteristic, ≠ learning stage |
+|------|------|-------------|------------|--------------------|
+| `M` | Method | U.Method | Description of a capability to produce a work product | ≠ tool (D.001), ≠ skill (D.007) |
+| `WP` | Work product | U.Work + U.Episteme | Observable result of applying a method. It exists on a medium | ≠ description (D.005) |
+| `FAIL` | Failure mode | — (SPF-specific) | Typical misinterpretation with observable symptoms | ≠ human error, ≠ opinion |
+| `D` | Distinction | A.7 Strict Distinction | Conceptual boundary. Crossing it creates confusion that cannot be resolved | ≠ fact, ≠ definition |
+| `MAP` | Map | U.Episteme | Structure for navigating relationships between entities | ≠ content |
+| `CHR` | Characteristic | U.Characteristic | Measurable axis for assessing a creator | ≠ indicator (observable sign) |
+| `SOTA` | SoTA annotation | — (SPF-specific) | A claim's current standing and the criterion for revisiting it | ≠ literature review |
+
+### 1.2. Extended kinds (defined in this pack)
+
+| Code | Kind | FPF concept | Definition | ≠ (what it is NOT) |
+|------|------|-------------|------------|--------------------|
+| `ARCH` | Architecture | U.System + U.Episteme | Architectural description of the creator model, including its layers and levels | ≠ implementation, ≠ methodology |
+| `ROLE` | Role | U.RoleAssignment | Function a creator performs in a given context | ≠ job position, ≠ person (D.002) |
+| `STATE` | State | U.Flow | Temporary mode in which a creator functions | ≠ characteristic (stable), ≠ learning stage |
 | `FORM` | Formalization | U.Episteme | Conceptual description of a structure, such as a program, direction, or set of levels | ≠ action plan, ≠ course |
-| `QUAL` | Qualification | U.Kind | Classification unit for a level of preparation | ≠ Assessment, ≠ certificate |
+| `QUAL` | Qualification | U.Kind | Classification unit for a level of preparation | ≠ assessment, ≠ certificate |
 
 ---
 
-## 2. Domain Glossary
+## 2. Domain glossary
 
-> Key Domain concepts. For full definitions, see [01A-bounded-context.md](01A-bounded-context.md).
-> **Required column: “Parent concept (SPF)”** — the universal concept in the base SPF ontology to which the Domain term belongs.
+> Key domain concepts. For full definitions, see [01A-bounded-context.md](01A-bounded-context.md).
+> The **required “Parent concept (SPF)” column** shows which universal concept in the base SPF ontology each domain term maps to.
 
 | Term | Definition | Parent concept (SPF) | Related to | Status |
-|--------|-------------|---------------------------|----------|--------|
-| **Creator** | Object of description that carries measurable attributes, such as agency and personal scope. It is an engineering object, not a specific person | U.System | PD.ARCH.001 | formalized |
-| **Creator Characteristic** | Stable, measurable attribute of a Creator, such as agency, personal scope, or composure | U.Characteristic | PD.CHR.001 | formalized |
-| **State** | Temporary mode in which a Creator functions. The current set of Characteristic values determines it | U.Flow | PD.STATE.001 | formalized |
-| **Role in Activity** | Functional Position a Creator takes, such as agent, analyst, Mentor, or architect. One person can perform different Roles | U.RoleAssignment | PD.ROLE.001–005 | formalized |
-| **Knowledge** | An agent's ability to achieve results reliably. It is not information, a description, or a Skill | U.Capability | PD.D.013, PD.D.014 | formalized |
-| **Skill** | Procedural layer of Knowledge: an automated sequence of actions. It is part of Knowledge, not all of it | U.Capability | PD.D.007, PD.D.014 | formalized |
-| **Worldview** | An agent's framework for interpretation: Ontology, values, and Methods. It resides in the agent, not in a Repository | U.Episteme | PD.D.015 | formalized |
+|------|------------|----------------------|------------|--------|
+| **Creator** | Object of description with measurable characteristics such as agency and personal scale. An engineering object, not a specific person | U.System | PD.ARCH.001 | formalized |
+| **Creator characteristic** | Stable, measurable attribute of a creator, such as agency, personal scale, or composure | U.Characteristic | PD.CHR.001 | formalized |
+| **State** | Temporary mode in which a creator functions, determined by the current set of characteristics | U.Flow | PD.STATE.001 | formalized |
+| **Role in activity** | Functional position a creator occupies, such as agent, analyst, mentor, or architect. One person can perform different roles | U.RoleAssignment | PD.ROLE.001–005 | formalized |
+| **Knowledge** | An agent's capability to achieve results reliably. Not information, a description, or a skill | U.Capability | PD.D.013, PD.D.014 | formalized |
+| **Skill** | Procedural layer of knowledge: an automated sequence of actions. It is part of knowledge, not all of it | U.Capability | PD.D.007, PD.D.014 | formalized |
+| **Worldview** | An agent's framework for interpreting the world: ontology, values, and methods. It lives in the agent, not in the repository | U.Episteme | PD.D.015 | formalized |
 | **Time Accounting** | Method for recording time spent to analyze how a person invests attention | U.Method | PD.METHOD.001 | formalized |
-| **Indicator** | Observable or computable sign of a Creator's State. It can be quantitative or qualitative | U.Characteristic | PD.CHR.001 | formalized |
+| **Indicator** | Observable or calculated sign of a creator's state. It can be quantitative or qualitative | U.Characteristic | PD.CHR.001 | formalized |
 | **Formalization** | Conceptual structure for describing programs, directions, and maturity levels | U.Episteme | PD.FORM.001–004 | formalized |
-| **Time Investment** | Directing time toward activity that yields a return, such as growth, Knowledge, or a product. ≠ Time Expenditure (loss without a return), ≠ Time Accounting (recording) | U.Method | PD.METHOD.001 | formalized |
-| **Time Expenditure** | Spending time without a measurable return. ≠ Time Investment, ≠ rest (recovery) | U.Method | docs 1-2 | formalized |
-| **Five Classes of Work** | Classification of work into five categories: ongoing, temporary, important, current, and urgent. ≠ Priorities, ≠ tags | U.Kind | docs 1-2 | formalized |
-| **Protected Slot** | A time block that you skip rather than reschedule. ≠ ordinary slot, ≠ hard deadline | U.Method | PD.METHOD.073 (applied to the daily development slot) | formalized |
-| **Time Budget** | Planned allocation of the week's 168 hours across activity categories. ≠ record of actual time spent, ≠ goal | U.WorkPlan | docs 1-2 | formalized |
+| **Time investment** | Directing time toward activity that yields a return: growth, knowledge, or a product. ≠ time waste (no return), ≠ Time Accounting (recording time) | U.Method | PD.METHOD.001 | formalized |
+| **Time waste** | Spending time without a measurable return. ≠ time investment, ≠ rest (recovery) | U.Method | docs 1-2 | formalized |
+| **Five classes of work** | Classification of activity into five categories: ongoing, temporary, important, current, and urgent. ≠ priorities, ≠ tags | U.Kind | docs 1-2 | formalized |
+| **Protected slot** | A time block with a rule: if you cannot use it, skip it rather than reschedule it. ≠ ordinary slot, ≠ hard deadline | U.Method | PD.METHOD.073 (applied to the daily development slot) | formalized |
+| **Time Budget** | Planned allocation of the week's 168 hours across activity categories. ≠ record of actual time, ≠ goal | U.WorkPlan | docs 1-2 | formalized |
 | **Pomodoro** | A 25-minute interval of focused work with a mandatory break. ≠ timer alone, ≠ schedule | U.Method | PD.METHOD.001 | formalized |
-| **Reward Pomodoro** | Pomodoro with a reward for completion to reinforce motivation. ≠ standard Pomodoro, ≠ game mechanic | U.Method | docs 1-2 | formalized |
-| **Role-entry ritual before starting a focused work slot** | Trigger that starts a slot: Role + Method + Work Product. ≠ habit, ≠ plan | U.Method | docs 1-2 | formalized |
-| **WakaTime** | Tool for automatically tracking time in a development Environment. ≠ manual Time Accounting, ≠ scheduler | U.Method | PD.METHOD.001 | formalized |
-| **Systematic Slow Reading** | Reading to think, with pauses, connections, and delayed recall. ≠ Reading for Information, ≠ speed reading | U.Method | PD.METHOD.003 | formalized |
-| **Reading for Information** | Consuming a large volume of text quickly without stopping to think or capture ideas. ≠ slow reading, ≠ learning | U.Method | docs 1-2 § 3 | formalized |
-| **Learning Note** | Slow-reading Artifact that captures a thought through Distinctions. ≠ quotation, ≠ summary notes | U.Work | docs 1-2 §3 | formalized |
+| **Reward Pomodoro** | A Pomodoro with a reward for completing it to reinforce motivation. ≠ ordinary Pomodoro, ≠ game mechanic | U.Method | docs 1-2 | formalized |
+| **Role-Entry Ritual** | Trigger that starts a slot by naming the role, method, and work product. ≠ habit, ≠ plan | U.Method | docs 1-2 | formalized |
+| **WakaTime** | Tool that automatically tracks time in a development environment. ≠ manual time accounting, ≠ planner | U.Method | PD.METHOD.001 | formalized |
+| **Systematic Slow Reading** | Reading to think, with pauses, connections, and delayed recall. ≠ reading for information, ≠ speed reading | U.Method | PD.METHOD.003 | formalized |
+| **Reading for information** | Reading quickly and in volume without pausing to think or take notes. ≠ slow reading, ≠ learning | U.Method | docs 1-2 §3 | formalized |
+| **Educational note** | Artifact of slow reading that captures a thought through distinctions. ≠ quotation, ≠ summary notes | U.Work | docs 1-2 §3 | formalized |
 | **Draft** | Intermediate form of Thinking in Writing, not intended for publication. ≠ post, ≠ note | U.Work | docs 1-2 §4 | formalized |
-| **Pause Rule** | Stop after reading to reflect and capture a thought. ≠ break, ≠ procrastination | U.Method | docs 1-2 §3 | formalized |
-| **Connection Rule** | Connect new Knowledge to what you already know as you capture it. ≠ tagging, ≠ generalization | U.Method | docs 1-2 §3 | formalized |
-| **Stop Moment** | Point at which you deliberately choose whether to continue or stop. ≠ deadline, ≠ fatigue | U.Method | PD.FORM.051 | formalized |
-| **Echo Test** | Retell the material after one or two days to check what you learned. ≠ rereading, ≠ exam | U.Method | docs 1-2 §5 | formalized |
-| **Plain-Language Check** | Validate Understanding by explaining something in simple words. ≠ retelling, ≠ teaching another person | U.Method | docs 1-2 §5 | formalized |
-| **Leisure** | Active Recovery as a Method for supporting the Creator as a System. ≠ passive rest, ≠ entertainment | U.Method | PD.METHOD.006 | formalized |
-| **Active Recovery** | Recovery through deliberate action, such as walking, exercise, or creative activity. ≠ passive rest, ≠ work | U.Method | PD.METHOD.006 | formalized |
-| **Layered Leisure** | Recovery System at three scales: micro, meso, and macro. ≠ unplanned rest, ≠ schedule | U.Method | PD.FORM.066 | formalized |
-| **Method** | A way of doing something.<br>Example: front crawl and breaststroke are swimming Methods. Instead of asking “How do you swim?” we ask “Which Method do you use to swim?”<br>A Professional knows the Methods they use in their work.<br>The Method specifies how. A System in a Role does the work, so do not say “the Method did X.”<br>≠ content, ≠ tool, ≠ work (FPF A.15) | U.Method | PD.METHOD.001-009 | formalized |
-| **Learner Culture** | Practices (Methods) that a Learner adopts as norms. They provide access to SoTA: a Protected Slot, a weekly attention budget, rhythms for starting and stopping, recovery, and Work Products as Traces of Thinking (post no. 67). ≠ motivation, ≠ mindset | U.Episteme | PD.FORM.147 | forming |
-| **Mastery Level** | Classification of attainment: explanation → ability → Skill → Mastery. ≠ Assessment, ≠ certificate | U.Kind | PD.FORM.006 | formalized |
-| **Mastery::Role** | Role of a part of the organism, brain, or Exocortex that enables work to follow a Method. ≠ Mastery Level (a quality Characteristic rather than a functional Role). In FPF, Mastery can be both a Role and a Characteristic. Distinguish them when modelling | U.RoleAssignment | R9:43, FPF A.2 | formalized |
-| **Attention Economy** | Approach to allocating attention as a scarce resource. ≠ time management, ≠ motivation | U.Episteme | docs 1-2 | formalized |
-| **Bottleneck Method** | Focus development on the one Method that limits Progress. ≠ Planning, ≠ Priority | U.Method | TOC + PD.FORM.089 | formalized |
-| **Microdecision** | A small, iterative Step instead of a large leap. ≠ task, ≠ goal | U.Method | docs 1-2 | formalized |
-| **Creative Pipeline** | Four stages of creation: consumption → reflection → action → Leisure. ≠ process, ≠ business pipeline | U.System | PD.METHOD.019 | formalized |
-| **Thinking in Writing** | Developing Understanding by putting thoughts into text. ≠ recording an already formed thought, ≠ correspondence | U.Method | PD.METHOD.004 | formalized |
-| **Seed** | Partly developed text at the stage between Draft and publication. ≠ Draft, ≠ post | U.Work | docs 1-2 §4 | formalized |
-| **Post / Publication** | Final Work Product of Thinking in Writing. ≠ note, ≠ Draft | U.Work | docs 1-2 §4 | formalized |
-| **Freewriting** | Writing without holding back or censoring yourself to get past a block. ≠ Draft, ≠ journal | U.Method | docs 1-2 §4 | formalized |
-| **WP Gate** | Transition from thinking to a Work Product with an Acceptance Criterion. ≠ deadline, ≠ check | U.Method | docs 1-2 §4 | formalized |
-| **Thinking by Speaking** | Developing Understanding by activating neural connections through speech. ≠ discussion, ≠ lecture | U.Method | PD.METHOD.005 | formalized |
-| **Jargon** | Language that masks a lack of Understanding, the opposite of plain language. ≠ terminology, ≠ professional language | U.Episteme | docs 1-2 §5 | formalized |
-| **Environment Agent** | Functional Role in a System of Influences: Amplifier, Brake, or Mirror. ≠ friend, ≠ colleague | U.RoleAssignment | PD.METHOD.007 | formalized |
-| **Environment Formation** | Designing the Environment that influences a Creator by selecting agents, conditions, and tools. ≠ adaptation, ≠ an Environment that forms by chance | U.Method | PD.METHOD.007 | formalized |
-| **Environment Audit** | Inventory of how the Environment influences a Creator, organized by agent type. ≠ self-analysis, ≠ Assessment of colleagues | U.Method | PD.METHOD.007 | formalized |
-| **Environment Map** | Artifact from an Environment Audit: a table of agents × influence types. ≠ friends list, ≠ network diagram | U.Work | PD.METHOD.007 | formalized |
-| **Strategy** | Development direction that follows from values and Dissatisfaction. ≠ plan, ≠ goal | U.Episteme | PD.METHOD.008 | formalized |
-| **Intention** | Direction for action that follows from values. ≠ goal, ≠ desire | U.WorkPlan | PD.METHOD.008 | formalized |
-| **Dissatisfaction** | Signal of a gap between the current and desired States. ≠ shortcoming, ≠ Problem | U.Episteme | PD.METHOD.008 | formalized |
-| **Strategizing Headquarters** | Operational System that applies Strategizing (PD.METHOD.008) in IWE. It combines a person who owns the decisions, a configured AI Environment, and an equipped physical workspace. A stable procedure connects them: prepare, approve, and preserve decisions about direction and plans. ≠ Method (the Method describes how; the Headquarters is one implementation), ≠ Strategizing Session (an episode of the Headquarters' work), ≠ records (plans and minutes), ≠ Strategist and Planner Roles (assignments within the Headquarters), ≠ external Services that the Headquarters uses | U.System | PD.METHOD.008 | forming |
-| **Between-Session Headquarters Work** | Work that the Strategizing Headquarters performs between two Sessions. It executes the approved plan and prepares facts for the next Session. It continuously gathers facts, the person makes quick decisions within the plan, and overnight preparation supports Closing and Opening. The person changes direction, Priorities, and Strategy only in a Session. ≠ Strategizing Session (a time-bound episode in which the person can change the plan), ≠ ORZ tick (a single, partly automated transition), ≠ plan (the description that the Headquarters executes) | U.Work | PD.METHOD.008 | forming |
-| **Bottleneck** | Point of focus for development that limits the System's Progress. ≠ Problem, ≠ weakness | U.Characteristic | TOC + PD.FORM.089 | formalized |
-| **Work Stream** | Movement of tasks through the Creator's System. ≠ to-do list, ≠ workload | U.Flow | PD.METHOD.023 | formalized |
-| **Value Stream** | Movement of meaning and results toward the recipient. ≠ Work Stream, ≠ supply chain | U.Flow | PD.METHOD.023 | formalized |
-| **Planning** | Breaking a Strategy down into specific Steps over time. ≠ forecast, ≠ dream | U.Method | PD.METHOD.009 | formalized |
-| **Forecast** | Expectation about the future based on current data. ≠ plan, ≠ goal | U.Method | PD.METHOD.009 | formalized |
-| **Variance** | Difference between plan and actual results that informs an adjustment. ≠ failure, ≠ retreat | U.Method | PD.METHOD.009 | formalized |
-| **Planning Cascade** | Hierarchy of plans from year to day. ≠ Gantt chart, ≠ to-do list | U.Method | PD.METHOD.009 | formalized |
-| **Three-Priority Rule** | Limit of three active areas of focus to prevent overload. ≠ Eisenhower matrix, ≠ ABC analysis | U.Method | docs 1-2 | formalized |
-| **Personal Development Style** | Individual combination of Methods that forms a stable pattern. ≠ methodology, ≠ routine | U.Episteme | docs 1-2 | formalized |
-| **Development Stage** | Classification of a Creator's personal scope and agency. ≠ age, ≠ job title | U.Kind | PD.FORM.080, PD.FORM.089 | formalized |
-| **Quick Pleasures** | Antipattern: seeking recovery through an immediate dopamine reward without investment. ≠ Leisure, ≠ reward for a result | U.Method | docs 1-2 | formalized |
-| **0–5 State Scale** | Self-observation tool for measuring Productive State. ≠ medical diagnosis, ≠ mood | U.Characteristic | PD.METHOD.022 | formalized |
-| **Bounce-Back Protocol** | Recovery procedure to use when State drops below the working threshold. ≠ break, ≠ vacation | U.Method | docs | formalized |
-| **Productive State** | Target mode in which a Creator functions, measured on a 0–5 scale. ≠ good mood, ≠ flow | U.Flow | PD.METHOD.022 | formalized |
-| **Worldview Arc** | Sequence of five worldviews along the Development Trajectory: “I do not see why” → “I can change” → “I am a System” → “My Environment influences me” → “The world is a System, and I act within it.” ≠ life path, ≠ career ladder | U.Episteme | PD.FORM.080 § 3 | formalized |
-| **Worldview Arc Phase** | One of five positions on the arc: the worldview through which a person interprets reality at that point. ≠ learning stage, ≠ age-related crisis | U.Kind | PD.FORM.080 | formalized |
-| **Systems-Based Self-Development** | A project and Method for developing yourself as a System through Iterations and Increments. ≠ self-help, ≠ coaching | U.Method | PD.FORM.127 | formalized |
-| **Systems View of the World** | Strategy for seeing the world in terms of Systems: objects, relations, boundaries, and levels. ≠ systematicity, ≠ analytical ability | U.Episteme | PD.FORM.136 | formalized |
-| **Breadth of Activity** | Type of breadth that describes the range of activities a person covers. ≠ intelligence, ≠ education | U.Characteristic | PD.FORM.022 § 6 | formalized |
-| **Personal Caliber** | Largest scale at which a System that a person creates operates. Five levels: individual → group → organization → industry → civilization. ≠ ambition, ≠ status, ≠ activity scope level (PD.FORM.090) | U.Characteristic | PD.CHR.007 | formalized |
-| **Elite** | Community of people with the agency, Mastery, and resources to create Systems at the scale of society or humanity. ≠ wealth, ≠ power | U.System | PD.FORM.112 | forming |
-| **Agency** | Ability and willingness to initiate Change at the scale of a System and take responsibility for it. ≠ ambition, ≠ activity | U.Characteristic | PD.FORM.113 | forming |
-| **Four Bases for Action** | Distinction between four bases for choosing an action, using the wording of the former entry Four Modes of Action (Want To, Can, Need To, Do Out of Habit) — Domain Knowledge for the Navigator (PD.METHOD.066): “want to” — personal comfort and self-satisfaction; “can” — Brownian motion, “wherever it ends up, it ends up”; “need to” — taking aim, making a design decision, and exercising Victorian discipline; “do out of habit” — culture, “one more thing people do in projects.” The speaker presented the Distinction at the Community of Engineer-Managers laboratory on 7 May 2026. It does not map to Development Stages. Do not release it to the Method Library until someone checks the recording. ≠ Method (no Steps), ≠ motivation (the agent's paraphrase, not the speaker's) | U.Episteme | PD.FORM.087 §8(c) (formerly PD.METHOD.066, withdrawn) | forming |
-| **Life Mastery** | Set of Methods for managing your life as a System: health, attention, time, relationships, and State. ≠ professional Mastery | U.Method | PD.FORM.114 | forming |
-| **Happiness** | State a person creates by resolving Dissatisfaction or by being confident they will resolve it soon. ≠ luck, ≠ comfort | U.Flow | PD.FORM.115 | forming |
-| **Great Idea** | Idea of broad scope that sets a long-term development direction. ≠ goal, ≠ plan, ≠ dream | U.Episteme | PD.FORM.116 | forming |
-| **Resources** | Means an agent can use to reach goals: time, capital, connections, Knowledge, and technology. ≠ wealth, ≠ power, ≠ consumption | U.Capability | PD.FORM.117 | forming |
-| **Personality** | System model of a person as an agent: their desires, capabilities, and Resources. ≠ person as a biological organism, ≠ functional Role | U.System | PD.FORM.118 | forming |
-| **Society** | System level of human organization that encompasses communities, institutions, and Systems. ≠ country (political boundary), ≠ state (governing apparatus) | U.System | PD.FORM.119 | forming |
-| **Humanity** | Highest System level: all humans as a species, united by evolution, culture, and technology. ≠ sum of individuals, ≠ civilization | U.System | PD.FORM.120 | forming |
-| **Meaning** | Direction an agent consciously creates to guide action and link personal impressions to creating Systems. ≠ destiny, ≠ goal | U.Episteme | PD.FORM.121 | forming |
-| **Freedom** | Ability to use a Stop Moment to deliberately revise a choice by considering more information. ≠ arbitrariness, ≠ absolute autonomy | U.Flow | PD.FORM.122 | forming |
-| **Practice** | Applying a Method in real activity, getting feedback, and building a Skill. ≠ theory, ≠ one-off action | U.Method | PD.FORM.123 | forming |
-| **Upbringing** | Deliberate transfer of a worldview, including metamodels, principles, and values, from one generation to the next. ≠ instruction, ≠ morality, ≠ genetics | U.Method | PD.FORM.124 | forming |
+| **Pause rule** | Stop after reading to reflect and capture a thought. ≠ break, ≠ procrastination | U.Method | docs 1-2 §3 | formalized |
+| **Connection rule** | Connect new knowledge to what you already know when you capture it. ≠ tagging, ≠ generalization | U.Method | docs 1-2 §3 | formalized |
+| **Stop moment** | Point at which you deliberately choose whether to continue or stop. ≠ deadline, ≠ fatigue | U.Method | PD.FORM.051 | formalized |
+| **Echo test** | Retell material after one or two days to check what you have learned. ≠ rereading, ≠ exam | U.Method | docs 1-2 §5 | formalized |
+| **Plain-language check** | Validate understanding by explaining the idea in simple words. ≠ retelling, ≠ teaching someone else | U.Method | docs 1-2 §5 | formalized |
+| **Leisure** | Active recovery that supports the creator as a system. ≠ passive rest, ≠ entertainment | U.Method | PD.METHOD.006 | formalized |
+| **Active recovery** | Recovery through purposeful activity such as walking, sports, or creative work. ≠ passive rest, ≠ work | U.Method | PD.METHOD.006 | formalized |
+| **Echeloned leisure** | Recovery system with three levels: micro, meso, and macro. ≠ incidental rest, ≠ schedule | U.Method | PD.FORM.066 | formalized |
+| **Method** | A way of acting or carrying out an activity.<br>Example: front crawl and breaststroke are swimming methods. Instead of asking “How do you swim?” we ask “Which method do you use to swim?”<br>A professional knows the methods they use at work.<br>A method specifies how to act. A system in a role performs the work. Do not say “the method did X.”<br>≠ content, ≠ tool, ≠ work (FPF A.15) | U.Method | PD.METHOD.001-009 | formalized |
+| **Learner culture** | Practices a learner adopts as norms to engage with SoTA: a protected slot, a weekly attention budget, rhythms for starting and stopping, recovery, and work products as traces of thinking. ≠ motivation, ≠ mindset | U.Episteme | PD.FORM.147 | forming |
+| **Mastery degree** | Classification of how far a person has mastered a method: explanation → ability → skill → mastery. ≠ assessment, ≠ certificate | U.Kind | PD.FORM.006 | formalized |
+| **Mastery::role** | Role of a part of the organism, brain, or exocortex that enables work according to a method. ≠ mastery degree, which describes quality rather than function. FPF allows mastery to be both a role and a characteristic. Distinguish them when modeling | U.RoleAssignment | R9:43, FPF A.2 | formalized |
+| **Attention economy** | Approach to allocating attention as a scarce resource. ≠ time management, ≠ motivation | U.Episteme | docs 1-2 | formalized |
+| **Bottleneck method** | Focus on developing the one method that limits progress. ≠ Planning, ≠ priority | U.Method | TOC + PD.FORM.089 | formalized |
+| **Microdecision** | Small iterative step instead of a large leap. ≠ task, ≠ goal | U.Method | docs 1-2 | formalized |
+| **Creative Pipeline** | Four stages of creation: consumption → reflection → action → leisure. ≠ process, ≠ business pipeline | U.System | PD.METHOD.019 | formalized |
+| **Thinking in Writing** | Developing understanding by putting thoughts into text. ≠ recording a fully formed thought, ≠ correspondence | U.Method | PD.METHOD.004 | formalized |
+| **Seed** | Partly developed text between a draft and a published post. ≠ draft, ≠ post | U.Work | docs 1-2 §4 | formalized |
+| **Post / Publication** | Final work product of Thinking in Writing. ≠ note, ≠ draft | U.Work | docs 1-2 §4 | formalized |
+| **Freewriting** | Writing without holding back or censoring yourself to get past a block. ≠ draft, ≠ journal | U.Method | docs 1-2 §4 | formalized |
+| **WP Gate** | Transition from thinking to producing a work product with an acceptance criterion. ≠ deadline, ≠ check | U.Method | docs 1-2 §4 | formalized |
+| **Thinking by Speaking** | Developing understanding by activating neural connections through speech. ≠ discussion, ≠ lecture | U.Method | PD.METHOD.005 | formalized |
+| **Jargon** | Language that masks a lack of understanding, the opposite of plain language. ≠ terminology, ≠ professional language | U.Episteme | docs 1-2 §5 | formalized |
+| **Environment agent** | Functional role in a system of influences: amplifier, dampener, or mirror. ≠ friend, ≠ colleague | U.RoleAssignment | PD.METHOD.007 | formalized |
+| **Environment Formation** | Designing the environment of influences by choosing agents, conditions, and tools. ≠ adaptation, ≠ incidental surroundings | U.Method | PD.METHOD.007 | formalized |
+| **Environment audit** | Inventory of how the environment influences the creator, organized by agent type. ≠ introspection, ≠ assessment of colleagues | U.Method | PD.METHOD.007 | formalized |
+| **Environment Map** | Artifact of an environment audit: a table of agents × types of influence. ≠ friends list, ≠ network diagram | U.Work | PD.METHOD.007 | formalized |
+| **Strategy** | Development direction chosen on the basis of values and dissatisfactions. ≠ plan, ≠ goal | U.Episteme | PD.METHOD.008 | formalized |
+| **Intention** | Direction of action derived from values. ≠ goal, ≠ desire | U.WorkPlan | PD.METHOD.008 | formalized |
+| **Dissatisfaction** | Signal of a gap between the current and desired states. ≠ shortcoming, ≠ problem | U.Episteme | PD.METHOD.008 | formalized |
+| **Strategizing headquarters** | Operating system that carries out Strategizing (PD.METHOD.008) in IWE. It consists of a person who owns the decisions, a configured AI environment, and a physical workplace. A stable procedure brings them together to prepare, approve, and retain decisions about direction and plans. ≠ method (the method describes how; the headquarters implements it), ≠ strategizing session (an episode of its work), ≠ records (plans and minutes), ≠ strategist and planner roles (assignments within it), ≠ external services it calls | U.System | PD.METHOD.008 | forming |
+| **Headquarters work between sessions** | The strategizing headquarters carries out the approved plan and prepares facts for the next session. It collects facts continuously, the person makes quick decisions within the plan, and preparations for Closing and Opening run overnight. The person changes direction, priorities, and strategy only in a session. ≠ strategizing session (a time-bounded episode in which the person can change the plan), ≠ ORZ tick (a single transition that is partly automated), ≠ plan (the description being executed) | U.Work | PD.METHOD.008 | forming |
+| **Bottleneck** | Point that limits system progress and becomes the focus of development. ≠ problem, ≠ weakness | U.Characteristic | TOC + PD.FORM.089 | formalized |
+| **Work stream** | Movement of tasks through the creator's system. ≠ to-do list, ≠ workload | U.Flow | PD.METHOD.023 | formalized |
+| **Value stream** | Movement of meaning and results to a recipient. ≠ work stream, ≠ supply chain | U.Flow | PD.METHOD.023 | formalized |
+| **Planning** | Breaking down a strategy into concrete steps scheduled over time. ≠ forecast, ≠ dream | U.Method | PD.METHOD.009 | formalized |
+| **Forecast** | Assumption about the future based on current data. ≠ plan, ≠ goal | U.Method | PD.METHOD.009 | formalized |
+| **Variance** | Difference between planned and actual results that informs adjustments. ≠ failure, ≠ retreat | U.Method | PD.METHOD.009 | formalized |
+| **Planning cascade** | Hierarchy of plans from year to day. ≠ Gantt chart, ≠ to-do list | U.Method | PD.METHOD.009 | formalized |
+| **Three-priority rule** | Limit of three active priorities to prevent overload. ≠ Eisenhower matrix, ≠ ABC analysis | U.Method | docs 1-2 | formalized |
+| **Personal self-development style** | A person's stable combination of methods. ≠ methodology, ≠ routine | U.Episteme | docs 1-2 | formalized |
+| **Development stage** | Classification of a creator's personal scale and agency. ≠ age, ≠ job position | U.Kind | PD.FORM.080, PD.FORM.089 | formalized |
+| **Quick pleasures** | Antipattern: trying to recover through an instant dopamine reward without making an investment. ≠ leisure, ≠ reward for a result | U.Method | docs 1-2 | formalized |
+| **0–5 state scale** | Self-observation tool for measuring productive state. ≠ diagnosis of illness, ≠ mood | U.Characteristic | PD.METHOD.022 | formalized |
+| **Self-righting protocol** | Recovery procedure for when your state drops below the working threshold. ≠ break, ≠ vacation | U.Method | docs | formalized |
+| **Productive state** | Desired mode in which a creator functions, measured on a 0–5 scale. ≠ good mood, ≠ flow | U.Flow | PD.METHOD.022 | formalized |
+| **Worldview arc** | Five worldviews along the development path: “I do not see why” → “I can change” → “I am a system” → “My environment influences me” → “The world is a system, and I act within it.” ≠ life path, ≠ career ladder | U.Episteme | PD.FORM.080 §3 | formalized |
+| **Worldview arc phase** | One of five positions on the arc: the worldview through which a person interprets reality on that part of the path. ≠ learning stage, ≠ age-related crisis | U.Kind | PD.FORM.080 | formalized |
+| **Systemic Self-Development** | A project and method for building yourself as a system through iterations and increments. ≠ self-help, ≠ coaching | U.Method | PD.FORM.127 | formalized |
+| **Systemic worldview** | Strategy for seeing the world in terms of systems: objects, relationships, boundaries, and levels. ≠ systematicity, ≠ analytical thinking | U.Episteme | PD.FORM.136 | formalized |
+| **Activity outlook** | Characteristic that describes the range of activities a person can see and consider. ≠ intelligence, ≠ education | U.Characteristic | PD.FORM.022 §6 | formalized |
+| **Personal caliber** | Highest scale at which a system a person created operates. Five levels: individual → group → organization → industry → civilization. ≠ ambition, ≠ status, ≠ scope level (PD.FORM.090) | U.Characteristic | PD.CHR.007 | formalized |
+| **Elite** | Community of people with the agency, mastery, and resources to create systems at the scale of society or humanity. ≠ wealth, ≠ power | U.System | PD.FORM.112 | forming |
+| **Agency** | Capability and willingness to initiate system-scale change and take responsibility for it. ≠ ambition, ≠ activity | U.Characteristic | PD.FORM.113 | forming |
+| **Four grounds for action** | Distinction about what guides a choice of action. The wording comes directly from the former PD.METHOD.066: “want to” means personal comfort and satisfaction; “can” means Brownian motion, “wherever it ends up, it ends up”; “need to” means aiming, making a project decision, and exercising Victorian discipline; “do out of habit” means culture, “one more thing people do on projects.” Source: A. Levenchuk's talk at the Community of Engineer-Managers laboratory on 7 May 2026. The distinction does not map to stages. Do not release it in the Method Library before checking the recording. ≠ method (there are no steps), ≠ motivation (this contrast is a paraphrase, not the author's wording) | U.Episteme | PD.FORM.087 §8b (formerly PD.METHOD.066, withdrawn) | forming |
+| **Life mastery** | Set of methods for managing your life as a system: health, attention, time, relationships, and state. ≠ professional mastery | U.Method | PD.FORM.114 | forming |
+| **Happiness** | State a person creates by resolving dissatisfactions or by being confident they will resolve them soon. ≠ luck, ≠ comfort | U.Flow | PD.FORM.115 | forming |
+| **Great idea** | Far-reaching idea that sets a long-term direction for development. ≠ goal, ≠ plan, ≠ dream | U.Episteme | PD.FORM.116 | forming |
+| **Resources** | Means available to an agent for achieving goals: time, capital, connections, knowledge, and technology. ≠ wealth, ≠ power, ≠ consumption | U.Capability | PD.FORM.117 | forming |
+| **Personality** | Systems model of a person as an agent: their desires, capabilities, and resources. ≠ person as a biological organism, ≠ functional role | U.System | PD.FORM.118 | forming |
+| **Society** | System level at which people organize into communities, institutions, and systems. ≠ country (political boundary), ≠ state (apparatus of government) | U.System | PD.FORM.119 | forming |
+| **Humanity** | Highest system level: all humans as a species, connected by evolution, culture, and technology. ≠ sum of individuals, ≠ civilization | U.System | PD.FORM.120 | forming |
+| **Meaning** | Direction an agent deliberately creates to guide action and connect personal experiences with creating systems. ≠ calling, ≠ goal | U.Episteme | PD.FORM.121 | forming |
+| **Freedom** | An agent's capability to correct a choice deliberately at a stop moment by considering more information. ≠ arbitrariness, ≠ absolute autonomy | U.Flow | PD.FORM.122 | forming |
+| **Practice** | Applying a method in real activity, receiving feedback, and developing a skill. ≠ theory, ≠ one-off action | U.Method | PD.FORM.123 | forming |
+| **Upbringing** | Deliberate transfer of worldview, including metamodels, principles, and values, from one generation to the next. ≠ instruction, ≠ morality, ≠ genetics | U.Method | PD.FORM.124 | forming |
 | **Family** | System that passes on genetic inheritance, material wealth, and memes (worldview). ≠ romantic relationship, ≠ living near one another | U.System | PD.FORM.125 | forming |
-| **Community** | Group of like-minded people united by interests and activity. It provides an Environment for sharing Knowledge and creating together. ≠ crowd, ≠ audience | U.System | PD.FORM.126 | forming |
-| **Exocortex** | Personal Environment for managing Knowledge: IWE, Packs, and agents. ≠ cloud storage, ≠ second brain (metaphor) | U.System | docs 1-1 § 1 | formalized |
-| **Intelligence Stack** | Map of 16 Transdisciplines that serves as a Thinking Tool. ≠ curriculum, ≠ bibliography | U.Episteme | docs (Levenchuk) | formalized |
-| **Transdiscipline** | Discipline that cuts across all Knowledge Domains. ≠ interdisciplinarity, ≠ synthesis of sciences | U.Episteme | docs | formalized |
-| **Thinking Tool** | Method or model from a Transdiscipline that applies to any object and produces a new kind of Knowledge. ≠ work tool, ≠ technique | U.Method | docs 1-4 §1.03 | formalized |
-| **SoTA (as a Status)** | Status of a claim relative to current knowledge, plus a criterion for revisiting it. ≠ literature review, ≠ trend | U.Episteme | SPF-specific | formalized |
-| **Dual Gate** | Stage Assessor (bh) + Diagnostician (cp): two independent thresholds to pass. ≠ exam, ≠ self-assessment | U.Method | PD.FORM.089 § 5.2 | formalized |
-| **Six Elements of Learner Culture** | Classification: slot, Self-Regulation, capture, recovery, hygiene, and ritual. ≠ list of habits, ≠ checklist | U.Kind | Withdrawn on 16 December 2026. See PD.FORM.147, section 4, for the practices that provide access | deprecated |
-| **Gateway to Complexity** | Learner Culture in its gateway Role: the Practices learners need to master complex Methods. Same concept as “Learner Culture.” ≠ preparation, ≠ prerequisite | U.Episteme | PD.FORM.147 | forming |
-| **Competency Quadrant** | Four stages of attainment: unconscious incompetence → conscious incompetence → conscious competence → unconscious competence. ≠ Skill matrix, ≠ maturity levels | U.Kind | docs (cites Burch) | formalized |
-| **Learner Lifestyle** | Self-Development as a norm rather than a project. ≠ daily schedule, ≠ discipline | U.Method | Withdrawn on 16 December 2026. PD.FORM.147 does not contain this concept, and the former method 021 was withdrawn | deprecated |
-| **Development Slot** | Fixed block of time dedicated to Self-Development. ≠ free time, ≠ hobby | U.Method | PD.METHOD.073 | formalized |
-| **Self-Regulation** | Skill of noticing your State before it falls below the working threshold. ≠ self-control, ≠ willpower | U.Method | PD.METHOD.022 | formalized |
-| **Disutility of Work** | Explanation of procrastination in terms of expected gains versus costs. ≠ laziness, ≠ lack of motivation | U.Episteme | PD.FORM.128 | formalized |
-| **Learner Culture Audit** | Assessment of the six elements on a 0–10 scale. ≠ personality test, ≠ questionnaire | U.Method | Withdrawn on 16 December 2026. The six elements were withdrawn. Checking the Hygiene Minimum (PD.METHOD.020) provides the weekly baseline check | deprecated |
-| **Hygiene Minimum of Development** | Six outcomes of the Personal Development Program (post of 5 December 2025): a development rhythm, acting as your own customer, balance and Resources, getting unstuck, organization and noise reduction, and Exocortex use and modelling. Checking the Hygiene Minimum (PD.METHOD.020) checks these outcomes. ≠ wellness, ≠ healthy lifestyle | U.Episteme | PD.FORM.001 §3 | formalized |
-| **Six Outcomes of the Personal Development Program** | Description of the program's six outcomes. Same concept as “Hygiene Minimum of Development” above. Checking the Hygiene Minimum (PD.METHOD.020) checks them. ≠ program goals, ≠ promises | U.Episteme | PD.FORM.001 §3 | formalized |
-| **Value as Principle** | Invariant of behavior, not a goal. ≠ economic value, ≠ morality | U.Commitment | PD.FORM.137 | formalized |
-| **Overarching Goal** | Long-term direction that extends beyond what is achievable. ≠ dream, ≠ mission | U.Commitment | PD.FORM.138 | formalized |
-| **Active Inference** | Free-energy theory: the brain minimizes surprise. ≠ game theory, ≠ Bayesian Optimization | U.Episteme | PD.D.016 (Friston) | formalized |
-| **Deutsch's Principle of Optimism** | “Everything that the laws of physics do not forbid is possible.” ≠ positive thinking, ≠ technocracy | U.Episteme | (cites Deutsch) | formalized |
-| **Fast Thinking (S1)** | Intuitive, automatic thinking that uses heuristics. ≠ Emotions, ≠ reflexes | U.Episteme | (cites Kahneman) | formalized |
-| **Slow Thinking (S2)** | Analytical, deliberate thinking that takes effort. ≠ deliberation, ≠ philosophy | U.Episteme | (cites Kahneman) | formalized |
+| **Community** | Group of like-minded people with shared interests and activities. It provides an environment for sharing knowledge and creating together. ≠ crowd, ≠ audience | U.System | PD.FORM.126 | forming |
+| **Exocortex** | Personal knowledge management environment: IWE, packs, and agents. ≠ cloud storage, ≠ second brain (metaphor) | U.System | docs 1-1 §1 | formalized |
+| **Intelligence Stack** | Map of 16 transdisciplines used as a thinking tool. ≠ curriculum, ≠ bibliography | U.Episteme | docs (Levenchuk) | formalized |
+| **Transdiscipline** | Discipline that applies across all areas of knowledge. ≠ interdisciplinarity, ≠ synthesis of sciences | U.Episteme | docs | formalized |
+| **Thinking tool** | Method or model drawn from a transdiscipline that you can apply to any object to obtain a new kind of knowledge. ≠ work tool, ≠ technique | U.Method | docs 1-4 §1.03 | formalized |
+| **SoTA (as a status)** | A claim's current standing and the criterion for revisiting it. ≠ literature review, ≠ fashionable trend | U.Episteme | SPF-specific | formalized |
+| **Dual gate** | Attestor (bh) and diagnostician (cp): two independent thresholds to pass. ≠ exam, ≠ self-assessment | U.Method | PD.FORM.089 §5.2 | formalized |
+| **Six elements of learner culture** | Classification: slot, self-regulation, capture, recovery, hygiene, and ritual. ≠ habit list, ≠ checklist | U.Kind | Withdrawn on 16 December 2026. The practices for readiness are in PD.FORM.147, section 4 | deprecated |
+| **Readiness for complexity** | Learner culture as a condition for mastering complex methods. Same concept as “learner culture.” ≠ preparation, ≠ prerequisite | U.Episteme | PD.FORM.147 | forming |
+| **Competence quadrant** | Four stages of mastery: unaware and unable → aware and unable → aware and able → unaware and able. ≠ skills matrix, ≠ maturity levels | U.Kind | docs (citing Burch) | formalized |
+| **Learner lifestyle** | Self-development as a norm, not a project. ≠ daily routine, ≠ discipline | U.Method | Withdrawn on 16 December 2026. PD.FORM.147 does not define this concept, and the former method 021 was withdrawn | deprecated |
+| **Development slot** | Fixed time block set aside for self-development. ≠ free time, ≠ hobby | U.Method | PD.METHOD.073 | formalized |
+| **Self-regulation** | Skill of noticing your state before it drops below the working threshold. ≠ self-control, ≠ willpower | U.Method | PD.METHOD.022 | formalized |
+| **Negative utility of work** | Explanation of procrastination in terms of gains versus costs. ≠ laziness, ≠ lack of motivation | U.Episteme | PD.FORM.128 | formalized |
+| **Learner culture audit** | Assessment of the six elements on a 0–10 scale. ≠ personality test, ≠ questionnaire | U.Method | Withdrawn on 16 December 2026 along with the six elements. Use Checking the Hygiene Minimum (PD.METHOD.020) for the weekly baseline check | deprecated |
+| **Hygiene minimum** | Six outcomes of the Personal Development (LR) program: a development rhythm, acting as your own customer, balance and resources, getting unstuck, organization and noise reduction, and an exocortex and modeling. Check them with PD.METHOD.020. ≠ wellness, ≠ healthy lifestyle | U.Episteme | PD.FORM.001 §3 | formalized |
+| **Six outcomes of the LR program** | Description of the six Personal Development program outcomes. Same concept as “hygiene minimum” above. Check them with PD.METHOD.020. ≠ program goals, ≠ promises | U.Episteme | PD.FORM.001 §3 | formalized |
+| **Value as a principle** | Behavioral invariant, not a goal. ≠ economic value, ≠ morality | U.Commitment | PD.FORM.137 | formalized |
+| **Overarching goal** | Long-term direction beyond what is attainable. ≠ dream, ≠ mission | U.Commitment | PD.FORM.138 | formalized |
+| **Active Inference** | Free-energy theory: the brain minimizes surprise. ≠ game theory, ≠ Bayesian optimization | U.Episteme | PD.D.016 (Friston) | formalized |
+| **Deutsch's principle of optimism** | “Everything that is not forbidden by the laws of physics is possible.” ≠ positive thinking, ≠ technocracy | U.Episteme | (citing Deutsch) | formalized |
+| **Fast thinking (S1)** | Intuitive, automatic, heuristic thinking. ≠ emotions, ≠ reflexes | U.Episteme | (citing Kahneman) | formalized |
+| **Slow thinking (S2)** | Analytical, deliberate thinking that takes substantial resources. ≠ reflection, ≠ philosophy | U.Episteme | (citing Kahneman) | formalized |
 | **Memetics** | Discipline that studies cultural transmission through units of culture. ≠ sociology, ≠ propaganda | U.Episteme | PD.FORM.130 | formalized |
 | **Meme** | Unit of cultural transmission, such as an idea, behavior, or style. ≠ idea virus (metaphor), ≠ trend | U.Kind | PD.FORM.129 | formalized |
-| **Technoevolution** | Evolution through the accumulation of technology rather than genes. ≠ Progress, ≠ technological singularity | U.Episteme | docs (Levenchuk) | formalized |
-| **Exobody** | Physical extension of a person: clothing, tools, and money. ≠ property, ≠ gadgets | U.System | docs (Cyberperson) | formalized |
-| **Six Cybercharacteristics** | Classification: Agency, intellectual development, stress tolerance, access to Resources, Technology Integration, and Personal Caliber. ≠ soft Skills, ≠ IQ | U.Kind | docs | formalized |
-| **Knowledge Compilation** | Turning Knowledge into worldview through a cycle: read → apply → reflect → repeat. ≠ learning, ≠ memorization | U.Method | PD.FORM.132 | formalized |
-| **Race Car Audit** | Assessment of the Race Car's components: the Pilot, the Machine, and their connections. ≠ self-analysis, ≠ 360-degree feedback | U.Method | PD.FORM.133 | formalized |
-| **Cognitive Resonance** | Sign of productivity: a State of complete immersion in thinking. ≠ flow, ≠ concentration | U.Episteme | docs | formalized |
-| **Concept-Guided Attention** | Using concepts as lenses to focus on aspects of an activity. ≠ concentration, ≠ analysis | U.Episteme | docs (methodology) | formalized |
-| **Three Planes** | Three distinct planes of Self-Development, each with its own object: biological (organism), personal (Personality), and activity (Mastery). They differ by design: they are three planes of work on yourself, not parts of one System. ≠ body, spirit, and soul, ≠ three-level model | U.System | docs (Cyberperson) | formalized |
-| **Cybercharacteristic** | One of the Six Cybercharacteristics that a person can measure. ≠ Skill, ≠ personality trait | U.Characteristic | docs | formalized |
-| **Two Streams and Energy as a Resource** | The two Streams are Work Products and internal information (learning and memory tracks). Energy supports both Streams, so check it first. Formerly “Three Streams of Personal Life.” ≠ life balance, ≠ time management | U.Flow | PD.METHOD.023 | formalized |
-| **Weekly Identification and Removal of a Stream Bottleneck** | Check Energy once a week. Find one Bottleneck in one of the two Streams, set one rule, and count accepted results a week later. Formerly “Managing Three Streams.” ≠ time management, ≠ life balance | U.Method | PD.METHOD.023 | formalized |
-| **Systematicity** | Regularity, discipline, and order in action. ≠ punctuality, ≠ tidiness | U.Characteristic | docs 1-3 | formalized |
-| **Systems Awareness** | Ability to see Systems and their structure. ≠ analytical ability, ≠ critical thinking | U.Characteristic | docs 1-3 | formalized |
-| **IWE** | Intellectual work environment: an Environment for thinking and development. ≠ chatbot, ≠ IDE | U.System | DP.IWE.* | formalized |
-| **Five Natures of IWE** | Classification: Workshop, Iron Human, Avatar, Tamagotchi, and the Primer from *The Diamond Age*. ≠ user Roles, ≠ application functions, ≠ five kinds of IWE Architecture (ISO 42010). Order: work → life → learning | U.Kind | DP.IWE.007 | formalized |
-| **Workshop** | First nature of IWE: an Environment for everyday work. It does not teach; it helps people do the work faster and more accurately. ≠ classroom | U.Kind | DP.IWE.007 §3.1 | formalized |
-| **Iron Human** | Second nature of IWE: a suit that extends the Pilot. The Pilot and IWE form a new System that amplifies what the Pilot already does. ≠ Avatar (connection to something larger), ≠ the Primer from *The Diamond Age* (the suit does not teach) | U.Kind | DP.IWE.007 §3.2 | formalized |
-| **Avatar** | Third nature of IWE: personal IWE as a node that connects the Pilot to something larger, such as a Community's methodology, an organization's Knowledge, or a shared undertaking. ≠ Iron Human (amplification of the Pilot) | U.Kind | DP.IWE.007 §3.3 | formalized |
-| **Tamagotchi** | Fourth nature of IWE: an Environment that the Pilot cultivates. It does not come ready to use. It grows with the Pilot's investment and deteriorates without care. ≠ Iron Human (amplification), ≠ the Primer from *The Diamond Age* (Development Trajectory) | U.Kind | DP.IWE.007 §3.4 | formalized |
-| **Primer from *The Diamond Age*** | Fifth nature of IWE: the Environment guides the Pilot along a Development Trajectory and adapts to their pace, goals, and Context. The original four-nature model (post club-126) called it “Mentor.” ≠ Tamagotchi (daily care), ≠ textbook | U.Kind | DP.IWE.007 §3.5 | formalized |
-| **Pack** | Semantic framework for a Domain. It bounds the space of concepts. ≠ folder, ≠ Project | U.BoundedContext | SPF.SPEC.002, DP.D.* | formalized |
-| **DS (Downstream System)** | System that uses a Pack's concepts without introducing Domain concepts of its own, such as a specific Project, program, bot, or course. The level of third principles. ≠ copy, ≠ fork | U.System | SPF.SPEC.002, ZP hierarchy.md | formalized |
-| **ZP / FPF / SPF (as Levels)** | Levels of principles: zeroth — ZP (Zeroth Principles); first — FPF (First Principles Framework); second — Domain principles in a Pack structured according to SPF (Second Principles Framework); third — DS (Downstream System). Dependency chain: DS → Pack → SPF → FPF → ZP. ≠ taxonomy, ≠ standard | U.Episteme | ZP hierarchy.md, SPF.SPEC.002 | formalized |
-| **Knowledge Hierarchy** | ZP→SPF→FPF→Pack→DS. ≠ knowledge pyramid, ≠ access levels | U.Episteme | SPF.SPEC.002 § 1.1 | formalized |
-| **Pack Manifest** | Root document of a Pack: boundary, entities, and relations. ≠ README, ≠ charter | U.Episteme | PACK-template | formalized |
-| **Pack Entity** | Pack entity kinds: M, WP, FAIL, D, R, CHR, SOTA, MAP, SC, FORM, STATE, QUAL. ≠ tags, ≠ data types | U.Kind | SPF.SPEC.002 § 3 | formalized |
-| **Document Family** | Group of documents of the same kind in a Pack. ≠ folder, ≠ category | U.Kind | SPF | formalized |
-| **Template** | Reusable starting point and recipe for creating a Work Product. ≠ form, ≠ instruction | U.MethodDescription | SPF | formalized |
-| **Artifact** | Carrier of Knowledge that results from a work action. ≠ file, ≠ document | U.Work | FPF A.7 | formalized |
-| **ADR (Architectural Decision Record)** | Record of an Architecture decision with its Context and consequences. ≠ note, ≠ minutes | U.Work | DP.ARCH.* | formalized |
-| **Architecture Gate** | Assessment of an Architecture decision against seven Characteristics. ≠ checklist, ≠ Review | U.Method | DP.M.008 § Architecture Gate | formalized |
-| **MCP (Model Context Protocol)** | Protocol for integrating LLM agents with tools. ≠ API, ≠ SDK | U.System | (cites Anthropic) | formalized |
-| **Agent Type** | Classification: Script versus Agent. ≠ Role, ≠ model | U.Kind | DP.D.048 | formalized |
-| **IntegrationGate** | Contract for connecting a new agent to IWE. ≠ Onboarding, ≠ registration | U.Method | DP.M.008 § 8 | formalized |
-| **Agent Perimeter** | Boundary of an agent's responsibility in IWE. ≠ scope, ≠ Role | U.BoundedContext | DP.ROLE.* | formalized |
-| **Context Isolation** | Protection against Context Contamination between agents. ≠ sandbox, ≠ firewall | U.Method | DP.M.008 § 10 | formalized |
-| **Exoskeleton Mode** | AI amplifies the Pilot rather than replacing them. ≠ Autopilot, ≠ delegation | U.Episteme | DP.M.008 § 11, DP.D.046 | formalized |
-| **Autopilot (Antipattern)** | An LLM acts without the Pilot. The opposite of the Exoskeleton. ≠ automation, ≠ assistance | U.Method | DP.D.046 | formalized |
-| **Replacement** | Opposite of delegation: AI does the work, and the Pilot loses the Skill. ≠ outsourcing, ≠ delegation | U.Method | DP.D.046 | formalized |
-| **Cognitive Independence** | Test: “If I remove AI, do I still have the Skill?” ≠ autonomy, ≠ self-reliance | U.Characteristic | DP.D.046 | formalized |
-| **ORZ (Opening–Work–Closing)** | Basic Protocol for working with an agent. ≠ PDCA cycle, ≠ ritual | U.Method | DP.M.008 § 1 | formalized |
-| **Attention Architecture** | System for managing attention: Roles, signals, and Priorities. ≠ task manager, ≠ calendar | U.System | DP.M.008 | formalized |
-| **Stop Valve** | Pre-action gate: a check before an action. ≠ pause, ≠ veto | U.Method | DP.M.008 § 8 | formalized |
-| **Pre-action gate** | Check of conditions before an action starts. ≠ checklist, ≠ trigger | U.Method | DP.M.008 § 8 | formalized |
-| **Acceptance Criterion** | Property of a Work Product that determines whether it is ready. ≠ Requirement, ≠ goal | U.Episteme | FPF A.10 | formalized |
-| **Capture-to-Pack** | Capture Knowledge in a Pack at a Work milestone. ≠ note, ≠ archiving | U.Method | DP.M.008 § 6 | formalized |
-| **Knowledge Extraction** | Extracting patterns and principles into a Pack. ≠ data mining, ≠ analytics | U.Method | DP.AISYS.013 | formalized |
-| **Distinction (Pack Entity D)** | Kind of document that records a conceptual boundary. ≠ definition, ≠ fact | U.Kind | SPF.SPEC.002 § 3 (D) | formalized |
-| **Pattern** | Recurring regularity that you can identify as a class. ≠ trend, ≠ law | U.Kind | Capture-to-Pack | formalized |
-| **Multi-Agent Work** | Using multiple models or agents in parallel. ≠ Multitasking, ≠ team | U.Method | DP.M.008 § 10 | formalized |
-| **Downward Delegation** | Passing a task from a more capable model to a less capable one. ≠ outsourcing, ≠ escalation | U.Method | DP.M.008 § 10 | formalized |
-| **Multi-Session Work** | Running parallel Sessions with different agents. ≠ Multitasking, ≠ switching | U.Method | DP.M.008 § 9 | formalized |
-| **Multitasking (Antipattern)** | Chaotic switching without Carry-over. ≠ Multi-Session Work, ≠ Parallelism | U.Method | DP.M.008 § 9 | formalized |
-| **Time Multiplier** | Sum of completed Work Products divided by WakaTime. ≠ productivity, ≠ efficiency | U.Characteristic | DP.M.008 § 9 | formalized |
-| **Work Product Budget** | Time allocated to a Work Product. ≠ estimate, ≠ deadline | U.WorkPlan | DP.M.008 | formalized |
-| **Focus Work Product** | Kind of Work Product that requires at least one hour of deep work. ≠ task, ≠ goal | U.Kind | DP.M.008 § 9 | formalized |
-| **Coordination cost** | Overhead of running agents in parallel. ≠ communication, ≠ latency | U.Characteristic | DP.M.008 § 9 | formalized |
-| **Maintenance** | Regular upkeep of IWE using a Pattern Log. ≠ Backup, ≠ Audit | U.Method | DP.M.008 § 12 | formalized |
-| **Pattern Log** | Maintenance Artifact that records recurring patterns. ≠ log of events, ≠ journal | U.Work | DP.M.008 § 12 | formalized |
-| **System Evolution (Four Questions)** | Daily Review: What works? What does not? What is new? What should go? ≠ Retrospective, ≠ Reflection | U.Method | DP.M.008 § 14 | formalized |
-| **Stop List** | Criteria for interrupting work. ≠ blocklist, ≠ cancellation rules | U.Method | DP.M.008 § 13 | formalized |
-| **Full Kitting** | Preparing all materials before work starts. ≠ Planning, ≠ assembly | U.Method | Tame Flow / D-004 | formalized |
-| **Drift-detection** | Check for divergence between Pack and DS. ≠ diff, ≠ Audit | U.Method | DP.M.008 § 4 | formalized |
-| **Hook (Git/Claude)** | Automation through Hooks, such as pre-commit and post-tool. ≠ Script, ≠ plugin | U.MethodDescription | DP.M.008 | formalized |
-| **Alert / Machine Feedback** | Signal that actual results differ from expectations. ≠ notification, ≠ error | U.Episteme | DP.M.008 | formalized |
-| **Context Window** | Size of the LLM input in tokens. ≠ Memory, ≠ cache | U.Characteristic | (cites LLM) | formalized |
-| **Prompt** | Instruction for an LLM. ≠ command, ≠ request | U.MethodDescription | (cites LLM) | formalized |
-| **Context Engineering** | Designing Context for an LLM. ≠ prompt engineering, ≠ RAG | U.Method | SOTA.002 | formalized |
-| **Thinking Quality** | Stable Creator Characteristic: ability to formulate and decompose a task and keep its Context in view. ≠ erudition, ≠ IQ | U.Characteristic | PD.CHR.011 | forming |
-| **AI Delegation Boundary Awareness** | Ability to maintain clear, justified boundaries between what AI handles and what remains a person's responsibility. ≠ technophobia, ≠ digital asceticism | U.Characteristic | PD.CHR.012 | forming |
-| **Four AI Delegation Boundaries** | Four areas where delegation entails significant losses: competence, decisions, public voice, and close relationships. ≠ technical Constraints | U.Episteme | PD.FORM.110 | forming |
-| **Five Cultural Shifts of the AI Era** | Shifts in the culture of intellectual work: formalizing intent, orchestrating agents, extracting lessons from Experience, working in parallel, and designing the Environment. ≠ mastering a tool | U.Episteme | PD.FORM.111 | forming |
-| **Step-by-Step Delegation of a Task to AI** (formerly “Three Skills for Managing AI”) | Applying management Skills to AI: define the task, give Feedback, and keep the goal in view. ≠ prompt engineering | U.Method | PD.METHOD.043 | forming |
-| **Prompt ≠ Thought** | A Prompt is an external Artifact that expresses a thought. Thought is the ability to ask a question, break down a task, and keep the Context in view. Develop the thinking, not the Prompt | A.7 Distinction | D.168 | forming |
-| **Epistemic Graph** | Knowledge graph with epistemic_status. ≠ mind map, ≠ Ontology | U.Episteme | DS-Knowledge-Index | formalized |
-| **Epistemic status** | Status of a claim: hypothesis, fact, or analogy. ≠ source, ≠ date | U.Characteristic | DS-Knowledge-Index | formalized |
-| **Systems Thinking** | Tool for analyzing Systems through concepts from Transdisciplines. ≠ Systematicity, ≠ logic | U.Method | docs 1-3, FPF A.7 | formalized |
-| **Distinction (Transdisciplinary)** | Basic unit of thinking: a conceptual boundary between concepts. ≠ comparison, ≠ classification | U.Episteme | FPF A.7 | formalized |
-| **System Boundary** | Line that separates a System from its Environment. ≠ perimeter, ≠ Interface | U.Boundary | FPF A.1 / docs 1-4 §2.02 | formalized |
-| **System Environment** | Systems outside the System of Interest. ≠ Context, ≠ background | U.System | FPF A.1 | formalized |
-| **Emergence** | Appearance of new properties in the whole that the parts do not possess. ≠ synergy, ≠ sum | U.Episteme | docs 1-4 §2.01, FPF C.* | formalized |
-| **System Level** | Level in a hierarchy of Systems. ≠ layer, ≠ stage | U.Kind | FPF A.9 | formalized |
-| **Functional Object** | Object defined by what it does rather than by its structure. ≠ Role, ≠ process | U.Kind | FPF A.7 | formalized |
-| **Physical Object** | Material embodiment of a System. ≠ body, ≠ Thing | U.Kind | FPF A.7 | formalized |
-| **Role** | Functional Position in a System, defined by what needs to happen. It does not depend on its Role Performer. ≠ job position, ≠ person | U.RoleAssignment | docs 1-4 §3.01, PD.FORM.044 | formalized |
-| **Job Position** | Organizational unit that ties authority and responsibility to a position in the structure. ≠ Role, ≠ function | U.RoleAssignment | docs 1-4 §3.01, PD.FORM.044 | formalized |
-| **Role Performer** | Specific person or agent that performs a Role at a given time. The Role Performer changes; the Role remains. ≠ Role, ≠ Job Position | U.RoleAssignment | docs 1-4 §3.01, PD.FORM.044 | formalized |
-| **System Function** | Desired action or outcome for which a System exists. It answers “Why?” ≠ System Composition, ≠ process | U.Episteme | docs 1-4 §3.04, PD.FORM.027 | formalized |
-| **System Composition** | Set of Components and connections. It answers “What is it made of?” and describes how the System delivers the function. ≠ function, ≠ structure | U.System | docs 1-4 §3.04, PD.FORM.027 | formalized |
-| **Functional Approach** | Method of analysis and design that defines the function first and uses it to select the System Composition. ≠ structural approach, ≠ Decomposition | U.Method | docs 1-4 §3.04, PD.FORM.027 | formalized |
-| **System Partitioning** | Decision to decompose a System into parts by function. ≠ organizational structure, ≠ list of elements | U.Method | docs 1-4 §3.06, PD.FORM.027 | formalized |
-| **Element Composition and Proportions** | List of identified parts and their proportions. The proportions determine emergent properties. ≠ list alone, ≠ hierarchy | U.Characteristic | docs 1-4 §3.06, PD.FORM.027 | formalized |
-| **System Naming** | Giving a System a name that captures its function and separates it from its Environment. ≠ label, ≠ tag | U.Episteme | docs 1-4 §3.07, PD.FORM.027 | formalized |
-| **Name as Boundary** | Mechanism by which a name distinguishes what belongs to a System from what belongs to its Environment. ≠ description, ≠ definition | U.Episteme | docs 1-4 §3.07, PD.FORM.027 | formalized |
-| **System Embodiment** | Physical existence of a System in space-time. ≠ implementation, ≠ instance | U.System | FPF A.7 | formalized |
-| **System Description** | Mental representation of a System. ≠ Model, ≠ documentation | U.Episteme | FPF A.7 | formalized |
-| **Description** | Record of a possible State of the world. It always describes a specific Material Object. ≠ Model, ≠ documentation | U.Episteme | PD.FORM.135 | formalized |
-| **System Documentation** | Artifact that records a System Description. ≠ report, ≠ specification | U.Work | FPF A.7 | formalized |
-| **Three-Way Distinction** | Separates three ways a System exists or is represented: embodiment (physical), description (mental), and documentation (Artifact). ≠ three versions, ≠ three copies | U.Episteme | docs 1-4 §4.04, PD.FORM.027 | formalized |
-| **Role-Based Description** | Description of a System through its Role in an activity. ≠ job description, ≠ Profile | U.Episteme | FPF A.2 | formalized |
-| **Concept of Use** | How people use a System in Context. ≠ use case, ≠ scenario | U.Episteme | docs | formalized |
-| **Interaction Modules** | External Interfaces of a System. ≠ API, ≠ Protocol | U.System | docs | formalized |
-| **Subject of Interest** | Area of attention for a Role in a System. ≠ hobby, ≠ specialization | U.Episteme | docs (Levenchuk) | formalized |
-| **Role Interest** | Interest that belongs to the Role, not to the person. ≠ motivation, ≠ goal | U.Episteme | docs 1-4 §2.02 | formalized |
-| **Preference** | Priority of one aspect of a System over another based on a Role. ≠ taste, ≠ liking | U.Episteme | docs 1-4 §5.02, PD.FORM.027 | formalized |
-| **Stakeholder** | Role that has an interest in an object. The interest affects the System's boundaries and properties. ≠ user, ≠ customer | U.Episteme | docs 1-4 §2.02 | formalized |
-| **Need** | What a System must provide in order to exist. ≠ desire, ≠ Requirement | U.Episteme | docs | formalized |
-| **Requirement** | Testable statement about a System property. ≠ wish, ≠ specification | U.Commitment | docs | formalized |
-| **System Constraint** | Condition under which a System functions. ≠ prohibition, ≠ risk | U.Episteme | docs / Tame Flow | formalized |
-| **Entrepreneur** | Role that identifies Opportunities. ≠ businessperson, ≠ founder | U.RoleAssignment | docs 1-4 §2.04 | formalized |
-| **Visionary** | Role that formulates a System Description before the System physically exists. ≠ dreamer, ≠ Strategist | U.RoleAssignment | docs 1-4 §2.04 | formalized |
-| **Entrepreneurial Hypothesis** | Testable claim about the System of Interest: who it serves, what properties it has, and how to test the claim. ≠ idea, ≠ plan | U.Episteme | docs 1-4 §2.04 | formalized |
-| **Engineer** | Design Role that creates solutions. ≠ developer, ≠ technician | U.RoleAssignment | docs | formalized |
-| **Manager** | Role that organizes Resources. ≠ administrator, ≠ leader | U.RoleAssignment | docs | formalized |
-| **Enterprise Architect** | Role that designs the organization as a System. ≠ CIO, ≠ consultant | U.RoleAssignment | docs | formalized |
-| **Development Director** | Role that manages the evolution of a System. ≠ HR director, ≠ Strategist | U.RoleAssignment | docs | formalized |
-| **Organization Designer** | Role that creates organizational structures. ≠ restructuring lead, ≠ analyst | U.RoleAssignment | docs | formalized |
-| **Product** | Result that someone delivers to a recipient. ≠ Project, ≠ Service Offering | U.Work | docs | formalized |
-| **Service Offering** | Service contract with Acceptance Criteria. ≠ help, ≠ support | U.ServiceClause | SPF | formalized |
-| **Creating System** | System that creates the System of Interest. ≠ Factory, ≠ Role Performer | U.System | docs 1-4 §5.07, PD.FORM.027 | formalized |
-| **Organizational Unit** | Structural unit of an organization that performs an Organizational Role. ≠ department, ≠ Job Position | U.System | docs 1-4 §5.07, PD.FORM.027 | formalized |
-| **Organizational Role** | Function that an Organizational Unit performs in a Creating System. ≠ job title, ≠ position | U.RoleAssignment | docs 1-4 §5.07, PD.FORM.027 | formalized |
-| **System of Interest** | System for which people create a solution. ≠ Product, ≠ customer | U.System | FPF A.1 | formalized |
-| **Project System of Interest (Role)** | Role that a System plays in a specific Project. It is not a distinct subclass of Systems. The same physical System can play different Roles in different Projects: System of Interest, Creating System, or supporting system. ≠ class of Systems, ≠ System subtype. Notation: `physical_system#system_of_interest:project_X` | U.RoleAssignment | R5:2761, FPF A.2.1 | formalized |
-| **System-in-Role** | Functional participation of a System in a given Context. The System-in-Role does the work. The Role sets the Method and expectations but does not do the work itself. Notation: `system#role:context` (Holder#Role:Context in FPF A.2.1). ≠ Role, ≠ System as a class | U.RoleAssignment | R5:2761, FPF A.2.1 | formalized |
-| **Supersystem** | System that contains the System of Interest. ≠ Context, ≠ Environment | U.System | FPF A.1 / docs 1-4 §2.05 | formalized |
-| **Subsystem** | Component of the System of Interest. ≠ Module, ≠ part | U.System | FPF A.1 | formalized |
-| **Creation System** | System that creates the System of Interest. ≠ Factory, ≠ process | U.System | FPF A.3 / docs 1-4 §2.05 | formalized |
-| **Creation Chain** | Pipeline for creating a System, from Need to Operation. ≠ supply chain, ≠ value chain | U.System | FPF / docs 1-4 §2.05 | formalized |
-| **Extended Enterprise** | System that includes all participants in the Creation Chain. The Chain sets its boundaries, not a legal entity. ≠ holding company, ≠ consortium | U.System | docs 1-4 §2.05 | formalized |
-| **Metasystem Transition** | Moving up one System Level to resolve a Problem. ≠ abstraction, ≠ generalization | U.Method | docs 1-4 §2.03 | formalized |
-| **Four Questions for System Analysis** | Why, what, how, and when: the structure of System Analysis. ≠ 5W1H, ≠ SWOT | U.Method | docs | formalized |
-| **System Map** | Artifact of System Analysis that shows objects, connections, and boundaries. ≠ schematic, ≠ diagram | U.Work | docs | formalized |
-| **3×3 Table** | Matrix of Roles × Systems for analysis. ≠ responsibility matrix, ≠ RACI | U.Episteme | docs | formalized |
-| **Process** | Sequence of actions that transforms input into output. ≠ System, ≠ function | U.Method | FPF | formalized |
-| **Project** | Temporary activity with a unique result. ≠ program, ≠ Operation | U.Work | FPF A.15 | formalized |
-| **System** | Stable structure with boundaries, a function, Roles, and Flows. ≠ Process, ≠ Project | U.System | docs 1-4 §7.04 | formalized |
-| **Stage / Step** | Levels of a System's Lifecycle. ≠ Phase, ≠ version | U.Kind | docs | formalized |
-| **Alpha** | Key Project Entity whose State determines maturity. ≠ KPI, ≠ metric | U.Kind | docs 1-4 §7.06 | formalized |
-| **Key Project Entity (Alpha)** | Object whose State indicates Project maturity. ≠ KPI, ≠ metric | U.Kind | docs (Essence) | formalized |
-| **Work Product** | Observable result of applying a Method. ≠ output, ≠ Artifact | U.Work | SPF (WP) | formalized |
-| **Purpose Check** | Validation: does the Product solve the Problem it exists to solve? ≠ testing, ≠ Review | U.Method | docs 1-4 §7.07 | formalized |
-| **Implementation Check** | Verification: is the Product well made, complete, and free of errors? ≠ Audit, ≠ control | U.Method | docs 1-4 §7.07 | formalized |
-| **Acceptance** | Checking against criteria. ≠ testing, ≠ Review | U.Method | docs | formalized |
-| **Validation** | “Are we building the right thing?” — checking value. ≠ Verification, ≠ test | U.Method | docs | formalized |
-| **Verification** | “Are we building the thing right?” — checking conformance. ≠ Validation, ≠ Audit | U.Method | docs | formalized |
-| **Black Box** | External description of a System in terms of inputs and outputs. ≠ abstraction, ≠ Interface | U.Episteme | FPF A.7 | formalized |
-| **Transparent Box** | Internal description of a System's structure. ≠ elaboration, ≠ implementation | U.Episteme | FPF A.7 | formalized |
-| **Description Kinds (Four Types)** | Functional, modular, spatial, and cost descriptions. ≠ model types, ≠ perspectives | U.Episteme | FPF | formalized |
-| **Model** | Basic description of a System for analysis. ≠ copy, ≠ prototype | U.Episteme | FPF | formalized |
-| **Metamodel** | Model of Models: a language for description. ≠ framework, ≠ Template | U.Episteme | docs | formalized |
-| **Multimodel** | Multiple Models of one System. ≠ collection, ≠ library | U.Episteme | docs | formalized |
-| **Integrated Model (Megamodel)** | Combines Models into a single description. ≠ synthesis, ≠ overview | U.Episteme | docs | formalized |
-| **Interface** | Rules for interaction between Systems. ≠ boundary, ≠ Protocol | U.Episteme | FPF | formalized |
-| **Input and Output** | Information or material Flows into and out of a System. ≠ Interface (the rules), ≠ channel | U.Characteristic | docs 1-4 §8.01 | formalized |
-| **Black-Box Function** | Externally visible System behavior: transforming inputs into outputs. ≠ function as a Role, ≠ goal | U.Characteristic | docs 1-4 §8.01 | formalized |
-| **Internal Structure** | System structure in a Transparent Box view: Subsystems, connections, and Flows. ≠ Architecture (the principles), ≠ implementation | U.Episteme | docs 1-4 §8.02 | formalized |
-| **Decomposition** | Breaking a System into Subsystems according to a chosen principle. ≠ Level-by-Level Decomposition (which follows the Levels of Detail in order), ≠ division | U.Method | docs 1-4 §8.02 | formalized |
-| **Functional Description** | Description of a System in terms of what it does. ≠ Modular Description (which uses parts), ≠ specification | U.Episteme | docs 1-4 §8.03 | formalized |
-| **Modular Description** | Description of a System in terms of its physical or logical Modules. ≠ Functional Description (which uses functions), ≠ construction | U.Episteme | docs 1-4 §8.03 | formalized |
-| **Spatial Description** | Description of a System in terms of arrangement and connections in space, such as a layout or schematic. ≠ Modular Description (which uses parts), ≠ technical drawing | U.Episteme | docs 1-4 §8.03 | formalized |
-| **Cost Description** | Description of a System in terms of how costs are distributed over Subsystems and Operations. ≠ Functional Description, ≠ budget | U.Episteme | docs 1-4 §8.03 | formalized |
-| **Top-Down Modelling** | Building a Model from general to specific: start with a Black Box and add detail in stages. ≠ detailed development, ≠ Decomposition | U.Method | docs 1-4 §8.05 | formalized |
-| **Level of Detail** | Resolution of a System Description in a Model. ≠ System Level (a position in the hierarchy of Systems), ≠ depth | U.Characteristic | docs 1-4 §8.05 | formalized |
-| **Level-by-Level Decomposition** | Method that breaks a System into parts in order of increasing detail without skipping levels. ≠ division, ≠ Top-Down Modelling (which specifies the direction) | U.Method | docs 1-4 §8.05 | formalized |
-| **Interface Specification** | Artifact that describes the rules for interaction between a System and its Environment, including inputs, outputs, and modes. ≠ Interface (the rules themselves), ≠ API documentation | U.Work | docs 1-4 §8.06 | formalized |
-| **Implementation Hiding** | Model organization principle: the Interface does not expose Internal Structure details. ≠ encapsulation (a programming term), ≠ Black Box (a way of viewing a System) | U.Episteme | docs 1-4 §8.06 | formalized |
-| **Characteristic** | Measurable System attribute, such as an input, output, mode, or State. ≠ Creator Characteristic (specific to the human agent, PD.CHR.001), ≠ property | U.Characteristic | docs 1-4 §8.07 | formalized |
-| **Measure** | Observable value of a System Characteristic at a given moment. ≠ Creator Indicator (specific to the human agent, PD.CHR.001), ≠ Project metric | U.Characteristic | docs 1-4 §8.07 | formalized |
-| **Tame Flow** | Operations management Method based on managing Flow. ≠ Lean, ≠ Kanban | U.Method | (cites Tendon) | formalized |
-| **Little's Law** | WIP = Flow Time × Throughput. ≠ formula alone, ≠ law of nature | U.Episteme | (cited) | formalized |
-| **Flow Time / Lead Time** | Time for work to move from start to finish. ≠ cycle time, ≠ Wait Time | U.Characteristic | Tame Flow | formalized |
+| **Technoevolution** | Evolution through the accumulation of technologies rather than genes. ≠ progress, ≠ technological singularity | U.Episteme | docs (Levenchuk) | formalized |
+| **Exobody** | Physical extension of a person, including clothing, tools, and money. ≠ property, ≠ gadgets | U.System | docs (cyberpersonality) | formalized |
+| **Six cybercharacteristics** | Classification: agency, intellectual development, stress resilience, resource capacity, technology integration, and caliber. ≠ soft skills, ≠ IQ | U.Kind | docs | formalized |
+| **Knowledge compilation** | Incorporating knowledge into a worldview through a cycle: read → apply → reflect → repeat. ≠ learning, ≠ memorization | U.Method | PD.FORM.132 | formalized |
+| **Race Car audit** | Assessment of the Race Car's components, the Pilot and the Machine, and the links between them. ≠ introspection, ≠ 360-degree feedback | U.Method | PD.FORM.133 | formalized |
+| **Thinking resonance** | Sign of productivity: a state of full immersion in thinking. ≠ flow, ≠ concentration | U.Episteme | docs | formalized |
+| **Concept-guided attention** | Using concepts as lenses to focus on aspects of an activity. ≠ concentration, ≠ analysis | U.Episteme | docs (methodology) | formalized |
+| **Three self-development planes** | Three distinct planes of self-development, each with its own object: biological (organism), personal (personality), and activity (mastery). The distinction is intentional. They are three ways to work on yourself, not parts of one system. ≠ body, spirit, and soul, ≠ three-level model | U.System | docs (cyberpersonality) | formalized |
+| **Cybercharacteristic** | One of six measurable attributes of a cyberpersonality. ≠ skill, ≠ character trait | U.Characteristic | docs | formalized |
+| **Two streams and energy as a resource** | The two streams are work products and internal information (learning and memory tracks). Energy supports both streams, so check it first. Formerly “Three streams of personal life.” ≠ life balance, ≠ time management | U.Flow | PD.METHOD.023 | formalized |
+| **Weekly Identification and Removal of a Stream Bottleneck** | Once a week, check energy, find one bottleneck in either stream, set one rule, and count accepted results a week later. Formerly “Managing Three Creator Streams.” ≠ time management, ≠ life balance | U.Method | PD.METHOD.023 | formalized |
+| **Systematicity** | Regularity, discipline, and order in action. ≠ punctuality, ≠ neatness | U.Characteristic | docs 1-3 | formalized |
+| **Systems awareness** | Capability to see systems and their structure. ≠ analytical thinking, ≠ critical thinking | U.Characteristic | docs 1-3 | formalized |
+| **IWE** | Intellectual Work Environment: an environment for thinking and development. ≠ chatbot, ≠ IDE | U.System | DP.IWE.* | formalized |
+| **Five natures of IWE** | Classification: Workshop, Iron Human, Avatar, Tamagotchi, and the Primer from *The Diamond Age*. ≠ user roles, ≠ application features, ≠ five kinds of IWE architecture (ISO 42010). Order: work → life → learning | U.Kind | DP.IWE.007 | formalized |
+| **Workshop** | First nature of IWE: the environment where daily work happens. It does not teach. It lets you work more precisely and quickly. ≠ classroom | U.Kind | DP.IWE.007 §3.1 | formalized |
+| **Iron Human** | Second nature of IWE: an augmenting suit. The pilot and IWE form a new system that greatly amplifies what the pilot already does. ≠ Avatar (connection to something larger), ≠ the Primer from *The Diamond Age* (the suit does not teach) | U.Kind | DP.IWE.007 §3.2 | formalized |
+| **Avatar** | Third nature of IWE: a personal IWE acts as a node through which the pilot connects to something larger, such as community methodology, organizational knowledge, or shared work. ≠ Iron Human (amplification of the pilot) | U.Kind | DP.IWE.007 §3.3 | formalized |
+| **Tamagotchi** | Fourth nature of IWE: an environment you raise. It does not come ready to use. The pilot's investment makes it grow, and it degrades without care. ≠ Iron Human (amplification), ≠ the Primer from *The Diamond Age* (development trajectory) | U.Kind | DP.IWE.007 §3.4 | formalized |
+| **Primer from *The Diamond Age*** | Fifth nature of IWE: the environment guides the pilot along a development trajectory and adapts to their pace, goals, and context. The original four-nature model calls it “Mentor.” ≠ Tamagotchi (daily care), ≠ textbook | U.Kind | DP.IWE.007 §3.5 | formalized |
+| **Pack** | Semantic framework for a domain: the boundary of its conceptual space. ≠ folder, ≠ project | U.BoundedContext | SPF.SPEC.002, DP.D.* | formalized |
+| **DS (Downstream System)** | System that uses a pack's concepts without introducing its own domain concepts, such as a specific project, program, bot, or course. It sits at the level of third principles. ≠ copy, ≠ fork | U.System | SPF.SPEC.002, ZP hierarchy.md | formalized |
+| **ZP / FPF / SPF (as levels)** | Levels of principles: zeroth — ZP (Zeroth Principles); first — FPF (First Principles Framework); second — domain principles in a pack structured by SPF (Second Principles Framework); third — DS (Downstream System). Dependency chain: DS → Pack → SPF → FPF → ZP. ≠ taxonomy, ≠ standard | U.Episteme | ZP hierarchy.md, SPF.SPEC.002 | formalized |
+| **Knowledge hierarchy** | ZP→SPF→FPF→Pack→DS. ≠ knowledge pyramid, ≠ access levels | U.Episteme | SPF.SPEC.002 §1.1 | formalized |
+| **Pack manifest** | Root document of a pack: its boundary, entities, and relationships. ≠ README, ≠ charter | U.Episteme | PACK-template | formalized |
+| **Pack entity** | Kinds of pack entities: M, WP, FAIL, D, R, CHR, SOTA, MAP, SC, FORM, STATE, QUAL. ≠ tags, ≠ data types | U.Kind | SPF.SPEC.002 §3 | formalized |
+| **Document family** | Group of documents of the same kind in a pack. ≠ folder, ≠ category | U.Kind | SPF | formalized |
+| **Template** | Reusable recipe for creating a work product. ≠ form, ≠ instruction | U.MethodDescription | SPF | formalized |
+| **Artifact** | Medium that carries knowledge and results from an action performed as part of work. ≠ file, ≠ document | U.Work | FPF A.7 | formalized |
+| **ADR (Architectural Decision Record)** | Record of an architectural decision, its context, and its consequences. ≠ note, ≠ minutes | U.Work | DP.ARCH.* | formalized |
+| **Architecture Gate** | Assessment of an architectural decision against seven characteristics. ≠ checklist, ≠ review | U.Method | DP.M.008 § Architecture Gate | formalized |
+| **MCP (Model Context Protocol)** | Protocol for integrating LLM agents with tools. ≠ API, ≠ SDK | U.System | (citing Anthropic) | formalized |
+| **Agent type** | Classification: script versus agent. ≠ role, ≠ model | U.Kind | DP.D.048 | formalized |
+| **IntegrationGate** | Contract for connecting a new agent to IWE. ≠ Onboarding, ≠ registration | U.Method | DP.M.008 §8 | formalized |
+| **Agent perimeter** | Boundary of an agent's responsibility in IWE. ≠ scope, ≠ role | U.BoundedContext | DP.ROLE.* | formalized |
+| **Context isolation** | Protection against context contamination between agents. ≠ sandbox, ≠ firewall | U.Method | DP.M.008 §10 | formalized |
+| **Exoskeleton mode** | AI augments the pilot rather than replacing them. ≠ autopilot, ≠ delegation | U.Episteme | DP.M.008 §11, DP.D.046 | formalized |
+| **Autopilot (antipattern)** | The LLM acts without the pilot's participation, the opposite of the exoskeleton. ≠ automation, ≠ assistance | U.Method | DP.D.046 | formalized |
+| **Substitution** | Opposite of delegation: AI does the work and the pilot loses the skill. ≠ outsourcing, ≠ delegation | U.Method | DP.D.046 | formalized |
+| **Cognitive independence** | Test: “If I remove AI, do I still have the skill?” ≠ autonomy, ≠ self-reliance | U.Characteristic | DP.D.046 | formalized |
+| **ORZ (Opening–Work–Closing)** | Basic protocol for working with an agent. ≠ PDCA cycle, ≠ ritual | U.Method | DP.M.008 §1 | formalized |
+| **Attention architecture** | System for managing attention through roles, signals, and priorities. ≠ task manager, ≠ calendar | U.System | DP.M.008 | formalized |
+| **Stop control** | Pre-action gate: a check before taking action. ≠ pause, ≠ veto | U.Method | DP.M.008 §8 | formalized |
+| **Pre-action gate** | Check of conditions before an action begins. ≠ checklist, ≠ trigger | U.Method | DP.M.008 §8 | formalized |
+| **Acceptance criterion** | Property of a work product that determines whether it is ready. ≠ requirement, ≠ goal | U.Episteme | FPF A.10 | formalized |
+| **Capture-to-Pack** | Capturing knowledge in a pack at a work milestone. ≠ note, ≠ archiving | U.Method | DP.M.008 §6 | formalized |
+| **Knowledge Extraction** | Extracting patterns and principles into a pack. ≠ data mining, ≠ analytics | U.Method | DP.AISYS.013 | formalized |
+| **Distinction (pack entity D)** | Kind of document that records a conceptual boundary. ≠ definition, ≠ fact | U.Kind | SPF.SPEC.002 §3 (D) | formalized |
+| **Pattern** | Recurring regularity you can identify as a class. ≠ trend, ≠ law | U.Kind | Capture-to-Pack | formalized |
+| **Multi-agent operation** | Using several models or agents in parallel. ≠ multitasking, ≠ team | U.Method | DP.M.008 §10 | formalized |
+| **Downward delegation** | Passing a task from a more capable model to a less capable one. ≠ outsourcing, ≠ escalation | U.Method | DP.M.008 §10 | formalized |
+| **Multi-session operation** | Running parallel sessions with different agents. ≠ multitasking, ≠ switching | U.Method | DP.M.008 §9 | formalized |
+| **Multitasking (antipattern)** | Chaotic switching without carry-over. ≠ multi-session operation, ≠ parallelism | U.Method | DP.M.008 §9 | formalized |
+| **Time multiplier** | Sum for completed work products divided by time recorded in WakaTime. ≠ productivity, ≠ efficiency | U.Characteristic | DP.M.008 §9 | formalized |
+| **Work product budget** | Time planned for a work product. ≠ estimate, ≠ deadline | U.WorkPlan | DP.M.008 | formalized |
+| **Focus work product** | Kind of work product that takes at least one hour and requires deep work. ≠ task, ≠ goal | U.Kind | DP.M.008 §9 | formalized |
+| **Coordination cost** | Overhead of running agents in parallel. ≠ communication, ≠ latency | U.Characteristic | DP.M.008 §9 | formalized |
+| **Maintenance** | Regular maintenance of IWE using a pattern log. ≠ backup, ≠ audit | U.Method | DP.M.008 §12 | formalized |
+| **Pattern log** | Maintenance artifact that records recurring patterns. ≠ log of events, ≠ journal | U.Work | DP.M.008 §12 | formalized |
+| **System evolution (four questions)** | Daily review: What works? What does not? What is new? What should you remove? ≠ retrospective, ≠ reflection | U.Method | DP.M.008 §14 | formalized |
+| **Stop list** | Criteria for interrupting work. ≠ blocklist, ≠ cancellation rules | U.Method | DP.M.008 §13 | formalized |
+| **Full Kitting** | Preparing all materials before work begins. ≠ Planning, ≠ assembly | U.Method | Tame Flow / D-004 | formalized |
+| **Drift detection** | Checking for divergence between a pack and a downstream system. ≠ diff, ≠ audit | U.Method | DP.M.008 §4 | formalized |
+| **Hook (Git/Claude)** | Automation through hooks such as pre-commit and post-tool. ≠ script, ≠ plugin | U.MethodDescription | DP.M.008 | formalized |
+| **Alert / Machine feedback** | Signal that actual results differ from expected results. ≠ notification, ≠ error | U.Episteme | DP.M.008 | formalized |
+| **Context window** | Size of the LLM input in tokens. ≠ memory, ≠ cache | U.Characteristic | (cited LLM) | formalized |
+| **Prompt** | Instruction for an LLM. ≠ command, ≠ request | U.MethodDescription | (cited LLM) | formalized |
+| **Context Engineering** | Designing context for an LLM. ≠ prompt engineering, ≠ RAG | U.Method | SOTA.002 | formalized |
+| **Thinking Quality** | Stable creator characteristic: the capability to formulate and decompose a task and retain context. ≠ erudition, ≠ IQ | U.Characteristic | PD.CHR.011 | forming |
+| **Awareness of AI delegation boundaries** | Capability to maintain clear, well-justified boundaries between what you delegate to AI and what remains your responsibility. ≠ technophobia, ≠ digital asceticism | U.Characteristic | PD.CHR.012 | forming |
+| **Four boundaries of AI delegation** | Four areas where delegation entails significant losses: competence, decisions, public voice, and close relationships. ≠ technical constraints | U.Episteme | PD.FORM.110 | forming |
+| **Five cultural shifts of the AI era** | Shifts in the culture of intellectual work: formalizing intention, orchestrating agents, extracting lessons from experience, working in parallel, and designing environments. ≠ mastering a tool | U.Episteme | PD.FORM.111 | forming |
+| **Step-by-Step Delegation of a Task to AI** (formerly “Three skills for managing AI”) | Applying management skills to work with AI: set the task, give feedback, and keep the goal in view. ≠ prompt engineering | U.Method | PD.METHOD.043 | forming |
+| **Prompt ≠ Thought** | A prompt is thought expressed externally as an artifact. Thought is the ability to ask a question, break it down, and retain context. Develop the thinking, not the prompt | A.7 Distinction | D.168 | forming |
+| **Epistemic graph** | Knowledge graph with epistemic_status. ≠ mind map, ≠ ontology | U.Episteme | DS-Knowledge-Index | formalized |
+| **Epistemic status** | Standing of a claim: hypothesis, fact, or analogy. ≠ source, ≠ date | U.Characteristic | DS-Knowledge-Index | formalized |
+| **Systems thinking** | Tool for analyzing systems using concepts from transdisciplines. ≠ systematicity, ≠ logic | U.Method | docs 1-3, FPF A.7 | formalized |
+| **Distinction (transdisciplinary)** | Basic unit of thinking: a conceptual boundary between concepts. ≠ comparison, ≠ classification | U.Episteme | FPF A.7 | formalized |
+| **System boundary** | Line separating a system from its environment. ≠ perimeter, ≠ interface | U.Boundary | FPF A.1 / docs 1-4 §2.02 | formalized |
+| **System environment** | Systems external to the system of interest. ≠ context, ≠ background | U.System | FPF A.1 | formalized |
+| **Emergence** | Appearance of properties of the whole that its parts do not have. ≠ synergy, ≠ sum | U.Episteme | docs 1-4 §2.01, FPF C.* | formalized |
+| **System level** | Level in a hierarchy of systems. ≠ layer, ≠ stage | U.Kind | FPF A.9 | formalized |
+| **Functional object** | Object defined by function rather than structure. ≠ role, ≠ process | U.Kind | FPF A.7 | formalized |
+| **Physical object** | Material embodiment of a system. ≠ body, ≠ thing | U.Kind | FPF A.7 | formalized |
+| **Role** | Functional position in a system, defined by what needs to happen rather than by who performs it. ≠ job position, ≠ person | U.RoleAssignment | docs 1-4 §3.01, PD.FORM.044 | formalized |
+| **Job position** | Organizational unit that ties authority and responsibility to a position in the structure. ≠ role, ≠ function | U.RoleAssignment | docs 1-4 §3.01, PD.FORM.044 | formalized |
+| **Role performer** | Specific person or agent currently performing a role. The performer can change while the role stays the same. ≠ role, ≠ job position | U.RoleAssignment | docs 1-4 §3.01, PD.FORM.044 | formalized |
+| **System function** | Desired action or result that explains why a system exists. It answers “Why?” ≠ composition, ≠ process | U.Episteme | docs 1-4 §3.04, PD.FORM.027 | formalized |
+| **System composition** | Set of components and connections. It answers “What is it made of?” and describes how the system implements its function. ≠ function, ≠ structure | U.System | docs 1-4 §3.04, PD.FORM.027 | formalized |
+| **Functional approach** | Method of analysis and design that defines the function first and uses it to choose the composition. ≠ structural approach, ≠ decomposition | U.Method | docs 1-4 §3.04, PD.FORM.027 | formalized |
+| **System partitioning** | Decision to decompose a system into parts by function. ≠ organizational structure, ≠ list of elements | U.Method | docs 1-4 §3.06, PD.FORM.027 | formalized |
+| **Composition and proportions of elements** | List of the parts and their relative proportions. Emergent properties depend on those proportions. ≠ list, ≠ hierarchy | U.Characteristic | docs 1-4 §3.06, PD.FORM.027 | formalized |
+| **System naming** | Assigning a name that captures the system's function and separates it from its environment. ≠ label, ≠ tag | U.Episteme | docs 1-4 §3.07, PD.FORM.027 | formalized |
+| **Name as a boundary** | Mechanism by which a name distinguishes what belongs to the system from what belongs to its environment. ≠ description, ≠ definition | U.Episteme | docs 1-4 §3.07, PD.FORM.027 | formalized |
+| **System embodiment** | Physical existence of a system in spacetime. ≠ implementation, ≠ instance | U.System | FPF A.7 | formalized |
+| **System description** | Mental representation of a system. ≠ model, ≠ documentation | U.Episteme | FPF A.7 | formalized |
+| **Description** | Record of a possible state of the world. It always describes a specific material object. ≠ model, ≠ documentation | U.Episteme | PD.FORM.135 | formalized |
+| **System documentation** | Artifact that records a system description. ≠ report, ≠ specification | U.Work | FPF A.7 | formalized |
+| **Three-way distinction** | Separation of three levels of a system's existence: embodiment (physical), description (mental), and documentation (artifact). ≠ three versions, ≠ three copies | U.Episteme | docs 1-4 §4.04, PD.FORM.027 | formalized |
+| **Role-based description** | Description of a system through the role it performs in an activity. ≠ job description, ≠ profile | U.Episteme | FPF A.2 | formalized |
+| **Concept of use** | How people use a system in context. ≠ use case, ≠ scenario | U.Episteme | docs | formalized |
+| **Interaction modules** | External interfaces of a system. ≠ API, ≠ protocol | U.System | docs | formalized |
+| **Subject of interest** | Area to which a role directs attention in a system. ≠ hobby, ≠ specialization | U.Episteme | docs (Levenchuk) | formalized |
+| **Role interest** | Interest of the role rather than of the person. ≠ motivation, ≠ goal | U.Episteme | docs 1-4 §2.02 | formalized |
+| **Preference** | Priority of one aspect of a system over another, given a role. ≠ taste, ≠ liking | U.Episteme | docs 1-4 §5.02, PD.FORM.027 | formalized |
+| **Stakeholder** | Role with an interest in an object. The interest determines the system's boundaries and properties. ≠ user, ≠ customer | U.Episteme | docs 1-4 §2.02 | formalized |
+| **Need** | What the system must provide so that something can continue to exist. ≠ desire, ≠ requirement | U.Episteme | docs | formalized |
+| **Requirement** | Verifiable statement about a system property. ≠ wish, ≠ specification | U.Commitment | docs | formalized |
+| **Constraint (systemic)** | Condition under which a system operates. ≠ prohibition, ≠ risk | U.Episteme | docs / Tame Flow | formalized |
+| **Entrepreneur** | Vision role: the person who sees opportunities. ≠ businessperson, ≠ founder | U.RoleAssignment | docs 1-4 §2.04 | formalized |
+| **Vision creator** | Role that formulates a system description before the system exists physically. ≠ dreamer, ≠ strategist | U.RoleAssignment | docs 1-4 §2.04 | formalized |
+| **Entrepreneurial hypothesis** | Testable claim about a system of interest: who it serves, what properties it has, and how to test the claim. ≠ idea, ≠ plan | U.Episteme | docs 1-4 §2.04 | formalized |
+| **Engineer** | Design role: the person who creates solutions. ≠ developer, ≠ technician | U.RoleAssignment | docs | formalized |
+| **Manager** | Role that organizes resources. ≠ administrator, ≠ supervisor | U.RoleAssignment | docs | formalized |
+| **Enterprise architect** | Role that designs an organization as a system. ≠ CIO, ≠ consultant | U.RoleAssignment | docs | formalized |
+| **Development director** | Role that manages a system's evolution. ≠ HR director, ≠ strategist | U.RoleAssignment | docs | formalized |
+| **Organization designer** | Role that creates organizational structures. ≠ reorganizer, ≠ analyst | U.RoleAssignment | docs | formalized |
+| **Product** | Result that passes to a recipient. ≠ project, ≠ service | U.Work | docs | formalized |
+| **Service** | Service contract with acceptance criteria. ≠ help, ≠ support | U.ServiceClause | SPF | formalized |
+| **Creator system** | System that creates the system of interest. ≠ factory, ≠ performer | U.System | docs 1-4 §5.07, PD.FORM.027 | formalized |
+| **Organizational unit** | Structural unit of an organization that performs an organizational role. ≠ department, ≠ job position | U.System | docs 1-4 §5.07, PD.FORM.027 | formalized |
+| **Organizational role** | Function an organizational unit performs in the creator system. ≠ job position, ≠ position | U.RoleAssignment | docs 1-4 §5.07, PD.FORM.027 | formalized |
+| **System of Interest** | System for which you create a solution. ≠ product, ≠ customer | U.System | FPF A.1 | formalized |
+| **Project system of interest (role)** | Role a system plays in a specific project. It is not a subclass of systems. The same physical system can play different roles across projects: system of interest, creator, or support. ≠ system class, ≠ system subtype. Notation: `physical_system#system_of_interest:project_X` | U.RoleAssignment | R5:2761, FPF A.2.1 | formalized |
+| **System-in-role** | Functional participation of a system in context. The system-in-role performs the work. The role specifies the method and expectations but does not perform the work itself. Notation: `system#role:context` (Holder#Role:Context in FPF A.2.1). ≠ role, ≠ system as a class | U.RoleAssignment | R5:2761, FPF A.2.1 | formalized |
+| **Supersystem** | System that contains the system of interest. ≠ context, ≠ environment | U.System | FPF A.1 / docs 1-4 §2.05 | formalized |
+| **Subsystem** | Component of the system of interest. ≠ module, ≠ part | U.System | FPF A.1 | formalized |
+| **Creation system** | System that creates the system of interest. ≠ factory, ≠ process | U.System | FPF A.3 / docs 1-4 §2.05 | formalized |
+| **Creation chain** | Pipeline for creating a system, from need to operation. ≠ supply chain, ≠ value chain | U.System | FPF / docs 1-4 §2.05 | formalized |
+| **Extended enterprise** | System that includes everyone in the creation chain. The chain defines its boundary, not the legal entity. ≠ holding company, ≠ consortium | U.System | docs 1-4 §2.05 | formalized |
+| **Metasystem transition** | Moving up a system level to resolve a problem. ≠ abstraction, ≠ generalization | U.Method | docs 1-4 §2.03 | formalized |
+| **Four review questions** | Why, what, how, and when: a structure for systems analysis. ≠ 5W1H, ≠ SWOT | U.Method | docs | formalized |
+| **System map** | Artifact of a system review that shows objects, relationships, and boundaries. ≠ schematic, ≠ diagram | U.Work | docs | formalized |
+| **3×3 table** | Matrix of roles × systems for analysis. ≠ responsibility matrix, ≠ RACI | U.Episteme | docs | formalized |
+| **Process** | Sequence of actions that converts an input to an output. ≠ system, ≠ function | U.Method | FPF | formalized |
+| **Project** | Temporary activity with a unique result. ≠ program, ≠ operation | U.Work | FPF A.15 | formalized |
+| **System** | Stable structure with boundaries, a function, roles, and streams. ≠ process, ≠ project | U.System | docs 1-4 §7.04 | formalized |
+| **Lifecycle stage / Step** | Levels in a system's lifecycle. ≠ phase, ≠ version | U.Kind | docs | formalized |
+| **Alpha** | Key project entity whose state determines maturity. ≠ KPI, ≠ metric | U.Kind | docs 1-4 §7.06 | formalized |
+| **Key project entity (alpha)** | Object whose state determines project maturity. ≠ KPI, ≠ metric | U.Kind | docs (Essence) | formalized |
+| **Work product** | Observable result of applying a method. ≠ output, ≠ artifact | U.Work | SPF (WP) | formalized |
+| **Goal check** | Validation: does the product solve the problem it was created to solve? ≠ testing, ≠ review | U.Method | docs 1-4 §7.07 | formalized |
+| **Implementation check** | Verification: is the product complete, free of errors, and built to the required quality? ≠ audit, ≠ control | U.Method | docs 1-4 §7.07 | formalized |
+| **Acceptance** | Checking whether the result meets the criteria. ≠ testing, ≠ review | U.Method | docs | formalized |
+| **Validation** | “Are we building the right thing?” Checking value. ≠ verification, ≠ test | U.Method | docs | formalized |
+| **Verification** | “Are we building the thing right?” Checking conformance. ≠ validation, ≠ audit | U.Method | docs | formalized |
+| **Black box** | External description of a system in terms of its inputs and outputs. ≠ abstraction, ≠ interface | U.Episteme | FPF A.7 | formalized |
+| **Transparent box** | Internal description of a system's structure. ≠ elaboration, ≠ implementation | U.Episteme | FPF A.7 | formalized |
+| **Kinds of description (four types)** | Functional, modular, spatial, and cost descriptions. ≠ kinds of model, ≠ perspectives | U.Episteme | FPF | formalized |
+| **Model** | Basic description of a system for analysis. ≠ copy, ≠ prototype | U.Episteme | FPF | formalized |
+| **Metamodel** | Model of models: a language for describing them. ≠ framework, ≠ template | U.Episteme | docs | formalized |
+| **Multimodel** | Multiple models of one system. ≠ collection, ≠ library | U.Episteme | docs | formalized |
+| **Integrated model (megamodel)** | Assembly of models into a single description. ≠ synthesis, ≠ overview | U.Episteme | docs | formalized |
+| **Interface** | Rules for interaction between systems. ≠ boundary, ≠ protocol | U.Episteme | FPF | formalized |
+| **Input and output** | Information or material flows into and out of a system. ≠ interface (the rules), ≠ channel | U.Characteristic | docs 1-4 §8.01 | formalized |
+| **Black-box function** | Externally observable system behavior: converting inputs to outputs. ≠ function as a role, ≠ goal | U.Characteristic | docs 1-4 §8.01 | formalized |
+| **Internal structure** | Structure of a system viewed as a transparent box: subsystems, connections, and flows. ≠ architecture (the principles), ≠ implementation | U.Episteme | docs 1-4 §8.02 | formalized |
+| **Decomposition** | Breaking a system into subsystems according to a chosen principle. ≠ level-by-level decomposition (which proceeds through levels of detail), ≠ division | U.Method | docs 1-4 §8.02 | formalized |
+| **Functional description** | Description of a system in terms of what it does. ≠ modular description (its parts), ≠ specification | U.Episteme | docs 1-4 §8.03 | formalized |
+| **Modular description** | Description of a system in terms of its modules, or physical and logical parts. ≠ functional description (what it does), ≠ construction | U.Episteme | docs 1-4 §8.03 | formalized |
+| **Spatial description** | Description of a system in terms of spatial arrangement and connections, such as a layout or schematic. ≠ modular description (its parts), ≠ technical drawing | U.Episteme | docs 1-4 §8.03 | formalized |
+| **Cost description** | Description of a system in terms of how costs are distributed across subsystems and operations. ≠ functional description, ≠ budget | U.Episteme | docs 1-4 §8.03 | formalized |
+| **Top-down modeling** | Building a model from general to specific: start with a black-box view, then add detail in steps. ≠ detailed development, ≠ decomposition | U.Method | docs 1-4 §8.05 | formalized |
+| **Level of detail** | Resolution at which a model describes a system. ≠ system level (a place in the hierarchy of systems), ≠ depth | U.Characteristic | docs 1-4 §8.05 | formalized |
+| **Level-by-level decomposition** | Method that breaks a system into parts at each successive level of detail without skipping a level. ≠ separation, ≠ top-down modeling (a direction of modeling) | U.Method | docs 1-4 §8.05 | formalized |
+| **Interface specification** | Artifact that describes how a system interacts with its environment: inputs, outputs, and modes. ≠ interface (the rules themselves), ≠ API documentation | U.Work | docs 1-4 §8.06 | formalized |
+| **Implementation hiding** | Modeling principle: the interface does not expose details of the internal structure. ≠ encapsulation (a programming term), ≠ black box (a viewpoint) | U.Episteme | docs 1-4 §8.06 | formalized |
+| **Characteristic** | Measurable attribute of a system, such as an input, output, mode, or state. ≠ creator characteristic (specific to a human agent, PD.CHR.001), ≠ property | U.Characteristic | docs 1-4 §8.07 | formalized |
+| **Measure** | Observable value of a system characteristic at a given time. ≠ creator indicator (specific to a human agent, PD.CHR.001), ≠ project metric | U.Characteristic | docs 1-4 §8.07 | formalized |
+| **Tame Flow** | Operations management method based on managing flow. ≠ Lean, ≠ Kanban | U.Method | (citing Tendon) | formalized |
+| **Little's Law** | WIP = Flow Time × Throughput. ≠ formula, ≠ law of nature | U.Episteme | (cited) | formalized |
+| **Flow Time / Lead Time** | Time for work to move from start to finish. ≠ cycle time, ≠ waiting time | U.Characteristic | Tame Flow | formalized |
 | **Touch Time** | Time spent actively working on a task. ≠ effort, ≠ duration | U.Characteristic | Tame Flow | formalized |
-| **Wait Time** | Time spent waiting in a queue. ≠ latency, ≠ downtime | U.Characteristic | Tame Flow | formalized |
-| **Flow Efficiency** | Share of Flow Time spent as Touch Time. ≠ utilization, ≠ productivity | U.Characteristic | Tame Flow | formalized |
-| **WIP** | Unfinished work in the System. ≠ Backlog, ≠ queue | U.Characteristic | Tame Flow | formalized |
-| **Five Focusing Steps** | Five TOC Steps: identify, exploit, subordinate, elevate, and repeat. ≠ PDCA, ≠ DMAIC | U.Method | (cites Goldratt) | formalized |
-| **Constraint Trichotomy** | Three Constraint types: WF, WP, and WE. ≠ risk classification, ≠ Problem types | U.Episteme | Tame Flow | formalized |
-| **Throughput Accounting** | Accounting based on Throughput: T/I/OE. ≠ financial accounting, ≠ management accounting | U.Method | (cites Goldratt) | formalized |
-| **Inventory (T/I/OE)** | Capital tied up in unfinished work in the System. ≠ stock, ≠ assets | U.Characteristic | Tame Flow | formalized |
-| **Evaporating Cloud** | Resolving a Conflict by examining Hidden Assumptions. ≠ mediation, ≠ compromise | U.Method | (cites Goldratt) | formalized |
-| **Negative Branch Reservation** | Checking a proposed solution for negative consequences. ≠ FMEA, ≠ risk analysis | U.Method | (cites Goldratt) | formalized |
-| **Hidden Assumption** | Belief that links opposing positions and underlies a Conflict. ≠ premise, ≠ hypothesis | U.Episteme | Goldratt | formalized |
-| **Scale Independence** | Applicability of the Systems Approach regardless of scale. ≠ scalability, ≠ fractality | U.Episteme | SST 3.0 / docs 1-4 §2.03 | formalized |
-| **Non-Anthropomorphism** | Describing Systems without treating people as the default model. ≠ objectivity, ≠ scientific rigor | U.Episteme | SST 3.0 / docs 1-4 §2.03 | formalized |
-| **Systems Approach 1.0 / 2.0 / 3.0** | Generations of the Systems Approach. ≠ evolution, ≠ versions | U.Episteme | docs (Levenchuk) | formalized |
-| **Organism** | Biological System of a Creator. Its physical carrier is the body, including the brain. Its functions include perception, movement, metabolism, and physical strength. Basic Needs such as sleep and nutrition are conditions for functioning, not parts of its composition. ≠ biological core (metaphor) | U.System | docs / PD.FORM.018 | formalized |
-| **Race Car** | Analogy for a Creator as a System: Pilot + Machine, with Mastery as part of the Pilot. ≠ metaphor, ≠ actual racing car | U.System | docs (analogy) | formalized |
-| **Bottleneck** | Point of focus for development that limits a System's Progress. ≠ Problem, ≠ weakness | U.Characteristic | TOC + PD.FORM.089 | formalized |
-| **Trajectory** | Direction a Creator takes over time from their current State toward a target State. ≠ plan, ≠ goal | U.Kind | docs | formalized |
-| **Course of Civilization** | Direction of Technoevolution as the Context for an individual Trajectory. ≠ Progress, ≠ trend | U.Episteme | docs | formalized |
-| **Development Gate** | Transition point between Development Stages with a pass criterion. ≠ exam, ≠ crisis | U.Method | PD.FORM.089 | formalized |
-| **Theory of Constraints (TOC)** | Method for managing Systems by focusing on the Bottleneck. ≠ Optimization, ≠ Lean | U.Episteme | TOC (Goldratt) | formalized |
-| **Formality Spectrum** | Range from Fast Thinking (S1) to Slow Thinking (S2). ≠ IQ scale, ≠ thinking styles | U.Episteme | PD.FORM.134 | formalized |
-| **Personal Balance** | Stable Characteristic of how well the four basic aspects of Personality fit together. ≠ success, ≠ Happiness | U.Characteristic | docs | formalized |
-| **Systems-Based Self-Development Project** | Temporary activity to develop yourself as a System. ≠ self-help, ≠ coaching | U.Work | docs | formalized |
-| **Stage Window** | Period when a person can master a Stage. ≠ age, ≠ deadline | U.Kind | docs | formalized |
-| **Values Map** | Artifact that visualizes the Creator's hierarchy of values. ≠ wish list, ≠ mission | U.Work | PD.FORM.140 | formalized |
-| **Role Map** | Artifact that visualizes a Creator's current and target Roles. ≠ job description, ≠ résumé | U.Work | docs | formalized |
-| **Elite** | Group that sets the SoTA and direction of a field. ≠ aristocracy, ≠ ruling establishment | U.Kind | docs | formalized |
-| **Self-Development Dashboard** | Artifact for Monitoring the Three Planes and Personal Balance. ≠ report, ≠ journal | U.Work | docs | formalized |
-| **Balance Assessment** | Method for assessing the Three Planes and Personality Characteristics. ≠ test, ≠ self-assessment | U.Method | docs | formalized |
-| **Stream Blockage** | Disruption in the movement of Work Products, information, or Energy. ≠ Problem, ≠ task | U.Characteristic | docs | formalized |
-| **Technology Integration** | Ability to use technology effectively as an extension of yourself. ≠ digital literacy, ≠ being a technology enthusiast | U.Characteristic | docs | formalized |
-| **Value** | Invariant of behavior that a person chooses based on their Worldview. Synonym: Value as Principle. ≠ goal, ≠ desire | U.Commitment | PD.FORM.139 | formalized |
-| **Dissatisfaction** | Signal of a gap between the current and desired States. ≠ shortcoming, ≠ Problem | U.Episteme | PD.METHOD.008 | formalized |
-| **Active Leisure** | Recovery through deliberate action. Synonym: Active Recovery. ≠ Passive Rest, ≠ entertainment | U.Method | PD.METHOD.006 | formalized |
-| **Learner** | Creator Role that treats learning Methods and adopting a culture as a starting position. ≠ student, ≠ novice | U.RoleAssignment | PD.ROLE.001 | formalized |
-| **Intellectual** | Creator Role that turns uncertainty into a task through thinking. ≠ analyst, ≠ scientist | U.RoleAssignment | PD.ROLE.002 | formalized |
-| **Professional** | Creator Role that produces a Work Product by applying a Method. ≠ specialist, ≠ Master | U.RoleAssignment | PD.ROLE.003 | formalized |
-| **Researcher** | Creator Role that extends the Knowledge Boundary and advances SoTA. ≠ scientist, ≠ experimenter | U.RoleAssignment | PD.ROLE.004 | formalized |
-| **Educator** | Creator Role that transfers culture and replicates a System. ≠ teacher, ≠ Mentor Coach | U.RoleAssignment | PD.ROLE.005 | formalized |
-| **Goal** | Desired future State of a System. ≠ Intention, ≠ task | U.WorkPlan | PD.D.019 | formalized |
-| **Luck** | An Opportunity that meets preparedness. ≠ chance, ≠ fortune | U.Characteristic | docs | formalized |
-| **Pleasure as Fuel** | Principle: recover through enjoyment rather than duty. ≠ hedonism, ≠ entertainment | U.Episteme | PD.METHOD.022 | formalized |
-| **Narrow Hose of Mastery** | Metaphor: one Method that a person has not mastered limits their Progress. ≠ weakness, ≠ Problem | U.Method | docs | formalized |
-| **Arm's-Reach Limit** | Metaphor: what a person can reach without changing the System. ≠ ambition, ≠ ceiling | U.Characteristic | docs | formalized |
-| **Grounding Levels (0–4)** | Scale of depth of Understanding, from familiarity to physical embodiment. ≠ Bloom's Taxonomy, ≠ taxonomy | U.Kind | docs | formalized |
-| **Diagnostic Signal** | Observable sign of a System State that requires attention. ≠ symptom, ≠ metric | U.Characteristic | docs | formalized |
-| **Stuck State** | Lack of Progress despite effort. ≠ procrastination, ≠ burnout | U.State | docs | formalized |
-| **Development Signals** | Observable signs of movement along a Development Trajectory. ≠ KPIs, ≠ metrics | U.Characteristic | docs | formalized |
-| **Imbalance** | State in which the proportions between planes or Characteristics are out of balance. ≠ crisis, ≠ Problem | U.State | docs | formalized |
-| **Composure** | Ability to maintain focus and keep Context in view during the current activity. ≠ concentration, ≠ discipline | U.Characteristic | docs | formalized |
-| **Happiness** | Low-free-energy State in which a person's model of the world matches reality. ≠ pleasure, ≠ success | U.State | docs | formalized |
-| **Free Energy** | Gap between expectations and reality in Active Inference. ≠ entropy, ≠ chaos | U.Episteme | PD.D.017 (Friston) | formalized |
-| **Gap** | Tension between current and desired States that drives movement. ≠ Problem, ≠ Conflict | U.Episteme | PD.D.018 | formalized |
-| **Pilot** | In the Race Car analogy, the part of the Creator that thinks and makes decisions. ≠ Personality, ≠ consciousness | U.System | docs (analogy) | formalized |
-| **Theater Metaphor** | Analogy for Role behavior: actor, mask, stage, and audience. ≠ game, ≠ simulation | U.Episteme | docs | formalized |
-| **Role ≠ Job Position** | Distinction: a Role is a function in an activity; a Job Position is a place in an organization. ≠ synonyms | U.Episteme | docs | formalized |
-| **Checkpoint** | Point at which to assess Progress along the Trajectory. ≠ deadline, ≠ exam | U.Kind | docs | formalized |
-| **Types of Attention Loss** | Classification: distraction, switching, drift, and attentional capture. ≠ procrastination, ≠ fatigue | U.Kind | docs | formalized |
-| **Pipeline Stage** | One of the four Phases of the Creative Pipeline. ≠ milestone, ≠ Step | U.Kind | docs | formalized |
-| **Execution Environment** | Context in which a System applies a Method: tools, agents, and conditions. ≠ surroundings, ≠ Platform | U.System | docs | formalized |
-| **Pilot Blind Spots** | Areas in which a Creator does not recognize their Constraints. ≠ ignorance, ≠ blindness | U.Characteristic | docs | formalized |
-| **Creator Role Trajectory Model** | Pyramid of five Roles available at the same time: Learner, Intellectual, Professional, Researcher, and Educator. The share of attention each Role receives changes. ≠ sequence, ≠ career, ≠ Development Trajectory | U.Kind | PD.FORM.087 | formalized |
-| **Development Trajectory** | Path of expanding Personal Caliber: integration into Society and career orientation → professional activity → organizational Change → changing the world. ≠ Creator Role Trajectory Model, ≠ Qualifications, ≠ life stages | U.Kind | PD.CHR.007 §4 | formalized |
-| **System Replication** | Transferring culture and Methods to another agent. ≠ instruction, ≠ copying | U.Method | docs | formalized |
-| **Social Stratification** | Differentiation between Creators and Consumers in the Context of Technoevolution. ≠ inequality, ≠ classes | U.Episteme | docs | formalized |
-| **Five Roles** | Classification of Creator Roles. ≠ professions, ≠ statuses | U.Kind | docs | formalized |
-| **Role Hygiene** | Method for protecting mental well-being when switching between Roles. ≠ adaptation, ≠ masking | U.Method | docs | formalized |
-| **Mastery** | Highest attainment in a Method: automatic, adaptive, and transferable. ≠ information, ≠ Experience. ⚠️ Two meanings: (1) degree of attainment, see “Mastery Level”; (2) Role of a part, see “Mastery::Role” (FPF R9, A.2). Distinguish them when modelling | U.Capability | docs, R9:43 | formalized |
-| **Passive Rest** | Recovery through quiet and the absence of exertion. ≠ Active Leisure, ≠ sleep | U.Method | PD.METHOD.006 | formalized |
-| **Red Zone** | State of critical Imbalance that requires immediate intervention. ≠ stress, ≠ crisis | U.Characteristic | docs | formalized |
-| **Machine** | In the Race Car analogy, the instrumental part of the Creator: Exobody + Exocortex + AI. ≠ tool, ≠ equipment | U.System | docs (analogy) | formalized |
-| **Metarole** | Role that observes and regulates other Roles. ≠ Personality, ≠ self-awareness | U.RoleAssignment | docs | formalized |
-| **Feedback** | Information about the results of an action that informs adjustments. ≠ Assessment, ≠ criticism | U.Method | docs | formalized |
-| **Consumer** | Role that uses the results of activity without creating them. ≠ customer, ≠ user | U.RoleAssignment | docs | formalized |
-| **Civilizational Antifragility** | Ability of Society to grow stronger in response to disturbances. ≠ stability, ≠ resilience | U.Episteme | docs (Taleb) | formalized |
-| **Knowledge Boundary** | Line between what a field knows and does not know. ≠ uncertainty, ≠ risk | U.Episteme | docs | formalized |
-| **Information Hygiene** | Method for protecting attention from information noise. ≠ censorship, ≠ filtering | U.Method | docs | formalized |
-| **Worldview Phase Assessment** | Method for identifying the current Phase of the Worldview Arc. ≠ test, ≠ self-analysis | U.Method | PD.FORM.080 | formalized |
-| **Concept Grounding** | Connecting an abstract concept to concrete Experience. ≠ application, ≠ illustration | U.Method | docs | formalized |
-| **Career Orientation** | Method for choosing Roles and a Trajectory based on Dissatisfaction. ≠ career test, ≠ consultation | U.Method | docs | formalized |
-| **Productive Attention Hour** | Maximum duration of focused work without a drop in quality. ≠ endurance, ≠ marathon | U.Characteristic | docs | formalized |
-| **Single-Focus Rule** | Method: keep one area of focus active at a time. ≠ single-tasking, ≠ prohibition | U.Method | docs | formalized |
-| **Transition Plan** | Artifact that describes the Steps from the current Stage to the next. ≠ action plan, ≠ Roadmap | U.WorkPlan | docs | formalized |
-| **Culture Transfer** | Method for replicating Practices and a Worldview in another agent. ≠ instruction, ≠ propaganda | U.Method | docs | formalized |
-| **Pipeline Audit** | Method for assessing every Stage of the Creative Pipeline. ≠ check, ≠ Review | U.Method | docs | formalized |
-| **Role Selection** | Method for determining which Role to prioritize in the current period. ≠ self-assessment, ≠ test | U.Method | docs | formalized |
-| **Transition Criterion** | Testable condition for passing a Development Gate. ≠ goal, ≠ task | U.Kind | docs | formalized |
-| **Role–Performer Separation** | Distinction: the Role is a function, and the Role Performer is a person. ≠ Personality, ≠ Job Position | U.Episteme | docs | formalized |
-| **Problem ≠ Task** | Distinction: a Problem is uncertain; a task specifies an action. ≠ synonyms | U.Episteme | docs | formalized |
-| **Problem** | Uncertainty: an unstructured situation in which you do not know what to do. ≠ task, ≠ crisis | U.Episteme | docs 1-4 §1.05 | formalized |
-| **Task** | A structured situation with Acceptance Criteria. You know what to do but have not done it yet. ≠ Problem, ≠ goal | U.Episteme | docs 1-4 §1.05 | formalized |
-| **System Analysis** | Method for turning a Problem into a task through four questions: why, what, how, and when. ≠ analysis in general, ≠ diagnosis | U.Method | docs 1-4 §1.05 | formalized |
-| **System Analysis of the Self** | Applying the four questions to the Self as a System: why (goal), what (composition), how (processes), and when (rhythms). ≠ self-analysis, ≠ diagnosis | U.Method | docs 1-4 §9.07 | formalized |
-| **Work** | Activity that a Role and a Method define. It flows from input through transformation to output. ≠ task, ≠ Project | U.Kind | docs 1-4 §1.06 | formalized |
-| **Work Management** | Coordinating a Work Stream with attention to the Bottleneck and the quality of inputs and outputs. ≠ task management, ≠ to-do list | U.Method | docs 1-4 §1.06 | formalized |
-| **Material Object ≠ Description** | Distinction in 4D Ontology: the object exists in time, while a description is a mental Model. ≠ map–territory Distinction | U.Episteme | docs | formalized |
-| **Activity ≠ Product** | Distinction: activity is a Process, and the Product is its result. ≠ work, ≠ output | U.Episteme | docs | formalized |
-| **Mastery ≠ Information** | Distinction: Mastery is the ability to do something, while information tells you about it. ≠ Competency, ≠ data | U.Episteme | docs | formalized |
-| **Thinking as a Tool** | Claim: thinking is a Method for working with information, not a property. ≠ ability, ≠ talent | U.Episteme | docs | formalized |
-| **Thinking = Modelling** | Claim: all thinking involves building and manipulating Models. ≠ imagination, ≠ analysis | U.Episteme | docs | formalized |
-| **Method as Runtime** | Metaphor: a Method is a program that the Organism runs. ≠ algorithm, ≠ habit | U.Episteme | docs | formalized |
-| **Trajectory Project** | Temporary activity to design a personal Trajectory. ≠ life plan, ≠ goals | U.Work | docs | formalized |
-| **Preparing the Ground** | Method for creating conditions for Luck: Skills, Environment, and visibility. ≠ waiting, ≠ chance | U.Method | docs | formalized |
-| **Turning Uncertainty into a Task** | Intellectual's Method for turning a Problem into a concrete action. ≠ analysis, ≠ diagnosis | U.Method | docs | formalized |
-| **Role Object** | Object of activity around which a Role forms. ≠ goal, ≠ Product | U.Episteme | docs | formalized |
-| **Race Car Feedback** | Method for assessing the State of the Creator's System using external signals. ≠ Reflection, ≠ Assessment | U.Method | docs | formalized |
-| **Attention Scales** | Classification: focus, frame, Context, System, and metasystem. ≠ levels, ≠ layers | U.Kind | docs | formalized |
-| **SoTA Worship** | State of reverence for the leading edge of a field. ≠ fanaticism, ≠ idolatry | U.Episteme | docs | formalized |
-| **Tooling Perimeter** | Set of tools that a Creator uses. ≠ collection, ≠ arsenal | U.System | docs | formalized |
-| **Dissatisfaction Map** | Artifact that visualizes all sources of Dissatisfaction and their Priorities. ≠ list, ≠ diagram | U.Work | PD.FORM.141 | formalized |
-| **Engineering Approach** | Method that combines Systems Thinking, modelling, and checking. ≠ scientific method, ≠ creativity | U.Method | PD.METHOD.044 | formalized |
-| **Model Dependence on Its Builder** | Principle: a Model reflects its builder's Worldview, not the object itself. ≠ subjectivity, ≠ bias | U.Episteme | docs | formalized |
-| **Anchor Question "Description of What?"** | Method for establishing what a concept means by asking “Description of what?” ≠ definition, ≠ name | U.Method | docs | formalized |
-| **Orthogonality of Stages and the Quadrant** | Principle: Development Stage and Competency Quadrant are independent axes. ≠ correlation, ≠ dependence | U.Episteme | docs | formalized |
-| **Worldview as Machine Code** | Metaphor: Worldview determines which thinking operations are available. ≠ program, ≠ algorithm | U.Episteme | docs | formalized |
-| **Worldview as Executable Code** | Metaphor: you run your Worldview through action rather than storing it in Memory. ≠ Knowledge, ≠ theory | U.Episteme | docs | formalized |
-| **Personality Machine Code** | Deep beliefs that govern perception: Distinctions that operate before conscious awareness. ≠ Worldview, ≠ program | U.Episteme | docs 1-4 §1.04 | formalized |
+| **Wait Time** | Time spent waiting in a queue. ≠ latency, ≠ idle time | U.Characteristic | Tame Flow | formalized |
+| **Flow Efficiency** | Share of flow time spent actively working (touch time). ≠ utilization, ≠ productivity | U.Characteristic | Tame Flow | formalized |
+| **WIP** | Unfinished work in the system. ≠ backlog, ≠ queue | U.Characteristic | Tame Flow | formalized |
+| **Five Focusing Steps** | Five TOC steps: identify, exploit, subordinate, elevate, and repeat. ≠ PDCA, ≠ DMAIC | U.Method | (citing Goldratt) | formalized |
+| **Constraint trichotomy** | Three types of constraint: WF, WP, and WE. ≠ risk classification, ≠ problem types | U.Episteme | Tame Flow | formalized |
+| **Throughput Accounting** | Accounting based on throughput, inventory, and operating expense (T/I/OE). ≠ bookkeeping, ≠ management accounting | U.Method | (citing Goldratt) | formalized |
+| **Inventory (T/I/OE)** | Capital tied up in unfinished work in the system. ≠ stock, ≠ assets | U.Characteristic | Tame Flow | formalized |
+| **Evaporating Cloud** | Resolving a conflict by identifying hidden assumptions. ≠ mediation, ≠ compromise | U.Method | (citing Goldratt) | formalized |
+| **Negative Branch Reservation** | Checking a proposed solution for negative consequences. ≠ FMEA, ≠ risk analysis | U.Method | (citing Goldratt) | formalized |
+| **Hidden assumption** | Belief that links opposing positions and underlies a conflict. ≠ premise, ≠ hypothesis | U.Episteme | Goldratt | formalized |
+| **Scale independence** | The systems approach applies regardless of scale. ≠ scalability, ≠ fractality | U.Episteme | SST 3.0 / docs 1-4 §2.03 | formalized |
+| **Non-anthropomorphism** | Describing systems without assuming that they resemble people. ≠ objectivity, ≠ scientific rigor | U.Episteme | SST 3.0 / docs 1-4 §2.03 | formalized |
+| **Systems approach 1.0 / 2.0 / 3.0** | Generations of the systems approach. ≠ evolution, ≠ versions | U.Episteme | docs (Levenchuk) | formalized |
+| **Organism** | Biological system of a creator. The body, including the brain, embodies it. Its functions include perception, movement, metabolism, and physical strength. Basic needs such as sleep and nutrition are operating conditions, not components. ≠ biological core (metaphor) | U.System | docs / PD.FORM.018 | formalized |
+| **Race Car** | Analogy for the creator as a system: Pilot + Machine. Mastery is part of the Pilot. ≠ metaphor, ≠ actual racing car | U.System | docs (analogy) | formalized |
+| **Bottleneck** | Point that limits system progress and becomes the focus of development. ≠ problem, ≠ weakness | U.Characteristic | TOC + PD.FORM.089 | formalized |
+| **Trajectory** | Direction of a creator's development over time, from the current state to the desired state. ≠ plan, ≠ goal | U.Kind | docs | formalized |
+| **Course of civilization** | Direction of technoevolution as context for an individual trajectory. ≠ progress, ≠ trend | U.Episteme | docs | formalized |
+| **Development gate** | Transition point between development stages with a criterion for passing. ≠ exam, ≠ crisis | U.Method | PD.FORM.089 | formalized |
+| **Theory of Constraints** | Method for managing systems by focusing on the bottleneck. ≠ optimization, ≠ Lean | U.Episteme | TOC (Goldratt) | formalized |
+| **Formality spectrum** | Range from fast thinking (S1) to slow thinking (S2). ≠ IQ scale, ≠ thinking styles | U.Episteme | PD.FORM.134 | formalized |
+| **Personal balance** | Stable characteristic of harmony among four basic aspects of personality. ≠ success, ≠ happiness | U.Characteristic | docs | formalized |
+| **Systemic Self-Development project** | Temporary activity of building yourself as a system. ≠ self-help, ≠ coaching | U.Work | docs | formalized |
+| **Stage window** | Period when a stage is available to master. ≠ age, ≠ deadline | U.Kind | docs | formalized |
+| **Values map** | Artifact that visualizes a creator's hierarchy of values. ≠ wish list, ≠ mission | U.Work | PD.FORM.140 | formalized |
+| **Role map** | Artifact that visualizes a creator's current and intended roles. ≠ job description, ≠ résumé | U.Work | docs | formalized |
+| **Elite** | Group that defines SoTA and the direction of development in a field. ≠ aristocracy, ≠ ruling cadre | U.Kind | docs | formalized |
+| **Self-development dashboard** | Artifact for monitoring the state of the three self-development planes and personal balance. ≠ report, ≠ journal | U.Work | docs | formalized |
+| **Balance assessment** | Method for assessing the three self-development planes and personal characteristics. ≠ test, ≠ self-assessment | U.Method | docs | formalized |
+| **Stream blockage** | Disruption in the movement of work products, information, or energy. ≠ problem, ≠ task | U.Characteristic | docs | formalized |
+| **Technology integration** | Capability to use technology effectively as an extension of yourself. ≠ digital literacy, ≠ being a geek | U.Characteristic | docs | formalized |
+| **Value** | Behavioral invariant chosen on the basis of a worldview. Synonym: value as a principle. ≠ goal, ≠ desire | U.Commitment | PD.FORM.139 | formalized |
+| **Dissatisfaction (alternate spelling in Russian)** | Signal of a gap between the current and desired states. ≠ shortcoming, ≠ problem | U.Episteme | PD.METHOD.008 | formalized |
+| **Active leisure** | Recovery through purposeful activity. Synonym: active recovery. ≠ passive rest, ≠ entertainment | U.Method | PD.METHOD.006 | formalized |
+| **Learner** | Creator role focused on mastering methods and culture as a starting position. ≠ student, ≠ beginner | U.RoleAssignment | PD.ROLE.001 | formalized |
+| **Intellectual** | Creator role that turns uncertainty into a task through thinking. ≠ analyst, ≠ scientist | U.RoleAssignment | PD.ROLE.002 | formalized |
+| **Professional** | Creator role that produces a work product using a method. ≠ specialist, ≠ master | U.RoleAssignment | PD.ROLE.003 | formalized |
+| **Researcher** | Creator role that extends the knowledge frontier and advances SoTA. ≠ scientist, ≠ experimenter | U.RoleAssignment | PD.ROLE.004 | formalized |
+| **Educator** | Creator role that passes on culture and replicates a system. ≠ teacher, ≠ mentor | U.RoleAssignment | PD.ROLE.005 | formalized |
+| **Goal** | Desired future state of a system. ≠ intention, ≠ task | U.WorkPlan | PD.D.019 | formalized |
+| **Luck** | Preparedness meeting opportunity. ≠ chance, ≠ fortune | U.Characteristic | docs | formalized |
+| **Enjoyment as fuel** | Principle: recover through enjoyment rather than duty. ≠ hedonism, ≠ entertainment | U.Episteme | PD.METHOD.022 | formalized |
+| **Narrow hose of mastery** | Metaphor: one method you have not mastered restricts progress. ≠ weakness, ≠ problem | U.Method | docs | formalized |
+| **Arm's-reach level** | Metaphor: the limit of what you can reach without changing the system. ≠ ambition, ≠ ceiling | U.Characteristic | docs | formalized |
+| **Grounding levels (0–4)** | Scale of depth of understanding, from familiarity to bodily embodiment. ≠ Bloom's taxonomy, ≠ taxonomy | U.Kind | docs | formalized |
+| **Diagnostic signal** | Observable sign of a system state that needs attention. ≠ symptom, ≠ metric | U.Characteristic | docs | formalized |
+| **Stuck state** | Lack of progress despite effort. ≠ procrastination, ≠ burnout | U.State | docs | formalized |
+| **Development signals** | Observable signs of movement along a development trajectory. ≠ KPIs, ≠ metrics | U.Characteristic | docs | formalized |
+| **Imbalance** | State in which proportions between planes or characteristics are out of balance. ≠ crisis, ≠ problem | U.State | docs | formalized |
+| **Composure** | Capability to retain focus and context in the current activity. ≠ concentration, ≠ discipline | U.Characteristic | docs | formalized |
+| **Happiness** | State of low free energy in which the world model matches reality. ≠ pleasure, ≠ success | U.State | docs | formalized |
+| **Free energy** | Gap between expectations and reality in Active Inference. ≠ entropy, ≠ chaos | U.Episteme | PD.D.017 (Friston) | formalized |
+| **Gap** | Tension between the current and desired states that prompts movement. ≠ problem, ≠ conflict | U.Episteme | PD.D.018 | formalized |
+| **Pilot** | Analogy for the part of a creator that directs thinking and makes decisions. ≠ personality, ≠ consciousness | U.System | docs (analogy) | formalized |
+| **Theater metaphor** | Analogy for role behavior: actor, mask, stage, and audience. ≠ game, ≠ simulation | U.Episteme | docs | formalized |
+| **Role ≠ Job position** | A role is a function in an activity. A job position is a place in an organization. The terms are not synonyms | U.Episteme | docs | formalized |
+| **Checkpoint** | Point for assessing progress along a trajectory. ≠ deadline, ≠ exam | U.Kind | docs | formalized |
+| **Types of attention loss** | Classification: distraction, switching, drift, and capture. ≠ procrastination, ≠ fatigue | U.Kind | docs | formalized |
+| **Pipeline stage** | One of four phases of the Creative Pipeline. ≠ step, ≠ individual action | U.Kind | docs | formalized |
+| **Execution environment** | Context in which a system applies a method: tools, agents, and conditions. ≠ surroundings, ≠ platform | U.System | docs | formalized |
+| **Pilot blind spots** | Areas in which the creator does not recognize their limitations. ≠ ignorance, ≠ blindness | U.Characteristic | docs | formalized |
+| **Creator Role Trajectory Model** | Pyramid of five roles available at the same time: learner, intellectual, professional, researcher, and educator. The share of attention each receives changes. ≠ sequence, ≠ career, ≠ development trajectory | U.Kind | PD.FORM.087 | formalized |
+| **Development Trajectory** | Path of increasing personal caliber: integration into society and career orientation → professional activity → organizational change → changing the world. ≠ role trajectory, ≠ qualifications, ≠ life stages | U.Kind | PD.CHR.007 §4 | formalized |
+| **System replication** | Passing on culture and methods to another agent. ≠ instruction, ≠ copying | U.Method | docs | formalized |
+| **Social stratification** | Differentiation between creators and consumers in the context of technoevolution. ≠ inequality, ≠ classes | U.Episteme | docs | formalized |
+| **Five roles** | Classification of creator roles. ≠ professions, ≠ statuses | U.Kind | docs | formalized |
+| **Role psychological hygiene** | Method for protecting mental well-being when switching roles. ≠ adaptation, ≠ masking | U.Method | docs | formalized |
+| **Mastery** | Highest degree of command of a method: automated, adaptable, and transferable. ≠ information, ≠ experience. ⚠️ Two meanings: (1) degree of command, see “mastery degree”; (2) role of a part, see “mastery::role” (FPF R9, A.2). Distinguish them when modeling | U.Capability | docs, R9:43 | formalized |
+| **Passive rest** | Recovery through stillness and lack of exertion. ≠ active leisure, ≠ sleep | U.Method | PD.METHOD.006 | formalized |
+| **Red zone** | State of critical imbalance that requires immediate intervention. ≠ stress, ≠ crisis | U.Characteristic | docs | formalized |
+| **Machine** | Analogy for the instrumental part of the creator: exobody + exocortex + AI. ≠ tool, ≠ equipment | U.System | docs (analogy) | formalized |
+| **Metarole** | Role that observes and regulates other roles. ≠ personality, ≠ self-awareness | U.RoleAssignment | docs | formalized |
+| **Feedback** | Information about the result of an action that informs an adjustment. ≠ assessment, ≠ criticism | U.Method | docs | formalized |
+| **Consumer** | Role that uses the results of an activity without creating them. ≠ customer, ≠ user | U.RoleAssignment | docs | formalized |
+| **Civilizational antifragility** | Society's capability to grow stronger through disruption. ≠ stability, ≠ resilience | U.Episteme | docs (Taleb) | formalized |
+| **Knowledge frontier** | Boundary between what is known and unknown in a domain. ≠ uncertainty, ≠ risk | U.Episteme | docs | formalized |
+| **Information hygiene** | Method for protecting attention from information noise. ≠ censorship, ≠ filtering | U.Method | docs | formalized |
+| **Phase assessment** | Method for identifying the current phase of the worldview arc. ≠ test, ≠ introspection | U.Method | PD.FORM.080 | formalized |
+| **Grounding a Concept** | Connecting an abstract concept to concrete experience. ≠ application, ≠ illustration | U.Method | docs | formalized |
+| **Career orientation** | Method for choosing roles and a trajectory based on dissatisfactions. ≠ career test, ≠ consultation | U.Method | docs | formalized |
+| **Productive attention hour** | Maximum duration of focused work without a drop in quality. ≠ endurance, ≠ marathon | U.Characteristic | docs | formalized |
+| **Single-focus rule** | Method: keep one active focus at a time. ≠ single-tasking, ≠ prohibition | U.Method | docs | formalized |
+| **Transition plan** | Artifact that sets out the steps from the current stage to the next. ≠ action plan, ≠ roadmap | U.WorkPlan | docs | formalized |
+| **Culture transfer** | Method for replicating practices and worldview in another agent. ≠ instruction, ≠ propaganda | U.Method | docs | formalized |
+| **Pipeline audit** | Method for assessing every stage of the Creative Pipeline. ≠ check, ≠ review | U.Method | docs | formalized |
+| **Role selection** | Method for identifying the priority role for the current period. ≠ self-assessment, ≠ test | U.Method | docs | formalized |
+| **Transition criterion** | Verifiable condition for passing a development gate. ≠ goal, ≠ task | U.Kind | docs | formalized |
+| **Role is separate from the performer** | A role is a function. The performer is a person. ≠ personality, ≠ job position | U.Episteme | docs | formalized |
+| **Problem ≠ Task** | A problem is uncertainty. A task is a defined action. The terms are not synonyms | U.Episteme | docs | formalized |
+| **Problem** | Uncertainty: an unstructured situation in which it is unclear what to do. ≠ task, ≠ crisis | U.Episteme | docs 1-4 §1.05 | formalized |
+| **Task** | A structured situation with acceptance criteria. It is clear what to do, but the action is not yet complete. ≠ problem, ≠ goal | U.Episteme | docs 1-4 §1.05 | formalized |
+| **Systems review** | Method for turning a problem into a task through four questions: why, what, how, and when. ≠ analysis, ≠ assessment | U.Method | docs 1-4 §1.05 | formalized |
+| **Systems review of the self** | Applying the four questions to the self as a system: why (goal), what (composition), how (processes), and when (rhythms). ≠ introspection, ≠ assessment | U.Method | docs 1-4 §9.07 | formalized |
+| **Work** | Kind of activity defined by a role and a method, with an input, a transformation, and an output. ≠ task, ≠ project | U.Kind | docs 1-4 §1.06 | formalized |
+| **Work management** | Coordinating the work stream with attention to the bottleneck and the quality of inputs and outputs. ≠ task management, ≠ to-do list | U.Method | docs 1-4 §1.06 | formalized |
+| **Material object ≠ Description** | Distinction in 4D ontology: an object exists over time, while a description is a mental model. ≠ the map–territory distinction | U.Episteme | docs | formalized |
+| **Activity ≠ Product** | An activity is a process. A product is a result. ≠ work, ≠ output | U.Episteme | docs | formalized |
+| **Mastery ≠ Information** | Mastery is the capability to do something. Information is knowledge about something. ≠ competency, ≠ data | U.Episteme | docs | formalized |
+| **Thinking as a tool** | Thinking is not a property but a method for working with information. ≠ capability, ≠ talent | U.Method | docs | formalized |
+| **Thinking = Modeling** | All thinking consists of building and manipulating models. ≠ imagination, ≠ analysis | U.Method | docs | formalized |
+| **Method as runtime** | Metaphor: a method is a program an organism runs. ≠ algorithm, ≠ habit | U.Episteme | docs | formalized |
+| **Trajectory project** | Temporary activity of designing a personal trajectory. ≠ life plan, ≠ goals | U.Work | docs | formalized |
+| **Preparing the ground** | Method for creating the conditions for luck: skills, environment, and visibility. ≠ waiting, ≠ chance | U.Method | docs | formalized |
+| **Turning uncertainty into a task** | Method the intellectual uses to turn a problem into a concrete action. ≠ analysis, ≠ assessment | U.Method | docs | formalized |
+| **Role object** | Subject of activity around which a role is organized. ≠ goal, ≠ product | U.Episteme | docs | formalized |
+| **Race Car feedback** | Method for assessing the state of the creator system through external signals. ≠ reflection, ≠ assessment of performance | U.Method | docs | formalized |
+| **Scales of attention** | Classification: focus, frame, context, system, and metasystem. ≠ levels, ≠ layers | U.Kind | docs | formalized |
+| **SoTA worship** | Deference to the cutting edge of a domain. ≠ fanaticism, ≠ idolatry | U.Episteme | docs | formalized |
+| **Tool perimeter** | Collection of tools a creator uses. ≠ set, ≠ arsenal | U.System | docs | formalized |
+| **Dissatisfaction map** | Artifact that visualizes all dissatisfactions and their priorities. ≠ list, ≠ diagram | U.Work | PD.FORM.141 | formalized |
+| **Engineering approach** | Method that combines systems thinking, modeling, and checking. ≠ scientific method, ≠ creativity | U.Method | PD.METHOD.044 | formalized |
+| **Model dependence on its builder** | Principle: a model reflects its builder's worldview, not the object. ≠ subjectivity, ≠ bias | U.Episteme | docs | formalized |
+| **Anchor question** | Method for pinning down the meaning of a concept by asking “Description of what?” ≠ definition, ≠ name | U.Method | docs | formalized |
+| **Orthogonality of stages and the quadrant** | Principle: the development stage and the competence quadrant are independent axes. ≠ correlation, ≠ dependence | U.Episteme | docs | formalized |
+| **Worldview as machine code** | Metaphor: a worldview determines the available operations of thinking. ≠ program, ≠ algorithm | U.Episteme | docs | formalized |
+| **Worldview as Executable Code** | Metaphor: a worldview runs in action rather than sitting in memory. ≠ knowledge, ≠ theory | U.Episteme | docs | formalized |
+| **Personal machine code** | Deep beliefs that guide perception: distinctions that operate before you become aware of them. ≠ worldview, ≠ program | U.Episteme | docs 1-4 §1.04 | formalized |
 
-| **Four Forms of Text** | Classification of text stages: note → Draft → Seed → post. Each form has its own readiness criterion and does not require the previous form's quality standard. ≠ list of document kinds, ≠ Mastery Levels | U.Kind | docs 1-2 §4 | forming |
-| **Time-blocking** | Planning Method that assigns tasks to fixed time blocks in a calendar. ≠ to-do list, ≠ default schedule | U.Method | docs 1-2 §2 | forming |
-| **Automatic Time Accounting** | Tools such as WakaTime track time without manual entry and provide objective data on activity. ≠ manual timesheet, ≠ screen tracking | U.Method | docs 1-2 §2 | forming |
-| **Mirror Agent** | Environment Agent that reflects the Pilot's State without judgment and helps them notice Drift. ≠ critic, ≠ Mentor Coach | U.RoleAssignment | docs 1-2 §7 | forming |
-| **Brake Agent** | Environment Agent that reduces the intensity or frequency of contact and requires boundary management. ≠ enemy, ≠ toxic person | U.RoleAssignment | docs 1-2 §7 | forming |
-| **Amplifier Agent** | Environment Agent that supports regular, in-depth Practice through questions and Feedback. ≠ Mentor, ≠ controller | U.RoleAssignment | docs 1-2 §7 | forming |
-| **Buffer** | Time reserve in a plan, usually 20%, that prevents unexpected events from derailing it. ≠ spare day, ≠ reserve of tasks | U.WorkPlan | docs 1-2 §9 | forming |
-| **Visible Thinking** | Turning thinking into material Artifacts, such as notes and Drafts, that others can check and share. ≠ thinking only in your head, ≠ publication | U.Episteme | docs 1-2 §4 | forming |
-| **Voice Note** | Audio recording of a thought as it arises, for later Transcription and Integration into the pipeline. ≠ ordinary audio recording, ≠ podcast | U.Work | docs 1-2 §5 | forming |
-| **Gateway to Methods** | Minimum set of Practices (the Six Elements of Learner Culture) that a person needs to learn any Method. ≠ preparation, ≠ prerequisite | U.Method | Withdrawn on 16 December 2026. The six elements were withdrawn. See “Learner Culture” / “Gateway to Complexity,” PD.FORM.147 | deprecated |
-| **Leisure Log** | Pack Artifact that records the type and duration of Leisure, enjoyment, and State. ≠ journal, ≠ report | U.Work | docs 1-2 §6 | forming |
-| **Increments** | Small refinements to a Strategy or Method that result from an Iteration. ≠ Change, ≠ Improvement | U.Kind | docs 1-2 §8 | forming |
-| **Iterations** | Repeatable cycles of work on a Strategy or Method that include a check of the result. ≠ attempt, ≠ repetition alone | U.Method | docs 1-2 §8 | forming |
-| **Iterations and Increments** | Development principle: combine the smallest repeatable Steps into a pipeline for sustained growth. ≠ Planning, ≠ phased execution | U.Method | docs 1-2 §1 | forming |
-| **Adjustment** | Adapting a plan based on the difference between plan and actual results. ≠ failure, ≠ retreat | U.Method | docs 1-2 §9 | forming |
-| **Feynman Criterion** | If you cannot explain a concept in plain language, you have memorized it rather than understood it. ≠ knowledge test, ≠ simplification | U.Method | docs 1-2 §5 | forming |
-| **Monthly Audit** | Monthly check of the Method System to prevent Drift. ≠ emergency check, ≠ self-assessment | U.Method | docs 1-2 §10 | forming |
-| **Micro-Leisure** | Brief recovery during the day (5–15 min) to sustain the work rhythm. ≠ break, ≠ distraction | U.Method | docs 1-2 §6 | forming |
-| **Microdecisions Aloud** | Saying a Microdecision aloud (“I will do X”) to reduce resistance and initiate action. ≠ self-motivation, ≠ affirmation | U.Method | docs 1-2 §5 | forming |
-| **Minimum System** | Basic set of Methods for the current Development Stage. It prevents premature complexity. ≠ basic Skill set, ≠ starter pack | U.System | docs 1-2 §10 | forming |
-| **Thinking Aloud** | Using speech to clarify your own thoughts without filtering them for an audience. ≠ Discussion, ≠ monologue | U.Method | docs 1-2 §5 | forming |
-| **Dissatisfactions** | Signals of a gap between current and desired States that give a person energy to act. ≠ shortcoming, ≠ Problem | U.Episteme | docs 1-2 §8 | forming |
-| **Discussion** | Speaking to others to reach agreement, adapting what you say to the audience. ≠ Thinking Aloud, ≠ debate | U.Method | docs 1-2 §5 | forming |
-| **Verbalizing a Decision** | Saying a Microdecision aloud before recording it to test for resistance and clarify it. ≠ declaration, ≠ promise | U.Method | docs 1-2 §5 | forming |
-| **Surroundings** | Agents, conditions, and tools that influence a Creator through patterns of interaction. ≠ social circle, ≠ Environment | U.System | docs 1-2 §7 | forming |
-| **Rest** | Passive State without exertion or deliberate activity. ≠ Leisure, ≠ sleep | U.Method | docs 1-2 §6 | forming |
-| **Microdecision Pipeline** | Sequence of Steps: input (decision) → Process (action) → output (capture) → Feedback (check). ≠ Process, ≠ algorithm | U.Method | docs 1-2 §1 | forming |
-| **Interaction Reframing** | Changing the Context of interaction with a Brake Agent by changing the subject or format, or by limiting the time. ≠ Conflict, ≠ adaptation | U.Method | docs 1-2 §7 | forming |
-| **Context Switching** | Moving between Roles or activities. It incurs a cognitive cost, and a ritual helps manage it. ≠ Multitasking, ≠ break | U.Characteristic | docs 1-2 §2 | forming |
-| **Writing as Capture** | Recording an already formed thought, unlike Thinking in Writing, where the thought forms as you write. ≠ Draft, ≠ Thinking in Writing | U.Method | docs 1-2 §4 | forming |
-| **Plan** | Strategy broken down into specific Steps over time: what to do and when. ≠ Strategy, ≠ wish list | U.WorkPlan | docs 1-2 §8 | forming |
-| **Plan vs. Actual** | Comparing planned and actual results to make Adjustments. ≠ reporting, ≠ self-assessment | U.Method | docs 1-2 §9 | forming |
-| **Time Stream** | Directing time through Protected Slots and a Time Budget instead of spending it reactively. ≠ time management, ≠ calendar | U.Flow | docs 1-2 §8 | forming |
-| **Recovery Protocol** | Procedure you prepare in advance for when your State drops below the working threshold. ≠ intuition, ≠ improvisation | U.Method | docs 1-2 §6 | forming |
-| **Grounding** | Skill of linking any abstract Description to a concrete physical situation. Ask: “What does this look like in the physical world?” ≠ abstract Systems Thinking, ≠ analogy | U.Method | PD.FORM.101 | forming |
-| **Cyberperson** | Agent that consists of a biological body and an Exobody. For development tasks, use the operational Projection “biological body ↔ IWE,” with IWE as a Subsystem of the Exobody. ≠ digital twin, ≠ Avatar | U.System | PD.FORM.131 | forming |
-| **Material Object** | Object that exists in physical space-time and that you can point to. ≠ Description (plan, schematic, or document), ≠ abstraction | U.System | PD.FORM.101 | forming |
-| **Anchor Question "Description of What?"** | First tool of formal thinking: identify the concrete Material Object behind any Description | U.Method | PD.METHOD.035 | forming |
-| **State Scale** | Measurable 0–5 axis for self-assessing a Creator's State | U.Characteristic | PD.METHOD.022 | forming |
-| **Culture Audit** | Assessment of the current State of the Six Elements of Learner Culture. It identifies gaps in the infrastructure that supports that culture | U.Method | Withdrawn on 16 December 2026. The six elements were withdrawn. Checking the Hygiene Minimum (PD.METHOD.020) provides the weekly baseline check | deprecated |
-| **Work Products as Traces of Thinking** | Material Artifacts that capture the thinking Process and make it visible and verifiable. ≠ final Product, ≠ notes | U.Work | docs 1-2 §4 | forming |
-| **Speech as a Thinking Tool** | Using speech to engage cognitive mechanisms that differ from writing: linearity, speed, and oral formulation. ≠ communication, ≠ lecture | U.Method | docs 1-2 §5 | forming |
-| **Linking Notes to SoTA** | Connecting Learning Notes to current Knowledge in the Domain. ≠ tagging, ≠ cataloging | U.Method | docs 1-2 §3 | forming |
-| **Method System** | Stable combination of Methods that forms a Personal Development Style. A gap in one Method blocks the whole System. ≠ Skill set, ≠ methodology | U.System | docs 1-2 §10 | forming |
-| **Cross-Modal Audio and Text Search** | Finding a thought in a Pack regardless of whether you capture it in audio or text. ≠ text-only search, ≠ audio-only search | U.Method | docs 1-2 §5 | forming |
-| **Transcription** | Converting a Voice Note to text so it can enter the text pipeline. ≠ decoding, ≠ translation | U.Method | docs 1-2 §5 | forming |
-| **Recovery Tracking** | Regularly recording Leisure and State data to manage recovery. ≠ self-observation, ≠ Time Accounting | U.Method | docs 1-2 §6 | forming |
-| **Work Formulation** | Turning an idea into concrete work by naming it, setting a readiness criterion, and setting a deadline (WP Gate). ≠ task assignment, ≠ Planning | U.Method | docs 1-2 §4 | forming |
-| **Focus Cycle** | Specific focused work interval with a clear beginning, middle, end, and break. ≠ slot, ≠ interval alone | U.Method | docs 1-2 §2 | forming |
-| **Draft as a Trace** | Intermediate thinking Artifact. It is ready when you can answer “Do I understand what I think?” ≠ Product, ≠ note | U.Work | docs 1-2 §4 | forming |
-| **Reading for Thinking** | Reading with pauses, capture, and connections to turn what you read into a structure of Knowledge. ≠ Reading for Information, ≠ speed reading | U.Method | docs 1-2 §3 | forming |
-| **Energy** | Creator resource that fuels two Streams: Work Products and internal information. Leisure replenishes Energy, and work consumes it. ≠ Stream, ≠ Strength, ≠ mood | U.Characteristic | docs 1-2 §6 | forming |
-| **IWE perimeter** | Boundary within which the Pilot fully controls IWE data and Processes. ≠ scope, ≠ Role | U.BoundedContext | DP.IWE.009 | formalized |
-| **BYOB** | BYOB principle for owning IWE Infrastructure: data and Processes remain portable and do not depend on one provider. ≠ rental, ≠ cloud | U.Method | DP.IWE.008 | formalized |
-| **IWE machine** | Infrastructure that carries IWE: devices, Repositories, Packs, Backups, and a development Environment. ≠ IWE (the Environment), ≠ equipment without Processes | U.System | DP.IWE.010 | formalized |
-| **Pilot security culture** | System of Practices that a Pilot uses to protect IWE data and Processes from loss and threats. ≠ paranoia, ≠ IT Audit | U.Method | DP.M.122 | formalized |
-| **Backup** | Complete, restorable copy of critical data in independent storage. ≠ synchronization, ≠ export | U.Method | DP.M.123 | formalized |
-| **Encryption** | Transforming data into a form that someone cannot read without the key. ≠ password, ≠ compression | U.Method | DP.M.124 | formalized |
-| **Double Check** | Method for verifying a Decision using two checks. ≠ duplication, ≠ rework | U.Method | docs 1-1 | forming |
-| **Life Strategy** | Development plan that covers all Roles and directions over at least five years. ≠ goal, ≠ Project plan | U.Kind | docs 1-1 | forming |
-| **Stuck at a Stage** | State in which a Creator does not advance to the next Learner Stage even when the conditions are in place. ≠ procrastination, ≠ self-sabotage | U.State | docs 1-1 | forming |
-| **Cybercharacteristics** | Six measurable Characteristics of a Cyberperson, such as Agency and intellectual development. ≠ personal qualities, ≠ KPIs | U.Characteristic | docs 1-1 | forming |
-| **Passive Leisure** | Consumption without recovery, such as scrolling or watching shows without Reflection. ≠ Active Leisure, ≠ Rest | U.Method | docs 1-1 | forming |
-| **Five Roles of the Machine** | Functional Roles of IWE: storage, processing, Planning, communication, and Amplification. ≠ tools, ≠ software functions | U.Kind | docs 1-1 | forming |
-| **State of the Art (SoTA)** | Leading edge of Knowledge and Practices in a specific field. ≠ fashion, ≠ past best practices | U.Episteme | docs 1-1 | forming |
-| **Recovery Pillar** | One of the main elements of a recovery System: sleep, movement, nutrition, or Leisure. ≠ habit, ≠ ritual | U.Kind | docs 1-1 | forming |
-| **Superobjective** | Ultimate personal aim that gives meaning to all other tasks. ≠ corporate mission, ≠ Goal | U.Episteme | PD.FORM.142 | forming |
-| **Terminal Profile** | Description of the desired State in six directions over a 5–10 year horizon. ≠ résumé, ≠ target image | U.Kind | docs 1-1 | forming |
-| **Worldview Phase** | One of five positions on the Worldview Arc: “I do not see why” / “I can change” / “I am a System” / “My Environment influences me” / “The world is a System, and I act within it.” ≠ learning stage, ≠ mood | U.State | docs 1-1 | forming |
-| **Personality Characteristic** | Measurable parameter of Personality as a System, such as Systems Awareness, Systematicity, Agency, or Personal Caliber. ≠ personality trait, ≠ Competency | U.Characteristic | docs 1-1 | forming |
-| **Defense in Depth** | System that protects against Drift using several independent mechanisms at once. ≠ plan B, ≠ fallback | U.Method | docs 1-1 | forming |
-| **Inventory** | Systematically recording elements of the Surroundings and classifying them by type of influence. ≠ list, ≠ census | U.Method | docs 1-2 §7 | forming |
-| **Context** | Conditions of interaction that determine an Environment Agent's effect. ≠ situation, ≠ circumstance | U.System | docs 1-2 §7 | forming |
-| **Microdecisions** | Small, iterative Steps instead of large leaps. ≠ tasks, ≠ goals | U.Method | docs 1-2 §8 | forming |
-| **Influence Minimization** | Managing contact boundaries with a Brake Agent to preserve the effectiveness of Methods. ≠ avoidance, ≠ Conflict | U.Method | docs 1-2 §7 | forming |
-| **Method Set** | List of Methods without regard for their relations. ≠ System, ≠ style | U.Kind | docs 1-2 §10 | forming |
-| **Negative Feedback** | Influence that weakens the effect of Methods and slows development. ≠ criticism, ≠ condemnation | U.Method | docs 1-2 §7 | forming |
-| **Positive Feedback** | Influence that strengthens the effect of Methods and accelerates development. ≠ compliment, ≠ praise | U.Method | docs 1-2 §7 | forming |
-| **Reflection** | Recognizing your State and actions through an external mirror. ≠ self-analysis, ≠ deliberation | U.Method | docs 1-2 §7 | forming |
-| **Focus Rotation** | Moving to the next Constraint after mastering the current Bottleneck Method. ≠ Multitasking, ≠ switching alone | U.Method | docs 1-2 §10 | forming |
-| **System of Influences** | Pattern of interactions that strengthens or weakens a Creator's Methods. ≠ list of people, ≠ social circle | U.System | docs 1-2 §7 | forming |
-| **SoTA** | Status of a claim relative to current knowledge, plus a criterion for revisiting it. ≠ literature review, ≠ trend | U.Episteme | docs 1-2 §8 | forming |
-| **Influence Transformation** | An agent moves from one functional type to another when the Context changes. ≠ personality change, ≠ manipulation | U.Method | docs 1-2 §7 | forming |
-| **Amplification** | Supporting regular, in-depth Practice through external influence. ≠ help, ≠ control | U.Method | docs 1-2 §7 | forming |
-| **Ontological Integrity Checklist** | Check of alignment between the Pack, Methods, and the Pilot's Practice. ≠ Audit, ≠ test | U.Method | docs 1-2 §10 | forming |
-| **Method Bottleneck** | Specific Method that limits Progress in mastering a Discipline. ≠ weakness, ≠ Skill | U.Method | docs 1-2 | forming |
-| **Semmelweis Effect** | Rejecting new data because it contradicts established beliefs. ≠ prejudice, ≠ conservatism | U.Episteme | docs 1-2 | forming |
-| **Pomodoro Technique** | Time management Method: 25 minutes of work followed by a five-minute pause. ≠ Time-blocking, ≠ timer alone | U.Method | docs 1-2 | forming |
-| **Pipeline Stages** | Sequence of Phases that turn Knowledge into a Work Product. ≠ plan, ≠ Project stages | U.Kind | docs 1-2 | forming |
-| **Delayed Recall** | Check that involves retelling material after one or two days without referring to the source. Synonym: Echo Test. ≠ summary notes, ≠ immediate retelling | U.Method | docs 1-2 | forming |
-| **Freewriting** | Writing without editing to unblock thinking. ≠ Draft, ≠ journal | U.Method | docs 1-2 | forming |
-| **IWE as a Thinking Environment** | IWE function: create conditions for high-quality thinking, including quiet, Context, and agents. ≠ tool, ≠ storage | U.System | docs 1-2 | forming |
-| **Checking Understanding through Speech** | Explain something aloud to find gaps in Understanding. ≠ memorization, ≠ monologue | U.Method | docs 1-2 | forming |
-| **Self-Righting Toy** | Metaphor for resilience: the System returns to normal after a deviation. ≠ antifragility, ≠ adaptability | U.Episteme | docs 1-2 | forming |
-| **IWE as an Environment Map** | IWE function: visualize environmental influences so the Pilot can manage them deliberately. ≠ organizer, ≠ CRM | U.System | docs 1-2 | forming |
-| **IWE as a Strategic Assistant** | IWE function: support strategic thinking through agents and Protocols. ≠ task scheduler, ≠ AI consultant | U.System | docs 1-2 | forming |
-| **IWE as a Planning System** | IWE function: combine Planning Cascades and directions into one Planning System. ≠ CRM, ≠ task manager | U.System | docs 1-2 | forming |
-| **Being Stuck as a Diagnostic Signal** | Treat a lack of Progress as a signal to find the Bottleneck, not a reason for self-criticism. ≠ laziness, ≠ burnout | U.State | docs 1-2 | forming |
-| **Context** | Environmental factors that influence the quality of thinking and decision-making. ≠ conditions alone, ≠ circumstances | U.Episteme | docs 1-2 | forming |
-| **System of Influences** | Set of external factors in the Environment that shape behavior and thinking. ≠ social pressure, ≠ Feedback | U.System | docs 1-2 | forming |
-| **Positive Feedback** | Signal from the Environment that reinforces current behavior. ≠ praise, ≠ reward | U.Method | docs 1-2 | forming |
-| **Negative Feedback** | Signal from the Environment that corrects a deviation from the norm. ≠ criticism, ≠ punishment | U.Method | docs 1-2 | forming |
-| **Amplification** | Effect of a supportive Environment that multiplies the result. ≠ motivation, ≠ acceleration | U.Method | docs 1-2 | forming |
-| **Influence Minimization** | Reducing the impact of harmful factors in the Environment. ≠ isolation, ≠ ignoring | U.Method | docs 1-2 | forming |
-| **Reflection** | Deliberately examining Experience to draw lessons. ≠ self-criticism, ≠ journaling | U.Method | docs 1-2 | forming |
-| **Inventory** | Periodic Audit of Methods, habits, and Resources. ≠ Planning, ≠ stocktaking alone | U.Method | docs 1-2 | forming |
-| **Influence Transformation** | Turning a neutral factor in the Environment into something that amplifies development. ≠ neutralization, ≠ changing the Environment | U.Method | docs 1-2 | forming |
-| **Method Set** | Personal combination of nine Self-Development Methods selected to fit a style. ≠ list of Practices, ≠ learning plan | U.Kind | docs 1-2 | forming |
-| **Focus Rotation** | Switching between development directions in sequence to prevent Imbalance. ≠ Multitasking, ≠ Planning | U.Method | docs 1-2 | forming |
-| **Drift Prevention** | Regular checks of a System to keep it aligned with the chosen style. ≠ Audit, ≠ habit | U.Method | docs 1-2 | forming |
-| **IWE Method Amplification Table** | Matrix of Methods × ways IWE amplifies them, such as agents, Templates, and rituals. ≠ methodology, ≠ tool list | U.Kind | docs 1-2 | forming |
-| **Ontological Integrity Checklist** | Checks for consistency between concepts and Methods in a Pack. ≠ code Validation, ≠ Review | U.Kind | docs 1-2 | forming |
-| **Reading for Information** | Reading for facts and navigation without deep learning. ≠ slow reading, ≠ instruction | U.Method | docs 1-2 | forming |
-| **Question Rule** | Active reading Method: stop and ask a question about what you read. ≠ note-taking, ≠ annotation | U.Method | docs 1-2 | forming |
-| **Macro-Leisure** | Recovery through extended time away from work, at least half a day. ≠ vacation, ≠ days off by default | U.Method | docs 1-2 | forming |
-| **Meso-Leisure** | Recovery through regular activities of one to three hours outside the work Context. ≠ break, ≠ hobby that feels like work | U.Method | docs 1-2 | forming |
-| **Planning and Strategizing: Two Wings of Flight** | Metaphor: Planning (tactics) and Strategizing (direction) belong together. ≠ Planning = Strategizing | U.Episteme | docs 1-2 | forming |
-| **Domain** | Area of professional or research activity. ≠ topic, ≠ specialty | U.Kind | docs 1-2 | forming |
-| **ADR** | Architecture decision that records the Context, alternatives, and consequences. ≠ checklist, ≠ vote | U.Work | docs 1-3 §3.07 | formalized |
-| **Navigator** | Agent Role that helps people navigate a complex Knowledge space. ≠ map, ≠ Planner | U.Kind | docs 1-3 §4.01 | formalized |
-| **Tailor** | Agent Role that adapts tools and Methods to the user's Context. ≠ developer, ≠ consultant | U.Kind | docs 1-3 §4.01 | formalized |
-| **Diagnostician** | Agent Role that identifies a System's State and its Bottlenecks. ≠ tester, ≠ analyst | U.Kind | docs 1-3 §4.01 | formalized |
-| **MCP** | Protocol through which an agent interacts with external tools using a standardized Interface. ≠ API, ≠ plugin | U.Method | docs 1-3 §4.02 | formalized |
-| **MCP Server** | Software Module that gives an agent access to an external resource over MCP. ≠ microservice, ≠ bot | U.Kind | docs 1-3 §4.02 | formalized |
-| **Context isolation** | Method for separating agent Contexts to prevent them from contaminating one another. ≠ sandbox, ≠ ACL | U.Method | docs 1-3 §4.04 | formalized |
-| **Context Contamination** | Unwanted transfer of Context from one task to another that distorts decisions. ≠ fatigue, ≠ Conflict | U.Episteme | docs 1-3 §4.04 | formalized |
-| **Peer-review** | Method for checking a result through an independent agent with isolated Context. ≠ self-check, ≠ vote | U.Method | docs 1-3 §4.06 | formalized |
-| **Traceability** | Ability to trace a Decision back to its premises and rationale. ≠ log, ≠ history | U.Episteme | docs 1-3 §4.06 | formalized |
-| **Autopilot** | Mode of performing habitual actions without conscious control. ≠ flow, ≠ procrastination | U.Episteme | docs 1-3 §4.07 | formalized |
-| **Exoskeleton** | External Infrastructure that extends an agent's cognitive capabilities. ≠ tool, ≠ automation | U.Episteme | docs 1-3 §4.07 | formalized |
-| **ORZ** | Operational work unit: a minimal action–result–Closing cycle. ≠ task, ≠ Process | U.Method | docs 1-3 §5.01 | formalized |
-| **Open Loop** | An ORZ starts but does not reach a result or Closing. ≠ deferred task, ≠ debt | U.Episteme | docs 1-3 §5.01 | formalized |
-| **WeekPlan** | Work Product of weekly Planning: allocates 168 hours across categories. ≠ to-do list, ≠ schedule | U.Work | docs 1-3 §5.02 | formalized |
-| **Capture** | Method for immediately recording a thought or observation without processing it. ≠ note, ≠ task | U.Work | docs 1-3 §5.04 | formalized |
-| **Distinction** | Conceptual boundary that causes irreducible confusion if crossed. ≠ fact, ≠ definition | U.Episteme | docs 1-3 §5.04 | formalized |
-| **Maintenance** | Regular Audit and Adjustment of a System. ≠ repair, ≠ one-off check | U.Method | docs 1-3 §5.07 | formalized |
-| **Multitasking** | Working on multiple tasks as if they were simultaneous, with a loss of efficiency on each. ≠ Parallelism, ≠ flexibility | U.Episteme | docs 1-3 §6.01 | formalized |
-| **Carry-over** | Work Product that a person or agent carries from a previous Session to continue working on it. ≠ Backlog, ≠ debt | U.Work | docs 1-3 §6.01 | formalized |
-| **Intermediate Result** | Artifact that records the State of an unfinished ORZ so work can resume. ≠ Draft, ≠ note | U.Work | docs 1-3 §6.02 | formalized |
-| **Multiplier** | Factor that determines how many ORZ cycles an agent can run in parallel without a loss of quality. ≠ Skill, ≠ Characteristic | U.Episteme | docs 1-3 §6.03 | formalized |
-| **Physical Time** | Irreversible resource of 168 hours per week that cannot go bankrupt. ≠ attention, ≠ Energy | U.Episteme | docs 1-3 §6.03 | formalized |
-| **Optimum** | Point of greatest efficiency under given resource Constraints. ≠ maximum, ≠ ideal | U.Episteme | docs 1-3 §6.04 | formalized |
-| **Budget Exhausted** | State in which further Time Investment in the current ORZ does not pay off. ≠ fatigue, ≠ deadline | U.Episteme | docs 1-3 §6.05 | formalized |
-| **Below-Threshold State** | Mode in which the quality of an agent's decisions drops to a critical level. ≠ illness, ≠ laziness | U.Episteme | docs 1-3 §6.05 | formalized |
-| **Parallelism** | Running several ORZ cycles at once while preserving quality by keeping their Contexts separate. ≠ Multitasking | U.Episteme | docs 1-3 §6.06 | formalized |
-| **Context Switching** | Cost of moving between different task Contexts. ≠ break, ≠ change of activity alone | U.Episteme | docs 1-3 §6.06 | formalized |
-| **Anti-pattern** | Common solution that seems right but produces predictable Problems. ≠ error, ≠ exception | U.Episteme | docs 1-3 §6.07 | formalized |
-| **Cognitive Crash** | Sudden drop in Thinking Quality due to overload or depleted Resources. ≠ error, ≠ malfunction | U.Episteme | docs 1-3 §6.07 | formalized |
-| **Strict ORZ** | Operational work unit with fixed timing and strict boundaries that does not allow interruption. ≠ ordinary ORZ | U.Method | docs 1-3 §6.07 | formalized |
-| **M5 — Creation** | Fifth nature of IWE: a mode for generating new Knowledge and Products. ≠ management, ≠ learning | U.Kind | docs 1-3 §7.01 | formalized |
-| **M2 — Management** | Second nature of IWE: a mode for coordination, Planning, and control. ≠ Creation, ≠ execution | U.Kind | docs 1-3 §7.01 | formalized |
-| **M2-to-M5 Transition** | Shifting focus from administration to creating value. ≠ growth, ≠ evolution | U.Episteme | docs 1-3 §7.01 | formalized |
-| **Protocol** | Formalized sequence of Steps that produces a reproducible result. ≠ instruction, ≠ checklist | U.Method | docs 1-3 §7.02 | formalized |
-| **Protocol Testing** | Method for checking that a Protocol works on real data before adoption. ≠ debugging, ≠ Review | U.Method | docs 1-3 §7.02 | formalized |
-| **MCP Design** | Designing the Interface through which an agent interacts with external tools over MCP. ≠ API design | U.Method | docs 1-3 §7.03 | formalized |
-| **Call Parameters** | Arguments that a caller passes to an MCP Server to specify the request. ≠ Configuration, ≠ header | U.Episteme | docs 1-3 §7.03 | formalized |
-| **Error Handling** | Responding to failures in an agent ecosystem without losing Context or integrity. ≠ ignoring failures | U.Method | docs 1-3 §7.03 | formalized |
-| **Audit** | Systematic check that the actual State matches the declared State. ≠ control, ≠ Review | U.Method | docs 1-3 §7.05 | formalized |
-| **Drift Control** | Method for early detection of deviations from a System's target State. ≠ Monitoring, ≠ alert | U.Method | docs 1-3 §7.05 | formalized |
-| **IWE Evolution** | Gradual development of a Creator's Infrastructure through controlled Changes. ≠ revolution | U.Episteme | docs 1-3 §7.07 | formalized |
-| **Invariant** | Condition that remains true through any Change to the System. ≠ rule, ≠ Constraint | U.Episteme | docs 1-3 §7.07 | formalized |
-| **Change** | Deliberate transformation of a System element that preserves Invariants. ≠ variability | U.Episteme | docs 1-3 §7.07 | formalized |
-| **RouteGuide** | Navigation structure that defines a Development Trajectory through Stages. ≠ map, ≠ plan | U.Kind | docs 1-3 §9.01 | formalized |
-| **Stage** | Classification unit for a level of preparation in a development System. ≠ Assessment, ≠ certificate | U.Kind | docs 1-3 §9.01 | formalized |
-| **FSM** | Finite-state machine: model of agent behavior in terms of discrete States and Transitions. ≠ diagram | U.Kind | docs 1-3 §9.02 | formalized |
-| **Transition** | Change in an agent's State when the conditions for a Transition in the FSM hold. ≠ event, ≠ action | U.Episteme | docs 1-3 §9.02 | formalized |
-| **Vertex** | Node in an Epistemic Graph that represents a concept or statement. ≠ thesis, ≠ fact | U.Kind | docs 1-3 §9.03 | formalized |
-| **Edge** | Link between Vertices of an Epistemic Graph that records a dependency. ≠ reference | U.Episteme | docs 1-3 §9.03 | formalized |
-| **Decision** | Artifact that records a choice among alternatives and its rationale. ≠ answer, ≠ conclusion | U.Work | docs 1-3 §9.04 | formalized |
-| **Contribution Economy** | Approach that assesses an agent's contribution based on measurable results rather than time spent. ≠ timesheet | U.Episteme | docs 1-3 §9.05 | formalized |
+| **Four forms of text** | Classification of text stages: note → draft → seed → post. Each form has its own completion criterion and does not require the quality of the previous form. ≠ list of document types, ≠ mastery levels | U.Kind | docs 1-2 §4 | forming |
+| **Time-blocking** | Planning method that assigns tasks to fixed blocks of time on a calendar. ≠ to-do list, ≠ default schedule | U.Method | docs 1-2 §2 | forming |
+| **Automatic Time Accounting** | Tracking time with tools such as WakaTime without manual entry to obtain objective activity data. ≠ manual timesheet, ≠ screen tracking | U.Method | docs 1-2 §2 | forming |
+| **Mirror agent** | Environment agent that reflects the pilot's state without judging it and helps the pilot notice drift. ≠ critic, ≠ mentor | U.RoleAssignment | docs 1-2 §7 | forming |
+| **Dampening agent** | Environment agent that reduces the intensity or frequency of contact and calls for active management of boundaries. ≠ enemy, ≠ toxic person | U.RoleAssignment | docs 1-2 §7 | forming |
+| **Amplifying agent** | Environment agent that supports regular, in-depth practice through questions and feedback. ≠ mentor, ≠ controller | U.RoleAssignment | docs 1-2 §7 | forming |
+| **Buffer** | Time reserve in a plan, typically 20%, that keeps unexpected events from derailing it. ≠ spare day, ≠ reserve tasks | U.WorkPlan | docs 1-2 §9 | forming |
+| **Visible thinking** | Turning thinking into tangible artifacts, such as notes and drafts, that others can check and share. ≠ thinking in your head, ≠ publication | U.Episteme | docs 1-2 §4 | forming |
+| **Voice note** | Recording a thought when it occurs, so you can transcribe it later and add it to the pipeline. ≠ generic voice recording, ≠ podcast | U.Work | docs 1-2 §5 | forming |
+| **Readiness for methods** | Minimum set of practices (the six elements of learner culture) for mastering any method. ≠ preparation, ≠ prerequisite | U.Method | Withdrawn on 16 December 2026 along with the six elements. See “learner culture” / “readiness for complexity,” PD.FORM.147 | deprecated |
+| **Leisure log** | Artifact in a pack that records the type and duration of leisure, enjoyment, and state. ≠ journal, ≠ report | U.Work | docs 1-2 §6 | forming |
+| **Increments** | Small refinements to a strategy or method that result from an iteration. ≠ change, ≠ improvement | U.Kind | docs 1-2 §8 | forming |
+| **Iterations** | Repeatable cycles of working on a strategy or method and checking the result. ≠ attempt, ≠ repetition | U.Method | docs 1-2 §8 | forming |
+| **Iterations and increments** | Principle of development through small, repeatable steps that form a pipeline for sustainable growth. ≠ Planning, ≠ phased execution | U.Method | docs 1-2 §1 | forming |
+| **Adjustment** | Adapting a plan based on the difference between planned and actual results. ≠ failure, ≠ retreat | U.Method | docs 1-2 §9 | forming |
+| **Feynman criterion** | Rule: if you cannot explain a concept in plain language, you have memorized it rather than understood it. ≠ knowledge test, ≠ simplification | U.Method | docs 1-2 §5 | forming |
+| **Monthly audit** | Monthly check of the system of methods to prevent drift. ≠ crisis review, ≠ self-assessment | U.Method | docs 1-2 §10 | forming |
+| **Micro-leisure** | Brief recovery of 5–15 minutes during the day to sustain the work rhythm. ≠ break, ≠ distraction | U.Method | docs 1-2 §6 | forming |
+| **Microdecisions aloud** | Saying a microdecision aloud (“I will do X”) to reduce resistance and start acting. ≠ self-motivation, ≠ affirmation | U.Method | docs 1-2 §5 | forming |
+| **Minimal system** | Basic set of methods for the current development stage that guards against premature complexity. ≠ basic skill set, ≠ starter pack | U.System | docs 1-2 §10 | forming |
+| **Thinking aloud** | Using speech to clarify your thoughts without filtering them for an audience. ≠ discussion, ≠ monologue | U.Method | docs 1-2 §5 | forming |
+| **Dissatisfactions** | Signals of gaps between current and desired states that provide energy to act. ≠ shortcoming, ≠ problem | U.Episteme | docs 1-2 §8 | forming |
+| **Discussion** | Spoken communication aimed at reaching agreement and adapted to the audience. ≠ thinking aloud, ≠ debate | U.Method | docs 1-2 §5 | forming |
+| **Voicing a decision** | Saying a microdecision aloud before recording it to check for resistance and make it clearer. ≠ declaration, ≠ promise | U.Method | docs 1-2 §5 | forming |
+| **Environment** | Agents, conditions, and tools that influence the creator through patterns of interaction. ≠ social circle, ≠ setting | U.System | docs 1-2 §7 | forming |
+| **Rest** | Passive state without exertion or deliberate activity. ≠ leisure, ≠ sleep | U.Method | docs 1-2 §6 | forming |
+| **Microdecision pipeline** | Sequence of steps: input (decision) → process (action) → output (capture) → feedback (check). ≠ process, ≠ algorithm | U.Method | docs 1-2 §1 | forming |
+| **Interaction reframing** | Changing how you interact with a dampening agent by shifting topics, limiting contact time, or changing the format. ≠ conflict, ≠ adaptation | U.Method | docs 1-2 §7 | forming |
+| **Context switching** | Moving between roles or activities. It carries a cognitive cost, which a ritual helps manage. ≠ multitasking, ≠ break | U.Characteristic | docs 1-2 §2 | forming |
+| **Writing as capture** | Recording a thought you have already formed. In Thinking in Writing, the thought takes shape as you write. ≠ draft, ≠ Thinking in Writing | U.Method | docs 1-2 §4 | forming |
+| **Plan** | Strategy broken down into concrete steps: what to do and when. ≠ strategy, ≠ wish list | U.WorkPlan | docs 1-2 §8 | forming |
+| **Plan versus actual** | Method for comparing a planned result with the actual result to make adjustments. ≠ reporting, ≠ self-assessment | U.Method | docs 1-2 §9 | forming |
+| **Time flow** | Directing time through protected slots and a time budget instead of spending it reactively. ≠ time management, ≠ calendar | U.Flow | docs 1-2 §8 | forming |
+| **Recovery protocol** | Procedure you prepare in advance for when your state falls below the working threshold. ≠ intuition, ≠ improvisation | U.Method | docs 1-2 §6 | forming |
+| **Grounding** | Skill of connecting any abstract description to a specific physical situation. Key question: “What does this look like in the physical world?” ≠ abstract systems thinking, ≠ analogy | U.Method | PD.FORM.101 | forming |
+| **Cyberhuman** | Agent that consists of a biological body and an exobody. For development tasks, the operational view is “biological body ↔ IWE,” with IWE as a subsystem of the exobody. Synonym: cyberpersonality. ≠ digital twin, ≠ avatar | U.System | PD.FORM.131 | forming |
+| **Material object** | Object that exists in physical spacetime and that you can point to. ≠ description (plan, schematic, or document), ≠ abstraction | U.System | PD.FORM.101 | forming |
+| **Anchor Question "Description of What?"** | First tool of formal thinking: identify the specific material object behind any description | U.Method | PD.METHOD.035 | forming |
+| **State scale** | Measurable 0–5 axis for creators to assess their own state | U.Characteristic | PD.METHOD.022 | forming |
+| **Culture audit** | Assessment of the current state of the six elements of learner culture, used to detect gaps in cultural infrastructure | U.Method | Withdrawn on 16 December 2026 along with the six elements. Use Checking the Hygiene Minimum (PD.METHOD.020) for the weekly baseline check | deprecated |
+| **Work products as traces of thinking** | Tangible artifacts that capture the thinking process and make it visible and verifiable. ≠ final product, ≠ notes | U.Work | docs 1-2 §4 | forming |
+| **Speech as a thinking tool** | Using speech to activate cognitive mechanisms that differ from those of writing: linearity, speed, and oral formulation. ≠ communication, ≠ lecture | U.Method | docs 1-2 §5 | forming |
+| **Linking notes to SoTA** | Connecting educational notes to the current state of knowledge in the domain. ≠ tagging, ≠ cataloging | U.Method | docs 1-2 §3 | forming |
+| **System of methods** | Stable combination of methods that forms a personal self-development style. A gap in one method can block the whole system. ≠ skill set, ≠ methodology | U.System | docs 1-2 §10 | forming |
+| **Search across audio and text** | Capability to find a thought in a pack regardless of whether it was captured in speech or text. ≠ text-only search, ≠ audio-only search | U.Method | docs 1-2 §5 | forming |
+| **Transcription** | Converting a voice note to text for use in the text pipeline. ≠ deciphering, ≠ translation | U.Method | docs 1-2 §5 | forming |
+| **Recovery tracking** | Regularly recording leisure and state data to manage recovery. ≠ self-observation, ≠ time tracking | U.Method | docs 1-2 §6 | forming |
+| **Work formulation** | Turning an idea into a specific instance of work with a name, completion criterion, and deadline (WP Gate). ≠ task setting, ≠ Planning | U.Method | docs 1-2 §4 | forming |
+| **Focus cycle** | Interval of focused work with a clear start, middle, end, and break. ≠ slot, ≠ interval alone | U.Method | docs 1-2 §2 | forming |
+| **Draft as a trace** | Intermediate thinking artifact. Its completion criterion is “Do I understand what I think?” ≠ product, ≠ note | U.Work | docs 1-2 §4 | forming |
+| **Reading for thinking** | Reading with pauses, capture, and connections to turn what you read into structured knowledge. ≠ reading for information, ≠ speed reading | U.Method | docs 1-2 §3 | forming |
+| **Energy** | Creator resource that fuels two streams: work products and internal information. Leisure replenishes it, and work uses it. ≠ stream, ≠ strength, ≠ mood | U.Characteristic | docs 1-2 §6 | forming |
+| **IWE perimeter** | Boundary within which the pilot has full control of IWE data and processes. ≠ scope, ≠ role | U.BoundedContext | DP.IWE.009 | formalized |
+| **BYOB** | Principle of owning IWE infrastructure: data and processes are portable and do not depend on one provider. ≠ rental, ≠ cloud | U.Method | DP.IWE.008 | formalized |
+| **IWE machine** | Infrastructure that supports IWE: devices, repositories, packs, backups, and the development environment. ≠ IWE (the environment), ≠ equipment without processes | U.System | DP.IWE.010 | formalized |
+| **Security culture** | System of practices the pilot uses to protect IWE data and processes from losses and threats. ≠ paranoia, ≠ IT audit | U.Method | DP.M.122 | formalized |
+| **Backup** | Complete copy of critical data in independent storage that you can restore. ≠ synchronization, ≠ export | U.Method | DP.M.123 | formalized |
+| **Encryption** | Transforming data into a form you cannot read without a key. ≠ password, ≠ compression | U.Method | DP.M.124 | formalized |
+| **Double check** | Method for verifying a decision through two checks. ≠ duplication, ≠ rework | U.Method | docs 1-1 | forming |
+| **Life strategy** | Development plan for at least five years that accounts for all roles and directions. ≠ goal, ≠ project plan | U.Kind | docs 1-1 | forming |
+| **Stuck at a stage** | State in which a creator does not move to the next learner stage even though the conditions are in place. ≠ procrastination, ≠ self-sabotage | U.State | docs 1-1 | forming |
+| **Cybercharacteristics** | Set of six measurable characteristics of a cyberpersonality, including agency and intellectual development. ≠ personal qualities, ≠ KPIs | U.Characteristic | docs 1-1 | forming |
+| **Passive leisure** | Consumption without recovery, such as scrolling or watching shows without reflection. ≠ active leisure, ≠ rest | U.Method | docs 1-1 | forming |
+| **Five roles of the Machine** | Functional roles of IWE: storage, processing, Planning, communication, and amplification. ≠ tools, ≠ software features | U.Kind | docs 1-1 | forming |
+| **State of the art (SoTA)** | Frontier of knowledge and practice in a domain. ≠ fashion, ≠ past best practices | U.Episteme | docs 1-1 | forming |
+| **Recovery pillar** | Key element of a recovery system: sleep, movement, nutrition, or leisure. ≠ habit, ≠ ritual | U.Kind | docs 1-1 | forming |
+| **Supertask** | Ultimate personal goal that gives all other tasks meaning. ≠ corporate mission, ≠ goal | U.Episteme | PD.FORM.142 | forming |
+| **Terminal profile** | Description of a desired state in six development directions across a 5–10-year horizon. ≠ résumé, ≠ target image | U.Kind | docs 1-1 | forming |
+| **Worldview phase** | One of five positions on the worldview arc: “I do not see why” / “I can change” / “I am a system” / “My environment influences me” / “The world is a system, and I act within it.” ≠ learning stage, ≠ mood | U.State | docs 1-1 | forming |
+| **Personal characteristic** | Measurable attribute of personality as a system: systems awareness, systematicity, agency, or caliber. ≠ character trait, ≠ competency | U.Characteristic | docs 1-1 | forming |
+| **Defense in depth** | System that uses several independent mechanisms at once to prevent drift. ≠ plan B, ≠ fallback | U.Method | docs 1-1 | forming |
+| **Inventory** | Systematic accounting of elements in the environment by type of influence. ≠ list, ≠ census | U.Method | docs 1-2 §7 | forming |
+| **Context** | Conditions of an interaction that determine the effect of an environment agent. ≠ situation, ≠ circumstance | U.System | docs 1-2 §7 | forming |
+| **Microdecisions** | Small iterative steps instead of a large leap. ≠ task, ≠ goal | U.Method | docs 1-2 §8 | forming |
+| **Influence minimization** | Managing the boundaries of contact with a dampening agent to preserve the effectiveness of methods. ≠ avoidance, ≠ conflict | U.Method | docs 1-2 §7 | forming |
+| **Set of methods** | List of methods that does not account for the relationships between them. ≠ system, ≠ style | U.Kind | docs 1-2 §10 | forming |
+| **Negative feedback** | Influence that weakens the effect of methods and slows development. ≠ criticism, ≠ condemnation | U.Method | docs 1-2 §7 | forming |
+| **Positive feedback** | Influence that strengthens the effect of methods and accelerates development. ≠ compliment, ≠ praise | U.Method | docs 1-2 §7 | forming |
+| **Reflection** | Becoming aware of your state and actions by seeing them reflected back from outside. ≠ introspection, ≠ contemplation | U.Method | docs 1-2 §7 | forming |
+| **Focus rotation** | Switching to the next bottleneck method once you master the current one. ≠ multitasking, ≠ switching alone | U.Method | docs 1-2 §10 | forming |
+| **System of influences** | Pattern of interactions that strengthens or weakens a creator's methods. ≠ list of people, ≠ social circle | U.System | docs 1-2 §7 | forming |
+| **SoTA** | A claim's current standing and the criterion for revisiting it. ≠ literature review, ≠ fashionable trend | U.Episteme | docs 1-2 §8 | forming |
+| **Influence transformation** | Change in an agent's functional type when the context changes. ≠ personality change, ≠ manipulation | U.Method | docs 1-2 §7 | forming |
+| **Amplification** | External influence that supports the regularity and depth of practice. ≠ help, ≠ control | U.Method | docs 1-2 §7 | forming |
+| **Ontological integrity checklist** | Check for alignment between the pack, the methods, and the pilot's practice. ≠ audit, ≠ test | U.Method | docs 1-2 §10 | forming |
+| **Method bottleneck** | Specific method that limits progress in mastering a discipline. ≠ weakness, ≠ skill | U.Method | docs 1-2 | forming |
+| **Semmelweis effect** | Rejection of new evidence because it contradicts established beliefs. ≠ prejudice, ≠ conservatism | U.Episteme | docs 1-2 | forming |
+| **Pomodoro Technique** | Time management method: 25 minutes of work followed by a 5-minute pause. ≠ time-blocking, ≠ timer alone | U.Method | docs 1-2 | forming |
+| **Pipeline stages** | Sequence of phases that turn knowledge into a work product. ≠ plan, ≠ project stages | U.Kind | docs 1-2 | forming |
+| **Delayed recall** | Check in which you reproduce material after one or two days without referring to the source. Synonym: echo test. ≠ summary notes, ≠ immediate retelling | U.Method | docs 1-2 | forming |
+| **Freewriting** | Writing without editing to get past a block in thinking. ≠ draft, ≠ journal | U.Method | docs 1-2 | forming |
+| **IWE as a thinking environment** | IWE function: creating conditions for good thinking, including quiet, context, and agents. ≠ tool, ≠ repository | U.System | docs 1-2 | forming |
+| **Checking understanding through speech** | Method: explain an idea aloud to uncover gaps in understanding. ≠ memorization, ≠ monologue | U.Method | docs 1-2 | forming |
+| **Self-righting toy** | Metaphor for resilience: the system returns to normal after a deviation. ≠ antifragility, ≠ adaptability | U.Episteme | docs 1-2 | forming |
+| **IWE as an Environment Map** | IWE function: visualize environmental influences so you can manage them deliberately. ≠ organizer, ≠ CRM | U.System | docs 1-2 | forming |
+| **IWE and the strategy assistant** | IWE function: support strategic thinking through agents and protocols. ≠ task planner, ≠ AI consultant | U.System | docs 1-2 | forming |
+| **IWE as a planning system** | IWE function: bring planning cascades and directions together in one planning system. ≠ CRM, ≠ task manager | U.System | docs 1-2 | forming |
+| **Being stuck as a diagnostic signal** | Treat lack of progress as a signal to look for a bottleneck, not a reason for self-criticism. ≠ laziness, ≠ burnout | U.State | docs 1-2 | forming |
+| **Context** | Environmental factors that influence the quality of thinking and decisions. ≠ conditions, ≠ circumstances | U.Episteme | docs 1-2 | forming |
+| **System of influences** | External environmental factors that shape behavior and thinking. ≠ social pressure, ≠ feedback | U.System | docs 1-2 | forming |
+| **Positive feedback** | Signal from the environment that reinforces current behavior. ≠ praise, ≠ reward | U.Method | docs 1-2 | forming |
+| **Negative feedback** | Signal from the environment that corrects a deviation from the norm. ≠ criticism, ≠ punishment | U.Method | docs 1-2 | forming |
+| **Amplification** | A favorable environment multiplies the result. ≠ motivation, ≠ acceleration | U.Method | docs 1-2 | forming |
+| **Influence minimization** | Reducing the effect of harmful environmental factors. ≠ isolation, ≠ ignoring | U.Method | docs 1-2 | forming |
+| **Reflection** | Deliberately examining experience to draw lessons. ≠ self-criticism, ≠ journal | U.Method | docs 1-2 | forming |
+| **Inventory** | Periodic audit of methods, habits, and resources. ≠ Planning, ≠ revision | U.Method | docs 1-2 | forming |
+| **Influence transformation** | Turning a neutral environmental factor into one that amplifies development. ≠ neutralization, ≠ environmental change | U.Method | docs 1-2 | forming |
+| **Set of methods** | Personal combination of nine self-development methods chosen to fit a style. ≠ list of practices, ≠ learning plan | U.Kind | docs 1-2 | forming |
+| **Focus rotation** | Switching between development directions in sequence to prevent imbalance. ≠ multitasking, ≠ Planning | U.Method | docs 1-2 | forming |
+| **Drift prevention** | Checking the system regularly to keep it aligned with the chosen style. ≠ audit, ≠ habit | U.Method | docs 1-2 | forming |
+| **IWE method amplification table** | Matrix of each method and how IWE amplifies it through agents, templates, or rituals. ≠ methodology, ≠ tool list | U.Kind | docs 1-2 | forming |
+| **Ontological integrity checklist** | List of checks to verify that concepts and methods are consistent within a pack. ≠ code validation, ≠ review | U.Kind | docs 1-2 | forming |
+| **Informational reading** | Reading for facts and navigation without deep assimilation. ≠ slow reading, ≠ learning | U.Method | docs 1-2 | forming |
+| **Question rule** | Active reading method: stop and ask a question about what you read. ≠ taking summary notes, ≠ annotating | U.Method | docs 1-2 | forming |
+| **Macro-leisure** | Recovery through extended periods away from work, lasting at least half a day. ≠ vacation, ≠ default weekend | U.Method | docs 1-2 | forming |
+| **Meso-leisure** | Recovery through regular activities outside the work context that last one to three hours. ≠ break, ≠ treating a hobby as work | U.Method | docs 1-2 | forming |
+| **Planning and Strategizing: two wings of flight** | Metaphor: Planning provides tactics and Strategizing provides direction. They are inseparable, not identical | U.Episteme | docs 1-2 | forming |
+| **Domain** | Subject area of professional or research activity. ≠ topic, ≠ specialty | U.Kind | docs 1-2 | forming |
+| **ADR** | Architectural decision recorded with its context, alternatives, and consequences. ≠ checklist, ≠ vote | U.Work | docs 1-3 §3.07 | formalized |
+| **Navigator** | Agent role that helps users navigate a complex knowledge space. ≠ map, ≠ planner | U.Kind | docs 1-3 §4.01 | formalized |
+| **Tailor** | Agent role that adapts tools and methods to the user's context. ≠ developer, ≠ consultant | U.Kind | docs 1-3 §4.01 | formalized |
+| **Diagnostician** | Agent role that identifies a system's state and bottlenecks. ≠ tester, ≠ analyst | U.Kind | docs 1-3 §4.01 | formalized |
+| **MCP** | Protocol that lets an agent interact with external tools through a standardized interface. ≠ API, ≠ plugin | U.Method | docs 1-3 §4.02 | formalized |
+| **MCP server** | Software module that gives an agent access to an external resource through MCP. ≠ microservice, ≠ bot | U.Kind | docs 1-3 §4.02 | formalized |
+| **Context isolation** | Method that separates agents' contexts to prevent cross-contamination. ≠ sandbox, ≠ ACL | U.Method | docs 1-3 §4.04 | formalized |
+| **Context contamination** | Unwanted transfer of context from one task to another that distorts decisions. ≠ fatigue, ≠ conflict | U.Episteme | docs 1-3 §4.04 | formalized |
+| **Peer review** | Checking a result through an independent agent with an isolated context. ≠ self-check, ≠ vote | U.Method | docs 1-3 §4.06 | formalized |
+| **Traceability** | Capability to trace a decision back to its premises and rationale. ≠ log, ≠ history | U.Episteme | docs 1-3 §4.06 | formalized |
+| **Autopilot** | Performing habitual actions without deliberate control. ≠ flow, ≠ procrastination | U.Episteme | docs 1-3 §4.07 | formalized |
+| **Exoskeleton** | External infrastructure that extends an agent's cognitive capabilities. ≠ tool, ≠ automation | U.Episteme | docs 1-3 §4.07 | formalized |
+| **ORZ** | Operational work unit: the smallest action–result–closing cycle. ≠ task, ≠ process | U.Method | docs 1-3 §5.01 | formalized |
+| **Open loop** | An ORZ cycle has started but has not reached a result or closed. ≠ deferred task, ≠ debt | U.Episteme | docs 1-3 §5.01 | formalized |
+| **WeekPlan** | Work product of planning the week: allocation of 168 hours across categories. ≠ to-do list, ≠ schedule | U.Work | docs 1-3 §5.02 | formalized |
+| **Capture** | Method for recording a thought or observation immediately without processing it. ≠ note, ≠ task | U.Work | docs 1-3 §5.04 | formalized |
+| **Distinction** | Conceptual boundary. Crossing it creates confusion that cannot be resolved. ≠ fact, ≠ definition | U.Episteme | docs 1-3 §5.04 | formalized |
+| **Maintenance** | Regular audit and adjustment of a system. ≠ repair, ≠ one-off check | U.Method | docs 1-3 §5.07 | formalized |
+| **Multitasking** | Doing several tasks as if at the same time, with a loss of efficiency on each. ≠ parallelism, ≠ flexibility | U.Episteme | docs 1-3 §6.01 | formalized |
+| **Carry-over** | Work product carried forward from a previous session so work can continue. ≠ backlog, ≠ debt | U.Work | docs 1-3 §6.01 | formalized |
+| **Intermediate result** | Artifact that records the state of an unfinished ORZ cycle so work can resume. ≠ draft, ≠ note | U.Work | docs 1-3 §6.02 | formalized |
+| **Multiplier** | Factor that determines how many parallel ORZ cycles an agent can run without losing quality. ≠ skill, ≠ characteristic | U.Episteme | docs 1-3 §6.03 | formalized |
+| **Physical time** | Irreversible resource of 168 hours per week that is not subject to bankruptcy. ≠ attention, ≠ energy | U.Episteme | docs 1-3 §6.03 | formalized |
+| **Optimum** | Point of greatest efficiency under given resource constraints. ≠ maximum, ≠ ideal | U.Episteme | docs 1-3 §6.04 | formalized |
+| **Budget exhausted** | State in which investing more time in the current ORZ cycle is inefficient. ≠ fatigue, ≠ deadline | U.Episteme | docs 1-3 §6.05 | formalized |
+| **Below-threshold state** | Mode in which an agent's decision quality drops to a critical level. ≠ illness, ≠ laziness | U.Episteme | docs 1-3 §6.05 | formalized |
+| **Parallelism** | Running several ORZ cycles at once without losing quality by keeping their contexts separate. ≠ multitasking | U.Episteme | docs 1-3 §6.06 | formalized |
+| **Context-switching cost** | Cost of moving between different task contexts. ≠ break, ≠ change of activity | U.Episteme | docs 1-3 §6.06 | formalized |
+| **Anti-pattern** | Common solution that looks right but causes predictable problems. ≠ error, ≠ exception | U.Episteme | docs 1-3 §6.07 | formalized |
+| **Cognitive crash** | Sharp drop in thinking quality due to overload or resource depletion. ≠ error, ≠ malfunction | U.Episteme | docs 1-3 §6.07 | formalized |
+| **Strict ORZ** | Operational work unit with fixed timing and firm boundaries that does not allow interruptions. ≠ ordinary ORZ | U.Method | docs 1-3 §6.07 | formalized |
+| **M5 — Creation** | Fifth nature of IWE: a mode for generating new knowledge and products. ≠ management, ≠ learning | U.Kind | docs 1-3 §7.01 | formalized |
+| **M2 — Management** | Second nature of IWE: a mode for coordination, Planning, and control. ≠ creation, ≠ execution | U.Kind | docs 1-3 §7.01 | formalized |
+| **Transition from M2 to M5** | Shift in focus from administration to creating value. ≠ growth, ≠ evolution | U.Episteme | docs 1-3 §7.01 | formalized |
+| **Protocol** | Formalized sequence of steps that produces a reproducible result. ≠ instruction, ≠ checklist | U.Method | docs 1-3 §7.02 | formalized |
+| **Protocol testing** | Checking that a protocol works on real data before adoption. ≠ debugging, ≠ review | U.Method | docs 1-3 §7.02 | formalized |
+| **MCP design** | Designing the interface an agent uses to interact with external tools through MCP. ≠ API design | U.Method | docs 1-3 §7.03 | formalized |
+| **Call parameters** | Arguments passed to an MCP server to specify the request. ≠ configuration, ≠ header | U.Episteme | docs 1-3 §7.03 | formalized |
+| **Error handling** | Responding to failures in an agent ecosystem without losing context or integrity. ≠ ignoring errors | U.Method | docs 1-3 §7.03 | formalized |
+| **Audit** | Systematic check that the actual state matches the declared state. ≠ control, ≠ review | U.Method | docs 1-3 §7.05 | formalized |
+| **Drift control** | Method for detecting early deviations from the desired system state. ≠ monitoring, ≠ alarm | U.Method | docs 1-3 §7.05 | formalized |
+| **IWE evolution** | Gradual development of the creator's infrastructure through controlled changes. ≠ revolution | U.Episteme | docs 1-3 §7.07 | formalized |
+| **Invariant** | Condition that holds through every change to the system. ≠ rule, ≠ constraint | U.Episteme | docs 1-3 §7.07 | formalized |
+| **Change** | Deliberate transformation of a system element that preserves invariants. ≠ variability | U.Episteme | docs 1-3 §7.07 | formalized |
+| **RouteGuide** | Navigation structure that defines a development trajectory through stages. ≠ map, ≠ plan | U.Kind | docs 1-3 §9.01 | formalized |
+| **Stage** | Classification unit for a level of preparation in a development system. ≠ assessment, ≠ certificate | U.Kind | docs 1-3 §9.01 | formalized |
+| **FSM** | Finite-state machine: model of agent behavior in terms of discrete states and transitions. ≠ diagram | U.Kind | docs 1-3 §9.02 | formalized |
+| **Transition** | Change in an agent's state when the FSM's transition conditions hold. ≠ event, ≠ action | U.Episteme | docs 1-3 §9.02 | formalized |
+| **Vertex** | Node in an epistemic graph that represents a concept or claim. ≠ thesis, ≠ fact | U.Episteme | docs 1-3 §9.03 | formalized |
+| **Edge** | Connection between vertices in an epistemic graph that records a dependency. ≠ reference | U.Episteme | docs 1-3 §9.03 | formalized |
+| **Decision** | Artifact that records the choice among alternatives and its rationale. ≠ answer, ≠ conclusion | U.Work | docs 1-3 §9.04 | formalized |
+| **Contribution economy** | Approach that assesses an agent's contribution by measurable results, not time spent. ≠ timesheet | U.Episteme | docs 1-3 §9.05 | formalized |
 | **Proof-of-Impact** | Artifact that records an agent's measurable contribution to a result. ≠ report, ≠ metric | U.Work | docs 1-3 §9.05 | formalized |
-| **Vesting** | Period for verifying a contribution before recognizing the result and awarding “shares” in the System. ≠ probation period | U.Episteme | docs 1-3 §9.05 | formalized |
-| **Fan-out** | Method for sending a request to several agents in parallel to collect alternative solutions. ≠ broadcast | U.Method | docs 1-3 §9.06 | formalized |
-| **LLM Proxy** | Intermediate agent that routes requests between a user and a language model. ≠ gateway | U.Kind | docs 1-3 §9.06 | formalized |
+| **Vesting** | Period for verifying a contribution before recognizing the result and awarding “shares” in the system. ≠ probation period | U.Episteme | docs 1-3 §9.05 | formalized |
+| **Fan-out** | Sending a request to several agents in parallel to collect alternative solutions. ≠ broadcast | U.Method | docs 1-3 §9.06 | formalized |
+| **LLM Proxy** | Intermediary agent that routes requests between a user and a language model. ≠ gateway | U.Kind | docs 1-3 §9.06 | formalized |
 | **Routing** | Method for directing a request to the most suitable agent or tool in the ecosystem. ≠ load balancing | U.Method | docs 1-3 §9.06 | formalized |
-| **Conceptual Boundary** | Line that thinking draws between two concepts, rather than a boundary that exists in nature. Crossing it causes irreducible confusion. ≠ System Boundary, ≠ Interface | U.Boundary | docs 1-4 §1.02 | formalized |
-| **Discipline** | Body of Knowledge about how to act in a field: principles, theory, and foundations. ≠ Method, ≠ instruction | U.Episteme | docs 1-4 §1.07 | formalized |
-| **Tool** | Artifact that extends an agent's capability, such as a Template, Script, checklist, or program. ≠ Method, ≠ Discipline | U.Method | docs 1-4 §1.07 | formalized |
-| **Systems Approach 1.0** | Classical paradigm: a System is a physical-world object that exists independently of an observer. ≠ Model, ≠ Description | U.Episteme | docs 1-4 §2.01 | formalized |
-| **Systems Approach 2.0** | Stakeholder-centered paradigm: a Stakeholder's interest defines the System. ≠ Model, ≠ Description | U.Episteme | docs 1-4 §2.02 | formalized |
-| **Systems Approach 3.0** | Scale-independent, non-anthropomorphic paradigm: principles apply across scales, and Systems do not resemble people. ≠ objectivity, ≠ scientific rigor | U.Episteme | docs 1-4 §2.03 | formalized |
-| **Integrity** | Property of a System that makes it more than the sum of its parts. Removing or changing a part changes the whole in unpredictable ways. ≠ completeness, ≠ completion | U.Characteristic | docs 1-4 §2.01 | formalized |
-| **Nesting** | Hierarchical organization in which every System is both a Supersystem for its parts and a Subsystem of a larger System. ≠ hierarchy alone, ≠ structure | U.Boundary | docs 1-4 §2.01 | formalized |
-| **Personal Development Environment** | Creation System around a Creator: space, tools, rituals, and relationships that together support growth. ≠ Surroundings, ≠ Infrastructure | U.System | docs 1-4 §9.04 | formalized |
-| **Self-Development** | Changing the structure of the Self as a System by transforming Personality, Mastery, or Environment rather than accumulating elements. ≠ self-education, ≠ Skill building | U.Process | docs 1-4 §9.06 | formalized |
-| **Three Streams** | Model of personal life as three interconnected Streams: Work Products, information, and Energy. A blockage in one stops the others. ≠ life balance, ≠ time management | U.Model | docs 1-4 §9.05 | formalized |
-| **Agent** | System that sets or accepts goals, plans and performs actions, and draws on Resources. Examples include a person, AI agent, team, and organization. Agency is the assignment of an agent Role to a System, not a separate type. ≠ Role, ≠ Tool | U.System | DP.D.023 (PACK-digital-platform) | formalized |
-| **SoT** | Principle for resolving contradictions: if a Pack and a derivative (DS) disagree, the Pack is authoritative, and the derivative needs an update. Synonym: Source-of-Truth | U.Episteme | docs 1-3 §2.02 | formalized |
-| **FPF** | First Principles Framework, the core of the FPF library: Methods for solving complex tasks, expanding capabilities, and developing further, presented as Patterns. In the IWE source hierarchy it sits above SPF and Packs. ≠ principles for a single Domain (a Pack holds those) | U.Episteme | FPF (Readme); Pack → SPF → FPF source chain (Pack CLAUDE.md) | formalized |
-| **Drift** | Gradual divergence between the current State of the Machine (Packs, agents, and automation) and the Pilot's Intent. Drift is inevitable because Context changes faster than the Pack. ≠ breakdown | U.Process | docs 1-3 §2.06 | formalized |
-| **Intent** | Direction the Pilot sets for the Machine: which Methods to use, standards to follow, and goals to pursue. ≠ Drift (which occurs when Intent stays the same but the Machine changes out of alignment) | U.Episteme | docs 1-3 §2.06 | formalized |
-| **Knowledge Base** | Store that archives information but does not transform it during work. ≠ IWE, ≠ Pack | U.Kind | docs 1-3 §1.07 | formalized |
-| **Ontological Integrity** | Pack State in which every concept has one definition and one location. Homonyms carry explicit qualifiers, SoT resolves contradictions between sections, every concept has a path to FPF, and the Pack contains no duplicates. ≠ completeness | U.State | docs 1-3 §3.04 | formalized |
-| **Stage Assessor** | Role that computes the Pilot's Stage from events such as commits, completed tasks, logged time, and Pack updates. It calculates behavioral Characteristics without interpreting them. ≠ Diagnostician | U.RoleAssignment | DP.ROLE.041 (PACK-digital-platform); docs 1-3 §2.05 | formalized |
-| **Pack as a Note Repository** | Using a Pack Repository to store structured Learning Notes. Place notes in directories and link them to Methods, forms, and the SoTA section. ≠ note archive in an app | U.Method | docs 1-2 §3.07 | formalized |
-| **Felt Frictions** | Signals of a gap between current and expected System States, such as frustration, irritation, or fatigue. They are the emotional form of Dissatisfaction. ≠ Problem | U.Episteme | docs 1-4 §2.06 | formalized |
-| **Dissatisfaction→Intention Cycle** | Motivational Subsystem of thinking Mastery. Seven stages run from recording the current State and comparing it with the desired State to checking the action. ≠ emotional reaction | U.Method | PD.FORM.052 | formalized |
-| **Lifecycle** | Evolution of a System over time: its sequence of States from inception to disappearance. Lifecycle 1.0 uses a waterfall of linear Phases. Lifecycle 2.0 uses a spiral of feedback cycles. ≠ Project plan | U.Process | docs 1-4 §2.07 | formalized |
-| **Transformation** | Change to the structure of the Self as a System: a new program, Roles, boundaries, and Flows. A qualitative leap rather than quantitative growth. ≠ Improvement | U.Process | docs 1-4 §9.06 | formalized |
-| **Self as a System** | Person viewed as a System with Subsystems. Each level has its own function, boundary, and connections to other levels. ≠ Personality | U.System | docs 1-4 §6.06 | formalized |
-| **Four Description Types** | Classification of System Descriptions by the questions they answer: functional (What does it do?), modular (What is it made of?), spatial (Where is it?), and cost (How much does it cost?). ≠ four kinds of System | U.Kind | docs 1-4 §8.03 | formalized |
-| **Policy vs. Resource** | Distinction between Constraints: rules, procedures, or beliefs create a policy Constraint; a shortage of time, people, or money creates a resource Constraint. ≠ “not enough Resources” as a default explanation | U.Episteme | docs 1-4 §10.05 | formalized |
-| **Conflict Resolution** | Theory of Constraints (TOC) Method: identify a Hidden Assumption that both sides share to find a solution that satisfies both without compromise. ≠ compromise | U.Method | docs 1-4 §10.06 | formalized |
-| **Agent Model** | Formalization of an agent through functional Decomposition on two axes (biological/external × physical/mental functions) and modular Decomposition (biological body + Exobody). ≠ Role | U.Episteme | PD.FORM.018 | formalized |
-| **Creator Growth Map** | Conceptual map (3×2 matrix + base + horizon) that integrates Pack Formalizations to describe how a Creator grows. ≠ development plan | U.Episteme | PD.FORM.091 | formalized |
-| **Body Support States** | Five States of bodily support: standing, balancing, developing a fall, braking, and landing. Each has background reactions. ≠ posture | U.Kind | PD.FORM.034 | formalized |
+| **Conceptual boundary** | Dividing line between two concepts that thinking establishes rather than nature. Crossing it creates confusion that cannot be resolved. ≠ system boundary, ≠ interface | U.Boundary | docs 1-4 §1.02 | formalized |
+| **Discipline** | Body of knowledge about how to act in a domain: principles, theory, and foundations. ≠ method, ≠ instruction | U.Episteme | docs 1-4 §1.07 | formalized |
+| **Tool** | Artifact that extends an agent's capability, such as a template, script, checklist, or program. ≠ method, ≠ discipline | U.Method | docs 1-4 §1.07 | formalized |
+| **Systems approach 1.0** | Classical paradigm: a system is a physical object that exists independently of the observer. ≠ model, ≠ description | U.Episteme | docs 1-4 §2.01 | formalized |
+| **Systems approach 2.0** | Paradigm in which a stakeholder's interest defines the system. ≠ model, ≠ description | U.Episteme | docs 1-4 §2.02 | formalized |
+| **Systems approach 3.0** | Scale-independent, non-anthropomorphic paradigm: regularities apply regardless of scale, and systems do not have to resemble people. ≠ objectivity, ≠ scientific rigor | U.Episteme | docs 1-4 §2.03 | formalized |
+| **Integrity** | Property of a system that makes it more than the sum of its parts. Removing or changing a part changes the whole in unpredictable ways. ≠ completeness, ≠ completion | U.Characteristic | docs 1-4 §2.01 | formalized |
+| **Nesting** | Hierarchical organization in which each system is both a supersystem for its parts and a subsystem of a larger system. ≠ hierarchy, ≠ structure | U.Boundary | docs 1-4 §2.01 | formalized |
+| **Personal development environment** | Creation system around a creator: space, tools, rituals, and relationships that together create conditions for growth. ≠ surroundings, ≠ infrastructure | U.System | docs 1-4 §9.04 | formalized |
+| **Self-development** | Changing the structure of the self as a system by transforming personality, mastery, or environment rather than accumulating elements. ≠ self-education, ≠ building skills alone | U.Process | docs 1-4 §9.06 | formalized |
+| **Three streams** | Model of personal life as three interconnected streams: work products, information, and energy. Blocking one stops the others. ≠ life balance, ≠ time management | U.Model | docs 1-4 §9.05 | formalized |
+| **Agent** | Acting system that sets or accepts goals, plans and executes actions, and draws on resources. It can be a person, AI agent, team, or organization. Agency is an assignment of the agent role to a system, not a separate type. ≠ role, ≠ tool | U.System | DP.D.023 (PACK-digital-platform) | formalized |
+| **SoT** | Principle for resolving conflicts: when a pack and a downstream system disagree, the pack is authoritative, and the downstream system needs an update. Synonym: Source-of-Truth | U.Episteme | docs 1-3 §2.02 | formalized |
+| **FPF** | First Principles Framework: the core of the FPF library. It presents methods for solving complex problems, expanding capabilities, and continuing development as patterns. In the IWE source chain, it sits above SPF and packs. ≠ principles of a single domain (the pack holds those) | U.Episteme | FPF (Readme); source chain Pack → SPF → FPF (pack CLAUDE.md) | formalized |
+| **Drift** | Gradual divergence between the current state of the Machine (pack, agents, and automation) and the pilot's intentions. It is inevitable because context changes faster than the pack receives updates. ≠ breakdown | U.Process | docs 1-3 §2.06 | formalized |
+| **Intent** | Direction the pilot sets for the Machine: which methods to use, which standards to follow, and which goals to pursue. ≠ drift (the intent stays the same while the Machine changes without agreement) | U.Episteme | docs 1-3 §2.06 | formalized |
+| **Knowledge base** | Repository that archives information but does not transform it in the course of work. ≠ IWE, ≠ pack | U.Kind | docs 1-3 §1.07 | formalized |
+| **Ontological integrity** | State of a pack in which each concept has one definition and one place, homonyms have explicit qualifiers, conflicts between sections are resolved through SoT, every concept has a path to FPF, and the pack has no duplicates. ≠ completeness | U.State | docs 1-3 §3.04 | formalized |
+| **Attestor** | Role that automatically computes a stage from behavioral characteristics. It calculates those characteristics from events such as commits, completed tasks, logged time, and pack updates without interpreting them. ≠ diagnostician | U.RoleAssignment | DP.ROLE.041 (PACK-digital-platform); docs 1-3 §2.05 | formalized |
+| **Pack as a note repository** | Using a pack repository to store structured educational notes. Put the notes in directories and link them to methods, forms, and the SoTA section. ≠ note archive in an app | U.Method | docs 1-2 §3.07 | formalized |
+| **Signs of unease** | Signals of a gap between the current and expected states of a system, such as frustration, irritation, and fatigue. They are the emotional form of dissatisfactions. ≠ problem | U.Episteme | docs 1-4 §2.06 | formalized |
+| **Dissatisfaction-to-intention cycle** | Motivational subsystem of thinking mastery. It has seven stages, from capturing the current state and comparing it with the desired state to monitoring action. ≠ emotional reaction | U.Method | PD.FORM.052 | formalized |
+| **Lifecycle** | Evolution of a system over time, from emergence to disappearance. Lifecycle 1.0 is a waterfall of linear phases. Lifecycle 2.0 is a spiral of feedback cycles. ≠ project plan | U.Process | docs 1-4 §2.07 | formalized |
+| **Transformation** | Structural change to the self as a system: a new program, roles, boundaries, and streams. A qualitative leap, not quantitative growth. ≠ improvement | U.Process | docs 1-4 §9.06 | formalized |
+| **Self as a system** | Person viewed as a system with subsystems. Each level has its own function, boundary, and connections to other levels. ≠ personality | U.System | docs 1-4 §6.06 | formalized |
+| **Four types of description** | Classification of system descriptions by question: functional (what does it do?), modular (what is it made of?), spatial (where is it?), and cost (how much does it cost?). ≠ four kinds of system | U.Kind | docs 1-4 §8.03 | formalized |
+| **Policy versus resource** | Distinction between constraints: a policy constraint comes from rules, procedures, or beliefs. A resource constraint comes from a shortage of time, people, or money. ≠ “not enough resources” as the default explanation | U.Episteme | docs 1-4 §10.05 | formalized |
+| **Conflict resolution** | Theory of Constraints method: identify a hidden assumption the parties share to find a solution that satisfies both without compromise. ≠ compromise | U.Method | docs 1-4 §10.06 | formalized |
+| **Agent model** | Formalization of an agent. Functional decomposition uses two axes: biological versus external, and hardware versus mental functions. Modular decomposition separates the biological body from the exobody. ≠ role | U.Episteme | PD.FORM.018 | formalized |
+| **Creator Growth Map** | Conceptual map (3×2 matrix + foundation + horizon) that integrates pack formalizations to describe how a creator grows. ≠ development plan | U.Episteme | PD.FORM.091 | formalized |
+| **Body support states** | Five states of bodily support: standing, balancing, falling, braking, and landing. Each has background reactions. ≠ posture | U.Kind | PD.FORM.034 | formalized |
 ---
 
-## 3. Relations Between Kinds
+## 3. Relationships between kinds
 
-| Subject | Relation | Object | Example |
-|---------|-----------|--------|--------|
-| Method (M) | produces → | Work Product (WP) | PD.METHOD.001 → PD.WP.001 |
-| Failure Mode (FAIL) | violates ← | Method (M) | PD.FAIL.001 ← PD.METHOD.001 |
+| Subject | Relationship | Object | Example |
+|---------|--------------|--------|---------|
+| Method (M) | produces → | Work product (WP) | PD.METHOD.001 → PD.WP.001 |
+| Failure mode (FAIL) | violates ← | Method (M) | PD.FAIL.001 ← PD.METHOD.001 |
 | Characteristic (CHR) | describes → | Role (ROLE) | PD.CHR.001 → PD.ROLE.001 |
-| State (STATE) | depends on ← | Characteristic (CHR) | PD.STATE.001 ← PD.CHR.001 |
+| State (STATE) | is determined by ← | Characteristic (CHR) | PD.STATE.001 ← PD.CHR.001 |
 | Formalization (FORM) | structures → | Role (ROLE) | PD.FORM.001 → PD.ROLE.001 |
 | Architecture (ARCH) | contains → | Role (ROLE) | PD.ARCH.001 → PD.ROLE.* |
 | Architecture (ARCH) | contains → | Characteristic (CHR) | PD.ARCH.001 → PD.CHR.001 |
 
 ---
 
-## 4. Type Hierarchy
+## 4. Kind hierarchy
 
-```text
+```
 Creator (PD.ARCH.001) — object of description
 ├── Characteristics (CHR) — stable attributes
 │   ├── Agency
-│   ├── Personal Scope
+│   ├── Personal scale
 │   └── Composure
 ├── States (STATE) — temporary modes
 ├── Roles (ROLE) — positions in activity
@@ -685,29 +685,30 @@ Creator (PD.ARCH.001) — object of description
 │   ├── Professional (PD.ROLE.003)
 │   ├── Researcher (PD.ROLE.004)
 │   └── Educator (PD.ROLE.005)
-└── Formalizations (FORM) — structures for description
-    ├── Development Programs (PD.FORM.001)
-    ├── Development Directions (PD.FORM.002)
-    ├── Learner Stages (PD.FORM.003)
-    └── Cognitive Layers (PD.FORM.004)
+└── Formalizations (FORM) — descriptive structures
+    ├── Development programs (PD.FORM.001)
+    ├── Development directions (PD.FORM.002)
+    ├── Learner stages (PD.FORM.003)
+    └── Cognitive layers (PD.FORM.004)
 ```
 
 ---
 
-## 5. Cross-Pack Relations
+## 5. Cross-pack relationships
 
-| Concept in This Pack | Related Pack | Concept in the Related Pack |
-|--------------------|---------------|-------------|
-| Indicator (input or derived) | DP (Digital Platform) | DP.D.004, DP.D.005 — Platform indicators |
-| Creator Characteristic | DP (Digital Platform) | DP.CONCEPT.001 — indicators synchronize the digital twin |
-| Role in Activity | ECO (Ecosystem) | ECO.* — Roles in the ecosystem Context |
-| Development Path | ECO (Ecosystem) | Path through ecosystem Components |
+| Concept in this pack | Related pack | Concept in the related pack |
+|----------------------|--------------|-----------------------------|
+| Indicator (input or derived) | DP (Digital Platform) | DP.D.004, DP.D.005 — platform indicators |
+| Creator characteristic | DP (Digital Platform) | DP.CONCEPT.001 — the digital twin synchronizes through indicators |
+| Role in activity | ECO (Ecosystem) | ECO.* — roles in the ecosystem context |
+| Development path | ECO (Ecosystem) | Path through ecosystem components |
 
 ---
 
 _Ontology based on SPF.SPEC.002. Pack ID: PD_
 
-> On 16 December 2026, the pack author decided to update “Three Streams” and “Managing Three Streams” to reflect two Streams with Energy as a Resource and to adopt the new name for PD.METHOD.023. The pack author also decided to classify “Gateway to Complexity” as a description (U.Episteme, forming); deprecate “Learner Lifestyle,” “Learner Culture Audit,” “Gateway to Methods,” and “Culture Audit”; and merge “Six Outcomes of the Personal Development Program” with “Hygiene Minimum of Development” (description, PD.FORM.001 §3). The wording awaits the pack author's confirmation.
+> On 16 December 2026, the pack author updated the three-stream model and method to reflect two streams with energy as a resource and adopted the new name for PD.METHOD.023. The pack author reclassified “readiness for complexity” as a description (U.Episteme, forming), deprecated “learner lifestyle,” “learner culture audit,” “readiness for methods,” and “culture audit,” and merged “six outcomes of the LR program” with “hygiene minimum” (description, PD.FORM.001 §3). The wording still awaits the pack author's confirmation.
 
-> On 16 December 2026, the Pack added “Four Bases for Action” from the withdrawn PD.METHOD.066. Keep the wording from that entry, including the full phrase “wherever it ends up, it ends up.” The final Distinction in the entry is a paraphrase. Do not release the entry to the Method Library until someone checks the recording. The wording awaits the pack author's confirmation.
+> On 16 December 2026, the pack added “four grounds for action,” a distinction by A. Levenchuk from the withdrawn PD.METHOD.066. Do not release it in the Method Library until the wording has been checked against the recording of the talk.
+> On 16 December 2026, the pack restored the wording from the former PD.METHOD.066, included the complete phrase “wherever it ends up, it ends up,” and identified the contrasts as paraphrases. The wording still awaits the pack author's confirmation.
 

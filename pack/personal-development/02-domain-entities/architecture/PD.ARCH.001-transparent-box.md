@@ -11,8 +11,8 @@ sota_methods:
 - Functional Decomposition
 - SysML
 status: active
-summary: A model of the Creator's internal structure as a System, with Personality,
-  Organism, and Exobody subsystems
+summary: A model of the creator's internal structure as a system, with personality,
+  organism, and exobody subsystems
 trust:
   F: 4
   G: domain
@@ -24,30 +24,30 @@ type: domain-entity
 
 ## 1. Concept
 
-The **Transparent Box** shows how the Creator is structured as a System:
+The **transparent box** shows how the creator is organized as a system:
 - Functional subsystems
-- Modular decomposition
+- Modular breakdown
 - Interfaces and connections
 
-## 2. Functional Decomposition
+## 2. Functional Breakdown
 
 ```
 Creator (agent)
 ├── Personality (information subsystem)
-│   ├── Thinking Mastery
+│   ├── Thinking mastery
 │   │   ├── Motivation subsystem
 │   │   ├── Analysis and forecasting subsystem
 │   │   ├── Planning subsystem
 │   │   └── Control subsystem
-│   └── Applied Mastery
+│   └── Applied mastery
 │       └── Professional skills and methods
 └── Organism (physical subsystem)
     ├── Sensory system (perception)
     ├── Motor system (movement)
-    └── Energy system (sustains functioning)
+    └── Energy system (maintenance)
 ```
 
-## 3. Modular Decomposition
+## 3. Modular Breakdown
 
 ### 3.1. Cyberhuman
 
@@ -57,10 +57,10 @@ Cyberhuman
 └── Exobody (external extensions)
     ├── Exocortex (cognitive extensions)
     │   ├── Knowledge bases
-    │   ├── Note-taking tools
-    │   ├── Digital Twin
+    │   ├── Note-taking apps
+    │   ├── Digital twin
     │   └── AI agents and assistants
-    └── Execution extensions
+    └── Extensions for action
         ├── Tools and devices
         ├── Financial resources
         └── Property and infrastructure
@@ -73,53 +73,53 @@ Cyberhuman
 | Subsystem | Function |
 |------------|---------|
 | Motivation | Forms goals and intentions |
-| Analysis and forecasting | Processes information and forecasts outcomes |
-| Planning | Develops action plans |
-| Control | Monitors and makes corrections |
+| Analysis | Processes information and makes forecasts |
+| Planning | Builds action plans |
+| Control | Monitors activity and makes corrections |
 
 ### 4.2. Exocortex
 
 | Component | Purpose |
 |-----------|------------|
-| Knowledge bases | Store formalized Knowledge |
-| Note-taking tools | Provide working memory and space for drafts |
-| Digital Twin | Provides a model of oneself for Reflection |
+| Knowledge bases | Store formalized knowledge |
+| Note-taking apps | Provide working memory and hold drafts |
+| Digital twin | Provides a model of oneself for reflection |
 | AI agents | Extend cognitive capabilities |
 
 ### 4.3. Organism
 
 | Subsystem | Function |
 |------------|---------|
-| Sensory | Perceives information from the Environment |
-| Motor | Performs physical actions in the Environment |
-| Energy | Keeps the Organism functioning |
+| Sensory | Perceives information from the environment |
+| Motor | Performs physical actions in the environment |
+| Energy | Keeps the organism functioning |
 
 ## 5. Interfaces
 
-### 5.1. With the Supersystem (Surroundings)
+### 5.1. Interface with the Supersystem (Surroundings)
 
 - Communication channels
-- Work Products
+- Work products
 - Reputation and status
 
-### 5.2. Human–AI
+### 5.2. Human–AI Interface
 
 - Prompt interface
-- Context and Memory
-- Validation of results
+- Context and memory
+- Result validation
 
 ## 6. Lenses on the Canonical Model
 
-> These four lenses help teach the canonical model. They do not define an alternative model. PD.ARCH.001 is the source of truth.
+> The four descriptions of the transparent box are teaching lenses on the same model, not alternatives to it. PD.ARCH.001 is the source of truth.
 
 | Lens | Focus | Use |
 |-------|-------|---------------|
-| **Artifacts** | What each Subsystem produces | Diagnose Work Products |
-| **Roles** | What Role each element plays in the Supersystem | Analyze how functions interact |
-| **Methods** | Which Methods each Subsystem uses | Choose among M1, M4, and M2 in practice |
+| **Artifacts** | What each subsystem produces | Diagnose issues with work products |
+| **Roles** | What role each element plays in the supersystem | Analyze how functions interact |
+| **Methods** | Which methods each subsystem uses | Choose among M1/M4/M2 in practice |
 | **States** | Which states each element passes through | Diagnose drift and degradation |
 
-If a lens conflicts with the canonical model, follow PD.ARCH.001. Use the lenses to teach the model to different audiences, not as alternative ontologies.
+If a lens conflicts with the canonical model, follow the canonical model (PD.ARCH.001). Use the lenses to teach different audiences, not as an alternative ontology.
 
 ## 7. Related Documents
 

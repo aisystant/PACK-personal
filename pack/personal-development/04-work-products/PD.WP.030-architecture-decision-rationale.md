@@ -1,40 +1,46 @@
 ---
-created: 2026-12-16
 id: PD.WP.030
-last_updated: 2026-12-16
-name: Architecture Decision Rationale
+name: Architecture Decision Record
+aliases:
+- Architecture Decision Rationale
 name_en: Architecture Decision Rationale
-related:
-  see_also:
-  - PD.METHOD.070
-  - PD.FORM.139
-source: LR.WPP.05
+type: work-product
 status: draft
 summary: A record of a decision about how to structure your own AI environment or
-  work system. It explains which constraint calls for a decision, which options the
-  decision maker compares, and why they choose one.
-type: work-product
+  work system. It explains which constraint prompted the decision, which options you
+  compared, and why you chose one of them.
+created: 2026-12-16
+last_updated: 2026-12-28
+source: LR.WPP.05
+related:
+  produced_by:
+  - DP.M.005
+  see_also:
+  - PD.WP.028
+  - PD.FORM.139
 ---
 
-# [PD.WP.030] Architecture Decision Rationale
+# [PD.WP.030] Architecture Decision Record
 
 ## Definition
 
-A record of a decision about how to structure your own AI environment or work system. It explains which constraint calls for a decision, which options the decision maker compares, and why they choose one.
+A record of a decision about how to structure your own AI environment or work system. It explains which constraint prompted the decision, which options you compared, and why you chose one of them.
 
 ## How to create and use it
 
-Related method: [Work Product Formulation (PD.METHOD.070)](../03-methods/PD.METHOD.070-work-product-formulation.md). Define the decision's completion criteria together with the change that lets you test the choice.
+Use the [ArchGate (DP.M.005)](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/03-methods/DP.M.005-archgate.md) method to assess the decision. Use the record to document the rationale and the trade-off.
 
-You present the result during a Mastery assessment based on the Personal Development Program model. This card defines how to tell when the Work Product is ready. The criteria for awarding a Mastery stage are separate.
+You present the record when your mastery is assessed against the Personal Development (LR) program model. This card specifies when the work product is ready. The program describes the conditions for awarding a stage separately.
 
 ## Readiness criteria
 
-- The record identifies the System, the specific decision, the constraints that apply, and the options under comparison.
-- It gives verifiable reasons for the choice, describes its significant consequences, and states the trade-off the decision maker accepts.
-- It specifies what new information or observable result would prompt a review of the choice.
+- Identify the system, the specific decision, the constraints that applied, and the options you compared.
+- State the verifiable reasons for the choice, its significant consequences, and the trade-off you accepted.
+- Specify what new information or observable result would prompt you to revisit the choice.
 
 ## Related descriptions
 
-- The record links to the relevant Architecture description (PD.WP.028 or PD.WP.040).
+- The record links to the relevant architecture description: the Personal AI Environment Architecture Diagram (PD.WP.028) or the Architecture Diagram of Personal Systems (PD.WP.040).
+
+> 28 December 2026 — The card received a new name and linked to the ArchGate method instead of PD.METHOD.070. The author confirmed the text that day.
 

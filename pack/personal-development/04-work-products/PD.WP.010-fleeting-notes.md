@@ -1,37 +1,40 @@
 ---
-created: 2026-02-19
 id: PD.WP.010
-last_updated: 2026-07-19
-name: Fleeting Notes
+name: Vanishing Notes
+aliases:
+- Vanishing Notes
+name_en: Vanishing Notes
+status: active
+summary: Vanishing Notes capture raw thoughts and ideas that resonate. They come in
+  two kinds (Fleeting Notes and Educational Notes) and must be sorted and deleted.
+created: 2026-02-19
+last_updated: 2026-12-28
 related:
   produced_by:
   - PD.METHOD.003
   - PD.METHOD.004
-status: active
-summary: Fleeting Notes capture raw thoughts and ideas that resonate. You must sort
-  the notes and then delete them.
 ---
 
-# [PD.WP.010] Fleeting Notes
+# [PD.WP.010] Vanishing Notes
 
 ---
 
 ## Definition
 
-**Fleeting Notes** (vanishing notes) are the raw capture layer of the creative pipeline. There are two types:
+**Vanishing Notes** form the raw capture layer of the creative pipeline. The chapter on work products of thinking in writing in *Self-Development Methods* describes two kinds:
 
-1. **Spontaneous** — notes you capture on your smartphone during the day when ideas arise unexpectedly.
-2. **Educational** — notes you take during Systematic Slow Reading when an idea resonates.
+1. **Fleeting Notes** — you capture them on your smartphone when ideas come to you unexpectedly during the day.
+2. **Educational Notes** — you capture them when an idea resonates during systematic slow reading.
 
-The key property is that these notes are temporary: you must sort them into drafts and then delete them. Letting unsorted notes pile up is a failure mode (PD.FAIL.015). Fleeting Notes are not a knowledge base; they are a temporary buffer.
+The defining feature is that the notes **vanish**: you sort them into drafts and then delete them. Leaving notes unsorted is a failure mode (PD.FAIL.015). The notes are a temporary holding area, not a knowledge base.
 
-Fleeting Notes are NOT:
+Vanishing notes are NOT:
 - Permanent notes (which you curate and organize)
-- Drafts (which have structure and intent and come after sorting Fleeting Notes)
-- A journal (which records events chronologically)
+- Drafts (which have structure and a purpose and come after sorting)
+- A journal (which records events in chronological order)
 - A knowledge base (which stores organized, cross-linked information)
 
-> **Relation to PD.WP.003:** PD.WP.003 (Educational Notes) covers only educational Fleeting Notes. This Work Product covers both spontaneous and educational notes and requires deletion after sorting.
+> **Relation to PD.WP.003:** Educational Notes (PD.WP.003) covers only the educational kind. Vanishing Notes covers both kinds and specifies that you must delete them after sorting.
 
 ---
 
@@ -39,10 +42,10 @@ Fleeting Notes are NOT:
 
 | Function | Description |
 |----------|-------------|
-| **Capture** | Preserves spontaneous ideas and ideas that resonate during reading |
-| **Externalization** | Moves thoughts from working memory to a persistent medium |
-| **Pipeline entry** | Feeds the creative pipeline (Fleeting Notes → Draft → publication) |
-| **Low friction** | Keeps format requirements minimal so you can capture ideas quickly without interrupting your flow |
+| **Capture** | Keeps you from losing spontaneous ideas and insights from reading |
+| **Externalization** | Moves thoughts out of working memory into a form you can revisit |
+| **Pipeline entry** | Feeds the creative pipeline (vanishing notes → draft → publication) |
+| **Low friction** | Keeps formatting to a minimum so you can capture thoughts without interrupting your flow |
 
 ---
 
@@ -50,8 +53,8 @@ Fleeting Notes are NOT:
 
 | Method | Notes |
 |--------|-------|
-| [PD.METHOD.003 Systematic Slow Reading](../03-methods/PD.METHOD.003-systematic-slow-reading.md) | Educational Fleeting Notes when an idea resonates |
-| [PD.METHOD.004 Thinking in Writing](../03-methods/PD.METHOD.004-thinking-in-writing.md) | Spontaneous Fleeting Notes during the day |
+| [PD.METHOD.003 Systematic Slow Reading](../03-methods/PD.METHOD.003-systematic-slow-reading.md) | Capture educational notes when ideas resonate |
+| [PD.METHOD.004 Thinking in Writing](../03-methods/PD.METHOD.004-thinking-in-writing.md) | Capture fleeting notes throughout the day |
 
 ---
 
@@ -60,7 +63,7 @@ Fleeting Notes are NOT:
 | Consumer | How Used |
 |----------|----------|
 | [PD.METHOD.004 Thinking in Writing](../03-methods/PD.METHOD.004-thinking-in-writing.md) | Sort notes into drafts during writing sessions |
-| [Learner](../02-domain-entities/02A-roles.md#learner) | Review and sort accumulated notes weekly |
+| [Learner](../02-domain-entities/02A-roles.md#learner) | Review and sort accumulated notes each week |
 
 ---
 
@@ -69,12 +72,12 @@ Fleeting Notes are NOT:
 | Criterion | Test |
 |-----------|------|
 | **Notes exist in the exocortex inbox** | Find notes in the designated capture location |
-| **Content is raw** | Look for unpolished thoughts, not edited prose |
-| **Regular sorting** | Check that sorting happens at least once a week |
-| **Deletion after sorting** | Check that sorted notes no longer remain in the inbox |
-| **Both types are present** | Find both spontaneous and educational notes |
+| **Content is raw** | Look for unpolished thoughts rather than edited prose |
+| **Regular sorting** | Confirm that you sort notes at least once a week |
+| **Deletion after sorting** | Confirm that you delete sorted notes from the inbox |
+| **Both kinds are present** | Find both fleeting and educational notes |
 
-**Existence check**: Can another person find the inbox, see raw notes, and verify that notes are deleted after sorting?
+**Existence check**: Can another person find the inbox, see raw notes, and verify that you delete them after sorting rather than letting them pile up?
 
 ---
 
@@ -82,11 +85,11 @@ Fleeting Notes are NOT:
 
 | Criterion | Description | How to Verify |
 |-----------|-------------|---------------|
-| **Capture speed** | Capture each thought within minutes | Check that a quick capture tool is available |
-| **Sufficient context** | Include enough context to understand each note a week later | Review the note after a week |
-| **Inbox stays manageable** | Keep no more than 1–2 weeks of unsorted notes in the inbox | Check the note count and dates |
-| **Sorting regularity** | Sort notes at least once a week | Check the date of the last sorting session |
-| **No permanent residence** | Keep no note in the inbox for more than 2 weeks | Check the age of the oldest note |
+| **Capture speed** | You record a note within minutes of having the thought | Check that you have a tool for quick capture |
+| **Sufficient context** | You can still understand each note a week later | Reread the note after a week |
+| **Inbox bounded** | The inbox holds no more than one to two weeks' worth of unsorted notes | Count the notes and check their dates |
+| **Sorting regularity** | You sort notes at least once a week | Check the date of the last sorting session |
+| **No permanent residence** | No note stays in the inbox longer than two weeks | Check the age of the oldest note |
 
 ---
 
@@ -94,10 +97,10 @@ Fleeting Notes are NOT:
 
 | Form | Description |
 |------|-------------|
-| **Smartphone note** | Capture an idea quickly in a notes app or in a message to yourself |
-| **Margin annotation** | Highlight a passage and add a short note |
-| **Voice memo** | Record a thought when writing is impractical |
-| **Exocortex inbox entry** | Add a note to the designated inbox folder |
+| **Smartphone note** | A quick note in a notes app or a message to yourself |
+| **Margin annotation** | A highlight and a short note in the reading material |
+| **Voice memo** | A spoken note when writing is impractical |
+| **Exocortex inbox entry** | A note in the designated inbox folder |
 
 ### Minimal Structure
 
@@ -109,19 +112,19 @@ Fleeting Notes are NOT:
 
 ### Subtype: Hypothesis Note
 
-A Fleeting Note may contain a prediction about the world that you can test ("if X, then Y," or "it must be true that Z"). Keep it raw at capture: use the minimal structure above and add no extra fields. Over-formatting makes capture harder. During Note-Review, draft the four fields: claim, confidence %, falsification criterion, and review date ([PD.FORM.083](../02-domain-entities/formalizations/PD.FORM.083-note-categories.md) §3). The pilot then confirms the draft. To distinguish a Hypothesis from a Task, ask: "What would prove this wrong?" If you can answer, route the note to hypotheses-log.md as a Hypothesis, not to WeekPlan/DayPlan as a Task.
+A vanishing note can contain a prediction you can test ("if X, then Y" or "it must be true that Z"). Use the same minimal structure above. Do not add fields when you capture the note: extra formatting makes capture harder. During Note-Review, draft the four fields (claim, confidence %, falsification criterion, and review date; see [PD.FORM.083](../02-domain-entities/formalizations/PD.FORM.083-note-categories.md), §3). The practitioner then confirms the draft. To tell a hypothesis from a task, ask: "What would prove this wrong?" If you can answer, route the note to hypotheses-log.md as a hypothesis, not to WeekPlan or DayPlan as a task.
 
 ---
 
 ## Anti-Patterns
 
-| Anti-Pattern | Why It Is a Problem |
-|--------------|---------------------|
-| Accumulating without sorting | The inbox grows to hundreds of notes and becomes unusable (PD.FAIL.015) |
-| Over-formatting at capture | Extra formatting makes the capture habit harder to maintain; keep notes raw |
-| Treating Fleeting Notes as permanent | Notes stay raw instead of moving through the creative pipeline |
-| Capturing only one type | The pipeline misses either spontaneous ideas or ideas from reading |
-| Skipping deletion | Keeping sorted notes just in case clutters the inbox; delete them after sorting |
+| Anti-Pattern | Why Problematic |
+|--------------|-----------------|
+| Accumulating without sorting | The inbox can grow to hundreds of notes and become unusable (PD.FAIL.015) |
+| Over-formatting at capture | Extra formatting makes it harder to keep up the capture habit. Keep notes raw. |
+| Treating vanishing notes as permanent | Notes never move beyond raw capture, so the pipeline stalls |
+| Capturing only one kind | The pipeline misses either spontaneous ideas or insights from reading |
+| Keeping notes after sorting | Keeping notes "just in case" clutters the inbox. Delete them after sorting. |
 
 ---
 
@@ -129,9 +132,9 @@ A Fleeting Note may contain a prediction about the world that you can test ("if 
 
 | Work Product | Relationship |
 |--------------|--------------|
-| [PD.WP.003 Educational Notes](./PD.WP.003-educational-notes.md) | Subtype — covers only educational Fleeting Notes |
-| [PD.WP.004 Draft](./PD.WP.004-draft.md) | Next stage — sorting Fleeting Notes produces drafts |
-| [PD.WP.011 Draft List](./PD.WP.011-draft-list.md) | Collection of drafts produced by sorting Fleeting Notes |
+| [PD.WP.003 Educational Notes](./PD.WP.003-educational-notes.md) | Covers the educational kind of vanishing notes |
+| [PD.WP.004 Draft](./PD.WP.004-draft.md) | Next stage: sort vanishing notes into drafts |
+| [PD.WP.011 Draft List](./PD.WP.011-draft-list.md) | Lists the drafts that result from sorting vanishing notes |
 
 ---
 

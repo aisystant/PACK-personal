@@ -1,12 +1,21 @@
 ---
-catalog_code: none
-created: 2026-12-17
-domain: personal-development
-epistemic_stage: hypothesis
 id: PD.METHOD.099
+type: method
+domain: personal-development
+status: active
+epistemic_stage: hypothesis
+created: 2026-12-17
+valid_from: 2026-12-17
 last_updated: 2026-12-17
 name: Calculating a Daily Time Investment Target
 name_en: Daily Time Investment Norm Calculation
+catalog_code: none
+summary: To set a daily time investment target for a long project, measure the time
+  spent on the first part or use time accounting data from similar past work. Use
+  that data to estimate the time needed for the remaining parts and calculate a daily
+  target. Meet the target consistently, track your time, and adjust the estimate and
+  target at each intermediate stage. Meeting the target gives you feedback before
+  the project delivers its final result.
 related:
   follows:
   - PD.METHOD.001
@@ -17,116 +26,108 @@ related:
   - PD.METHOD.025
   uses:
   - PD.METHOD.001
-status: active
-summary: Calculate a daily time investment target for a long project. Track the time
-  spent on the first part, then use that measurement or records from similar work
-  to estimate the time needed for the remaining parts. Set a daily target and meet
-  it consistently. At each intermediate stage, review the time spent and adjust the
-  estimate and target as needed. Meeting the target provides feedback before the project
-  delivers its final result.
-tags: []
-type: method
-valid_from: 2026-12-17
+tags:
+- time norm
+- time investment
+- measurement
+- project
+- Time Accounting
 ---
 
 # PD.METHOD.099 — Calculating a Daily Time Investment Target
 
-> This method has no code in the catalog of methods for life and work in the AI era.
+> This method has no code in the catalog of lifestyle and work methods for the AI era.
 
 ## Definition
 
-Calculating a Daily Time Investment Target turns a large project into an amount of time to invest each day. The guide explains: “The authors measured the time they invested in writing the first section of this textbook, estimated the time needed for the remaining sections, and then calculated a daily time investment target. After that, they simply had to meet the target consistently. Other textbooks are written in much the same way.” (*Systems Self-Development*, section 2, “Investing Time,” footnote 11.)
+Calculating a Daily Time Investment Target turns a large project into an amount of time you invest in it each day. The guide explains: “The textbook authors measured the time they invested in writing the first section of this textbook, estimated the time for the remaining sections, and then calculated a daily time investment target. After that, they only had to meet the target consistently. Other textbooks are written in much the same way.” (*Systemic Self-Development*, section 2, “Time Investment,” footnote 11).
 
-Base the estimate on the time spent on the first part of the project. If you already track time, you can use records from similar past work: “If it took you 100 Pomodoros (hours) to launch a feature or write a section of a guide, you can estimate … how long it will take to write the other nine sections of the guide.” (*Self-Development Methods*, section 9, “Additional Materials.”)
+Base your estimate on the time you measure for the first part of your project. If you already track your time, you can use data from similar past work instead: “You launched a feature or wrote a section of a guide in 100 pomodoros (hours), so you can estimate … how long it will take to write the other nine sections of the guide” (*Self-Development Methods*, section 9, “Additional Materials”).
 
-The target is personal and applies to one project. It is not a target for a daily development slot. [Daily Development Slot Protection (PD.METHOD.073)](PD.METHOD.073-daily-development-slot-protection.md) tracks how many days out of seven you use the slot. It does not set an hourly target. This interpretation follows the pack author's decision of 27 November 2026 in PD.METHOD.073.
+The target is personal and applies to one project. It is not a target for the daily development slot. For the slot, you count how many days out of seven you use it ([PD.METHOD.073](PD.METHOD.073-daily-development-slot-protection.md)); there is no hourly target. This is the agent’s interpretation of the author’s decision on 27 November 2026, as recorded in PD.METHOD.073.
 
 ## Purpose
 
-As the guide explains, “What separates a person from their goal is the time needed to complete all the stages of the project. That is why it is important to master estimating the time a project needs and to stay focused enough to invest that time consistently.” In a long project, the result takes time to arrive, and motivation can drop. “Following the time investment plan provides positive feedback and sustains motivation until the final result.” The target makes progress visible: each day, you can see whether you meet it, and you can “watch the time remaining decrease” (footnote 22). Whether the target sustains motivation for a participant in the program remains a hypothesis based on the guide authors' experience.
+The guide explains: “What separates a person from the goal is a specific amount of time: the time needed to complete all stages of the project. That is why it takes mastery to estimate the time a project needs and focus to invest that time consistently.” In a long project, the result takes time to arrive, and motivation drops. “Following the time investment plan provides positive feedback and sustains motivation until the final result.” The target makes progress visible: each day, you can see whether you met it and “watch the remaining time decrease” (footnote 22). Whether the target sustains motivation for a participant in our program remains a hypothesis, based on the guide authors’ experience.
 
-## Method Steps
+## Method steps
 
 | Step | What you do | How you know the step is complete |
 |---|---|---|
-| 1. Measure the first part | Use [Time Accounting (PD.METHOD.001)](PD.METHOD.001-time-accounting.md) to record the time you spend on the first completed part of the project. For the guide authors, this is the first section of a textbook. If you already have time records for similar work, use those instead. | You record the time spent on the first part or on similar past work. |
-| 2. Estimate the remaining work | Use the measurement to estimate the time needed for the remaining parts. The guide authors “estimated the time needed for the remaining sections.” | You record an estimate for each part and a total for the project. |
-| 3. Calculate the target | Calculate the daily time investment target. The guide does not specify how. One interpretation is to divide the total estimated time by the number of days you are willing to work on the project before the desired deadline. | You record how much time to invest in the project each day. |
-| 4. Meet the target and track your time | Invest the target amount of time consistently and record it. The guide authors use Pomodoros. Watch the estimated time remaining decrease (footnote 22). | You have daily time records for the project and can see whether you meet the target. |
-| 5. Adjust at each stage | At the end of each intermediate stage, compare the time recorded with the estimate and adjust as needed. The guide authors “planned, tracked, and adjusted their time in Pomodoros at each intermediate stage” (footnote 21). | For each completed stage, you record the actual time and, if needed, a revised estimate and target. |
+| 1. Measure the first part | Use Time Accounting ([PD.METHOD.001](PD.METHOD.001-time-accounting.md)) to track the time you invest in the first completed part of the project. The authors use the first section of a textbook. If you already have time accounting data from similar work, use it instead of taking a new measurement. | You record the time spent on the first part or on similar past work. |
+| 2. Estimate the rest | Use the measurement to estimate the time for the remaining parts of the project: the authors “estimated the time for the remaining sections.” | You record the total estimated project time, broken down by part. |
+| 3. Calculate the target | Calculate your daily time investment target. The guide does not specify how. One approach is to divide the total estimate by the number of days you are willing to invest time before your desired deadline (the agent’s interpretation). | You record how much time to invest in this project each day. |
+| 4. Meet the target and track your time | Consistently invest the target amount of time in the project, and track it. The authors track it in pomodoros. Watch the estimated time remaining decrease (footnote 22). | Your daily project records show whether you meet the target. |
+| 5. Adjust at each stage | At each intermediate stage, compare the time you tracked with your estimate and adjust it as needed. The authors “planned, tracked, and adjusted time in pomodoros at each intermediate stage” (footnote 21). | For each completed stage, you record the actual time and, if needed, an updated estimate and target. |
 
-## When to Apply
+## When to use it
 
-- Use this Method in the Personal Development Program. Confirm the Learner stage and program topic at the next Review of the program map.
-- Use it when you start a long project made up of comparable parts, such as the sections of a textbook, and want to know how much time to invest each day. The parts need to be comparable for the first measurement to inform the rest. This is an interpretation.
-- Use existing time records when they cover similar work.
+- This is a method in the Personal Development (LR) program. Identify the learner stage and program topic during the next review of the program map.
+- You start a long project with comparable parts and want to know how much time to invest each day. The authors’ example is a textbook with several sections. The parts need to be comparable for the first measurement to inform estimates for the rest (the agent’s interpretation).
+- You already track your time and have data from similar work.
 
-## When Not to Apply
+## When not to use it
 
-- If you need to protect a daily development slot, use [Daily Development Slot Protection (PD.METHOD.073)](PD.METHOD.073-daily-development-slot-protection.md). It tracks days out of seven, not hours.
-- If you need to allocate time across all projects for the week, use the weekly time budget in [Planning (PD.METHOD.009)](PD.METHOD.009-planning.md).
-- If you need to estimate the time for a stage of mastering one self-development Practice, use the time estimate hypothesis for that stage in [Mastering a Practice in Four Stages (PD.METHOD.094)](PD.METHOD.094-practice-mastery-four-stages.md).
-- Do not use this Method if the parts are not comparable and the first measurement tells you nothing about the remaining parts.
-- Do not use this Method if you have no way to track time yet.
+- You need to set aside time for a daily development slot. Use Daily Development Slot Protection ([PD.METHOD.073](PD.METHOD.073-daily-development-slot-protection.md)), which counts days out of seven, not hours.
+- You need to allocate time across all projects for the week. Use the time budget in Planning ([PD.METHOD.009](PD.METHOD.009-planning.md)).
+- You need to estimate the time for one stage of mastering a self-development practice. Form a hypothesis about the time needed for that stage in Mastering a Practice in Four Stages ([PD.METHOD.094](PD.METHOD.094-practice-mastery-four-stages.md)).
+- The project parts are not comparable, so measuring the first part tells you nothing about the others (the agent’s interpretation).
+- You do not yet track your time, so you have no way to measure it (the agent’s interpretation).
 
 ## Inputs
 
 | Input | Description | Required? |
 |---|---|---|
-| Project divided into parts | A list of parts or stages. Examples from the guide include sections or stages such as outlining, writing chapters, editing, and Release. | Yes |
-| Time Accounting | A time tracker or time log ([PD.METHOD.001](PD.METHOD.001-time-accounting.md)) | Yes |
-| Records from similar work | Time recorded for similar past work | No. These records can replace the first-part measurement. |
+| Project broken down into parts | A list of parts or stages. The authors use textbook sections and list stages such as outlining, writing chapters, editing, and publishing. | Yes |
+| Time accounting | A time tracker or time log ([PD.METHOD.001](PD.METHOD.001-time-accounting.md)) | Yes |
+| Data from similar work | Time records from similar past work | No. This data can replace the measurement of the first part. |
 
-## Result and How to Check It
+## Result and how to verify it
 
 | Output | Description |
 |---|---|
-| Project time estimate | An estimate of the total time, broken down by part and based on a measurement or past records |
-| Daily time investment target | The amount of time to invest in the project each day |
-| Time and adjustment records | Daily project time records and adjustments at each stage |
+| Project time estimate | An estimate of the total time, broken down by part and based on a measurement or past data |
+| Daily time investment target | The time to invest in the project each day |
+| Records of progress against the target | Daily project time records and adjustments at each stage |
 
-**Result check:** The project has a recorded measurement or past time records, an estimate by part, and a daily target. The time log shows daily entries for the project. For each completed stage, it shows the actual time and any adjustment.
+**How to verify the result:** The project records include the measurement or past data, an estimate for each part, and the daily target. The time log contains daily entries for the project. For completed stages, the records show the actual time and any adjustments.
 
-**Sign of first use** (proposed criterion). For one project, you record the time spent on the first part, the estimate for the remaining parts, and the daily target you calculate from them.
+**Sign of first use** (the agent’s interpretation): For one project, you record the time spent on the first part, estimate the time for the remaining parts, and calculate a daily target from those figures.
 
-## Related Methods
+## Related methods
 
 | Method | Relationship |
 |---|---|
-| [PD.METHOD.001](PD.METHOD.001-time-accounting.md) Time Accounting | Provides the measurement and past records. Calculating a Daily Time Investment Target requires Time Accounting. |
-| [PD.METHOD.009](PD.METHOD.009-planning.md) Planning | Uses the daily target. The full Method list identifies Planning as the parent Method. Step 11, “Compare the time estimate with the actual time,” adjusts estimates by type of work from week to week. Calculating a Daily Time Investment Target sets a target for the whole project, and that target feeds into the weekly time budget. This is an interpretation. |
-| [PD.METHOD.094](PD.METHOD.094-practice-mastery-four-stages.md) Mastering a Practice in Four Stages | Step 4 sets a hypothesis for the total time needed for a stage and the time needed each week. It also calls for daily tracking and revising the hypothesis. This resembles steps 2–5 here. The distinction is scope: PD.METHOD.094 covers one stage of mastering one self-development Practice. PD.METHOD.099 covers a project whose Work Product has comparable parts and uses the first-part measurement to set the target. The pack author's decision on whether these are separate Methods appears under “Status.” |
-| [PD.METHOD.073](PD.METHOD.073-daily-development-slot-protection.md) Daily Development Slot Protection | Use this instead when the focus is the slot itself. Track how many days out of seven you use the slot, without setting an hourly target. |
-| [PD.METHOD.025](PD.METHOD.025-planning-cascade.md) Learner Planning Cascade | The longer planning horizons set the project deadline. The daily horizon holds the target. This is an interpretation. |
+| [PD.METHOD.001](PD.METHOD.001-time-accounting.md) Time Accounting | Provides the measurement and past data. Without time accounting, you cannot use this method. |
+| [PD.METHOD.009](PD.METHOD.009-planning.md) Planning | Planning uses this method, and the full method list identifies Planning as its parent. In Planning, step 11, “Compare the time estimate with actual time,” adjusts estimates by type of work from week to week. This method calculates a target for the entire long project, and the project target feeds into the weekly time budget (the agent’s interpretation). |
+| [PD.METHOD.094](PD.METHOD.094-practice-mastery-four-stages.md) Mastering a Practice in Four Stages | Step 4 in that method resembles steps 2–5 here: form a hypothesis about total and weekly time for a stage, track time daily, and revise the hypothesis. The distinction (the agent’s interpretation): that method covers one stage of mastering a self-development practice. This one covers a project that produces a work product from comparable parts and sets a target based on measuring the first part. The author’s decision below resolves whether this is a separate method or a variant of step 4. |
+| [PD.METHOD.073](PD.METHOD.073-daily-development-slot-protection.md) Daily Development Slot Protection | Use this instead when the focus is the slot. It counts days out of seven and has no hourly target. |
+| [PD.METHOD.025](PD.METHOD.025-planning-cascade.md) Learner Planning Cascade | Related: set the project deadline at a longer planning horizon and the time investment target at the daily horizon (the agent’s interpretation). |
 
-## Key Distinctions
+## Key distinctions
 
-- Project target ≠ slot target: calculate the daily time investment target for one project. A daily development slot has no hourly target. Track days out of seven instead (PD.METHOD.073).
-- Measurement ≠ benchmark: calculate the target from your own measurement or time records, not from the guide's Mastery benchmarks. This is an interpretation.
-- Meeting the target ≠ delivering the project result: in the early stages, “the main positive result for the Creator is following the plan to invest time consistently” (section 2, “Investing Time”). The final result is the project's Work Product.
+- Project target ≠ slot target: calculate the daily target for one project. The daily development slot has no hourly target and counts days out of seven (PD.METHOD.073).
+- Measurement ≠ guideline: calculate the target from your own measurement or past data, not from the guide’s benchmarks for mastery degrees (the agent’s interpretation).
+- Meeting the target ≠ delivering the project result: in the early stages, “the main positive result for the creator is following the plan to invest time consistently” (section 2, “Time Investment”). The final result is the project’s work product.
 
-## Common Failures
+## Typical failures
 
-- You treat the estimate from one part as exact and do not adjust it at later stages. The guide calls for adjustments at each intermediate stage (footnote 21).
-- You try to make up for a missed day by doubling the next day's target. See the pack author's decision under “Status.”
+- You treat the estimate based on one part as exact and do not adjust it at each stage (the agent’s interpretation; the guide describes adjustments at each stage in footnote 21).
+- You try to make up for a missed day by doubling the next day’s target (the agent’s interpretation; see the author’s decision under “Status”).
 
-## Basis in the Principles
+## Basis in the principles
 
-No comparison with FPF patterns is available.
+No one has checked this method against FPF patterns.
 
 ## Status
 
-**Status:** `hypothesis`, active. The pack author confirmed it on 17 December 2026.
+**Status:** `hypothesis`, active. The author confirmed it on 17 December 2026.
 
-**Basis:** The guide authors' experience in *Systems Self-Development* (footnotes 11 and 21) and the recommendation “Planning in Pomodoros” in *Self-Development Methods*. Whether this carries over to program participants remains a hypothesis.
+**Basis:** The authors’ experience in *Systemic Self-Development* (footnotes 11 and 21) and the “Planning in Pomodoros” recommendation in *Self-Development Methods*. Whether the method transfers to a program participant remains a hypothesis.
 
-**What the sources do not specify:** how to calculate the target (dividing by the number of days is an interpretation); what to do if you miss the target on a given day; the Learner stage and program topic; and how to recognize first use (the criterion under “Result and How to Check It” is a proposal). The guide presents records from similar work as an application of Time Accounting, not as separate steps. In step 1, these records can replace the first-part measurement.
+**What the source does not specify:** How to calculate the target (dividing by the number of days is the agent’s interpretation), what to do if you miss the target one day, which learner stage and program topic apply, or what marks the first use (the agent proposes a sign under “Result and how to verify it”). The guide describes using data from past work as an application of time accounting rather than as a separate step. Here, that data can replace the measurement in step 1.
 
-**Consistency with PD.METHOD.073:** There is no direct conflict if the target applies to a personal project rather than to the slot. PD.METHOD.073 states: “The weekly number of hours is the author's personal target for project work, not a target set by the Method.” The pilot's decision on 13 December 2026 to remove hourly slot targets from the guides does not apply here. A fixed project deadline can make it tempting to catch up after a missed day, but PD.METHOD.073 rules out making up missed slots. If you work on the project during a daily development slot, recalculate the project target rather than trying to catch up.
+**Consistency with PD.METHOD.073:** There is no direct conflict if the target is personal and applies to the project, not the slot. As PD.METHOD.073 puts it, “The weekly hours are the author’s personal target for their projects, not a target set by the method.” The pilot’s decision on 13 December 2026 to remove hourly slot targets from the guides does not apply here. A fixed project deadline can make it tempting to make up a missed day, but PD.METHOD.073 rules out making up missed slots. If you work on the project during your daily development slot, recalculate the project target rather than trying to catch up, as the author decided below.
 
-> 17 December 2026 — The link to PD.METHOD.009 was clarified: Planning uses this Method, which does not have to precede it. The text distinguished this Method from step 4 of PD.METHOD.094 and marked the first-use criterion as a proposal.
-
-**Pack author's decision on 17 December 2026:** If you miss a day, do not try to make it up. Recalculate the target for the remaining days, consistent with PD.METHOD.073. This is a separate Method, not a step in Planning (PD.METHOD.009) or a variant of step 4 in PD.METHOD.094.
-
-> History: The pack author confirmed the Method on 17 December 2026.
+**Author’s decision on 17 December 2026:** If you miss a day, do not try to make it up. Recalculate the target for the remaining days. This follows the rule in PD.METHOD.073 against making up missed slots. This is a separate method, not a step in Planning (PD.METHOD.009) or a variant of step 4 in PD.METHOD.094.
 

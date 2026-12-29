@@ -24,48 +24,48 @@ type: domain-entity
 
 ## 1. Concept
 
-This minimal ontology distinguishes Artifacts, capabilities, procedures, interpretive frameworks, and processes that change an agent.
+This minimal ontology distinguishes artifacts, capabilities, procedures, interpretive frameworks, and processes that change an agent.
 
-**Key claim**: Different agents build different “programs” (Skills) from the same “source” (Description) because their “compilers” (Worldviews) and “runtime Environments” (contexts) differ.
+**Key claim**: Different agents build different “programs” (skills) from the same “source code” (description) because their “compilers” (worldviews) and “runtime environments” (contexts) differ.
 
 ## 2. Five Entities
 
-| # | Entity | Type | Where It Exists | Software Analogy |
-|---|--------|------|-----------------|------------------|
-| 1 | **Description** | Information Artifact | In Repositories and texts | Source code / documentation |
+| # | Entity | Type | Where it resides | Software analogy |
+|---|--------|------|------------------|------------------|
+| 1 | **Description** | Information artifact | In repositories and texts | Source code / documentation |
 | 2 | **Knowledge** | Agent disposition (capability) | In the agent | — |
-| 3 | **Skill** | Executable procedure | In the agent | Executable program |
-| 4 | **Worldview** | Framework that governs interpretation | In the agent | Semantics + type system + build rules |
+| 3 | **Skill** | Executable agent procedure | In the agent | Executable program |
+| 4 | **Worldview** | Higher-level framework for interpretation | In the agent | Semantics + type system + build rules |
 | 5 | **Learning** | Process that changes the agent | Happens to the agent | Compilation / build |
 
-The **Execution Context** (body, Environment, resources, and social Constraints) corresponds to the “hardware / operating system.”
+The **execution context** (body, environment, resources, and social constraints) corresponds to the “hardware / OS.”
 
 ## 3. Definitions (FPF A.7 Strict Distinction)
 
 ### 3.1. Description
 
-An Artifact in symbolic form: text, a formula, a diagram, code, or a Prompt.
+An artifact in symbolic form: text, a formula, a diagram, code, or a prompt.
 
-- **Properties**: easy to copy, transfer, and read
-- **Examples**: FPF, SPF, a Pack, an instructional guide, a code Repository
-- **Important**: A Description does nothing on its own. An agent uses it.
+- **Properties**: You can copy, transfer, and read it.
+- **Examples**: FPF, SPF, a pack, a guide, a code repository.
+- **Important**: A description does nothing on its own. An agent uses it.
 
-### 3.2. Knowledge (Knowledge as Capability)
+### 3.2. Knowledge as Capability
 
-An agent’s ability to achieve a result reliably under specified conditions and at a specified level of quality.
+An agent's capability to achieve a result reliably, under specified conditions and at a specified level of quality.
 
-- **Type**: dispositional property of the agent
-- **How to test it**: Assess task performance, not how well the agent describes what it does.
-- **Example**: “The agent can negotiate with a conversion rate of ≥ 20% under conditions A, B, and C.”
-- **Knowledge is broader than Skill**: It includes models, criteria, and strategies.
+- **Type**: A dispositional property of the agent.
+- **How to verify it**: Check task performance, not the quality of the wording.
+- **Example**: “Can negotiate with a conversion rate of ≥ 20% under conditions A, B, and C.”
+- **Knowledge is broader than skill**: It includes models, criteria, and strategies.
 
 ### 3.3. Skill
 
-An executable procedure within the agent: an automated sequence of Operations or decisions that a situation triggers.
+An executable procedure within the agent: an automated sequence of operations or decisions that a situation triggers.
 
-- **Type**: internal executable procedure
-- **Distinction from Knowledge**: Skill is the procedural layer. Knowledge also includes a strategic layer.
-- **Example**: “The agent follows a structured interview format, asks clarifying questions, and records signals.”
+- **Type**: An executable procedure within the agent.
+- **Distinction from knowledge**: Skill is the procedural layer. Knowledge also includes a strategic layer.
+- **Example**: “Follows an interview structure, asks follow-up questions, and records signals.”
 
 ### 3.4. Worldview
 
@@ -74,54 +74,54 @@ A framework for interpretation and selection that determines:
 - what counts as “real” and “causal” (ontological commitments)
 - what counts as “evidence” (epistemic norms)
 - what counts as “valuable” (objective functions or values)
-- which explanations and Methods are acceptable
+- which explanations and methods are acceptable
 
-**A Worldview is not a Description**. It is the “compiler” that determines how the agent turns Descriptions into actions and which actions it considers correct.
+**A worldview is not a description**. It is the “compiler” that determines how an agent turns descriptions into actions and which actions the agent considers correct.
 
 ### 3.5. Learning
 
-A process that changes the agent by turning Descriptions, Practice, and feedback into capabilities and Skills.
+A process that changes the agent by turning descriptions, practice, and feedback into capabilities and skills.
 
-- **Type**: process, not a System, course, or Artifact
-- **Result**: changes in capabilities and Skills, and in some aspects of the agent’s Worldview
-- **Important**: Learning as a process ≠ learning as a course or program (see the Bounded Context).
+- **Type**: A process, not a system, course, or artifact.
+- **Result**: Changes in capabilities and skills, and some changes in the agent's worldview.
+- **Important**: Learning as a process ≠ learning as a course or program (see BoundedContext).
 
 ## 4. Three Points of Loss (Transition Failure Modes)
 
-| Transition | What Is Lost | Cause | Mitigation |
-|------------|--------------|-------|------------|
-| Description → Interpretation | Context and conditions for use | Agents with different Worldviews interpret the same Description differently. | Distinctions, failure modes, glossary |
-| Interpretation → Skill | Ability to execute the procedure | Without Practice, the agent cannot turn an interpretation into a Skill. | Practice, feedback loops |
-| Skill → Execution | Predictability | The Environment changes the outcome. | Testing, adaptation |
+| Transition | What gets lost | Cause | Mitigation |
+|------------|----------------|-------|------------|
+| Description → Interpretation | Context and conditions for use | Agents with different worldviews interpret the same description differently | Distinctions, failure modes, glossary |
+| Interpretation → Skill | The ability to carry out the procedure | Without practice, the “build” does not happen | Practice, feedback loops |
+| Skill → Execution | Predictability | The environment changes the result | Testing, adaptation |
 
 ## 5. Mapping to FPF/SPF/Pack
 
-| Architecture Layer | Entity Type | Role |
+| Architecture level | Entity type | Role |
 |--------------------|-------------|------|
-| FPF | Description (of meta-principles) | The most abstract rules for formalization |
-| SPF | Description (of form and process) | Rules for creating Packs |
-| Pack | Description (of Domain Knowledge) | Source of truth for the Domain |
-| Downstream | Description (of the implementation) + Execution Context | Code, courses, agents |
-| **Agent** | **Knowledge + Skills + Worldview** | Where Descriptions become capabilities |
+| FPF | Description (of meta-principles) | Most abstract rules for formalization |
+| SPF | Description (of form and process) | Rules for creating packs |
+| Pack | Description (of domain knowledge) | Source of truth for the domain |
+| Downstream | Description (of the implementation) + execution context | Code, courses, agents |
+| **Agent** | **Knowledge + skills + worldview** | Where descriptions become capabilities |
 
-**Conclusion**: FPF, SPF, and Packs are all Descriptions. They contain Knowledge in Artifact form, but Knowledge as a capability resides in the agent.
+**Conclusion**: FPF, SPF, and packs are all descriptions. They contain knowledge in artifact form. But knowledge as a capability resides in the agent.
 
 ## 6. Testable Claim
 
-> Different agents can build different “executable programs” (Skills) from the same “source” (Description) because their “semantics and validation rules” (Worldviews) and “runtime Environments” (contexts) differ.
+> Different agents can build different “executable programs” (skills) from the same “source code” (description) because their “semantics and validation” (worldviews) and “runtime environments” (contexts) differ.
 
-This resolves the paradox: “If we cannot express Knowledge in words, why write anything?” Texts are input Artifacts. Knowledge and Skills result from a successful “build” through Learning.
+This resolves the paradox: “If knowledge cannot be expressed, why write anything?” Texts are input artifacts. Knowledge and skills result when learning “builds” them correctly.
 
 ## 7. Engineering Approach: Contracts Instead of Metaphysics
 
 For engineering discussions, including those about AI, specify the contract:
 
-1. **What counts as a Description?** → the Artifact format (Pack, code, Prompt)
-2. **What are the semantics?** → which Distinctions apply (FPF, SPF)
-3. **Which tests validate Knowledge?** → tasks, metrics, and conditions
-4. **What is the Learning process?** → how the Description becomes a capability
+1. **What serves as the description?** → Artifact format (pack, code, prompt)
+2. **What are the semantics?** → Which distinctions apply (FPF, SPF)
+3. **Which tests validate the knowledge?** → Tasks, metrics, conditions
+4. **What is the learning process?** → How the description becomes a capability
 
-This replaces a debate about whether Knowledge can be expressed with questions you can test.
+This replaces the debate over whether knowledge can be expressed with testable questions.
 
 ## 8. Related Documents
 

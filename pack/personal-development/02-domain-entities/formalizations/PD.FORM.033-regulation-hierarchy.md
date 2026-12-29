@@ -8,8 +8,8 @@ related:
   - PD.D.080
 status: active
 subtype: formalization
-summary: Regulation Hierarchy — five levels of body control, from a local body volume
-  to the background band; an engineering model of bodily self-regulation
+summary: Regulation Hierarchy — an engineering model of bodily self-regulation with
+  five levels of control, from a local body volume to the background band
 type: domain-entity
 ---
 
@@ -17,53 +17,53 @@ type: domain-entity
 
 ## 1. Definition
 
-A five-level model of bodily self-regulation. It describes the transition from control of a single body volume to whole-body regulation through bodily support and automatic background responses.
+The Regulation Hierarchy is a five-level model of bodily self-regulation. It describes how control of a single body volume progresses to whole-body regulation through the body's capacity for support and its background responses.
 
-This engineering model shows how the body regulates itself, from local tissue to the body as a whole.
+This engineering model shows how the body organizes its own control, from local tissue to the whole body.
 
 ## 2. Five Levels of Regulation
 
-| Level | Name | Task | Main mechanism |
-|---------|----------|-------------------|-------------------|
-| 1 | Volume Regulation | Control a local body region | Search Step + Softening |
-| 2 | Ensemble Regulation | Coordinate multiple body volumes | Continuity + Uniform Effort |
-| 3 | Band Effort Control | Adjust effort in discrete steps | Effort Ladder, Stepwise Adjustment |
-| 4 | Band Stabilization | Manage load in context | Supports, Boats, Suspensions |
-| 5 | Background Band | Maintain whole-body support | Distinguish voluntary control from involuntary responses |
+| Level | Name | Task | Main Mechanism |
+|-------|------|------|----------------|
+| 1 | Volume regulation | Control a local region of the body | Search step + softening |
+| 2 | Ensemble regulation | Coordinate several body volumes | Continuity + equal intensity |
+| 3 | Effort control within the band | Adjust effort in discrete steps | Effort ladder, stepwise adjustment |
+| 4 | Band stabilization | Manage load in context | Supports, boat positions, suspensions |
+| 5 | Background band | Support the body as a whole | Distinguish voluntary control from involuntary responses |
 
-## 3. Key Characteristics by Level
+## 3. Key Characteristics of Each Level
 
-### Level 1: Volume Regulation
-- **Search Step**: Locate an area of tension or discomfort.
-- **Softening**: Release local tension through deliberate attention and breathing.
+### Level 1: Volume regulation
+- **Search step**: Locate an area of tension or discomfort.
+- **Softening**: Release local tension through focused attention and breathing.
 
-### Level 2: Ensemble Regulation
-- **Continuity**: Maintain uninterrupted effort throughout the body volume under regulation.
-- **Uniform Effort**: Maintain the same intensity across all parts of the ensemble.
+### Level 2: Ensemble regulation
+- **Continuity**: Maintain effort without gaps throughout the body volume under control.
+- **Equal intensity**: Maintain the same intensity across all parts of the ensemble.
 
-### Level 3: Band Effort Control
-- **Effort Ladder**: Increase or decrease effort in distinct increments.
-- **Stepwise Adjustment**: Change intensity in discrete steps rather than continuously.
+### Level 3: Effort control within the band
+- **Effort ladder**: Increase or decrease effort in stages.
+- **Stepwise adjustment**: Change intensity in distinct steps rather than gradually.
 
-### Level 4: Band Stabilization
+### Level 4: Band stabilization
 - **Supports**: Use external points of contact to distribute the load.
-- **Boats**: Use dynamic balancing positions.
+- **Boat positions**: Use positions that require dynamic balance.
 - **Suspensions**: Use ligaments and fascia to reduce the load on muscles.
 
-### Level 5: Background Band
-- **Bodily Support**: The body's ability to support itself without excess tension.
-- **Voluntary vs. Involuntary**: Distinguish conscious control from automatic background responses.
+### Level 5: Background band
+- **Support capacity**: The body's ability to support itself without excess tension.
+- **Voluntary vs Involuntary**: Distinguish conscious control from automatic background responses.
 
 ## 4. Practical Significance
 
 This hierarchy shows that:
-1. Whole-body regulation requires local regulation first.
+1. Whole-body regulation requires local regulation.
 2. Each level builds on the competencies of the previous level.
-3. Background support (level 5) results from mastering all previous levels.
+3. Background support capacity (level 5) develops through mastery of all previous levels.
 4. Most people work only at levels 1–2 and do not reach whole-body regulation.
 
 ## 5. Related Documents
 
 - [PD.CHR.004](../characteristics/PD.CHR.004-body-competence.md) — Body Competence
-- [PD.D.080](../distinctions/PD.D.080-voluntary-involuntary.md) — Voluntary vs. Involuntary
+- [PD.D.080](../distinctions/PD.D.080-voluntary-involuntary.md) — Voluntary vs Involuntary
 

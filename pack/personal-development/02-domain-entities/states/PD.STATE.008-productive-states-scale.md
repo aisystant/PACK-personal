@@ -9,8 +9,8 @@ related:
   - PD.PRINC.031
 status: active
 subtype: state
-summary: 6 named productive states (0–5), from Critical to Peak. Each level determines
-  which tasks are allowed.
+summary: Six named productive states (0–5), from critical to peak. See PD.FORM.038
+  §2 for the table of levels and suitable tasks.
 type: domain-entity
 ---
 
@@ -18,35 +18,30 @@ type: domain-entity
 
 ## 1. Definition
 
-The Productive State Scale has six named levels, from 0 (Critical) to 5 (Peak). [PD.FORM.038](../formalizations/PD.FORM.038-productive-state-scale.md) describes each level in full, including its signs, range, and ways to manage it through leisure. This card serves as a catalog entry and maps each level to the tasks it allows (PD.FORM.068). The scale is discrete: the agent selects the nearest level and does not use intermediate values such as 2.5.
+The scale defines six named levels of productive state, from 0 (critical) to 5 (peak). [PD.FORM.038](../formalizations/PD.FORM.038-productive-state-scale.md) describes each level in full, including its signs, range, and ways to manage the state through leisure. This card serves as a catalog entry and describes how states change. The scale is discrete: the agent selects the nearest level rather than using an intermediate value such as 2.5.
 
-> **Shortened on 12 July 2026.** This card lists only the allowed tasks and priority for each level. See the link above for the full descriptions.
+> **Shortened on 12 July 2026.** See the link above for full descriptions of the levels.
+>
+> On 26 December 2026, the pack author decided to consolidate the table of suitable tasks in PD.FORM.038 §2 as well.
 
-## 2. Mapping to allowed tasks
+## 2. Choosing Work
 
-| Level | Name (FORM.038 §2) | Allowed tasks | Priority |
-|-------|--------------------|---------------|----------|
-| **5** | Peak | Anything: architecture, strategy, creative work, and learning new things | Important, cognitively demanding work |
-| **4** | Functional | Complex tasks, in-depth reading, and decision-making | Important work |
-| **3** | Satisfactory | Day-to-day work, communication, and familiar tasks | Day-to-day work and maintenance |
-| **2** | Decline | Simple tasks only: sorting, tidying, and administrative work | Recovery and simple tasks |
-| **1** | Failure | Minimal routine work that requires no concentration | Recovery |
-| **0** | Critical | STOP. Basic care only: sleep, food, and safety | Survival |
+See [PD.FORM.038 §2](../formalizations/PD.FORM.038-productive-state-scale.md) for the name and signs of each level and guidance on choosing suitable work. This card does not repeat the table, so the two versions cannot drift apart.
 
-## 3. Transitions between levels
+## 3. State Transitions
 
 ```
-Peak (5) ←→ Functional (4) ←→ Satisfactory (3) ←→ Decline (2) ←→ Failure (1) ←→ Critical (0)
+Peak (5) ←→ Flow (4) ←→ Functional (3) ←→ Decline (2) ←→ Exhaustion (1) ←→ Critical (0)
 ```
 
-- Moving up: recovery, sleep, physical activity, and positive events.
-- Moving down: overwork, stress, illness, and disruptions to routine.
-- Transitions are asymmetric: levels fall faster than they rise.
-- The typical working range is 3–4. Staying at 5 is rare. Staying at 1 or below is a warning sign.
+- Improvement: recovery, sleep, physical activity, and positive events.
+- Decline: overwork, stress, illness, and disruptions to the daily routine.
+- States decline faster than they improve.
+- The typical working range is 3–4. Staying at level 5 is rare. Staying at level 1 or below is a warning sign.
 
-## 4. Related documents
+## 4. Related Documents
 
-- [PD.FORM.038](../formalizations/PD.FORM.038-productive-state-scale.md) — Productive State Model (the full, authoritative description of the scale)
-- [PD.FORM.068](../formalizations/PD.FORM.068-state-dependent-task-allocation.md) — State-Dependent Task Allocation
-- [PD.PRINC.031](../../01-domain-contract/01B-distinctions.md#princ031) — Principle of Using State to Guide Work
+- [PD.FORM.038](../formalizations/PD.FORM.038-productive-state-scale.md) — productive state model (the authoritative description of the full scale)
+- [PD.FORM.068](../formalizations/PD.FORM.068-state-dependent-task-allocation.md) — state-dependent task allocation
+- [PD.PRINC.031](../../01-domain-contract/01B-distinctions.md#princ031) — principle of using the current state to guide decisions
 

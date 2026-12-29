@@ -14,19 +14,19 @@ valid_from: 2026-05-04
 
 # Monthly Theme — [Month Name YYYY]
 
-> Keep this file at `config/monthly-theme.md` in your `personal-guide` repository.
+> This file lives at `config/monthly-theme.md` in your `personal-guide` repository.
 > Update it at the start of each month, either manually or with `/week-close-pilot`.
-> Tailor uses this theme to generate weekly files.
+> The Tailor uses this theme to generate weekly files.
 
 ## Monthly Focus
 
-**Main question:** [What do I want to explore, build, or master this month?]
+**Main question:** [What am I exploring, building, or mastering this month?]
 
-**Why now:** [One or two sentences: What has changed, and what do I want to move forward?]
+**Why now:** [One or two sentences of context: what has changed and what I want to move forward]
 
 ## Monthly Work Products
 
-> List 1–3 concrete artifacts to complete by the end of the month.
+> List 1–3 specific artifacts to complete by the end of the month.
 
 1. [Artifact 1 — name + completion criterion]
 2. [Artifact 2 — optional]
@@ -34,14 +34,14 @@ valid_from: 2026-05-04
 
 ## Key Methods to Focus On
 
-> Which methods from the Personal Development Program or the Professional Development Program do I want to strengthen or master this month?
+> Which methods from Personal Development (LR) or Work Development (RR) do I want to strengthen or master this month?
 
-- [Method 1, for example: daily Reflection (M2)]
-- [Method 2, for example: Systems Thinking analysis of a new Domain (M4)]
+- [Method 1, for example: daily reflection M2]
+- [Method 2, for example: systems analysis of a new domain M4]
 
 ## What Counts as Success
 
-[One sentence: “By the end of the month, I…” — describe an observable result, not a process]
+[One sentence: “By the end of the month, I...” — describe an observable result, not a process]
 
 ---
 *Updated:* [YYYY-MM-DD]

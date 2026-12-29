@@ -12,8 +12,8 @@ related:
   - D.009
 severity: major
 status: active
-summary: 'Error: treating the Pomodoro count or the timer itself as Time Accounting.
-  Starting the tracker as part of a role-entry ritual is not an error.'
+summary: '"Error: treating the number of pomodoros or the timer itself as Time Accounting.
+  Starting a tracker as a Role-Entry Ritual is not an error."'
 type: methodological
 ---
 
@@ -23,9 +23,9 @@ type: methodological
 
 ## Definition
 
-The error is treating the Pomodoro count or the timer itself as Time Accounting: "I completed 8 Pomodoros" instead of recording time intervals by task and totaling the time for the week. Time Accounting records when each interval occurs, which task it belongs to, and how much time the intervals add up to for the week.
+The error is to treat the number of pomodoros or the timer itself as Time Accounting. For example, someone says "I did 8 pomodoros" instead of recording the intervals for each task and the weekly total. Time Accounting records which intervals you spent on each task and how much time you spent in total for the week.
 
-Starting the tracker as part of a role-entry ritual is not an error. Identifying the Role, Method, and Work Product helps you focus. The *Self-Development Methods* guide (called *Self-Development Practices* in the course text, section 2) describes this ritual explicitly. Role entry is a separate technique. You can use it alongside Time Accounting, but role entry produces focus, not Time Accounting.
+Starting a tracker as a Role-Entry Ritual is not an error. Identifying the role, method, and work product helps you focus. The Self-Development Methods guide (section 2 of the course text, "Self-Development Practices") describes this ritual. Entering a role is a separate technique. You can use it alongside Time Accounting, but the ritual helps you focus. Recording time does not.
 
 ---
 
@@ -38,24 +38,24 @@ Starting the tracker as part of a role-entry ritual is not an error. Identifying
 | ontological | Misidentifying the type of entity |
 | **methodological** | Confusing one method with another |
 | role-based | Misassigning responsibilities |
-| instrumental | Confusing a tool with a method |
-| deprecated-interpretation | Using an outdated interpretation |
+| instrumental | Confusing tool with method |
+| deprecated-interpretation | Using outdated understanding |
 
 ---
 
 ## Detection Test
 
-**How this error manifests in speech or writing:**
+**How this error manifests in speech/text:**
 
 | Symptom | Example |
 |---------|---------|
 | Work interval framing | "I will do 25-minute accounting sessions" |
 | Break structure | "After accounting, I take a 5-minute break" |
-| Focus on the timer | "My accounting timer went off" |
+| Timer-centricity | "My accounting timer went off" |
 | Session counting | "I did 8 accounting sessions today" |
-| Counting Pomodoros instead of recording time | "8 Pomodoros today" — without recording the tasks for those intervals or the weekly total |
+| Counting pomodoros instead of recording time | "8 pomodoros today" — with no record of which task each interval went toward and no weekly total |
 
-**Test question**: Does the person describe Time Accounting as a way to structure work or as a way to record time?
+**Test question**: Does the person describe accounting as a way to structure work, or as a way to record time?
 
 **Not a sign of error:** "Starting the tracker helps me enter the role and focus." This describes a separate technique (role entry), not a confusion between methods.
 
@@ -65,12 +65,12 @@ Starting the tracker as part of a role-entry ritual is not an error. Identifying
 
 | Aspect | Pomodoro | Time Accounting |
 |--------|----------|-----------------|
-| **Purpose** | Structure work intervals | Record how time is spent |
+| **Purpose** | Structure work intervals | Register time allocation |
 | **Orientation** | Future (next interval) | Past (what happened) |
-| **Output** | Completed intervals | Time allocation data |
+| **Output** | Completed intervals | Allocation data |
 | **Mechanism** | Prescribed duration | Observed duration |
 
-Pomodoro prescribes how to work. Time Accounting describes how you spent your time. Confusing the two leads you to expect that recording time will help you focus. Recording alone does not do that.
+Pomodoro prescribes how to work. Time Accounting describes how you spent your time. Confusing them means expecting the act of recording time to help you focus. It does not.
 
 ---
 
@@ -78,7 +78,7 @@ Pomodoro prescribes how to work. Time Accounting describes how you spent your ti
 
 **Reference**: [D.003 Accounting vs. Planning](../01-domain-contract/01B-distinctions.md#d003-accounting-vs-planning), [D.009 Registration vs. Intervention](../01-domain-contract/01B-distinctions.md#d009-registration-vs-intervention)
 
-Time Accounting records how you spent your time. Pomodoro prescribes future work intervals. You can use both by recording your Pomodoro intervals, but the two methods serve different purposes.
+Time Accounting records how you spent your time. Pomodoro prescribes future work intervals. You can use both by recording the time you spend in Pomodoro sessions, but they serve different functions.
 
 ---
 
@@ -86,9 +86,9 @@ Time Accounting records how you spent your time. Pomodoro prescribes future work
 
 | Risk | Description |
 |------|-------------|
-| **Method abandonment** | "Time Accounting does not help me focus." Role entry helps you focus, not the act of recording time. Expecting Time Accounting to do that can lead you to conclude that the method does not work. |
-| **Data contamination** | The Pomodoro count replaces the time record. You record the number of intervals but omit the tasks, categories, and weekly total. |
-| **Misattribution** | Blaming Time Accounting for difficulty focusing |
+| **Method abandonment** | "Time Accounting does not help me focus." Entering a role helps you focus, not recording time. Expecting the record to do that can lead you to conclude that Time Accounting does not work. |
+| **Data contamination** | Counting pomodoros replaces Time Accounting: you record the number of intervals but omit the tasks, categories, and weekly total. |
+| **Misattribution** | Attributing focus failures to the Time Accounting method |
 
 ---
 
@@ -96,9 +96,9 @@ Time Accounting records how you spent your time. Pomodoro prescribes future work
 
 | Type | Item | Relationship |
 |------|------|--------------|
-| Method | [PD.METHOD.001](../03-methods/PD.METHOD.001-time-accounting.md) | This error misapplies Time Accounting |
+| Method | [PD.METHOD.001](../03-methods/PD.METHOD.001-time-accounting.md) | Misapplied when this error occurs |
 | Distinction | [D.003](../01-domain-contract/01B-distinctions.md#d003-accounting-vs-planning) | Clarifies the difference |
-| Distinction | [D.009](../01-domain-contract/01B-distinctions.md#d009-registration-vs-intervention) | Recording is not an intervention |
+| Distinction | [D.009](../01-domain-contract/01B-distinctions.md#d009-registration-vs-intervention) | Registration does not intervene |
 
 ---
 
@@ -106,7 +106,7 @@ Time Accounting records how you spent your time. Pomodoro prescribes future work
 
 | Method | When to Apply |
 |--------|---------------|
-| Speech analysis | When the agent describes "accounting sessions" with a prescribed duration |
-| Expectation check | When the person expects recording time itself to help them focus rather than relying on role entry |
-| Check whether the timer replaces the time record | When the person reports only a Pomodoro count without recording the task for each interval. You can use a Pomodoro tracker for Time Accounting if you record the intervals as the guide describes. |
+| Speech analysis | When an agent describes "accounting sessions" with fixed durations |
+| Expectation check | When a person expects recording time itself to help them focus, rather than entering the role |
+| Substituting a timer for Time Accounting | When a person reports the number of pomodoros without recording which task each interval went toward. Using a Pomodoro tracker to record intervals as the guide describes is a valid way to account for time. |
 

@@ -27,115 +27,116 @@ related:
   - PD.METHOD.073
 status: deprecated
 subtype: method
-summary: '"Learner Culture as SoTA Gateway: five attitudes (Curiosity, Not Knowing,
-  Drafting, Rhythm, and Sharing) that make it possible to absorb new knowledge"'
+summary: 'Learner culture as a prerequisite for learning from the state of the art
+  (SoTA): five attitudes that make it possible to absorb new knowledge (curiosity,
+  not knowing, drafting, rhythm, and sharing)'
 type: domain-entity
 ---
 
-# Method: Learner Culture as SoTA Gateway
+# Method: Learner Culture as a Prerequisite for Learning from SoTA
 
-> **The pack author retired this method on 16 December 2026. In the author's account, learner culture is a set of practices (methods), not attitudes (“This is not motivation. It is not the ‘right mindset’,” post #67, 13 December 2025). It does not prescribe any actions beyond those in the methods already documented. The concept of learner culture as a gateway to SoTA, the analogy with asepsis, and the distinction “culture ≠ motivation” now appear in [PD.FORM.147 “Learner Culture as a Gateway to Complexity”](../02-domain-entities/formalizations/PD.FORM.147-learner-culture-as-admission.md). The practices that enable access are [Daily Development Slot Protection (PD.METHOD.073)](PD.METHOD.073-daily-development-slot-protection.md), [Time Accounting (PD.METHOD.001)](PD.METHOD.001-time-accounting.md), [Planning (PD.METHOD.009)](PD.METHOD.009-planning.md), [Day Rhythm (PD.METHOD.012)](PD.METHOD.012-day-rhythm.md), [Physical Condition Check (PD.METHOD.088)](PD.METHOD.088-physical-layer-check.md), [Leisure Organization (PD.METHOD.006)](PD.METHOD.006-leisure-organization.md), [State Management (PD.METHOD.022)](PD.METHOD.022-state-management.md), [Work Product per Task (PD.METHOD.072)](PD.METHOD.072-work-product-per-task.md), and [Thinking in Writing (PD.METHOD.004)](PD.METHOD.004-thinking-in-writing.md). Use [Checking the Hygiene Minimum (PD.METHOD.020)](PD.METHOD.020-hygienic-minimum.md) to check whether these practices are still in place. The five attitudes did not carry over because they do not appear in the author's post.** The text below remains unchanged as a historical record.
+> **The pack author retired this method on 16 December 2026. The author defines learner culture as a set of practices (methods), not attitudes: "This is not motivation. It is not having the 'right mindset'" (post no. 67, 13 December 2025). Learner culture has no method of its own beyond those already described. The concept of learner culture as a prerequisite for learning from SoTA, the analogy with asepsis, and the distinction "culture ≠ motivation" now appear in [PD.FORM.147 Learner Culture as a Prerequisite for Engaging with Complexity](../02-domain-entities/formalizations/PD.FORM.147-learner-culture-as-admission.md). The practices that make this possible are [PD.METHOD.073](PD.METHOD.073-daily-development-slot-protection.md), [001](PD.METHOD.001-time-accounting.md), [009](PD.METHOD.009-planning.md), [012](PD.METHOD.012-day-rhythm.md), [088](PD.METHOD.088-physical-layer-check.md), [006](PD.METHOD.006-leisure-organization.md), [022](PD.METHOD.022-state-management.md), [072](PD.METHOD.072-work-product-per-task.md), and [004](PD.METHOD.004-thinking-in-writing.md). Use [PD.METHOD.020 Checking the Hygiene Minimum](PD.METHOD.020-hygienic-minimum.md) to check whether these practices are still in place. The five attitudes do not carry over because the author's post does not mention them.** The text below remains unchanged as a historical record.
 
 ## 1. Definition
 
-Learner culture is a set of attitudes and behaviors that make it possible to absorb state-of-the-art (SoTA) knowledge: the best current practices. Without this culture, people can access knowledge but cannot absorb it. The information does not become a working tool.
+Learner culture is a set of attitudes and behaviors that make it possible to absorb state-of-the-art (SoTA) knowledge about the best current practices. Without this culture, a person can access the knowledge but cannot absorb it: the information never becomes a tool they can use.
 
-The key distinction is **culture ≠ motivation**. A motivated person wants to learn. Learner culture is what the person actually does when they encounter new, complex material. Motivation gets them started. Culture determines whether they absorb the knowledge.
+The key distinction is **culture ≠ motivation**. A motivated person wants to learn. Learner culture is what actually happens when the person encounters complex new material. Motivation prompts them to start; culture determines whether they absorb the knowledge.
 
-Think of asepsis in medicine: a surgeon can be motivated, but without asepsis, the operation will fail. Learner culture is the “asepsis” of learning. Without it, even the best material does not sink in.
+Consider asepsis in medicine: a surgeon can be motivated, but without asepsis, the operation fails. Learner culture is the equivalent of asepsis in learning. Without it, even the best material does not sink in.
 
-This method is NOT:
+This method is not:
 - The Personal Development Program as a whole
 - A method for managing motivation
 - A set of rules for reading or taking notes
 
 ## Forces
 
-_(Optional) The competing pressures the method balances._
+_(Optional) The competing pressures that the method balances._
 
 | Force | Tension |
 |-------|---------|
-| Motivation ↔ learner culture | The definition separates them explicitly: “Motivation gets them started. Culture determines whether they absorb the knowledge.” The method accounts for both because neither is enough on its own. |
-| Not Knowing ↔ Drafting | Not Knowing (see the five attitudes below) calls for pausing to ask a question when you encounter new material. Drafting calls for writing right away, even when your Understanding is incomplete. Both attitudes matter at the same time. |
-| Rhythm (short, regular sessions) ↔ Sharing (explaining to others) | Rhythm keeps sessions to 25–60 minutes. Sharing through posts or Case Reviews takes more preparation than fits in one slot. |
+| Motivation ↔ Learner culture | The definition distinguishes them explicitly: "Motivation prompts them to start; culture determines whether they absorb the knowledge." The method accounts for both because neither alone is enough for learning. |
+| Not knowing ↔ Drafting | "Not knowing" (see the "Five Attitudes" table) prompts the learner to pause and ask a question when they encounter new material. "Drafting" prompts them to write right away, even when they do not fully understand it. Both attitudes matter at the same time. |
+| Rhythm (short, regular sessions) ↔ Sharing (explaining to others) | "Rhythm" keeps sessions to 25–60 minutes. "Sharing" through posts or walkthroughs takes longer to prepare than a single regular slot allows. |
 
 ## 2. Five Attitudes of Learner Culture
 
 | Attitude | What it means | Sign it is present | Sign it is absent |
 |-----------|-------------|-----------------|-------------------|
-| **Curiosity** | Interest in the material for its own sake, not just for its practical use | “I want to understand how this works.” | “I do not need this.” “It has no practical use.” |
-| **Not Knowing** | Willingness to say “I do not know,” even on a familiar topic | Asks questions rather than making claims when encountering something new | Says “I already know this” or “I understand this” without checking |
-| **Drafting** | Willingness to make poor first versions without judging them right away | Writes drafts or tries a “bad” version | Waits for the “right moment” and never starts |
-| **Rhythm** | Short, regular sessions instead of long, infrequent ones | 3–5 sessions of 25–60 minutes per week > one 3-hour session per week | “I study when I have time” (in other words, never regularly) |
-| **Sharing** | Explaining material to others to deepen your own Understanding | Posts, Case Reviews, explanations out loud | “I learn only for myself” without putting the material into words for anyone else |
+| **Curiosity** | Interest in the material for its own sake, not just for its practical use | "I want to understand how this works." | "I do not need this." "It has no practical use." |
+| **Not knowing** | Willingness to say "I do not know," even about a familiar topic | Asks questions rather than making assertions when encountering something new | Says "I already know this" or "I understand this" without checking |
+| **Drafting** | Willingness to produce rough first versions without immediately criticizing them | Writes drafts or tries out a rough version | Cannot get started while waiting for the "right moment" |
+| **Rhythm** | Short, regular sessions instead of long, infrequent ones | 25–60 minutes 3–5 times a week rather than 3 hours once a week | "I study when I have time" (in other words, never on a regular basis) |
+| **Sharing** | Explaining something to others to deepen your own understanding | Posts, walkthroughs, and spoken explanations | "I study only for myself," without explaining what you learn to anyone else |
 
-## 3. How to Cultivate These Attitudes
+## 3. How to Build Learner Culture
 
-### Step 1. Diagnose
-For each of the five attitudes, ask: “Did I show this attitude at least once last week?”
-If you identify fewer than three out of five, your learner culture is weak. Start with one attitude.
+### Step 1. Assess the Five Attitudes
+For each of the five attitudes, ask: "Did I show this attitude at least once last week?"
+If fewer than three of the five show up, learner culture is weak. Start with one attitude.
 
-### Step 2. Choose the Key Attitude
-Choose the attitude whose absence blocks the others. Typical starting points:
-- When you start learning: Rhythm (without regular practice, nothing builds up)
-- When you accumulate Knowledge without results: Drafting (without Artifacts, the Knowledge does not stick)
-- When you burn out: Curiosity (rediscover your interest in the subject itself)
-- When you move to the next Mastery stage: Sharing (consolidate what you learn by explaining it)
+### Step 2. Choose the Attitude That Unblocks the Others
+Choose the attitude whose absence blocks the others. Typical choices:
+- When you start learning: "Rhythm" (without regular sessions, nothing builds up)
+- When you accumulate knowledge without results: "Drafting" (without artifacts, the knowledge does not stick)
+- When you burn out: "Curiosity" (rekindle interest in the subject itself)
+- When you move to the next stage: "Sharing" (reinforce your understanding by explaining it)
 
-### Step 3. Practice in an Existing Slot
-Choose one specific way to practice the attitude in an existing slot:
-- Curiosity: Ask one open-ended question at the end of a reading session.
-- Not Knowing: Before the session, ask out loud, “What do I know I do not understand about this topic?”
-- Drafting: At the end of the session, write five sentences about what you understood today. Do not edit them.
-- Rhythm: Protect the slot as you would an appointment with yourself. Do not reschedule your daily development slot. Use it or skip it ([Daily Development Slot Protection (PD.METHOD.073)](PD.METHOD.073-daily-development-slot-protection.md)). Do not reschedule other regular learning sessions twice in a row.
-- Sharing: Once a week, write one paragraph explaining something to an imaginary reader.
+### Step 3. Practice During an Existing Slot
+Choose one concrete way to practice the attitude during a slot you already have:
+- Curiosity: ask one open-ended question at the end of a reading session.
+- Not knowing: before the session, ask aloud, "What do I know I do not understand about this topic?"
+- Drafting: at the end of the session, write five sentences about what you understood today. Do not edit them.
+- Rhythm: protect the slot as an appointment with yourself. Do not reschedule the daily development slot: use it or skip it ([PD.METHOD.073](PD.METHOD.073-daily-development-slot-protection.md)). Do not reschedule other regular study sessions twice in a row.
+- Sharing: once a week, write one paragraph explaining something to an imagined reader.
 
 ### Step 4. Check After Two Weeks
-Learner culture takes hold when you can name a specific example of each attitude from the past two weeks.
+The culture takes hold if you can name a concrete example of each attitude from the past two weeks.
 
 ## Bias-Annotation
 
-_(Optional) Where the Practitioner's attention tends to drift. “Failure Modes” covers what can go wrong. This section covers where attention drifts._
+_(Optional) Where the practitioner's attention tends to drift. This does not duplicate "Failure Modes": that section covers what goes wrong; this one covers where attention drifts._
 
 | Bias | Direction of distortion |
 |------|--------------------------|
-| The diagnosis (Step 1) shifts toward counting attitudes rather than identifying the key one | Step 2 asks you to choose the attitude whose absence blocks the others. In practice, people often stop at the numerical threshold (“fewer than three out of five”) without asking which missing attitude causes the others to be absent. |
-| People give Drafting too much weight and Not Knowing too little | Drafting leaves a visible trace, such as a file or text, which is easy to count as evidence from the past two weeks (Step 4). An honest “I do not know” leaves no Artifact, so it can go unnoticed in the check. |
+| In Step 1, attention shifts to counting attitudes rather than identifying the one that unblocks the others | Step 2 calls for choosing the attitude "whose absence blocks the others." In practice, learners often stop at the numerical threshold ("fewer than three out of five") instead of asking which missing attitude blocks the rest. |
+| Learners overvalue "drafting" and undervalue "not knowing" | A draft leaves a visible trace (a file or a piece of text), so it is easy to count it as evidence from the past two weeks in Step 4. An honest "I do not know" leaves no artifact and gets overlooked. |
 
-## 4. Antipatterns / Common Errors
+## 4. Antipatterns / Common Mistakes
 
 | Antipattern | Symptom | Root cause |
 |-------------|---------|--------|
-| Culture for its own sake | The learner follows the rituals but does not absorb the material. | Form without substance: the learner does not engage with SoTA material. |
-| Pretending not to know | “I know that I do not know,” without a genuine question. | The learner adopts a stance without examining the material. |
-| Drafting as an end in itself | The learner piles up drafts without completing any Artifacts. | Drafting is not connected to the Creative Pipeline (PD.METHOD.019). |
-| Sharing without Mastery | The learner teaches others something they do not understand. | The learner rushes to stage 5 without consolidating stages 3–4. |
-| Rhythm without quality | “I study every day,” but the learner spends only five minutes passively watching. | Rhythm is not screen time. It requires active engagement with the material. |
+| Culture for its own sake | The person follows learner rituals but does not absorb the material. | Form without substance: the person does not actually engage with SoTA material. |
+| Pretending not to know | "I know that I do not know," without asking a real question. | The person takes a stance without investigating what they do not understand. |
+| Drafting as an end in itself | Piles of drafts with no finished artifacts. | Drafting does not feed into the Creative Pipeline (PD.METHOD.019). |
+| Sharing without mastery | The person teaches others what they do not understand themselves. | The person rushes to stage 5 without consolidating what they learn at stages 3–4. |
+| Rhythm without quality | "I study every day," but the person only watches passively for five minutes. | Rhythm ≠ screen time; rhythm requires active engagement with the material. |
 
-## 5. How Learner Culture Develops Across Personal Development Program Stages
+## 5. How Learner Culture Relates to Personal Development (LR) Stages
 
-| Stage | How learner culture shows up |
+| Stage | How the culture shows up |
 |---------|------------------------|
-| Casual (1) | No learner culture yet. The learner reacts to whatever appears in their feed, without a rhythm or drafts. |
-| Practitioner (2) | The learner establishes a rhythm and writes their first drafts. They acknowledge what they do not know but do not investigate it. |
-| Systematic (3) | The learner shows all five attitudes, but maintaining them takes deliberate effort. |
-| Disciplined (4) | Learner culture becomes automatic and no longer takes deliberate effort. Sharing becomes regular. |
-| Proactive (5) | Learner culture is the foundation of the Educator Role. The learner creates conditions for it to develop in the community. |
+| Sporadic (1) | Learner culture is absent. The person reacts to whatever appears in their feed, with no rhythm and no drafts. |
+| Practitioner (2) | The person establishes a rhythm and writes their first drafts. They acknowledge what they do not know but do not investigate it. |
+| Systematic (3) | All five attitudes are present. Maintaining them takes conscious effort. |
+| Disciplined (4) | The culture becomes automatic and no longer takes conscious effort. The person shares regularly. |
+| Proactive (5) | Learner culture underpins the educator role. The person creates conditions for the culture to take hold in the community. |
 
-**Invariant:** Learner culture does not disappear as learners advance. Proactive learners remain learners; they also help others develop this culture.
+**Invariant:** Learner culture does not disappear as the learner advances. A proactive learner remains a learner and helps others build the same culture.
 
 ## 6. Source / SoTA
-- #67 (13 December 2025), “Learner Culture as SoTA Gateway (Asepsis and Warm-Up Analogies)”
+- No. 67 (13 December 2025), "Learner Culture as a Prerequisite for Learning from SoTA (Asepsis and Warm-Up Analogies)"
 
-Related methods and concepts in the Pack:
-- [PD.METHOD.087](./PD.METHOD.087-retrieval-practice.md) — Retrieval Practice before Checking: one of the basic practices that learner culture makes possible. The former general learner method (PD.METHOD.002) was retired on 15 December 2026.
-- [PD.METHOD.003](./PD.METHOD.003-systematic-slow-reading.md) — Systematic Slow Reading: puts Rhythm and Not Knowing into practice.
-- [PD.METHOD.019](./PD.METHOD.019-creative-pipeline.md) — Creative Pipeline: Drafting supplies material for the Case Review stage.
-- [PD.FORM.081](../02-domain-entities/formalizations/PD.FORM.081-culture-of-development.md) — Culture of Self-Development through community and rituals.
-- [PD.FAIL.052](../05-failure-modes/PD.FAIL.052-impostor-syndrome-as-transition-block.md) — Impostor Syndrome as Transition Block: the opposite of Not Knowing.
-- *Introduction to Systems Thinking*, section 7.12: “You keep adding layers of knowledge … you literally begin to create like-minded people.”
+Related methods and concepts in the pack:
+- [PD.METHOD.087](./PD.METHOD.087-retrieval-practice.md) — Retrieval Practice before Checking: one of the basic practices that learner culture makes possible. The earlier general learner method, PD.METHOD.002, was retired on 15 December 2026.
+- [PD.METHOD.003](./PD.METHOD.003-systematic-slow-reading.md) — Systematic Slow Reading puts "rhythm" and "not knowing" into practice.
+- [PD.METHOD.019](./PD.METHOD.019-creative-pipeline.md) — In the Creative Pipeline, drafting feeds the review stage.
+- [PD.FORM.081](../02-domain-entities/formalizations/PD.FORM.081-culture-of-development.md) — Self-development culture through community and rituals.
+- [PD.FAIL.052](../05-failure-modes/PD.FAIL.052-impostor-syndrome-as-transition-block.md) — Impostor Syndrome as Transition Block: the opposite of the "not knowing" attitude.
+- *Introduction to Systems Thinking*, section 7.12: "You keep building up new layers of knowledge ... you literally start creating like-minded people."
 
 ---
 
-> 16 December 2026 — The pack author retired the method, and the pilot confirmed the decision that day. The concept moved to Learner Culture as a Gateway to Complexity (PD.FORM.147).
+> 16 December 2026 — The pack author retired the method. The concept moved to PD.FORM.147.
 

@@ -9,9 +9,9 @@ related:
   - PD.D.090
 status: active
 subtype: principle
-summary: '''Continuous Reflash: Creator development must be continuous, incremental,
-  and unending. The unit of development is not a course, but a daily slot + a weekly
-  increment + a monthly review.'''
+summary: '"Continuous Reflash: Creator development must be continuous, incremental,
+  and never-ending. The unit of development is not a course, but a daily development
+  slot + a weekly increment + a monthly review."'
 type: domain-entity
 ---
 
@@ -19,24 +19,24 @@ type: domain-entity
 
 ## 1. Statement
 
-Creator development must be **continuous, incremental, and unending**. A one-off course is not enough.
+Creator development must be **continuous, incremental, and never-ending**. It is never a one-off course.
 
-Development infrastructure (daily update slots, the exocortex, weekly increments, and Retrospectives) replaces the “course as a product” model with personal release management.
+Development infrastructure (daily update slots, the exocortex, weekly increments, and retrospectives) replaces the course-as-product model with personal release management.
 
 ## 2. Unit of Development
 
-Not a course, but **a daily slot + a weekly increment + a monthly review**.
+Not a course, but a **daily development slot + a weekly increment + a monthly review**.
 
 ## 3. Metaphor
 
-A Creator without infrastructure for continuous development is like a phone without OTA updates: it works today, but falls behind as its Environment changes.
+A Creator without infrastructure for continuous development is like a phone without OTA updates: it works today but falls behind as its environment changes.
 
-## 4. Signs of Violation
+## 4. Signs That the Principle Is Not Being Followed
 
-- Treating “I completed the course” as the end of development (a one-off Release with no ongoing support)
+- “I completed the course” marks the end of development (a one-off release with no ongoing support)
 - No protected daily development slot
 - No visible weekly increment
-- No Retrospective cycle
+- No retrospective cycle
 
 ## 5. Related Documents
 

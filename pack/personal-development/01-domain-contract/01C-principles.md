@@ -1,10 +1,10 @@
 # Principles: Creator Characteristics and States
 
-> **Bounded Context**: [01A-bounded-context.md](01A-bounded-context.md)
+> **Bounded context**: [01A-bounded-context.md](01A-bounded-context.md)
 >
-> Principles define how to apply methods correctly within the domain.
-> They are not tips or shortcuts. Each principle changes behavior when you apply it
-> and leads to predictable failure when you violate it.
+> Principles constrain how you apply methods in the domain.
+> They are not tips or productivity hacks. Each principle changes how you act
+> when you follow it. Breaking it leads to predictable failures.
 
 ---
 
@@ -12,11 +12,11 @@
 
 ### Statement
 
-Mastering self-development practices in parallel takes about one-tenth as much time as mastering them in sequence.
+Mastering self-development practices in parallel takes one-tenth as much time as mastering them one at a time.
 
 ### Explanation
 
-Self-development practices reinforce one another. When you take notes during Systematic Slow Reading, the same minute also counts toward Thinking in Writing. Strategizing uses data from Time Accounting. Leisure Organization supports all other practices by preventing burnout. A shared exocortex connects the practices into one system. Mastering them in sequence misses these benefits and increases the total time you need to invest.
+Self-development practices reinforce one another. A minute of Systematic Slow Reading with note-taking also counts toward Thinking in Writing. Strategizing uses Time Accounting data. Leisure Organization supports the other practices by preventing burnout. The shared exocortex connects all the practices into one system. Mastering them one at a time misses these benefits and increases the total time you invest.
 
 ### Related Methods
 
@@ -26,7 +26,7 @@ Self-development practices reinforce one another. When you take notes during Sys
 
 ### Source Practice
 
-Cross-practice (applies to all eight practices)
+Cross-practice (applies to all 8 practices)
 
 ---
 
@@ -34,16 +34,16 @@ Cross-practice (applies to all eight practices)
 
 ### Statement
 
-Make learning part of your work. Do not set it apart as something you do before or after work.
+Learn as part of your work rather than setting learning apart as something you do before or after work.
 
 ### Explanation
 
-Apply what you learn directly to current projects. This creates a rapid feedback loop: theory informs practice, and practice informs theory. The loop helps you build Mastery faster and removes the artificial boundary between "learning time" and "productive time." Separating learning from work is a legacy of the industrial era that does not fit knowledge work.
+Apply what you learn directly to current projects. Use what happens in practice to refine your understanding of the theory. This feedback loop builds mastery faster and removes the artificial divide between "learning time" and "productive time." Separating learning from work is an industrial-era practice that does not fit knowledge work.
 
 ### Related Methods
 
 - [PD.METHOD.001](../03-methods/PD.METHOD.001-time-accounting.md) — tracks learning time within work projects
-- [PD.METHOD.004](../03-methods/PD.METHOD.004-thinking-in-writing.md) — writing about your work helps you learn
+- [PD.METHOD.004](../03-methods/PD.METHOD.004-thinking-in-writing.md) — writing about work topics helps you learn
 
 ### Source Practice
 
@@ -55,11 +55,11 @@ Cross-practice (foundational principle)
 
 ### Statement
 
-Time is a Creator's primary resource, just as money is an enterprise's primary resource.
+Time is the creator's primary resource, just as money is an enterprise's primary resource.
 
 ### Explanation
 
-Enterprises invest money to grow. A Creator who practices self-development acts like a small enterprise that invests time to develop. Time Accounting serves the same purpose for a person as financial accounting does for an enterprise: if you do not track your resources, you are more likely to lose them. Time invested in new Mastery produces returns. Time spent on routine operations maintains current output. Lost time produces nothing.
+Enterprises invest money to develop. A creator acts like a small enterprise that invests time in development. Time Accounting serves the same purpose for a person as financial accounting does for an enterprise: if you do not track your resources, you are more likely to lose them. Time invested in new mastery produces returns. Time spent on routine operations maintains current output. Lost time produces nothing.
 
 ### Related Methods
 
@@ -75,11 +75,11 @@ Time Investment and Accounting (Chapter 2)
 
 ### Statement
 
-Master the discipline of investing time before you try to invest money.
+Learn to invest time before you try to invest money.
 
 ### Explanation
 
-Allocating and tracking resources deliberately is a general Skill. If you cannot do it with time, a resource everyone has, you will not succeed with money. Investing time teaches you to decide where to allocate resources, track their use, and assess returns. Financial investment requires the same competencies.
+The skill of deliberately allocating and tracking resources applies to both time and money. Time is a more accessible resource that everyone has. If you cannot manage it as an investment, you will not succeed at investing money. Investing time teaches you to allocate resources deliberately, track their use, and assess returns. Financial investment requires the same skills.
 
 ### Related Methods
 
@@ -95,11 +95,11 @@ Time Investment and Accounting (Chapter 2, Principle 8)
 
 ### Statement
 
-Practicing for 25 minutes daily is more effective than practicing for 3 hours once a week.
+Practicing for 25 minutes every day is more effective than practicing for 3 hours once a week.
 
 ### Explanation
 
-Neural pathways strengthen through frequent activation rather than through a single long session. Daily practice creates a rhythm that lowers the mental cost of switching tasks and makes practice automatic. Long, irregular sessions cause fatigue without a proportional gain in Mastery. The minimum viable practice is one pomodoro (25 minutes) per day. This is short enough to maintain even under difficult conditions.
+Frequent activation strengthens neural pathways more effectively than a single long session. Daily practice builds a rhythm that makes it easier to switch into the activity. Over time, practice becomes automatic. Long, irregular sessions cause fatigue without proportional gains in mastery. Start with one pomodoro (25 minutes) per day. This minimum is small enough to maintain even under difficult conditions.
 
 ### Related Methods
 
@@ -120,7 +120,7 @@ Systematic Slow Reading is incomplete without note-taking. Pair it with Thinking
 
 ### Explanation
 
-Without notes, you quickly forget what you read. Taking notes as you read brings new information into contact with your existing mental models. That is when learning happens. Without it, reading becomes passive consumption. The reverse also holds: without a steady supply of reading material, Thinking in Writing lacks input.
+When you read without taking notes, you quickly forget what you read. Taking notes brings new information into contact with your existing mental models. That is where learning happens. Without it, reading becomes passive consumption. The reverse also holds: without a steady supply of reading material, Thinking in Writing lacks input.
 
 ### Related Methods
 
@@ -137,11 +137,11 @@ Systematic Slow Reading (Chapter 3, Principle 2)
 
 ### Statement
 
-Share drafts with peers. Without "skin in the game," you have less reason to scrutinize the quality of your thinking.
+Share drafts with peers. Without "skin in the game," you have less pressure to improve the quality of your thinking.
 
 ### Explanation
 
-As Nassim Taleb stated: "I am a completely different person if I have no risk." Without sharing, Thinking in Writing remains a private exercise. Sharing even imperfect drafts makes you accountable and tests your hypotheses against other perspectives. Share at least once a week. A draft does not need to be ready for publication. It needs to be better than yesterday's draft.
+As Nassim Taleb stated: "I am a completely different person if I have no risk." Without sharing, Thinking in Writing remains a private exercise, and your ideas go untested. Sharing drafts, even imperfect ones, holds you accountable and tests your hypotheses against other perspectives. Share a draft at least once a week. It does not need to be ready for publication. It needs to be better than yesterday's draft.
 
 ### Related Methods
 
@@ -157,15 +157,15 @@ Thinking in Writing (Chapter 4)
 
 ### Statement
 
-Evolution offers "fight or flight." Technological evolution offers another response: "In difficult situations, write."
+Evolution gives us "fight or flight." Technological evolution offers another response: "In difficult situations — write."
 
 ### Explanation
 
-When you face a complex Problem, default responses such as stress, avoidance, and impulsive action waste time and energy. Writing helps you break the Problem down and shifts your attention from distress to solving it. It also gives you an Artifact to revisit. A few pomodoros spent describing the situation often reveal solutions that are hard to see when you are upset. Writing engages slow thinking where fast thinking produces only a reaction.
+When you face a complex problem, stress, avoidance, and impulsive action waste time and energy. Writing helps you break the problem down, shift your attention from distress to solving it, and create an artifact you can refer to later. Spend a few pomodoros describing the situation. You may see solutions that you miss when you focus on how you feel. Writing engages slow thinking where fast thinking gives you only a reaction.
 
 ### Related Methods
 
-- [PD.METHOD.004](../03-methods/PD.METHOD.004-thinking-in-writing.md) — the method for putting Problems into words
+- [PD.METHOD.004](../03-methods/PD.METHOD.004-thinking-in-writing.md) — the method for putting problems into words
 
 ### Source Practice
 
@@ -177,11 +177,11 @@ Thinking in Writing (Chapter 4)
 
 ### Statement
 
-Thinking by Speaking requires deliberate use of slow thinking (System 2), not the fast thinking you use in everyday conversation.
+Thinking by Speaking requires slow, deliberate thinking (System 2), not the fast thinking you use in everyday conversation.
 
 ### Explanation
 
-Ordinary conversation relies on System 1 (fast and automatic). Explaining a concept for the first time requires System 2 (slow and deliberate). As a Practitioner, slow down, focus on the exact meaning of each concept, and check that you use it as the source does. Speaking in a familiar "cocktail party" mode can make you feel that you understand something even if you have not integrated the Knowledge.
+Ordinary conversation relies on fast, automatic thinking (System 1). Explaining a concept for the first time requires System 2. Slow down, pay attention to what each concept means, and check that you use it as the source material does. A familiar "cocktail party" style can make you feel that you understand the material without integrating the knowledge.
 
 ### Related Methods
 
@@ -197,15 +197,15 @@ Thinking by Speaking (Chapter 5)
 
 ### Statement
 
-Do not trust the feeling that you understand something until you explain it. If you cannot say it aloud, you do not truly understand it.
+Do not trust the feeling that you understand something until you test it. If you cannot explain it aloud, you do not yet understand it.
 
 ### Explanation
 
-When studying, you may mistake recognition (fast thinking) for Understanding (slow thinking). To test your Understanding, start a recorder and explain the concept. If you stumble, need to rephrase, or cannot connect it to other concepts, your initial sense of comprehension is unreliable. This test helps you avoid moving through the material without learning it.
+When you study, it is easy to mistake recognition (fast thinking) for understanding (slow thinking). To test your understanding, turn on a recorder and try to explain the concept. If you stumble, have to start over, or cannot connect it to other concepts, you do not yet understand it as well as you think. This test keeps you from moving on before you learn the material.
 
 ### Related Methods
 
-- [PD.METHOD.005](../03-methods/PD.METHOD.005-thinking-by-speaking.md) — the method for checking Understanding
+- [PD.METHOD.005](../03-methods/PD.METHOD.005-thinking-by-speaking.md) — the method for checking understanding
 
 ### Source Practice
 
@@ -217,15 +217,15 @@ Thinking by Speaking (Chapter 5)
 
 ### Statement
 
-Schedule leisure across every time horizon: minutes, hours, days, weeks, months, and years. Do not leave any horizon empty.
+Plan leisure across all time horizons: minutes, hours, days, weeks, months, and years. Leave none empty.
 
 ### Explanation
 
-People have no "charge indicator" that tells them how depleted they are. Schedule rest before you need it. Echeloned leisure provides layers of protection against fatigue, burnout, and depression, much like defense in depth. A 5-minute break between pomodoros matters as much on the hourly horizon as a vacation does on the yearly horizon. Weekly breaks cannot make up for a lack of short daily breaks. Daily rest alone cannot prevent burnout if you schedule no leisure activities on the monthly horizon.
+People have no "charge indicator" that shows how depleted they are, so schedule rest in advance. Echeloned leisure provides layers of protection against fatigue, burnout, and depression, much like echeloned defense in military strategy. A 5-minute break between pomodoros matters as much on the scale of an hour as an annual vacation does on the scale of a year. When you leave a time horizon empty, rest at other horizons cannot always make up for it. Weekly breaks do not replace brief daily rests, and daily rest alone does not make up for a lack of monthly leisure events.
 
 ### Related Methods
 
-- [PD.METHOD.006](../03-methods/PD.METHOD.006-leisure-organization.md) — the method that implements this principle
+- [PD.METHOD.006](../03-methods/PD.METHOD.006-leisure-organization.md) — the method that applies this principle
 
 ### Source Practice
 
@@ -237,15 +237,15 @@ Leisure Organization (Chapter 6, Principle 1)
 
 ### Statement
 
-Schedule leisure at predictable intervals so that it eventually becomes automatic.
+Schedule leisure at predictable intervals so it eventually becomes automatic.
 
 ### Explanation
 
-Regular activities require fewer decisions than one-off activities. A weekly hike, a monthly theater visit, or a daily evening walk takes less willpower once it becomes routine. At first, track leisure practices in the exocortex. Over time, the rhythm makes tracking unnecessary. Unscheduled leisure takes more effort to plan and often gives way to urgent work.
+Regular activities take less effort to decide on than ad hoc ones. Once a weekly hike, a monthly theater visit, or a daily evening walk becomes routine, you no longer have to rely on willpower to do it. Start by tracking leisure practices in the exocortex. Once the rhythm is established, you no longer need to track them. Unscheduled leisure takes more effort to plan and often gives way to urgent work.
 
 ### Related Methods
 
-- [PD.METHOD.006](../03-methods/PD.METHOD.006-leisure-organization.md) — rhythm is a core Constraint of the method
+- [PD.METHOD.006](../03-methods/PD.METHOD.006-leisure-organization.md) — rhythm is a core constraint of the method
 
 ### Source Practice
 
@@ -257,15 +257,15 @@ Leisure Organization (Chapter 6, Principle 2)
 
 ### Statement
 
-If you cannot create a favorable Environment, what you lack is Knowledge, time, or both. That does not make it impossible.
+If you cannot create a favorable environment, the constraint is a lack of knowledge, time, or both. A better environment is still possible.
 
 ### Explanation
 
-In David Deutsch's Optimism Principle, any physical transformation that the laws of nature allow is achievable with sufficient Knowledge. Capital and education help you shape your Environment. Education can open the way to a better one. Instead of saying, "I am stuck with this Environment," say, "I have not yet learned how to change it." This shift helps the Creator take responsibility for long-term Environment Formation.
+David Deutsch's principle of optimism holds that any physical transformation the laws of nature allow is achievable with enough knowledge. Capital and education help you shape your environment. Education can give you access to a better one. Replace "I am stuck with this environment" with "I have not yet learned how to change it." This shift helps you take action to shape your environment over time.
 
 ### Related Methods
 
-- [PD.METHOD.007](../03-methods/PD.METHOD.007-environment-formation.md) — the method for deliberately shaping your Environment
+- [PD.METHOD.007](../03-methods/PD.METHOD.007-environment-formation.md) — the method for deliberately shaping your environment
 
 ### Source Practice
 
@@ -277,15 +277,15 @@ Environment Formation (Chapter 7, Principle 2)
 
 ### Statement
 
-A strategy document becomes obsolete the day after you write it. What matters is continuous adaptation.
+A strategy document goes out of date the day after you write it. What matters is that you keep adapting the strategy.
 
 ### Explanation
 
-A written strategy captures hypotheses at one point in time. New information, changing circumstances, and test results quickly make it incomplete. The value lies in reviewing the strategy weekly, testing hypotheses, and adapting. If you treat the strategy as a finished plan, you risk following outdated assumptions.
+A written strategy captures your hypotheses at one point in time. New information, changing circumstances, and test results quickly make it incomplete. The value lies in reviewing it weekly, testing hypotheses, and adapting to what you learn. If you treat the strategy as a finished plan, you risk following assumptions that no longer hold.
 
 ### Related Methods
 
-- [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md) — the continuous process
+- [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md) — the ongoing process
 
 ### Source Practice
 
@@ -297,15 +297,15 @@ Strategizing (Chapter 8, Principle 2)
 
 ### Statement
 
-If you do not make your strategy visible in the exocortex, others direct your attention, time, and resources toward their projects.
+Without a strategy you can consult in your exocortex, other people direct your attention, time, and resources to their projects.
 
 ### Explanation
 
-A strategy acts like an immune system: it helps you quickly filter out activities that do not serve your goals. Without explicit priorities and criteria, you end up reacting to other people's urgent requests. When a new request arrives, can you immediately check it against your strategy? Without a strategy in the exocortex, outside demands fill your available capacity by default.
+A strategy works like an immune system: it helps you quickly filter out requests that do not serve your priorities. Without explicit priorities and criteria, you default to reacting to what others consider urgent. When a new request arrives, can you check it against your strategy right away? If you have no strategy in your exocortex, outside demands fill your available time by default.
 
 ### Related Methods
 
-- [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md) — creates the filter
+- [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md) — helps you build this filter
 
 ### Source Practice
 
@@ -317,15 +317,15 @@ Strategizing (Chapter 8, Principle 3)
 
 ### Statement
 
-Start with 1–3 priority projects and never run more than 7 at once.
+Start with 1–3 priority projects. Never run more than 7 at once.
 
 ### Explanation
 
-Set a limit before you take on new projects. Working on projects in sequence often produces the first results sooner than working on many at once. Check your daily schedule for available capacity. If it has no free time, you cannot realistically take on another project. Too many projects increase the cost of switching contexts and reduce throughput on every project.
+Set the limit before you take on more projects. Working on projects one at a time often gets you to a first result faster than working on many in parallel. Check your daily routine to see how much time you have. If the schedule shows no free time, do not start another project. Every additional project makes you switch contexts more often and slows progress across all projects.
 
 ### Related Methods
 
-- [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md) — determines how many projects to prioritize
+- [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md) — helps determine how many priority projects to run
 
 ### Source Practice
 
@@ -337,11 +337,11 @@ Strategizing (Chapter 8, Principle 9)
 
 ### Statement
 
-Always have a plan, but give more weight to a regular Planning process than to any single plan.
+Always have a plan, but make regular Planning more important than any single plan.
 
 ### Explanation
 
-Update plans as circumstances change. Monday's plan may no longer fit by Wednesday. Regular Planning helps you adapt: review tasks, define their intended results, and update time budgets. Without this routine, even excellent plans go stale. The plan is the Artifact. Planning is the Method that keeps it current.
+Update plans as circumstances change. Monday's plan may no longer be useful by Wednesday. Reviewing tasks, defining their intended results, and updating time budgets help you adapt. Without that routine, even an excellent plan goes out of date. The plan is the artifact. Planning is the method that keeps it useful.
 
 ### Related Methods
 
@@ -357,15 +357,15 @@ Planning (Chapter 9, Principle 4)
 
 ### Statement
 
-Do not do work that is not in the plan.
+Record work in the plan before you do it. Do not let work go untracked.
 
 ### Explanation
 
-Unrecorded work distorts time budgets, hides workload, and makes Planning unrealistic. If a task takes less than 2 minutes, do it immediately without recording it, as David Allen's GTD rule recommends. For everything else, add it to the task list before you start. Hidden work is the most common reason plans fail: untracked activities consume the available capacity.
+Unrecorded work distorts time budgets, hides workload, and makes realistic planning impossible. If a task takes less than 2 minutes, do it immediately without recording it, as David Allen's GTD rule recommends. Add everything else to the task list before you start. Hidden work is the most common reason plans fail: untracked activities use up the time the plan assumes is available.
 
 ### Related Methods
 
-- PD.METHOD.009 (Planning) — makes all work visible
+- PD.METHOD.009 (Planning) — makes work visible
 
 ### Source Practice
 
@@ -377,16 +377,16 @@ Planning (Chapter 9, Principle 5)
 
 ### Statement
 
-Schedule important development work every day in the time slots you can best protect. These are typically in the morning.
+Schedule important development work every day in the time slots you can best protect, usually in the morning.
 
 ### Explanation
 
-Important work advances long-term goals and develops new Mastery. It is an investment of time. Routine work keeps operations running, while urgent tasks arise throughout the day and compete for attention. Schedule investment projects in the first half of the day, when interruptions are less frequent, and routine work in the second half. A heavy load of urgent work usually reflects too little attention to important work.
+Important work advances long-term goals and builds new mastery. Time spent on it is an investment. Routine work keeps operations running. Urgent tasks arise during the day and compete for your attention. Schedule important work in the morning, when interruptions are least likely to displace it. Use the first half of the day for investment projects and the second for routine work. A heavy load of urgent work usually means that important work gets too little attention.
 
 ### Related Methods
 
 - PD.METHOD.009 (Planning) — schedules protected time
-- [PD.METHOD.001](../03-methods/PD.METHOD.001-time-accounting.md) — tracks invested time separately from spent time
+- [PD.METHOD.001](../03-methods/PD.METHOD.001-time-accounting.md) — distinguishes invested time from spent time
 
 ### Source Practice
 
@@ -398,15 +398,15 @@ Planning (Chapter 9)
 
 ### Statement
 
-When you start a work session and turn on the pomodoro tracker, name the Role you are taking, the Method you are applying, and the Work Product you expect to produce.
+When you start a work session and turn on the pomodoro tracker, name the role you take, the method you apply, and the work product you expect to produce.
 
 ### Explanation
 
-The entry ritual turns the pomodoro tracker into a tool for directing attention. As you start the timer, answer three questions: Who am I right now (Role)? How am I acting (Method)? What will I produce (Work Product)? This practice adds concepts from Systems Thinking to the classic Pomodoro technique. Without the ritual, you record time but do not invest it deliberately: you work without clear awareness of your Role or Method.
+The Role-Entry Ritual turns a timer into a tool for directing attention. When you start the timer, take a few seconds to answer three questions: Who am I right now (role)? How am I acting (method)? What will I produce (work product)? These questions bring concepts from systems thinking into the classic Pomodoro technique. Without the ritual, you record the time but do not invest it: you work without paying attention to your role or method.
 
 ### Related Methods
 
-- [PD.METHOD.001](../03-methods/PD.METHOD.001-time-accounting.md) — includes the entry ritual
+- [PD.METHOD.001](../03-methods/PD.METHOD.001-time-accounting.md) — Time Accounting includes the ritual
 
 ### Source Practice
 
@@ -418,19 +418,19 @@ Time Investment and Accounting (Chapter 2, Guide 1-2)
 
 ### Statement
 
-If the laws of physics allow a solution to a Problem, the only obstacle is a lack of the right Knowledge.
+If the laws of physics allow a solution, the only obstacle is a lack of the right knowledge.
 
 ### Explanation
 
-David Deutsch's Optimism Principle holds that insufficient Knowledge causes all evils. This is not naive optimism or an assurance that everything will be fine. It means that if something is physically possible, the missing piece is the right theory, Method, or technology. For a Creator, any Dissatisfaction that is physically possible to resolve can be addressed through learning and development of Mastery. This principle supports continuous education and rejects learned helplessness.
+David Deutsch's principle of optimism holds that all evils stem from insufficient knowledge. This is not a belief that "everything will be fine." It is the view that if something is physically possible, what stands in the way is a lack of the right theory, method, or technology. For the creator, this means learning and building mastery can resolve any dissatisfaction that is physically possible to resolve. The principle supports continuous education and rejects learned helplessness.
 
 ### Related Methods
 
-- [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md) — puts the principle into practice through hypothesis testing
+- [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md) — puts this principle into practice through hypothesis testing
 
 ### Source Practice
 
-Guide 1-1, Chapter 8.2 (Surprises and the Optimism Principle)
+Guide 1-1, Chapter 8.2 (Surprises and the Principle of Optimism)
 
 ---
 
@@ -438,16 +438,16 @@ Guide 1-1, Chapter 8.2 (Surprises and the Optimism Principle)
 
 ### Statement
 
-Self-development is a daily process with no endpoint, not a one-time event or a finite game to win.
+Self-development is a daily process with no endpoint. It is not a one-time event or a game you can win.
 
 ### Explanation
 
-Continuous development means making small improvements every day that build on one another. Infinite development means there is no final level of Mastery and no point at which learning stops. The Creator treats development as an infinite game: keep playing, expand your options, and involve others. Both "I already know enough" and "I will learn when I need to" treat learning as a finite game and lead to stagnation.
+Small daily improvements accumulate over time. There is no graduation, final mastery, or point at which learning stops. The creator treats development as an infinite game: keep playing, expand what is possible, and involve others. Both "I already know enough" and "I will learn when I need to" treat development as a finite game. Both lead to mental aging and stagnation.
 
 ### Related Methods
 
-- [PD.METHOD.001](../03-methods/PD.METHOD.001-time-accounting.md) — tracks whether you invest time daily
-- [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md) — uses weekly Review to keep development on course
+- [PD.METHOD.001](../03-methods/PD.METHOD.001-time-accounting.md) — tracks whether you invest time every day
+- [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md) — uses weekly review to keep development on course
 
 ### Source Practice
 
@@ -459,28 +459,28 @@ Guide 1-1, Chapter 9.5 (Continuous and Infinite Development)
 
 ### Statement
 
-Apply ethical reasoning when choosing which systems to create, which Roles to take, and which Methods to use. Do not leave it until after the decision.
+Use ethical reasoning when choosing which systems to create, which roles to take, and which methods to apply. Do not wait until after you decide.
 
 ### Explanation
 
-Ethics is part of decision-making, not a separate step. For each choice of System of Interest, Role, or Method, ask: Does it create genuine value? Does it avoid harm? Does it pass the skin-in-the-game test? If you separate ethics from engineering decisions, you risk creating systems that succeed technically but cause harm. This principle connects compassion, which makes others' suffering a reason to act, with systemic leadership, which uses that ability to act to reduce suffering at scale.
+Ethics is part of making a decision. For each system of interest, role, and method, ask: Does this create genuine value? Does it avoid harm? Does it pass the skin-in-the-game test? If you separate ethics from engineering decisions, you risk creating systems that work technically but cause harm. Compassion motivates you to act when others suffer. Systemic leadership uses that capacity to reduce suffering at scale.
 
-Make four elements explicit in any consequential decision:
+For a decision with significant consequences, make four things explicit:
 
-- The Stakeholder Roles the decision affects and the Dissatisfactions or interests each brings.
-- What the model leaves out and which consequences remain uncertain. Every model is incomplete.
-- Which interests the decision satisfies and which it does not. Identifying an interest does not require satisfying it.
-- Who bears the downside, including what the decision-maker personally stands to lose.
+- The stakeholder roles the decision affects and the dissatisfactions or interests of each.
+- Known omissions and uncertain consequences. Every model leaves something out.
+- Which interests the decision satisfies and which it does not. Recognizing an interest does not mean you have to satisfy it.
+- Who bears the downside, including the consequences the decision-maker bears personally.
 
-An ethical decision does not need to satisfy every Stakeholder. The test is whether the decision-maker makes the trade-off visible, explains it, and takes responsibility for it rather than hiding it and shifting all the costs to others.
+An ethical decision need not satisfy every stakeholder. Make the trade-off visible, explain it, and take responsibility for it rather than hiding it and shifting all costs to others.
 
 ### Related Methods
 
-- [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md) — applies the ethical filter when choosing a strategy
+- [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md) — apply the ethical filter when choosing a strategy
 
 ### Source Practice
 
-Guide 1-1, Chapters 8.7–8.8 (Ethics, Morality, and Systems Thinking); Systematic Self-Development practicum, meeting on 9 August 2026
+Guide 1-1, Chapters 8.7-8.8 (Ethics, Morality, and Systems Thinking); Systemic Self-Development practicum
 
 ---
 
@@ -488,15 +488,15 @@ Guide 1-1, Chapters 8.7–8.8 (Ethics, Morality, and Systems Thinking); Systemat
 
 ### Statement
 
-Self-development is the most important Skill for people today. It means directing your own learning and shaping your own personality.
+The most important skill for people today is self-development: the ability to direct your own learning and shape your own personality.
 
 ### Explanation
 
-The key word in "self-development" is "self." You shape your own personality using the best available Methods and Knowledge (SoTA). Without this Skill, whoever supplies information directs your learning. With it, you shape your own worldview. This principle underpins all other self-development practices.
+The key word in "self-development" is "self." You shape your personality independently, using the best available methods and knowledge (SoTA). Without this skill, whoever provides the information directs your learning. With it, you shape your own worldview. This principle supports all other self-development practices.
 
 ### Related Methods
 
-- [PD.METHOD.073](../03-methods/PD.METHOD.073-daily-development-slot-protection.md) — Daily Development Slot Protection puts this principle into practice (the former learner method PD.METHOD.002 was withdrawn on 15 December 2026)
+- [PD.METHOD.073](../03-methods/PD.METHOD.073-daily-development-slot-protection.md) — puts this principle into practice by protecting a daily development slot (the former learner method PD.METHOD.002 was withdrawn on 15 December 2026)
 
 ### Source Practice
 
@@ -508,31 +508,31 @@ Guide 1-1, Chapter 1.3 (Technological Evolution) and Chapter 2.1 (Learning)
 
 ### Statement
 
-Systems and personal Mastery develop through small, repeated improvements, not through one-time transformations.
+Systems and personal mastery develop through small improvements over repeated iterations, not through a single transformation.
 
 ### Explanation
 
-Each Iteration follows a cycle: form a hypothesis, test it, examine the result, and make a correction. An increment is a small but meaningful improvement from one Iteration. Favor daily practice over a single sweeping change.
+In each iteration, state a hypothesis, test it, review the result, and correct your approach. An increment is a small but meaningful improvement that comes from one iteration. Favor small improvements through daily practice over an attempt to change everything at once.
 
-Protect what makes another test possible: health, essential relationships, financial runway, professional reputation, and any other assets you cannot recover in your situation. A failed test is not fatal if it produces useful information and leaves enough capacity to try again. A fatal error destroys that base or makes further Iteration impossible.
+Protect what makes another test possible: health, core relationships, financial runway, professional reputation, and anything else you cannot recover in your situation. A failed test is not fatal if you learn from it and still have the capacity to try again. A fatal error destroys that base or prevents further iterations.
 
-Prefer experiments with limited, survivable losses and potentially large gains. Protect the base, reduce your initial exposure to the smallest amount that still tests the hypothesis, and run many inexpensive tests rather than making one irreversible bet.
+Favor experiments with a limited downside you can absorb and a potentially large upside. Protect the base, start with the smallest test that can answer your question, and run many low-cost tests rather than making one irreversible bet.
 
-Before you run an Iteration, specify four constraints:
+Make four constraints explicit before you run a test:
 
-- The maximum credible downside.
+- The worst credible outcome.
 - What must remain intact.
-- The resources available for another attempt if the hypothesis fails.
-- The minimum exposure that yields useful information: small enough to survive and large enough to test the hypothesis.
+- What resources remain for another attempt if the hypothesis fails.
+- The smallest exposure that still tests the hypothesis and that you can survive.
 
 ### Related Methods
 
-- [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md) — tests hypotheses through Iteration
-- [PD.METHOD.001](../03-methods/PD.METHOD.001-time-accounting.md) — makes small improvements visible through daily tracking
+- [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md) — tests hypotheses in iterations
+- [PD.METHOD.001](../03-methods/PD.METHOD.001-time-accounting.md) — daily tracking makes small changes visible
 
 ### Source Practice
 
-Guide 1-1, Chapter 9.5 (Continuous and Infinite Development); Systematic Self-Development practicum, meeting on 9 August 2026
+Guide 1-1, Chapter 9.5 (Continuous and Infinite Development); Systemic Self-Development practicum
 
 ---
 
@@ -540,29 +540,29 @@ Guide 1-1, Chapter 9.5 (Continuous and Infinite Development); Systematic Self-De
 
 ### Statement
 
-Prefer decisions that preserve the most future options. More education and Mastery give you more freedom, not less.
+Prefer decisions that leave more options open. Greater mastery and education give you more freedom, not less.
 
 ### Explanation
 
-Every decision closes some doors and opens others. Choose the path that preserves the widest range of future options. Education and Mastery are the main ways to expand those options. More Knowledge gives you more career paths, more ways to resolve Dissatisfactions, and more strategies to choose from. Narrow specialization or decisions made under pressure without Strategizing tend to close doors prematurely.
+Every decision closes some doors and opens others. Favor the path that preserves the widest range of future options. Education and mastery give you more career paths, more ways to resolve dissatisfactions, and more strategies to choose from. Narrow specialization or decisions made under pressure without Strategizing can close doors too early.
 
-Immediate gain is only part of the choice. Assess a consequential decision against four factors:
+The immediate gain is only part of the choice. Assess decisions with significant consequences against four criteria:
 
 - Immediate gain.
 - Future options that stay open.
 - Future options that close.
 - Whether you can reverse the decision and what reversal costs.
 
-Closing a door is not necessarily a mistake. Make the lost option visible and weigh its cost against the interest you serve now.
+Closing a door is not necessarily a mistake. Make clear which option you give up and weigh that loss against the benefit you gain now.
 
 ### Related Methods
 
-- [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md) — helps preserve future options when making strategic decisions
-- [PD.METHOD.003](../03-methods/PD.METHOD.003-systematic-slow-reading.md) — expands the options you can see
+- [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md) — helps you choose strategies that preserve future options
+- [PD.METHOD.003](../03-methods/PD.METHOD.003-systematic-slow-reading.md) — reading expands your options
 
 ### Source Practice
 
-Guide 1-1, Chapter 2.6 (Career Guidance); Systematic Self-Development practicum, meeting on 9 August 2026
+Guide 1-1, Chapter 2.6 (Career Guidance); Systemic Self-Development practicum
 
 ---
 
@@ -570,15 +570,15 @@ Guide 1-1, Chapter 2.6 (Career Guidance); Systematic Self-Development practicum,
 
 ### Statement
 
-Each move to a higher system level brings more complex challenges. Expecting success to bring lasting comfort can lead to burnout and stagnation.
+Moving to a higher system level brings new, more complex challenges. Expecting success to bring comfort leads to burnout and stagnation.
 
 ### Explanation
 
-You may expect reaching a goal to eliminate your Problems. In practice, solving Problems at one level exposes Problems at the next. Emotional stability helps a Creator accept new challenges as a normal part of development rather than as a sign of failure. If you expect comfort after success, the next set of challenges can leave you vulnerable to burnout.
+Reaching a goal does not eliminate problems. Solving problems at one level brings new ones at the next. Emotional stability helps you accept those challenges as a normal part of development rather than as evidence of failure. If you expect comfort after success, you are more vulnerable to burnout when new challenges appear.
 
 ### Related Methods
 
-- [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md) — helps you read Dissatisfactions as signs of growth
+- [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md) — helps you see dissatisfactions as signs of growth
 
 ### Source Practice
 
@@ -590,15 +590,15 @@ Guide 1-1, Chapter 4.7 (Emotional Stability)
 
 ### Statement
 
-Studying complex transdisciplinary theories develops the brain's computational power even if you later forget the details. Full intellectual development requires all the transdisciplines, not just one.
+Studying complex transdisciplinary theories builds the brain's computational power even if you later forget the details. Developing your intellect fully takes more than one transdiscipline.
 
 ### Explanation
 
-A barbell builds muscle even though lifting the barbell is not the goal. Likewise, studying complex theories in areas such as Ontology, physics, Systems Thinking, and management develops the brain's computational power beyond its genetic baseline. The effect builds over time, and no single Discipline provides the full range of training. Studying only mathematics develops one group of cognitive skills. Full development requires the complete Intelligence Stack.
+Lifting a barbell builds muscle, even though the barbell is not the goal. Likewise, studying complex theories in ontology, physics, systems thinking, and management develops the brain's computational power beyond its genetic baseline. The effects build over time, but no single discipline develops the full range. Studying only mathematics trains one group of cognitive skills. Full development requires the complete intelligence stack.
 
 ### Related Methods
 
-- [PD.METHOD.003](../03-methods/PD.METHOD.003-systematic-slow-reading.md) — reading transdisciplinary material provides the exercise
+- [PD.METHOD.003](../03-methods/PD.METHOD.003-systematic-slow-reading.md) — reading transdisciplinary material is the exercise
 - [PD.METHOD.087](../03-methods/PD.METHOD.087-retrieval-practice.md) — Retrieval Practice before Checking helps you retain what you read (the former learner method PD.METHOD.002 was withdrawn on 15 December 2026)
 
 ### Source Practice
@@ -611,17 +611,18 @@ Guide 1-1, Chapter 4.10 (The Brain's Computational Power)
 
 ### Statement
 
-To address a Dissatisfaction, deliberately take on a Role and act rather than rely on introspection alone. Performing the Role well changes the world and gives you feedback on whether you meet the underlying Need.
+Deliberately taking a role and acting on a dissatisfaction is more effective than introspection alone. When you perform the role well, you change the world and use feedback to address the underlying need.
 
 ### Explanation
 
-When you notice a Dissatisfaction, your first impulse may be to think about it. Without action, that can lead to rumination rather than resolution. Identify the Role that addresses the Dissatisfaction. Pause and use the entry ritual to take on that Role. Apply the corresponding Method and produce a Work Product. The Work Product changes the physical world. Use the feedback to determine whether the Dissatisfaction is resolved or needs to be restated.
+When something dissatisfies you, it is natural to think about it. Introspection without action, however, leads to rumination rather than resolution. Identify the role that can address the dissatisfaction. Pause, use the Role-Entry Ritual, apply the corresponding method, and produce a work product. The work product changes the physical world. Use the feedback from that change to resolve the dissatisfaction or revise how you describe it.
 
 ### Related Methods
 
-- [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md) — maps Dissatisfactions to projects and Roles
-- [PD.METHOD.004](../03-methods/PD.METHOD.004-thinking-in-writing.md) — helps you take the first step: make the Dissatisfaction explicit
+- [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md) — connects dissatisfactions to projects and roles
+- [PD.METHOD.004](../03-methods/PD.METHOD.004-thinking-in-writing.md) — helps you recognize and name the dissatisfaction
 
 ### Source Practice
 
-Guide 1-1, Chapters 5.1–5.3 (Role, Role Interests, and Resolving Dissatisfactions)
+Guide 1-1, Chapters 5.1-5.3 (Role, Role Interests, and Resolving Dissatisfactions)
+

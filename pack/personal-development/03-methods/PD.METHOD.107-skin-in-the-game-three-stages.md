@@ -1,13 +1,28 @@
 ---
-aliases: []
-catalog_code: none
-created: 2026-12-17
-domain: personal-development
-epistemic_stage: hypothesis
 id: PD.METHOD.107
+type: method
+domain: personal-development
+status: active
+epistemic_stage: hypothesis
+created: 2026-12-17
+valid_from: 2026-12-17
 last_updated: 2026-12-18
 name: Learning to Have Skin in the Game in Three Stages
 name_en: Mastering Skin in the Game in Three Stages
+aliases:
+- How to Put Skin in the Game
+- Excessive Risk Audit
+- Setting a Loss Limit Before Making a Decision or Starting a Project
+catalog_code: none
+summary: A person learns how to have skin in the game in three stages defined by the
+  author. First, they explain to themselves that every action carries risk and that
+  repeated exposure to a small risk can eventually lead to a fatal outcome. Next,
+  they identify situations and habits in which they regularly take risks and select
+  the unnecessary risks they can simply eliminate. In a personal strategizing session,
+  they set up and prioritize projects to eliminate those risks. Before a particularly
+  important decision and for each priority project, they state in advance how much
+  money and time they could lose at most. Finally, they adopt good habits that build
+  life mastery.
 related:
   see_also:
   - PD.METHOD.019
@@ -17,128 +32,125 @@ related:
   - PD.METHOD.008
   - PD.METHOD.105
   - PD.METHOD.069
-status: active
-summary: The author sets out three stages for learning to have skin in the game. First,
-  explain to yourself that every action carries risk and that repeated exposure to
-  even a small risk can make a fatal outcome more likely. Second, identify situations
-  and habits that repeatedly expose you to risk. Pick a risk you can simply eliminate,
-  then create and prioritize projects to eliminate it in a personal Strategizing session.
-  Before a particularly important decision, spell out the worst-case loss. For each
-  priority project, record the maximum amount of money and time you could lose. Third,
-  build good habits that develop life mastery.
-tags: []
-type: method
-valid_from: 2026-12-17
+tags:
+- skin in the game
+- risk
+- excessive risk
+- fatal error
+- loss limit
+- life mastery
 ---
 
 # PD.METHOD.107 — Learning to Have Skin in the Game in Three Stages
 
 ## Definition
 
-Learning to Have Skin in the Game in Three Stages teaches people to put their own skin in the game wisely: “recognize hidden risks, eliminate unnecessary risks, and develop life mastery” (SS, section 8, “Responsibility and Fatal Error”). The author draws the concept from Nassim Taleb's *Skin in the Game* and develops the three-stage method.
+Learning to Have Skin in the Game in Three Stages is a method for learning how to have skin in the game: “recognize hidden risks, eliminate unnecessary risks, and develop life mastery” (Systemic Self-Development, section 8, “Responsibility and Fatal Error”). The author draws the concept from Nassim Taleb (*Skin in the Game*) and proposes the three-stage method.
 
-The author starts from two premises: “Whether we like it or not, we always have skin in the game,” and “whenever we repeat an action many times, the probability of the risk materializing accumulates” (ibid.). The goal is not to eliminate all risk: “You cannot avoid taking risks […], but you need to take them consciously, without making ruin too likely” (ibid., footnote 8).
+The author starts from two premises: “Whether we like it or not, we always have skin in the game,” and “Whenever we repeat an action many times, the probability that its risk will materialize increases” (same section). The aim is not to eliminate all risk: “You cannot avoid taking risks […], but you should take them knowingly, without letting the chance of ruin get too high” (same section, footnote 8).
 
-Learning to Have Skin in the Game is NOT:
-- choosing priority projects ([PD.METHOD.105](PD.METHOD.105-priority-selection-by-criteria-scale.md), Choosing Priorities With Criteria and a Rating Scale). That method compares projects and uses the “severity and likelihood of a fatal error” as an example criterion. This method identifies and eliminates unnecessary risks and sets a loss limit;
-- avoiding all risk. A Creator “must embrace risk because there is no getting away from it, but do everything possible to avoid ruin from a fatal event” (ibid.).
+Learning to have skin in the game is NOT:
+- choosing priority projects ([PD.METHOD.105](PD.METHOD.105-priority-selection-by-criteria-scale.md)): that method compares projects and gives “the magnitude and probability of a fatal error” as an example of a selection criterion. Here, the person identifies and eliminates their unnecessary risks and sets a loss limit;
+- avoiding all risk: a creator “should embrace risk because there is no getting away from it, but do everything possible to avoid ruin from a fatal event” (same section).
 
 ## Purpose
 
-Avoid fatal errors so that you can keep acting and developing. The author writes, “You need to be ready when luck comes and not go bust before it arrives.” Having skin in the game helps you “keep making decisions indefinitely (taking action and getting feedback).” A fatal error “can cost you your health, time, and money” (SS, section 8). These are the author's claims. No measurements from other people's use of the method support them yet, so they remain a hypothesis.
+Avoid a fatal error and stay able to act and develop. The author writes: “You need to be ready for good luck and not go bust before it arrives.” The concept of skin in the game helps people “stay able to make decisions indefinitely (take actions and get feedback).” A fatal error “can cost you your health, time, and money” (Systemic Self-Development, section 8). These are the author's claims. No measurements from other people's use of the method support them yet, so they remain a hypothesis.
 
 ## Method Steps
 
 **Stage 1. Explain to yourself what it means to have skin in the game.**
 
-1. Work through the concept for yourself. Every action carries risk. A trip to the store and Russian roulette differ in the likelihood of harm, not in whether risk exists. Even a small risk can lead to a fatal outcome if you take it often enough: “Cumulative exposure to risk substantially increases the likelihood of a fatal error” (SS, section 8). Use [PD.METHOD.004](PD.METHOD.004-thinking-in-writing.md) Thinking in Writing to put your Understanding into your own words. (This is the agent's interpretation. The author says only, “Explaining it to yourself is the first stage of mastering any Method,” and does not say how to do it.)
+1. Work through the concept for yourself. Every action carries risk: going to the store and playing Russian roulette differ in the probability of harm, not in whether they carry risk. Repeated exposure to a small risk can eventually lead to a fatal outcome: “Accumulated risks substantially increase the probability of a fatal error” (Systemic Self-Development, section 8). Use Thinking in Writing ([PD.METHOD.004](PD.METHOD.004-thinking-in-writing.md)) to record your understanding in your own words. The author says only that “explaining it to yourself is the first stage of mastering any method” and does not specify how to do it.
 
-**Stage 2. Find and eliminate unnecessary risks.**
+**Stage 2. Identify and eliminate unnecessary risks.**
 
-2. Identify situations and habits in which you repeatedly put your skin in the game (SS, section 8; section 8 homework, item 3).
-3. Pick an unnecessary risk: one you “can simply eliminate.” The author's examples include habits that harm your health, repeated dishonesty, and making decisions without considering the maximum possible loss (ibid.).
-4. Hold a personal [PD.METHOD.008](PD.METHOD.008-strategizing.md) Strategizing session. Create and prioritize projects to eliminate the risk (section 8 homework, item 3). To set priorities, use [PD.METHOD.105](PD.METHOD.105-priority-selection-by-criteria-scale.md) Choosing Priorities With Criteria and a Rating Scale (agent's interpretation). If the risk comes from a habit, use [PD.METHOD.069](PD.METHOD.069-style-change.md) Style Change to replace it (agent's interpretation).
-5. Before a particularly important decision, work through the worst-case scenario and state the maximum possible loss. The author says that “Nassim Taleb recommends this practice, using financial markets as an example.” A stop-loss on a trade limits the downside without capping the upside (SS, section 8). After setting priorities (step 4), record the maximum amount of money and time you could lose on each priority project: “Make it a habit to state the maximum amount of money and time you could lose on any priority project” (MS, section 8, “Additional Materials,” item 2).
+2. Identify situations and habits in which you regularly put skin in the game (Systemic Self-Development, section 8 and section 8 homework, item 3).
+3. Pick out any unnecessary risk, meaning a risk you “can simply eliminate.” The author's examples include habits that harm your health, habitual dishonesty, and making decisions without considering the maximum possible loss (same section).
+4. Hold a personal strategizing session ([PD.METHOD.008](PD.METHOD.008-strategizing.md)). Define projects to eliminate unnecessary risks and prioritize them (section 8 homework, item 3). Use criteria to choose priorities ([PD.METHOD.105](PD.METHOD.105-priority-selection-by-criteria-scale.md)). If the unnecessary risk comes from a habit, use Style Change ([PD.METHOD.069](PD.METHOD.069-style-change.md)) to replace it.
+5. Before a particularly important decision, work out the worst-case scenario and state the maximum possible loss. The author says Nassim Taleb recommends this practice by analogy with financial markets, where a trader sets a stop-loss to limit the loss without capping the gain (Systemic Self-Development, section 8). After choosing priorities (step 4), write down the most money and time you could lose on each priority project: “Make a habit of stating the maximum amount of money and time you could lose on any priority project” (MS, section 8, “Additional Materials,” item 2).
 
 **Stage 3. Develop life mastery.**
 
-6. Plan your learning to develop life mastery. The author writes, “To put your skin in the game wisely, you need to build a personal learning trajectory that develops life mastery” (SS, section 8). Here, the author's word “trajectory” means a learning path, not a Development Trajectory in the sense of PD.CHR.007 §4 (a path to growing in caliber).
-7. Build good habits that “help you live longer and develop life mastery over time.” The author's examples include living a healthy lifestyle, reading regularly, Thinking in Writing, practicing Strategizing, and cutting out aimless social media browsing (SS, section 8). The author introduces these habits with “in addition,” just before moving to stage 3. Assigning them to stage 3 is the agent's interpretation.
-8. Draw on applied Mastery to manage project risks. Study applied Disciplines because theory “also accounts for safety and helps you deal with risks” (ibid.; except for work at the frontier, footnote 11).
+6. Organize your learning so that it develops life mastery. The author writes: “To have skin in the game in the right way, you need to shape a personal learning trajectory that develops life mastery” (Systemic Self-Development, section 8). Here, “trajectory” means a learning path, not a development trajectory in the sense of PD.CHR.007 §4 (a path of growth in caliber).
+7. Adopt good habits that “consistently help extend your life and improve your life mastery.” The author's examples include living a healthy lifestyle, reading systematically, practicing Thinking in Writing and Strategizing, and cutting out aimless social media browsing (Systemic Self-Development, section 8). The author introduces these habits with “in addition” just before moving to stage 3. The guide does not explicitly assign them to that stage.
+8. Draw on applied mastery to manage project risks. Study applied disciplines because theory “also takes safety into account and helps manage risks” (same section, with an exception for frontier work in footnote 11).
 
-The source does not specify whether to stop or reassess the project when it reaches the loss limit set in step 5. See “Status” for the author's later decision.
+The guide does not say what to do when you reach the loss limit from step 5: stop the project or reconsider it. See “Status” for the later decision.
 
-**Who does what** (agent's interpretation). The person identifies the risks, sets the loss limit, and chooses the projects. The AI environment can remind the person of the limit during a Strategizing session, but it does not set the limit for them.
+**Who does what.** The person identifies the risks, sets the loss limit, and chooses the projects. The AI environment can remind them of the limit during a strategizing session, but it does not set the limit for them.
 
 ## When to Apply
 
-This Method is part of the Personal Development Program. Confirm the Learner stage and program topic at the next review of the program map. In the *Systematic Self-Development* guide, the Method appears under responsibility and ethics in section 8, “Person and Agent: Human and AI.”
+This method belongs to the Personal Development (LR) program. The next review of the program map is to determine the learner stage and program topic. The Systemic Self-Development guide covers the method under responsibility and ethics in section 8, “Personality and Agent: The Human and AI.”
 
-- You are identifying for the first time where you repeatedly take risks (all of stages 1–2).
-- You need to create projects to eliminate unnecessary risks during a Strategizing session (step 4).
+- You are identifying where you regularly take risks for the first time (all of stages 1 and 2).
+- You need to set up projects to eliminate unnecessary risks during a strategizing session (step 4).
 - You are about to make a particularly important decision or launch a priority project (step 5).
-- For the workplace exercise from the homework, find out whether your organization calculates the maximum possible losses on work projects. If needed, record a project to take up later (section 8 homework, item 3).
+- For a workplace application from the homework, find out whether your company calculates the maximum possible losses on its projects. If needed, record a project to address this later (section 8 homework, item 3).
 
 ## When Not to Apply
 
-- Minor everyday decisions. The author reserves loss limits for “particularly important decisions” (SS, section 8).
-- An acute condition that requires immediate help (agent's interpretation).
+- Minor everyday decisions: the author reserves loss limits for “particularly important decisions” (Systemic Self-Development, section 8).
+- An acute condition that requires immediate help.
 
 ## Inputs
 
 | Input | Description | Required? |
 |---|---|---|
 | Your own situations and habits | What you regularly do in matters of health, relationships, decisions, and projects | Yes |
-| Strategizing session | Time to create projects and set priorities ([PD.METHOD.008](PD.METHOD.008-strategizing.md)) | Yes, for step 4 |
-| List of priority projects or an important decision | What you set a loss limit for | Yes, for step 5 |
+| Strategizing session | Time to set up and prioritize projects ([PD.METHOD.008](PD.METHOD.008-strategizing.md)) | Yes, for step 4 |
+| Priority Projects List or an important decision | What you set a loss limit for | Yes, for step 5 |
 
 ## Results and How to Check Them
 
 | Output | Description |
 |---|---|
-| Your own written Understanding of what it means to have skin in the game | Result of stage 1 |
-| List of situations with recurring risks, with unnecessary risks marked | Result of steps 2–3 |
-| Prioritized projects to eliminate unnecessary risks | Result of step 4, recorded in the Strategizing session materials |
-| Loss limit | Maximum amount of money and time you could lose on each priority project, and the worst-case scenario for an important decision |
-| Good habits you choose and a plan for your learning | Result of stage 3 |
+| Written explanation of what it means to have skin in the game, in your own words | Result of stage 1 |
+| List of situations involving recurring risk, with unnecessary risks marked | Result of steps 2–3 |
+| Prioritized projects to eliminate unnecessary risks | Result of step 4, recorded in the strategizing session materials |
+| Loss limit | Maximum money and time you could lose on each priority project; the worst-case scenario for an important decision |
+| Selected good habits and a personal learning plan | Result of stage 3 |
 
-**Result check:** The list exists in writing. At least one unnecessary risk has a project with an assigned Priority. Every priority project has a written limit on the amount of money and time you could lose. (This is the agent's interpretation, based on the author's steps.)
+**Result check:** You have a written list, at least one project with an assigned priority addresses an unnecessary risk, and every priority project has a written maximum for possible losses in money and time.
 
-**Sign of first use.** In one Strategizing session, the person records at least one situation that repeatedly exposes them to risk, marks the risk as unnecessary, and creates a project to eliminate it. They also record the maximum amount of money and time they are willing to lose on one priority project (agent's interpretation).
+**Sign of first use.** In one strategizing session, you write down at least one situation in which you regularly take a risk, mark the risk as unnecessary, and set up a project to eliminate it. For one priority project, you also write down the most money and time you are willing to lose.
 
 ## Related Methods
 
 | Method | Relationship |
 |---|---|
-| [PD.METHOD.008](PD.METHOD.008-strategizing.md) Strategizing | Create projects to eliminate unnecessary risks during a Strategizing session. |
-| [PD.METHOD.105](PD.METHOD.105-priority-selection-by-criteria-scale.md) Choosing Priorities With Criteria and a Rating Scale | In step 4, use this Method to compare projects for eliminating unnecessary risks with other projects and set priorities. Step 5 follows that choice. Step 4 of PD.METHOD.105 sets the overall maximum acceptable loss as a strategic decision. Step 5 of this Method sets the maximum amount of money and time you could lose on each priority project. |
-| [PD.METHOD.069](PD.METHOD.069-style-change.md) Style Change | Use it to replace a risky habit with another habit (agent's interpretation). |
-| [PD.METHOD.019](PD.METHOD.019-creative-pipeline.md) Creative Pipeline | Related: the author connects publishing with putting your skin in the game. |
-| [PD.METHOD.094](PD.METHOD.094-practice-mastery-four-stages.md) Mastering a Practice in Four Stages | Keep the two Methods distinct. Its four stages describe levels of Mastery in any Practice. The three stages here describe how to master one concept. |
+| [PD.METHOD.008](PD.METHOD.008-strategizing.md) Strategizing | Use this method to set up projects to eliminate unnecessary risks during a strategizing session. |
+| [PD.METHOD.105](PD.METHOD.105-priority-selection-by-criteria-scale.md) Choosing Priorities With Criteria and a Rating Scale | Use it in step 4 to compare projects that address unnecessary risks with other projects and assign priorities. Step 5 follows that selection. Step 4 of PD.METHOD.105 sets the overall maximum acceptable loss as a strategic decision. Step 5 of this method sets the possible losses in money and time for each priority project. |
+| [PD.METHOD.069](PD.METHOD.069-style-change.md) Style Change | Use this method to replace a risky habit with another habit. |
+| [PD.METHOD.019](PD.METHOD.019-creative-pipeline.md) Creative Pipeline | Related: the author connects publishing with putting skin in the game. |
+| [PD.METHOD.094](PD.METHOD.094-practice-mastery-four-stages.md) Mastering a Practice in Four Stages | Do not confuse the two methods. In that method, the stages represent degrees of mastery for any practice. Here, the three stages describe how to apply one concept. |
 
 ## Key Distinctions
 
-- Risk ≠ unnecessary risk: Risk is always present, so take it consciously. An unnecessary risk is one you “can simply eliminate” (SS, section 8).
-- One-time risk ≠ repeated risk: The risk may be small on each occasion, but repeated exposure increases the likelihood of ruin (ibid.).
-- Loss limit ≠ expected result: The limit caps the downside, not the upside (stop-loss example, ibid.).
+- Risk ≠ unnecessary risk: risk is always present, and you need to take it knowingly. An unnecessary risk is one you “can simply eliminate” (Systemic Self-Development, section 8).
+- One-time risk ≠ repeated risk: the risk on any single occasion may be small, but repeated exposure increases the probability of ruin (same section).
+- Loss limit ≠ expected result: the limit caps the loss, not the gain (the stop-loss example in the same section).
 
 ## Common Failures
 
-- You list the risks but do not bring projects to address them to the Strategizing session. You recognize the risk but do not eliminate it (agent's interpretation).
-- You set a loss limit in your head but do not write it down. There is no record to check against (agent's interpretation).
-- You avoid all risk instead of identifying the unnecessary risks. The author explicitly rejects this approach (footnote 8).
+- You list the risks but do not bring projects to address them to the strategizing session. You recognize the risks but do not eliminate them.
+- You set the loss limit in your head but do not write it down. You have no record to check against.
+- You avoid all risk instead of identifying unnecessary risks. The author explicitly advises against this (footnote 8).
 
-## Basis in the Principles
+## Alignment With the Principles
 
-No one has checked the Method against FPF patterns.
+No one has checked this method against FPF patterns.
 
 ## Status
 
-**Status:** `hypothesis`, active. The author confirmed this on 18 December 2026. The basis is the author's text in the SS guide (section 8, files 10 and 14) and the MS guide (section 8, files 13 and 29). On 18 December 2026, the author confirmed that the Audit of unnecessary risks belongs in stage 2 and that setting a loss limit is a step in that stage.
+**Status:** `hypothesis`, active. The author confirmed this status on 18 December 2026. The method draws on the author's text in the Systemic Self-Development guide (section 8, files 10 and 14) and the MS guide (section 8, files 13 and 29). On 18 December 2026, the author decided that reviewing unnecessary risks belongs in stage 2 and that setting the loss limit is a step in that stage.
 
-**What the source does not specify:** how to explain the concept to yourself in stage 1, what to do when you reach the loss limit, how often to repeat stage 2, or how to check Mastery of stage 3. The source provides no steps for these points.
+**What the source does not specify:** how to explain the concept to yourself in stage 1, what to do when you reach the loss limit, how often to repeat stage 2, and how to check mastery of stage 3. The method steps do not prescribe what to do in these cases.
 
-**Revisit criterion** (agent's interpretation): If participants who complete stage 2 routinely leave projects for eliminating unnecessary risks out of the priorities they select during Strategizing, revisit how step 4 connects to priority selection.
+**Revision criterion:** If participants who complete stage 2 consistently leave projects that address unnecessary risks out of their selected priorities, revisit how step 4 connects to priority selection.
 
-**Author's decision on 18 December 2026:** When you reach the loss limit, stop. At the next Strategizing session, decide whether to close the project (PD.METHOD.077, Project Closing) or set a new limit. Record the decision and the reason in writing. Record the project limit in the description of the project's first stage in the priority selection table (PD.METHOD.105). Look for unnecessary risks at the monthly Strategizing session.
+**Author's decision on 18 December 2026:** When you reach the loss limit, stop the project. At the next strategizing session, decide whether to close the project (PD.METHOD.077) or set a new limit. Record the decision and the reason in writing. Enter the project's loss limit in the description of its first stage in the priority selection table (PD.METHOD.105). Look for unnecessary risks at the monthly strategizing session.
+
+> 18 December 2026 — The author confirmed the additions made that day.
 

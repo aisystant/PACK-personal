@@ -4,31 +4,28 @@ epistemic_stage: hypothesis
 id: PD.CAT.006
 name_en: Applied Mastery Focus
 related:
-  see_also:
-  - ../../01-domain-contract/01B-distinctions.md#d194-thinking-vs-applied-mastery-work-product
-  - ../../01-domain-contract/01B-distinctions.md#d195-problem-task-formulation-work
   uses:
   - PD.FORM.019
 status: draft
 subtype: applied-mastery-focus
 summary: Applied masteries (D.194) that the pilot explicitly names as current development
-  priorities in professional work, everyday life, or self-care. The pilot declares
+  priorities in professional work, daily living, or self-care. The pilot declares
   them; the catalog does not infer them from behavioral data.
 type: catalog
 ---
 
 # PD.CAT.006 — Applied Mastery Focus
 
-> List of applied masteries (D.194) that the pilot currently focuses on developing. The catalog adds an entry only when the pilot explicitly names the mastery. Behavioral data (such as sleep or ability to sustain focus) can provide context for an existing entry, but it does not create one.
+> This list contains the applied masteries (D.194) that the pilot currently focuses on developing. The pilot must explicitly name each mastery. Behavioral data (such as sleep or sustained focus) can add context to an existing entry but cannot create an entry on its own.
 
 ## Entry Structure
 
 | Field | Description |
 |------|----------|
 | Name | Name of the applied mastery |
-| Type | professional / everyday life / self-care (PD.FORM.019 §6) |
-| Method | Specific applied method the pilot uses to develop the mastery, if named |
-| Status | in focus / in the background / paused |
+| Kind | professional / daily living / self-care (PD.FORM.019 §6) |
+| Method | Specific applied method the pilot uses to develop the mastery (if named) |
+| Status | in focus / background / paused |
 
 ## Current Entries
 

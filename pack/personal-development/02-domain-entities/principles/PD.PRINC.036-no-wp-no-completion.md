@@ -8,28 +8,28 @@ related:
   - PD.D.012
 status: active
 subtype: principle
-summary: No Work Product = task incomplete. Plan Work Products, not tasks. Work always
-  results in an Artifact.
+summary: '"No work product = task not complete: plan products, not tasks. Work always
+  produces an artifact."'
 type: domain-entity
 ---
 
-# Principle: No Work Product = Task Incomplete (No WP — No Completion)
+# Principle: No Work Product = Task Not Complete (No WP — No Completion)
 
 ## 1. Statement
 
-**Plan Work Products, not tasks.** The result of work is always an observable Artifact (a Work Product), not the time or effort spent.
+**Plan products, not tasks.** The result of work is always an observable artifact (a work product), not the time or effort spent.
 
-You cannot verify completion without a defined Work Product. Planning around the Work Product makes completion objective: the Artifact either exists or it does not.
+Without a defined work product, you cannot verify that a task is complete. Planning around the product makes completion objective: the artifact either exists or it does not.
 
 ## 2. Implication
 
-Each planning item describes the expected Work Product. A completion report points to the Artifact rather than describing the process.
+Every item in the plan describes the expected work product. A completion report points to the artifact rather than describing the process.
 
 ## 3. Signs of a Violation
 
-- A report says “I worked on...” without pointing to an Artifact
-- A plan lists verbs but no nouns that name Artifacts
-- A task is marked closed, but there is nothing to show
+- A report says “I worked on…” without pointing to an artifact
+- The plan lists actions but does not name the artifacts they produce
+- The task is marked complete, but there is nothing to show
 
 ## 4. Related Documents
 

@@ -1,40 +1,47 @@
 ---
-created: 2026-12-16
 id: PD.WP.037
-last_updated: 2026-12-16
-name: Description of the Working Systems in Your Projects
+name: Map of Personal Project Systems
+aliases:
+- Description of Project Systems
 name_en: Description of Project Systems
-related:
-  see_also:
-  - PD.METHOD.008
-  - PD.FORM.139
-source: LR.WPP.12
-status: draft
-summary: Describes the systems you create or change for the people they serve in your
-  projects. For each system, it identifies its purpose, environment, intended use,
-  and key design decisions.
 type: work-product
+status: draft
+summary: A description of the systems a person creates or changes in their projects
+  for the intended users. It shows each system's purpose, environment, intended use
+  and key design decisions.
+created: 2026-12-16
+last_updated: 2026-12-28
+source: LR.WPP.12
+related:
+  produced_by:
+  - PD.METHOD.106
+  - PD.METHOD.114
+  see_also:
+  - PD.WP.043
+  - PD.FORM.139
 ---
 
-# [PD.WP.037] Description of the Working Systems in Your Projects
+# [PD.WP.037] Map of Personal Project Systems
 
 ## Definition
 
-Describes the systems you create or change for the people they serve in your projects. For each system, it identifies its purpose, environment, intended use, and key design decisions.
+A description of the systems a person creates or changes in their projects for the intended users. It shows each system's purpose, environment, intended use and key design decisions.
 
-## How to create and use it
+## How to create and use the map
 
-Related method: [Strategizing (PD.METHOD.008)](../03-methods/PD.METHOD.008-strategizing.md). Strategizing defines the project's expected outcome, who it serves, and its context. You refine the architecture as you work on the system.
+Use [Defining a Goal as a System of Interest (PD.METHOD.106)](../03-methods/PD.METHOD.106-goal-as-target-system.md) to describe the system, its supersystem and its roles. Use [Describing a Process through Input, Action and Output (PD.METHOD.114)](../03-methods/PD.METHOD.114-input-action-output-description.md) to describe the project processes.
 
-You present the result for Mastery assessment under the Personal Development Program model. This card defines the readiness criteria for the Work Product. Separate documentation specifies the conditions for awarding a Mastery stage.
+The person presents the result during a mastery assessment based on the Personal Development (LR) program model. This card defines how to tell when the work product is ready. The criteria for awarding a stage are separate.
 
 ## Readiness criteria
 
-- For each selected system, identify who it serves, its boundary, its Supersystem, and its significant relationships with its environment.
-- Include a scenario that shows how an intended user uses the system. Make it clear in the design description how the system supports that scenario.
-- Distinguish the current design from planned changes. Point to available evidence that the system works or state the conditions under which it can be verified later.
+- For each selected system, the map identifies its intended users, boundary, supersystem and key relationships with its environment.
+- The map includes a scenario in which an intended user uses the system. The design description shows how the system supports that scenario.
+- The map distinguishes the current design from planned changes. It identifies available evidence that the system works or states a condition for verifying it later.
 
 ## Related descriptions
 
-- Architecture Description of Your Own Systems (PD.WP.040) covers how the systems relate to one another in a consolidated architecture description.
+- The Architecture Diagram of Personal Systems (PD.WP.040) gives an overall view of the relationships between the systems.
+
+> On 28 December 2026, the pack author confirmed the new name and the references to PD.METHOD.106 and PD.METHOD.114.
 

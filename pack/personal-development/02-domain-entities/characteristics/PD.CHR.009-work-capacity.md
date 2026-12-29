@@ -9,9 +9,9 @@ related:
   - PD.PRINC.031
 status: active
 subtype: characteristic
-summary: Work Capacity is an agent’s ability to perform a task over time without a
-  decline in quality. It depends on energy reserves, cognitive focus, and resilience
-  to stress.
+summary: 'Work Capacity characteristic: the ability of an agent to perform a task
+  over time without a drop in quality. It depends on available energy, cognitive focus,
+  and resilience to stress.'
 type: domain-entity
 ---
 
@@ -19,7 +19,7 @@ type: domain-entity
 
 ## 1. Definition
 
-Work Capacity is an agent’s ability to perform a task over time without a decline in quality. It depends on energy reserves, cognitive focus, and resilience to stress. Its measures are the length of a productive slot and the ability to recover.
+Work capacity is the ability of an agent to perform a task over time without a drop in quality. It depends on available energy, cognitive focus, and resilience to stress. Measure it by how long a productive slot lasts and how quickly the agent recovers.
 
 ## 2. CSLC Description (FPF A.18)
 
@@ -32,19 +32,19 @@ Work Capacity is an agent’s ability to perform a task over time without a decl
 
 | Level | Description | Productive slot |
 |-------|-------------|-----------------|
-| 1 | Productive slots are short; disruptions are frequent; recovery takes a long time | < 30 min |
-| 2 | The agent can focus for 1-2 hours, but quality drops noticeably toward the end | 1-2 hours |
-| 3 | Productive slots are consistent; the agent completes 2-3 slots a day; recovery takes deliberate effort | 2-3 hours |
-| 4 | The agent completes several productive slots a day; quality stays consistent; recovery is part of the daily rhythm | 3-4 hours |
-| 5 | The agent stays productive throughout the day and recovers quickly; stress does not reduce quality | 4+ hours |
+| 1 | Productive slots are short, disruptions are frequent, and recovery takes a long time. | < 30 min |
+| 2 | The agent maintains focus for 1-2 hours, but quality drops noticeably toward the end. | 1-2 hours |
+| 3 | The agent sustains 2-3 productive slots per day. Recovery takes deliberate effort. | 2-3 hours |
+| 4 | The agent sustains several productive slots per day and maintains quality. Recovery is part of the daily rhythm. | 3-4 hours |
+| 5 | The agent stays productive throughout the day, recovers quickly, and maintains quality under stress. | 4+ hours |
 
 ## 3. Indicators
 
 | Indicator | What it measures |
 |-----------|------------------|
-| Productive slot duration | Maximum time the agent can work continuously without a decline in quality |
-| Productive slots per day | Number of full work blocks the agent completes in a day |
-| Recovery time | Time the agent needs to return to a productive state after a break or disruption |
+| Productive slot duration | The longest period of continuous work without a drop in quality |
+| Number of productive slots per day | The number of full work blocks the agent completes in a day |
+| Recovery time | The time the agent needs to return to a productive state after a break or disruption |
 
 ## 4. Related Documents
 

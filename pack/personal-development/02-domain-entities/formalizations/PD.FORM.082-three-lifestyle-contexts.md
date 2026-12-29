@@ -15,9 +15,9 @@ related:
   - PD.FORM.003
   - PD.FORM.042
 status: draft
-summary: 'Three Lifestyle Development Contexts: Self-Development, Work, and Leisure.
-  These contexts replace the 29-rung ladder. Includes a dependency graph and a mapping
-  to learner stages.'
+summary: '"Three Lifestyle Development Contexts: self-development, work, and leisure.
+  They replace the 29-stage ladder. Includes a dependency graph and a mapping to learner
+  stages."'
 trust:
   F: 3
   G: domain
@@ -30,155 +30,155 @@ updated: 2026-08-25
 
 ## 1. Purpose
 
-Development happens outside study as well. A person acts in **three contexts**, and in each context they develop both their worldview and their Mastery (PD.FORM.001 §5.1).
+Development happens outside study as well. A person acts in **three contexts**. In each one, they develop both their worldview and their mastery (PD.FORM.001 §5.1).
 
-**Why it matters:** The Tailor (MIM.SOP.001) selects not only the area (FORM.081) and the type of intervention (worldview or Mastery), but also the **context** in which the learner practices. Without a context, the learner does not know when or where to do the assignment.
+**Why it matters:** The Tailor (MIM.SOP.001) selects the area (FORM.081), the target of the intervention (worldview or mastery), and the **context** in which the learner practices. Without a context, the learner does not know when or where to do the assignment.
 
-**What it replaces:** The three contexts **fully replace** the 29-rung ladder described in the July 2025 post “Ladder of Methods.” Each rung is a specific Practice within one of the contexts. There is no need for a separate ladder Artifact.
+**What this replaces:** The three contexts **fully absorb** the 29-stage ladder (the July 2025 post “Method Ladder”). Each of the 29 stages is a specific practice in one of the contexts. There is no need for a separate ladder artifact.
 
-## 2. Three Contexts
+## 2. Three contexts
 
 | # | Context | What the person does | Target state | Methods (source of truth) |
-|---|---------|----------------------|--------------|---------------------------|
-| 1 | **Self-Development** | Builds Mastery by studying, reading, writing, and reflecting | New Competency (can-do) | 8 Practices: METHOD.001, METHOD.003–009 |
-| 2 | **Work** | Applies Mastery by creating Work Products | Work Product, contribution | 14 elements of the work culture (DP.M.008) |
-| 3 | **Leisure and Recovery** | Replenishes resources and has new experiences | A rested body and lasting memories | 10 leisure Practices (PD.CAT.002); managed through METHOD.006 from the Self-Development list |
+|---|----------|-------------------|-------------------|--------------------------|
+| 1 | **Self-development** | Builds mastery: studies, reads, writes, and reflects | New competency (can-do) | 8 practices: METHOD.001, METHOD.003–009 |
+| 2 | **Work** | Applies mastery: creates work products | A work product and a contribution | 14 elements of work culture (DP.M.008) |
+| 3 | **Leisure and recovery** | Restores resources and has new experiences | A rested body and lasting memories | 10 leisure practices (PD.CAT.002); METHOD.006 from the self-development list guides their organization |
 
-**Knowledge** (the LR program, guides, and Packs) is not a fourth context. It is **content** that the learner encounters in Self-Development and compiles through Practice in all three contexts.
+**Knowledge** from the Personal Development (LR) program, guides, and packs is not a fourth context. It is **content** that learners encounter in self-development and compile through practice in all three contexts.
 
-**Single list of eight Self-Development Methods:** METHOD.001, METHOD.003, METHOD.004, METHOD.005, METHOD.006, METHOD.007, METHOD.008, METHOD.009. METHOD.002 described the learner's meta-method for learning. It was not a ninth Practice in the Mastery catalog PD.CAT.003. The catalog dropped it on 15 December 2026 and documented recall Practice separately in METHOD.087.
+**Single list of eight self-development methods:** METHOD.001, METHOD.003, METHOD.004, METHOD.005, METHOD.006, METHOD.007, METHOD.008, METHOD.009. METHOD.002 described a meta-method for learner study. It was not a ninth practice in the PD.CAT.003 mastery catalog. The catalog dropped it on 15 December 2026 and lists retrieval practice separately under METHOD.087.
 
-## 3. Dependency Graph
+## 3. Dependency graph
 
 ```
-Leisure and Recovery
-  │  (without reserves, there is no energy for study)
+Leisure and recovery
+  │  (without recovery, there is no energy to study)
   ▼
-Self-Development
-  │  (without Mastery, there is nothing to apply)
+Self-development
+  │  (without mastery, there is nothing to apply)
   ▼
 Work
-  │  (Work reveals sources of Dissatisfaction)
+  │  (work reveals dissatisfactions)
   └──▶ Strategizing ──▶ new cycle
 ```
 
 **Consequences:**
-- A bottleneck in Leisure → lapses in Self-Development → declining Work quality
-- A bottleneck in Self-Development → stagnation in Work (the person keeps doing the same things)
-- A bottleneck in Work → no results → falling motivation → the cycle stops
+- A bottleneck in leisure → disruptions in self-development → decline in work
+- A bottleneck in self-development → stagnation at work (the person keeps doing the same things)
+- A bottleneck in work → no results → falling motivation → the cycle stops
 
-**Diagnosing bottlenecks** (Source: “Three Streams,” systemsworld.club/31419):
+**Diagnosing bottlenecks** (source: the post “Three Streams”, systemsworld.club/31419):
 
 | Symptom | Bottleneck in |
-|---------|---------------|
-| I start a lot but have little to show for it | Work |
-| I read a lot, but my thinking is fuzzy and I cannot explain what I read | Self-Development |
+|---------|---------|
+| I start a lot but get few results | Work |
+| I read a lot, but my thinking is fuzzy and I cannot explain what I read | Self-development |
 | I cannot remember the week. Life feels dull, and nothing stands out | Leisure (experiences) |
-| I lose focus, feel foggy, or get tired for no apparent reason | Leisure (energy) |
+| Lapses in attention, brain fog, and unexplained fatigue | Leisure (energy) |
 
-## 4. Context 1: Self-Development
+## 4. Context 1: Self-development
 
-**What it covers:** Building Mastery through eight learner Practices.
+**What it includes:** Building mastery through eight learner practices.
 
 | Layer | Practices | When to start |
-|-------|-----------|---------------|
-| 0 (foundation) | Time Tracking (METHOD.001) + Strategizing (METHOD.008) | Stage 1 |
-| 1 (Infrastructure) | Planning (METHOD.009) + Leisure Planning (METHOD.006) | Stages 1–2 |
-| 2 (pipeline) | Systematic Reading (METHOD.003) → Thinking Through Writing (METHOD.004) → Thinking Through Verbalization (METHOD.005) | Stages 2–3 |
-| 3 (Environment) | Shaping Your Surroundings (METHOD.007) | Stages 3–4 |
+|------|----------|----------------|
+| 0 (foundation) | Time Accounting (METHOD.001) + Strategizing (METHOD.008) | Stage 1 |
+| 1 (infrastructure) | Planning (METHOD.009) + Leisure Organization (echeloned leisure) (METHOD.006) | Stages 1–2 |
+| 2 (pipeline) | Systematic Slow Reading (METHOD.003) → Thinking in Writing (METHOD.004) → Thinking by Speaking (METHOD.005) | Stages 2–3 |
+| 3 (environment) | Environment Formation (conscious shaping of one's social surroundings) (METHOD.007) | Stages 3–4 |
 
-**The layers follow a deliberate order.** Each successive layer builds on the previous one:
-- Without Time Tracking (layer 0), the learner does not know where their time goes and cannot plan (layer 1).
-- Without reading (layer 2), the learner has nothing to write about, so Thinking Through Writing stalls.
-- Without writing, the learner has nothing to articulate, so verbalization stays superficial.
+**The order matters.** Each layer builds on the previous one:
+- Without time accounting (layer 0), the learner does not know where their time goes → they cannot plan (layer 1)
+- Without reading (layer 2), the learner has nothing to write about → thinking in writing stalls
+- Without writing, the learner has nothing to think through aloud → thinking by speaking stays superficial
 
-**Connection to FORM.081 (Five Development Areas):** Self-Development mainly involves Knowledge and Tools, but it also touches other areas. Strategizing addresses Constraints, and Shaping Your Surroundings addresses Surroundings.
+**Relation to FORM.081 (five areas):** Self-development mainly involves the “Knowledge” and “Tools” areas, but it also reaches others. Strategizing addresses “Constraints”, and Environment Formation addresses “Environment”.
 
 ## 5. Context 2: Work
 
-**What it covers:** Applying Mastery through the work culture.
+**What it includes:** Applying mastery through work culture.
 
-The IWE work culture has 14 elements (DP.M.008), including Work Rhythm (ORZ), the planning cascade, tracking, Capture, the Architecture Gate, and Exoskeleton Mode.
+The 14 elements of IWE work culture (DP.M.008) include the Work Rhythm (ORZ), the planning cascade, tracking, Capture, the Architecture Gate, and exoskeleton mode.
 
-**Key point:** Work is not separate from development. It is the context in which the learner tests their Mastery. Without Work, Mastery remains theoretical (FAIL.055: Knowledge Without Compilation).
+**Key point:** Work is not separate from development. It is the context in which the learner tests their mastery. Without work, mastery remains theoretical (FAIL.055: Knowledge Without Compilation).
 
-**For learners at every stage:** From day one, Work includes a real personal project tied to a Dissatisfaction. At stages 1–3, the project is small, safe, and reversible. The learner checks the result in the physical world without taking on high stakes. At stages 4–5, the project grows in scope, duration, and responsibility. What changes is the scale, not when project Practice begins.
+**For learners at any stage:** Work includes a real personal project tied to a dissatisfaction from day one. At stages 1–3, the project is small, safe, and reversible. The learner checks the result in the physical world without taking on high stakes. At stages 4–5, the project grows in scope, duration, and responsibility. What changes is the scale, not when project practice begins.
 
-## 6. Context 3: Leisure and Recovery
+## 6. Context 3: Leisure and recovery
 
-**What it covers:** Two substreams.
+**What it includes:** Two substreams.
 
 | Substream | Practices | Purpose |
-|-----------|-----------|---------|
-| **Energy** | Sleep, nutrition, self-regulation, movement, quiet time and unplugging, health checkups | Replenish physical and mental resources |
-| **Experiences** | Replacing pleasures, microadventures, travel and a change of setting, recording experiences | Add meaning and memories to life |
+|----------|----------|------------|
+| **Energy** | Sleep, nutrition, self-regulation, movement, quiet time and disconnecting, health checkups | Restore physical and mental resources |
+| **Experiences** | Replacing sources of pleasure, micro-adventures, travel and changes of scenery, recording experiences | Give life meaning and create memories |
 
-**Management:** Leisure Planning (METHOD.006) belongs to context 1 (Self-Development), but it manages context 3 (Leisure). The guiding principle is to plan leisure Practices at every time scale: hour, day, week, month, and year.
+**Management:** METHOD.006 (Leisure Organization (echeloned leisure)) belongs to group 1 (self-development), but it manages context 3 (leisure). Echeloned leisure means organizing leisure practices at every timescale: hour, day, week, month, and year.
 
-**Time-Scale Rule:** Over shorter periods, **Energy** (physical recovery) takes priority. Over longer periods, **Experiences** (meaning and memories) take priority.
+**How priorities shift with timescale:** At shorter timescales, **energy** takes priority (physical recovery). At longer timescales, **experiences** take priority (meaning and memories).
 
-| Time scale | Dominant substream | Examples | What goes wrong without it |
-|------------|--------------------|----------|---------------------------|
-| Minutes to hours | **Energy** | A break between Pomodoro intervals, a walk, a breathing exercise | Fatigue builds up by evening |
-| Day | **Energy** + Experiences | Sleep, movement, dinner with loved ones | Chronic fatigue, a dull day |
-| Week | Energy + **Experiences** | An outing, a new route, sports, theater | “I cannot remember the week” |
-| Month to quarter | **Experiences** | A trip, an event, a new hobby, seasonal rotation | Leisure loses its appeal through hedonic adaptation |
-| Year to lifetime | **Experiences** | A major adventure, something to do at least once, a health checkup | “Life is passing me by” |
+| Timescale | Dominant substream | Examples | What goes wrong without it |
+|---------|----------------------|---------|----------------------|
+| Minutes to hours | **Energy** | A break between pomodoros, a walk, breathing exercises | Fatigue builds up by evening |
+| Day | **Energy** + experiences | Sleep, movement, dinner with loved ones | Chronic fatigue and dull days |
+| Week | Energy + **experiences** | An outing, a new route, sports, theater | “I cannot remember the week” |
+| Month to quarter | **Experiences** | A trip, an event, a new hobby, rotating activities by season | Leisure loses its appeal (hedonic adaptation) |
+| Year to lifetime | **Experiences** | A big adventure, something to do at least once, a health checkup | “Life is passing me by” |
 
-**Consequence:** A person who pays attention only to sleep and breaks (Energy) but does not plan Experiences on a weekly or longer time scale gets enough sleep, yet life feels dull. Conversely, one memorable vacation a year does not make up for daily exhaustion.
+**Consequence:** A person who gets enough sleep and takes breaks (energy) but does not plan experiences a week or more ahead can be well rested and still find life dull. Conversely, a memorable vacation once a year does not make up for daily exhaustion.
 
-**Leisure Practices Catalog:** PD.CAT.002 lists 10 Practices with can-do statements, bottleneck diagnostics, and a mapping to learner stages.
+**Catalog of leisure practices:** PD.CAT.002 (10 practices with can-do criteria, bottleneck diagnostics, and a mapping to learner stages).
 
-## 7. Mapping to Learner Stages (FORM.003)
+## 7. Mapping to learner stages (FORM.003)
 
-| Stage | Leading context | What happens |
-|-------|-----------------|--------------|
-| 1 → 2 (Casual → Practitioner) | **Leisure** + Self-Development + Work | The learner stabilizes their resources, starts their first Practices, and takes on a safe personal project with an observable result from day one. |
-| 2 → 3 (Practitioner → Systematic) | **Self-Development** | The pipeline is running: reading → writing → planning. Leisure supports it. |
-| 3 → 4 (Systematic → Disciplined) | **Self-Development** + Work | Strategizing connects study to projects. Work is the context for testing Mastery. |
-| 4 → 5 (Disciplined → Proactive) | **Work** + Leisure | The learner works on real projects. Leisure becomes part of their lifestyle, not just a way to get by. Formal confirmation requires passing the full three-part gate in PD.FORM.089/.093. |
+| Stage | Primary context | What happens |
+|---------|-----------------|----------------|
+| 1 → 2 (Occasional → Practitioner) | **Leisure** + self-development + work | The learner stabilizes their resources and begins their first practices and a safe personal project with an observable result from day one |
+| 2 → 3 (Practitioner → Systematic) | **Self-development** | The learner starts the pipeline: reading → writing → planning. Leisure supports it |
+| 3 → 4 (Systematic → Disciplined) | **Self-development** + work | Strategizing connects study to projects. The learner tests their mastery at work |
+| 4 → 5 (Disciplined → Proactive) | **Work** + leisure | The learner works on real projects. Leisure becomes part of their lifestyle, not just a way to get by. Formal confirmation requires passing all three checks in PD.FORM.089/.093 |
 
-**Principle:** Project work starts on day one at every stage. At early stages, it takes up a small share of the learner's effort, and the stakes are low. The focus stays on Leisure (stabilizing resources) and Self-Development (building the pipeline). At later stages, Work grows in scope and Leisure matures to include Experiences, not just Energy.
+**Principle:** Project work starts on day one at every stage. At early stages, projects take up a small share of the learner's activity and have low stakes. The focus stays on leisure (stabilizing resources) and self-development (building the pipeline). At later stages, work grows in scope, and leisure matures to include experiences as well as recovery.
 
-## 8. How the Three Contexts Replace the 29-Rung Ladder
+## 8. How the three contexts absorb the 29-stage ladder
 
-The “Ladder of Methods” post from July 2025 listed 29 supporting Practices grouped by rung, from sleep to health checkups. Each rung is a specific Practice within one of the three contexts:
+The Method Ladder (July 2025 post) contained 29 supporting practices grouped into “stages”, from sleep to health checkups. Each of the 29 stages corresponds to a specific practice in one of the three contexts:
 
-| Former ladder group | Context | Where it now appears |
-|---------------------|---------|----------------------|
+| Former ladder group | Context | Where to find it |
+|------------------------|----------|-------------|
 | Sleep, nutrition, movement, health checkups | Leisure → Energy | PD.CAT.002 |
-| Replacing pleasures, microadventures | Leisure → Experiences | PD.CAT.002 |
-| Time Tracking, reading, writing, verbalization, Leisure Planning, Shaping Your Surroundings, Strategizing, Planning | Self-Development | Single list: METHOD.001, METHOD.003–009 |
+| Replacing sources of pleasure, micro-adventures | Leisure → Experiences | PD.CAT.002 |
+| Time accounting, reading, writing, speaking, leisure organization, environment formation, strategizing, planning | Self-development | Single list: METHOD.001, METHOD.003–009 |
 | Work Rhythm (ORZ), planning cascade, Capture | Work | DP.M.008 |
 
-**There is no need for a separate ladder Artifact.** The three contexts and the catalogs (METHOD, CAT.002, DP.M.008) cover all of its content.
+**There is no need for a separate ladder artifact.** The three contexts and their catalogs (METHOD, CAT.002, DP.M.008) cover all the content.
 
-## 9. Canonical Evolution Loop (B.4) Across Contexts
+## 9. Canonical cycle (B.4 Canonical Evolution Loop) across contexts
 
 | # | Input | Action | Context |
-|---|-------|--------|---------|
-| 1 | Learner at stage N | **Observe:** Assess the Digital Twin against the standards for the Five Development Areas | — |
-| 2 | Gap Report | **Refine:** The Tailor selects the area with the largest gap → intervention type → **context** → catalog item | — |
-| 3 | Assignment | **Operate:** The learner completes the Adaptive Daily Assignment (ADI) in the specified context | Self-Development / Work / Leisure |
-| 4 | Result | **Deploy:** The Diagnostician validates the result → updates the Digital Twin → checks the gate | — |
+|---|------|----------|----------|
+| 1 | Learner at stage N | **Observe:** Assess the digital twin against standards across five areas | — |
+| 2 | Gap report | **Refine:** The Tailor selects the area with the largest gap → type → **context** → catalog item | — |
+| 3 | Assignment | **Operate:** The learner completes the assignment in a specific context (ADI) | Self-development / Work / Leisure |
+| 4 | Result | **Deploy:** The Diagnostician validates the result → updates the digital twin → checks the gate criteria | — |
 
-At Step 2, the Tailor selects (1) the area (FORM.081), (2) the intervention type (worldview or Mastery), and (3) the **context** (FORM.082). The Tailor then selects a specific item from that context's catalog.
+At step 2, the Tailor selects (1) the area (FORM.081), (2) the target (worldview or mastery), and (3) the **context** (FORM.082). The Tailor then selects a specific item from that context's catalog.
 
 ## 10. Consumers
 
 | Consumer | What it uses |
-|----------|--------------|
-| **Tailor** (MIM.SOP.001) | Step 2: select a context and an item from its catalog |
-| **Diagnostician** | Diagnose bottlenecks across the three contexts using the symptom table in §3 |
-| **Program v3** | Map Phases to contexts: stage → leading context → available items |
-| **FORM.080** | Standards for each context: hours per week by context and stage |
+|-------------|-----------|
+| **Tailor** (MIM.SOP.001) | Step 2: selection of the context and an item from its catalog |
+| **Diagnostician** | Bottleneck diagnostics for the three contexts (symptom table in §3) |
+| **Program v3** | Mapping of phases to contexts: stage → primary context → available items |
+| **FORM.080** | Standards by context (hours per week in each context at each stage) |
 
-## 11. Related Documents
+## 11. Related documents
 
-- [PD.FORM.081 Five Development Areas](PD.FORM.081-five-development-areas.md) — areas and contexts are independent. The area tells you where the gap is; the context tells you when to practice.
-- [PD.FORM.002 Six Development Directions](PD.FORM.002-development-directions.md)
-- [PD.FORM.003 Learner Stages](PD.FORM.003-learner-maturity.md)
-- [PD.CAT.001 Meme Catalog](../catalogs/PD.CAT.001-memes-catalog.md) — maps memes to contexts
-- [PD.CAT.002 Leisure Practices Catalog](../catalogs/PD.CAT.002-leisure-practices.md) — the catalog for context 3
-- [PD.FORM.042 Compilation](PD.FORM.042-compilation-as-neural-route-building.md) — the mechanism that turns Knowledge into worldview
+- [PD.FORM.081 Five development areas](PD.FORM.081-five-development-areas.md) — areas and contexts are independent: the area tells you where the gap is, and the context tells you when to practice
+- [PD.FORM.002 Six development directions](PD.FORM.002-development-directions.md)
+- [PD.FORM.003 Learner stages](PD.FORM.003-learner-maturity.md)
+- [PD.CAT.001 Meme catalog](../catalogs/PD.CAT.001-memes-catalog.md) — maps memes to contexts
+- [PD.CAT.002 Leisure practices](../catalogs/PD.CAT.002-leisure-practices.md) — catalog for context 3
+- [PD.FORM.042 Compilation](PD.FORM.042-compilation-as-neural-route-building.md) — how knowledge becomes part of a worldview
 

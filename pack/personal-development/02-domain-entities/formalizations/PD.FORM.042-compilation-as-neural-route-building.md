@@ -15,10 +15,10 @@ related:
   - PD.METHOD.004
 status: active
 subtype: formalization
-summary: 'Compilation as Neural Route Building: Knowledge = new connection, repetition
-  = strengthening, compilation = weight restructuring, worldview = optimized routing.
-  Three directions: compilation (Knowledge → worldview), decompilation (worldview
-  → Knowledge), and discovery (worldview → new Knowledge)'
+summary: '"Compilation as neural route building: knowledge is a new connection, repetition
+  strengthens it, compilation restructures weights, and worldview provides optimized
+  routing. Three directions: compilation (knowledge → worldview), decompilation (worldview
+  → knowledge), and discovery (worldview → new knowledge)."'
 type: domain-entity
 ---
 
@@ -26,86 +26,86 @@ type: domain-entity
 
 ## 1. Definition
 
-Knowledge compilation turns declarative Knowledge (descriptions and Artifacts) into procedural Knowledge (worldview and Skills) embedded in an agent. The reverse process, decompilation, extracts tacit Knowledge from the agent's worldview into a form that others can use (descriptions).
+Knowledge compilation turns declarative knowledge (descriptions and artifacts) into procedural knowledge (worldview and skills) that becomes part of the agent. The reverse process, decompilation, extracts tacit knowledge from the agent's worldview into a transferable form (descriptions).
 
 Computer science analogy: a description (Pack) is the source code, the worldview is the compiled program, and learning is the compiler.
 
 ## 2. Three Directions
 
 | Direction | From → To | Mechanism | Losses / Distinctive Features | Example |
-|-----------|-----------|-----------|-------------------------------|---------|
-| **Compilation** | Description → Worldview | Learning, Practice, internalization | The agent adds its own context, so the result is unique | A student studies a Pack, practices, and starts to “see” solutions |
-| **Decompilation** | Worldview → Description | Reflection, formalization, extraction | The description loses embodied, contextual, and somatic Knowledge | An expert writes a book; the Knowledge Extractor extracts patterns |
-| **Discovery** | Worldview → **New** Knowledge | Compiled Experience yields an insight, which the agent then decompiles into a description | The agent generates new categories of thought rather than extracting existing ones | Mendeleev saw the periodic table; AlphaFold found protein structures (recombination) |
+|-------------|--------|----------|---------------------|--------|
+| **Compilation** | Description → Worldview | Learning, practice, internalization | The agent adds its own context, so the result is unique | A student studies a Pack, practices, and “sees” solutions |
+| **Decompilation** | Worldview → Description | Reflection, formalization, extraction | The process loses embodied, contextual, and somatic knowledge | An expert writes a book; the Knowledge Extractor identifies patterns |
+| **Discovery** | Worldview → **New** knowledge | Compiled experience leads to an insight, which the agent then decompiles into a description | The agent generates new categories of thought rather than extracting existing ones | Mendeleev saw the periodic table; AlphaFold found protein structures (recombination) |
 
-Decompilation is always **lossy** (Polanyi, 1966: “we know more than we can tell”). Discovery goes in the other direction: the worldview first generates a new way of seeing, and the agent then decompiles it into a description that others can use. AI can **recombine** existing Knowledge by finding unexpected connections in data. Whether it can **generate** new categories of thought remains an open question (Q.009 in Strategy.md).
+Decompilation is always **lossy** (Polanyi, 1966: “we know more than we can tell”). Discovery proceeds in the opposite direction from compilation: the worldview first generates a new insight, and the agent then decompiles it into a transferable description. AI can **recombine** existing information to find unexpected connections in data. Whether it can **generate** new categories of thought remains an open question (Q.009 in Strategy.md).
 
 ## 3. Neural-Level Correspondences
 
-| Cognitive Level | Neural Mechanism | Current Evidence |
-|-----------------|------------------|------------------|
-| Knowledge | Activation of a new neural connection | Nelli et al. (2023, Neuron): Humans can reorganize neural codes from a few examples |
-| Repetition | Hebbian strengthening of a synapse | Neuroscience & Biobehavioral Reviews (2024): Synaptic plasticity explains the effects of spacing, novelty, and prior Knowledge |
-| Compilation | Restructuring of synaptic weights (frequent use → automatic execution) | Anderson's ACT-R (1993, 2004): declarative → knowledge compilation → procedural |
-| Worldview | Optimized signal routing that works under uncertainty | Nature (2025): The brain reuses cognitive “building blocks” and recombines them into new patterns |
-| Thinking in Writing | Active signal strengthening and creation of neural routes | — |
+| Cognitive Level | Neural Mechanism | Recent Evidence |
+|---------------------|-----------------------|-------------------|
+| Knowledge | Activation of a new neural connection | Nelli et al. (2023, *Neuron*): humans can reorganize neural codes from a few examples |
+| Repetition | Hebbian strengthening of a synapse | *Neuroscience & Biobehavioral Reviews* (2024): synaptic plasticity accounts for the effects of spacing, novelty, and prior knowledge |
+| Compilation | Restructuring of synaptic weights (frequent use → automatic performance) | Anderson's ACT-R (1993, 2004): declarative → knowledge compilation → procedural |
+| Worldview | Optimized signal routing that works under uncertainty | *Nature* (2025): the brain reuses cognitive “building blocks” and recombines them into new patterns |
+| Thinking in Writing | Active strengthening of signals and creation of routes | — |
 
 ## 4. ACT-R Model: Three Stages of Compilation (Anderson, 1983, 1993, 2004)
 
-| Stage | Characteristics | Memory Type | Analogy |
-|-------|-----------------|-------------|---------|
-| **Declarative** | The agent holds instructions in working Memory and performs the steps in sequence | Declarative | Interpreter (slow but flexible) |
+| Stage | Characteristic | Memory Type | Analogy |
+|--------|---------------|------------|----------|
+| **Declarative** | Working memory holds the instructions, and the learner follows them step by step | Declarative | Interpreter (slow but flexible) |
 | **Knowledge compilation** | Composition + proceduralization | Transitional | JIT compilation |
-| **Procedural** | The agent acts automatically without consulting declarative Memory | Procedural | Compiled program (fast but less flexible) |
+| **Procedural** | The learner performs the task automatically without relying on declarative memory | Procedural | Compiled program (fast but less flexible) |
 
-Compilation uses two mechanisms: **composition** (several rules → one rule) and **procedural strengthening** (strengthening through repetition).
+Two mechanisms support compilation: **composition** (combining several rules into one) and **procedural strengthening** (strengthening procedures through repetition).
 
 ## 5. SECI Model (Nonaka & Takeuchi, 1995): Mapping
 
 | SECI Mode | From → To | In Compilation Terms |
-|-----------|-----------|----------------------|
-| Socialization | Tacit → Tacit | People pass on elements of their worldview by working together, without descriptions |
+|------------|--------|----------------------|
+| Socialization | Tacit → Tacit | People share a worldview by working together, without descriptions |
 | **Externalization** | **Tacit → Explicit** | **Decompilation: worldview → Pack** |
-| Combination | Explicit → Explicit | Organizing Knowledge within a Pack |
+| Combination | Explicit → Explicit | People organize knowledge within a Pack |
 | **Internalization** | **Explicit → Tacit** | **Compilation: Pack → worldview** |
 
 ## 6. Dreyfus Model: Stages of Compilation (Dreyfus & Dreyfus, 1986)
 
 | Stage | Type of Knowledge | Degree of Compilation |
-|-------|-------------------|-----------------------|
-| Novice | Uses only explicit Knowledge and follows rules | 0% — reads the Pack |
-| Advanced Beginner | Recognizes situations through Experience | ~20% |
+|--------|-----------|-------------------|
+| Novice | Relies entirely on explicit knowledge and follows rules | 0% — reads the Pack |
+| Advanced Beginner | Recognizes situations based on experience | ~20% |
 | Competent | Chooses a plan and sets priorities | ~50% — partially compiled |
 | Proficient | Grasps the situation intuitively | ~80% |
-| Expert | “Sees” the right action without deliberate Reflection | ~100% — fully compiled |
+| Expert | “Sees” what is right without deliberate reflection | ~100% — fully compiled |
 
-The key point: the transition from Competent to Expert is a **qualitative transformation**, not simply an increase in Knowledge.
+Key takeaway: the transition from Competent to Expert is a **qualitative transformation**, not just an increase in knowledge.
 
-## 7. Compilation in Humans and LLMs
+## 7. Compilation in LLMs vs. Humans
 
-| Aspect | Humans | LLMs |
-|--------|--------|------|
-| Tacit Knowledge | Three forms: codifiable Knowledge, nuance, and **embodied** Knowledge | Two forms, with no embodied Knowledge (Lu, 2025) |
-| Knowledge assembly | Few-shot reorganization (Nelli et al., 2023) | Cannot reorganize from a few examples without special modifications |
+| Aspect | Human | LLM |
+|--------|---------|-----|
+| Tacit knowledge | Three forms: codifiable knowledge, nuances, and **embodied knowledge** | Two forms, without embodied knowledge (Lu, 2025) |
+| Knowledge assembly | Reorganizes knowledge from a few examples (Nelli et al., 2023) | Cannot do this without special modifications |
 | Metacognition | Asymmetric (Steyvers & Peters, 2025) | Limited and symmetric |
-| Compilation | Ongoing shift from declarative to procedural Knowledge | Parametric Knowledge stays fixed after training |
-| Decompilation | Partial (Polanyi: we know more than we can tell) | LLMs are starting to help extract tacit Knowledge (Industry 5.0, 2024) |
+| Compilation | Declarative → procedural (lasting change) | Parametric knowledge (fixed after training) |
+| Decompilation | Partial (Polanyi: we know more than we can tell) | LLMs are beginning to help extract tacit knowledge (*Industry 5.0*, 2024) |
 
 ## 8. Key Observation
 
-Without writing, signals remain weak, and the brain may prune the corresponding connections. Thinking in Writing does more than “record thoughts”: it actively builds neural routes.
+Without writing, signals remain weak and undergo pruning. Thinking in Writing does not simply record thoughts. It actively builds neural routes.
 
 ## 9. Implications for the Platform
 
 | Component | Role in the Compilation Model |
-|-----------|-------------------------------|
-| **Pack** | Source code: Knowledge in a form that others can use |
+|-----------|-------------------------|
+| **Pack** | Source code: knowledge in a transferable form |
 | **Bot (Feed)** | Compiler: delivers Pack excerpts in the right order for the learner's context |
 | **Digital Twin** | Shows what the learner has and has not compiled |
-| **Evaluator (I8)** | Checks compilation quality using Bloom's Taxonomy: Can the learner remember, apply, or create? |
-| **Knowledge Extractor** | Decompiler: extracts Knowledge from an expert's worldview in a form that others can use |
+| **Evaluator (I8)** | Checks compilation quality using Bloom's taxonomy: Can the learner remember, apply, or create? |
+| **Knowledge Extractor** | Decompiler: extracts transferable knowledge from the expert's worldview |
 
-## 10. Bibliography (Current Sources)
+## 10. Bibliography (Recent Sources)
 
 - Anderson, J.R. et al. (2004). An Integrated Theory of the Mind. *Psychological Review*, 111(4)
 - Dell'Acqua, F. et al. (2023). Navigating the Jagged Technological Frontier. *HBS Working Paper 24-013*

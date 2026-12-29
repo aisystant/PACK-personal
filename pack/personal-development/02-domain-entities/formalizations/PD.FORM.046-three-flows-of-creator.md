@@ -1,9 +1,17 @@
 ---
-aliases: []
-created: 2026-02-19
-epistemic_stage: formed
 id: PD.FORM.046
+type: domain-entity
+subtype: formalization
+status: active
+summary: 'Three things a creator monitors: the external work product stream, the internal
+  information stream with two tracks (learning and memory), and internal energy. Energy
+  supports both streams; it is not a third stream. Former names: creation stream,
+  learning stream, and experience stream.'
+aliases:
+- Creative, cognitive, and experiential streams
+created: 2026-02-19
 last_updated: 2026-12-16
+epistemic_stage: formed
 related:
   refines:
   - PD.FORM.082
@@ -14,13 +22,6 @@ related:
   - PD.FORM.008
   - PD.METHOD.004
   - PD.METHOD.023
-status: active
-subtype: formalization
-summary: 'The Creator monitors three things: the external Work Product stream, the
-  internal information stream with two tracks (learning and memory), and internal
-  energy. Energy is a resource for both streams, not a third stream. Former names:
-  creation stream, knowledge stream, and experience stream.'
-type: domain-entity
 ---
 
 # Formalization: Three Creator Streams
@@ -28,45 +29,45 @@ type: domain-entity
 
 ## 1. Definition
 
-A Creator's life is a System with three things to monitor: **external Work Products**, **internal information** (with a learning track and a memory track), and **internal energy**. The first two are streams: each has a pipeline, a unit of acceptance, and a checklist. Energy is a resource that sustains both streams. Track it separately as the third item and check it first.
+A creator monitors three things in their life as a system: **external work products**, **internal information** (with a learning track and a memory track), and **internal energy**. The first two are streams. Each has a pipeline, an acceptance unit, and a checklist. Energy is a resource that supports both streams. Track it separately as the third item and check it first.
 
-The author writes: “The picture of a person shows three streams: the external Work Products the person creates, internal information (with two tracks, learning and memory), and internal energy, which comes from taking in resources and letting the body recover.” The author adds: “That is exactly why energy deserves a separate, third place on the list of things to watch, even though it is a resource, not a third stream.” (Post: “Three Streams: What Flows and Where Does It Back Up?”, 27 July 2026 revision.)
+The pack author writes: “The picture of a person shows three streams: the external work products the person creates, internal information (with a learning track and a memory track), and internal energy, which comes from replenishing resources and letting the body recover.” The author clarifies: “That is exactly why energy deserves its own place as the third focus of attention, even though it is a resource, not a third stream.” (Post “Three Streams: What Flows and Where Does It Get Blocked?”, 27 July 2026 revision.)
 
-**Former names (synonyms).** The first version of the model (see “First Version of the Streams” in the 6 October 2025 revision of the post) and the previous version of this description used three names: creation stream (= Work Product stream), knowledge stream (= learning track of internal information), and experience stream (= memory track of internal information). That version did not include energy. The Pack uses only the current model and keeps the former names as synonyms.
+**Former names (synonyms).** In the first version of the model (see “First Version of the Streams” in the 6 October 2025 revision of the post) and in the earlier version of this description, the three streams were the creation stream (= external work product stream), the learning stream (= learning track of the internal information stream), and the experience stream (= memory track of the internal information stream). That model did not include energy. The pack uses only the current model. Treat the former names as synonyms.
 
-## 2. Streams and Resource
+## 2. Streams and resource
 
-| What to monitor | Former name | What flows | Unit of acceptance | Sign of a bottleneck |
+| What to monitor | Former name | What flows | Acceptance unit | Sign of a bottleneck |
 |---|---|---|---|---|
-| External Work Product stream | Creation stream | Ideas → notes → drafts → seeds → publications and other Work Products | A Seed or publication that meets the checklist (structure, key points, an example, and a deadline) | I start a lot and finish little; nothing gets released |
-| Internal information stream, learning track | Knowledge stream | Knowledge → worldview → Skills | A version of a diagram or text on the topic, plus examples of how to apply it (once a month) | I read a lot, but my thinking stays fuzzy; my views do not develop |
-| Internal information stream, memory track | Experience stream | Events → impressions → memories | A weekly Review with 3–5 photos and brief takeaways | I cannot remember the week; the days blur together; life seems dull |
-| Internal energy — resource | — | Sleep, food, water, movement, and recovery | No Work Product: count how often you follow the recovery rules using the Physical Condition Check ([PD.METHOD.088](../../03-methods/PD.METHOD.088-physical-layer-check.md)) | A weekly dip on the Physical Condition Check; chronic fatigue |
+| External work product stream | Creation stream | Ideas → notes → drafts → seeds → publications and other work products | A seed or publication that meets the checklist criteria for structure, main points, an example, and a deadline | I start a lot but finish little. Nothing goes out. |
+| Internal information stream, learning track | Learning stream | Knowledge → worldview → skills | A version of a diagram or text on the topic, plus examples of how to apply it (once a month) | I read a lot, but my understanding is still fuzzy. My views do not develop. |
+| Internal information stream, memory track | Experience stream | Events → impressions → memories | A weekly review with 3–5 photos and brief takeaways | I cannot remember the week. The days blur together. Life feels boring. |
+| Internal energy — a resource | — | Sleep, nutrition, water, movement, recovery | No work product. Use the [Physical Condition Check](../../03-methods/PD.METHOD.088-physical-layer-check.md) to track whether you follow your recovery rules. | A weekly decline on the Physical Condition Check; chronic fatigue |
 
-### 2.1. Internal Information: Two Tracks
+### 2.1. Internal information: two tracks
 
-The learning and memory tracks are two paths within a single stream of **internal information** that flows into the person.
+The learning and memory tracks are two tracks of one stream: **internal information** that comes into the person.
 
-**Key Distinction:** The learning track builds a *model of the world*. The memory track builds a *personal history*. A bottleneck in either track blocks the other. Without impressions, there is nothing to build a worldview from. Without a clear worldview, it is hard to make sense of impressions.
+**Key distinction:** the learning track builds a *world model*, while the memory track builds a *personal history*. A bottleneck in either track blocks the other. Without impressions, there is no material for a worldview. Without a clear worldview, it is hard to make sense of impressions.
 
-### 2.2. Energy Is a Resource, Not a Stream
+### 2.2. Energy is a resource, not a stream
 
-Energy produces no visible Work Product of its own: “An unfinished Seed sits in front of you and nags at you. A depleted resource gives no warning until all the streams go quiet at once” (post, 27 July 2026 revision). Check energy first, then look for a bottleneck only in the two streams. This is how Weekly Identification and Removal of a Stream Bottleneck works ([PD.METHOD.023](../../03-methods/PD.METHOD.023-flow-management.md)). The Leisure Practice Catalog ([PD.CAT.002](../catalogs/PD.CAT.002-leisure-practices.md)) groups Practices into “energy” (to replenish this resource) and “impressions” (to support the memory track).
+Energy has no visible work product of its own: “An unfinished seed sits in front of you and bothers you. A depleted resource stays silent until all your streams go quiet at once.” (Post, 27 July 2026 revision.) This is why [Weekly Identification and Removal of a Stream Bottleneck](../../03-methods/PD.METHOD.023-flow-management.md) checks energy first and looks for bottlenecks only in the two streams. The [Leisure Practices Catalog](../catalogs/PD.CAT.002-leisure-practices.md) groups practices under “energy” (the resource) and “impressions” (ways to support the memory track).
 
-## 3. Key Property: Interdependence
+## 3. Key property: interdependence
 
-The author writes: “These streams are linked like the links of a chain. When the knowledge stream backs up, creation stalls because it has nothing to build on. When energy runs out, the whole System stops at once, not one part at a time. When the creation stream falls into chaos, you start collecting Knowledge just in case and lose focus” (post, 27 July 2026 revision).
+The pack author writes: “These streams are linked like links in a chain. Block the learning stream and creation falters because it has nothing to draw on. Run out of energy and the whole system stops at once, not one stream at a time. Let the creation stream fall into chaos and you start collecting knowledge just in case, losing focus.” (Post, 27 July 2026 revision.)
 
-## 4. Related Documents
+## 4. Related documents
 
-- [PD.METHOD.023](../../03-methods/PD.METHOD.023-flow-management.md) — Weekly Identification and Removal of a Stream Bottleneck (the Method that uses this model)
-- [PD.METHOD.088](../../03-methods/PD.METHOD.088-physical-layer-check.md) — Physical Condition Check (the resource check)
+- [PD.METHOD.023](../../03-methods/PD.METHOD.023-flow-management.md) — Weekly Identification and Removal of a Stream Bottleneck (the method that uses this model)
+- [PD.METHOD.088](../../03-methods/PD.METHOD.088-physical-layer-check.md) — Physical Condition Check (checks the resource)
 - [PD.FORM.008](./PD.FORM.008-four-basic-activities.md) — Four Basic Activities
 - [PD.METHOD.004](../../03-methods/PD.METHOD.004-thinking-in-writing.md) — Thinking in Writing
 - [PD.METHOD.003](../../03-methods/PD.METHOD.003-systematic-slow-reading.md) — Systematic Slow Reading
 
 ---
 
-> 16 December 2026 — The author decided that the Pack would use only the model from “Three Streams: What Flows and Where Does It Back Up?” (27 July 2026 revision): the Work Product stream, the internal information stream with its learning and memory tracks, and energy as a resource. The former names (creation, knowledge, and experience) remained as synonyms. The description now cites the post and quotes the author.
-> 16 December 2026 — The author approved the revisions.
+> 16 December 2026 — The pack author decided to use one model in the pack, based on the 27 July 2026 revision of “Three Streams: What Flows and Where Does It Get Blocked?”: an external work product stream, an internal information stream with learning and memory tracks, and energy as a resource. The pack retained the former names as synonyms and added the source and quotations. The agent's draft was pending confirmation.
+> 16 December 2026 — The pack author confirmed the edits.
 

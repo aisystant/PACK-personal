@@ -6,7 +6,7 @@ related:
   uses: []
 status: draft
 subtype: formalization
-summary: Records a possible state of the world; always describes something
+summary: A record of a possible state of the world; it always describes something
 type: domain-entity
 ---
 
@@ -14,7 +14,7 @@ type: domain-entity
 
 ## 1. Definition
 
-A Description records a possible state of the world. It always describes a specific physical object. ≠ model, ≠ documentation. Parent concept: U.Episteme.
+A description records a possible state of the world and always describes a specific physical object. It is neither a model nor documentation. Parent concept: U.Episteme.
 
 ## 2. Related Documents
 

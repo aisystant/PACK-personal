@@ -1,32 +1,25 @@
 ---
-created: 2026-02-19
 id: PD.METHOD.009
-last_updated: 2026-12-16
-name: Planning
 name_en: Planning
+name: Planning
+status: active
+summary: 'Personal planning: describe the first stage of a project (work product,
+  target date, time budget), turn tasks into work formulations (performer, deadline,
+  role, method, resources, work product), classify tasks along three axes, budget
+  time for the week and day, and schedule work with room for delays. Based on section
+  9, "Planning and Organization Basics," of Self-Development Methods (titled Self-Development
+  Practices in the course).'
+sota: current
+created: 2026-02-19
+last_updated: 2026-12-28
 related:
-  fails_with:
-  - PD.FAIL.017
-  - PD.FAIL.018
-  - PD.FAIL.019
-  follows:
-  - PD.METHOD.008
-  precedes:
-  - PD.METHOD.012
   produces:
   - PD.WP.001
   - PD.WP.015
-  requires_role:
-  - PD.ROLE.001
-  see_also:
-  - PD.METHOD.025
-  - PD.METHOD.070
-  - PD.METHOD.072
-  - PD.METHOD.073
-  - PD.METHOD.001
-  - PD.METHOD.006
-  - PD.METHOD.103
+  - PD.WP.042
+  - PD.WP.050
   uses:
+  - PD.WP.007
   - PD.WP.014
   - PD.D.038
   - PD.D.039
@@ -35,282 +28,329 @@ related:
   - PD.D.042
   - PD.D.043
   - PD.D.017
-sota: current
-status: active
-summary: '''Personal planning: turn tasks into work formulations (performer, deadline,
-  role, method, resources, Work Product), classify tasks along three axes, budget
-  time for the week and day, and schedule work with time to spare. Based on section
-  9, "Fundamentals of Planning and Organization," of the guide "Self-Development Methods"
-  (called "Self-Development Practices" in the course).'''
-tags: []
+  fails_with:
+  - PD.FAIL.017
+  - PD.FAIL.018
+  - PD.FAIL.019
+  requires_role:
+  - PD.ROLE.001
+  follows:
+  - PD.METHOD.008
+  precedes:
+  - PD.METHOD.012
+  see_also:
+  - PD.METHOD.025
+  - PD.METHOD.070
+  - PD.METHOD.072
+  - PD.METHOD.073
+  - PD.METHOD.001
+  - PD.METHOD.006
+  - PD.METHOD.103
+  - PD.METHOD.105
+  - PD.METHOD.107
+tags:
+- Planning
+- work formulation
+- Time Budget
+- calendar
+- Daily Routine
 ---
 
 # Planning (PD.METHOD.009)
 
 ## What planning is
 
-The guide defines planning as “a method or approach for identifying work and developing an action plan for an ongoing activity, project, or task.” Planning takes tasks from Strategizing and modeling and turns them into work. The guide lists six actions:
+The guide defines planning as "a method or approach for identifying work and developing a plan of action for an ongoing activity, project, or task." Planning takes tasks from strategizing and modeling and turns them into work. The guide identifies six actions:
 
-1. formulate work based on the tasks;
-2. put work in chronological order and set deadlines;
-3. assign performers;
-4. identify the resources needed and put together a resource budget (a Time Budget in personal planning);
-5. specify the expected results as Work Products;
-6. decide how to change plans when urgent work comes up.
+1. Formulate work from tasks.
+2. Put the work in time order and set deadlines.
+3. Assign performers.
+4. Identify the resources needed and draw up a resource budget. In personal planning, this is a time budget.
+5. Specify the expected results as work products.
+6. Decide how to change the plan when urgent work arises.
 
-“The planning practice takes in tasks in logical time and produces work scheduled in physical time.” The guide uses the week as the main planning horizon. You draw up the weekly work plan during the Strategizing session and use it to make the daily plan. You do not draw up a monthly work plan, but the Task List can cover any horizon.
+"Tasks enter planning in logical time. Work comes out scheduled in physical time." The guide uses the week as the main planning horizon. You make a weekly work plan at the strategizing session and use it to make a DayPlan. You do not make a monthly work plan, but a task list can cover any time horizon.
 
-What planning is not (principle 1 in the guide): Strategizing selects priority projects; systems modeling produces tasks in logical order; execution uses applied Mastery to create Work Products. Most complaints about “poor planning” actually concern Strategizing and modeling: “Planning gets all the blame anyway.”
+What planning is not (principle 1 of the guide): strategizing selects priority projects; systems modeling produces tasks in logical order; execution uses applied mastery to create work products. Most complaints about poor planning actually concern strategizing or modeling: "Planning gets the blame anyway."
 
-## Which Dissatisfactions planning addresses
+## Dissatisfactions it addresses
 
 According to the guide:
 
-- You are unsure what to do now, tomorrow, or later. Deadlines snowball, and you run out of energy and time.
-- You waste resources and suspect there is a better way to distribute work across the day and week.
-- You are not sure important tasks get the resources they need instead of giving way to routine or urgent work.
-- You put things off: “Procrastination often means that, as workers, we refuse to do a task we do not fully understand.” A fully formulated piece of work is easier to want to do.
-- Assignments come from all sides, and fitting them into existing plans creates chaos.
+- You are not sure what to do now, tomorrow, or later. Deadlines snowball, and you run out of energy and time.
+- You waste resources and suspect there is a better way to spread work across the day and week.
+- You are not sure whether important tasks get the resources they need or lose out to routine and urgent work.
+- You put tasks off: "Procrastination often means that, as workers, we refuse to do a task we do not quite understand." When you spell out the work from start to finish, you are more willing to do it.
+- Assignments come from all sides, and fitting them into existing plans becomes chaotic.
 
-The guide concludes that planning makes it more likely that you will do good work and reach your goals. Deadlines are less daunting, urgent work does not bring everything to a halt, and there is enough time for important work.
+The guide's conclusion: planning makes it more likely that you will do the work well and reach your goals. Deadlines feel manageable, urgent tasks do not bring work to a standstill, and important work gets enough time.
 
-## When to use planning
+## When to use it
 
-- I know what I want to do this week, but not when to start each item or whether I have enough hours.
-- I cannot follow the plan because there is more to do than time allows.
-- I put off a task because I do not know who will do it, when, with what resources, how long it will take, or what it should produce.
-- Urgent and routine work eat into the time for important work.
-- I am starting a new project or course and do not know where to find the time.
-- I am ill or have lost another resource and need to rebuild the plan.
-- New tasks and assignments come in throughout the day, and the plan falls apart.
+- You have chosen the work for the week but do not know when to start each item or whether you have enough hours.
+- You are not following the plan because it contains more work than you have time for.
+- You keep putting off a task because you do not know who should do it, when, by what means, how long it should take, or what it should produce.
+- Urgent and routine work eat into time for important work.
+- You are starting a project or a course of study and do not know where to find the time.
+- You get sick or lose another resource and need to rebuild the plan.
+- New tasks and assignments arrive throughout the day and disrupt the plan.
 
-## When not to use planning
+## When not to use it
 
-- You have not yet decided which projects and tasks to take on. Use Strategizing ([PD.METHOD.008](PD.METHOD.008-strategizing.md)).
-- You need to decide what a task should produce, in which Role, and how to tell when it is done. Use Work Product Formulation ([PD.METHOD.070](PD.METHOD.070-work-product-formulation.md)) and Work Product per Task ([PD.METHOD.072](PD.METHOD.072-work-product-per-task.md)).
-- You need to connect plans at the program, quarter, month, week, and day levels. Use Learner Planning Cascade ([PD.METHOD.025](PD.METHOD.025-planning-cascade.md)).
-- You need to open the day in the morning and compare what you did with the plan in the evening. Use Day Rhythm ([PD.METHOD.012](PD.METHOD.012-day-rhythm.md)). Planning supplies the plan and budget.
-- Something takes less than two minutes. Do it immediately without writing it down.
-- Do not “plan every little thing.” Leave recurring activities that have become automatic, such as brushing your teeth, out of the plan.
+- You have not yet decided which projects and tasks to pursue. Use Strategizing ([PD.METHOD.008](PD.METHOD.008-strategizing.md)).
+- You need to identify the result of a task, the role, and the completion criterion. Use Work Product Formulation ([PD.METHOD.070](PD.METHOD.070-work-product-formulation.md)) and Work Product per Task ([PD.METHOD.072](PD.METHOD.072-work-product-per-task.md)).
+- You need to connect plans for the program, quarter, month, week, and day. Use Learner Planning Cascade ([PD.METHOD.025](PD.METHOD.025-planning-cascade.md)).
+- You need to open the day in the morning and compare what you did with the plan in the evening. Use Day Rhythm ([PD.METHOD.012](PD.METHOD.012-day-rhythm.md)). Planning provides the plan and budget for these actions.
+- A task takes less than two minutes. Do it immediately without writing it down.
+- Do not "plan every little thing." Leave recurring activities that have become automatic, such as brushing your teeth, out of the plan.
 
 ## The person and the AI environment
 
-The person decides what to schedule, how many hours to give each item, what to drop or move if the plan is overloaded, and when to do important work. They place the work in the calendar themselves or confirm each placement. The AI environment adds up the hours and compares them with the time available. It asks about missing fields in the work formulation (performer, deadline, Role, Method, resources, Work Product), flags overload, overlaps, and missing buffer time, and stores the Task List, work plan, budget, and planned-versus-actual records. The AI environment does not choose tasks or cut the plan on the person's behalf. This Method does not cover an agent scheduling work without a decision from the person.
+The person decides what to schedule, how many hours to give each item, what to drop or move if the plan is overloaded, and where to put important work. The person schedules the work or confirms each placement. The AI environment adds up the hours and compares them with the time available. It asks about missing fields in the work formulation: performer, deadline, role, method, resources, and work product. It flags overload, conflicts, and missing buffers. It keeps the task list, work plan, budget, and planned-versus-actual records. It does not select work or cut the plan for the person. An agent that schedules work without a human decision does not follow this method.
 
 ## What the personal planner does
 
-According to the guide, a person in the Planner Role “turns tasks into work formulations that someone (an organizational unit) must carry out in a specified order and at a specified time.” The Planner gets tasks from the Task List by project, from Fleeting notes, and from assignments that come in during the day.
+According to the guide, the person in the planner role "turns tasks into work formulations so that the work can be put in order and performed by someone (or by an organizational unit) at a specific time." The planner gets tasks from project task lists, Fleeting Notes, and assignments that arrive during the day.
 
-- **Think of yourself as a machine.** “We can think of ourselves as a machine that can perform only one operation at a time.” Feed work to the machine one item at a time and in a form it can handle. Choose work that makes later work easier or eliminates the need for it. This means avoiding multitasking and reducing the number of priority projects.
-- **Use different time horizons.** The Planner decides what to do now (do a two-minute task immediately, or add it to the daily plan if an interruption is inconvenient), in the next hour, and over the day, week, month, and year. The farther out the horizon, the less detailed the Task List.
-- **Know your resources.** The guide gives these figures: 4–9 active hours a day for work and personal projects, usually no more than half of them for intellectual work; 2–4 hours for leisure; and a target of 6–8 accounted hours a day, including 2–4 hours of invested time. Depending on your Mastery of Time Accounting, you have between 20 and more than 50 hours a week at your disposal.
-- **Tell the Strategist.** If a resource becomes unavailable, for example because of illness, the Planner tells the Strategist that work is on hold. After the illness, repeat Strategizing and Planning. Follow the principles of Leisure Organization when catching up so you do not burn out.
+- **Think of yourself as a machine tool.** "We can think of ourselves as a machine tool that performs one operation in a given period." Feed work in one item at a time and in a form you can handle. Choose work that makes later work easier or unnecessary. This means avoiding multitasking and limiting the number of priority projects.
+- **Use different time horizons.** The planner decides what to do right now, in the next hour, and over the day, week, month, or year. If an item takes two minutes, do it now. If it is a bad time to switch tasks, add it to the DayPlan. The longer the horizon, the less detail the task list needs.
+- **Know your resources.** The guide suggests 4–9 active hours a day for work and personal projects. Intellectual work usually takes no more than half of that. Allow 2–4 hours for leisure. As a guide, account for 6–8 hours a day, including 2–4 hours of invested time. Depending on your mastery of Time Accounting, you can allocate anywhere from 20 to more than 50 hours a week.
+- **Tell the strategist.** If you lose a resource, for example because you get sick, tell the strategist that work is on hold. After recovery, repeat strategizing and planning. Follow the principles of Leisure Organization when catching up to avoid burnout.
 
-## Work Formulation
+## Work formulation
 
-A task, a work formulation, and the work itself are different (the Task / Work Formulation / Work Distinction, PD.D.038). A task is an action within a project. It should ideally name the Method. A task becomes a work formulation once you know:
+A task, a work formulation, and an instance of work are distinct (PD.D.038). A task is an action within a project. Name the method if possible. To formulate the work, specify:
 
-1. who will do it (the organizational unit or individual performer);
-2. by when;
-3. in which Role;
-4. using which Method or Practice;
-5. with what resources (time, money);
-6. what Work Product it should produce.
+1. Who performs it: a person or an organizational unit.
+2. By when.
+3. In what role.
+4. With what method or practice.
+5. With what resources, such as time and money.
+6. What work product it should produce.
 
-The work is the action itself, carried out in real time. In the guide's example, the task is “study a section of the guide.” The work formulation is “By the end of the day, I will spend two Pomodoro sessions studying the section through systematic slow reading and thinking in writing. I expect two results: study notes and the section marked as read in the guide.” One task can lead to several pieces of work. You can also specify the Role that receives the Work Product. For example, an accountant prepares a balance sheet for a tax officer.
+An instance of work is the action as it happens in real time. The guide gives this example: the task is "study a section of the guide." The work formulation is "By the end of the day, I will study the section in two pomodoros using Systematic Slow Reading and Thinking in Writing. I expect to produce Educational Notes and mark the section as read in the guide." One task can lead to several instances of work. You can also name the role that receives the product. For example, an accountant prepares a balance sheet for a tax officer.
 
-The boundary with the related Method is clear: Work Product Formulation ([PD.METHOD.070](PD.METHOD.070-work-product-formulation.md)) specifies the result, Role, and completion criterion. Planning takes these and adds the performer, deadline, Method, and resources. Do not schedule a work formulation that lacks a named result. See the [Work Formulation](../02-domain-entities/formalizations/PD.FORM.014-work-formulation.md) formalization (PD.FORM.014) for the field Template.
+Work Product Formulation ([PD.METHOD.070](PD.METHOD.070-work-product-formulation.md)) specifies the task's result, role, and completion criterion. Planning uses those and adds the performer, deadline, method, and resources. Do not schedule work unless it has a named result. The field template is the [Work Formulation](../02-domain-entities/formalizations/PD.FORM.014-work-formulation.md) formalization (PD.FORM.014).
 
-## Task classification along three axes
+## Describing the first stage of a project
 
-The guide classifies each task and piece of work along three axes (the [3×2 Task Classification](../02-domain-entities/formalizations/PD.FORM.010-task-classification.md) formalization, PD.FORM.010):
+For each priority project, record the first stage's work product, target date, and time budget. The author adopted this rule on 24 December 2026. Keep the entry in the Project List ([PD.WP.042](../04-work-products/PD.WP.042-projects-list.md)) for projects on the Priority Projects List ([PD.WP.007](../04-work-products/PD.WP.007-priority-projects-list.md)). Strategizing sets these three values. Planning finds the hours in the week and schedules the work (section 9, "Planning Mastery"). Do not plan the entire project in detail upfront.
 
-- **Important / routine** (PD.D.039). Important work advances long-term goals and supports development. It is invested time and usually involves new Methods. Routine work consists of day-to-day operations that use familiar Methods. You cannot sacrifice it: “The pipeline cannot stop.”
-- **Ongoing / temporary** (PD.D.041). Ongoing work has no clear end date. Examples include learning, regular operations, and recurring Strategizing sessions. Temporary work has a deadline or clearly ends at some point. At each session, review only the time allocation for ongoing work. For temporary work, review both the time and the work formulation.
-- **Planned / urgent** (PD.D.040). You identify planned work during Strategizing and Planning. The entire Task List and weekly plan consist of planned work. Urgent work needs attention out of sequence today or this week. Do not add it to the Task List or budget for it in advance. “A large volume of urgent work is usually a direct result of paying too little attention to important work.”
+| Field | What to record | Example |
+|---|---|---|
+| **What work product to deliver** | One main work product for the stage and its completion criterion ([PD.METHOD.070](PD.METHOD.070-work-product-formulation.md)). "Understand the topic" is not a work product | A draft of three handbook chapters that one colleague has read |
+| **By when** | A date. The guide gives a week or 1–3 months as examples and recommends no more than that for early projects (Modeling, section 8.6) | In five weeks, by 31 January |
+| **How much time to allocate** | Hours for the whole stage and average hours per week (Modeling, section 8.6). The weekly hours must fit into the weekly time budget alongside other work | 25 hours, at 5 hours per week |
 
-Classification is subjective: “Only you know how to classify a particular piece of work.” In the guide's example, studying fundamentals is important, ongoing, and planned. Regular operations are routine, ongoing, and planned, while an unscheduled meeting is urgent.
+In one sentence: "By 31 January, I will have a draft of three handbook chapters that one colleague has read. I am allocating 25 hours, at 5 hours per week."
 
-The guide makes two Distinctions: important / routine and planned / urgent. The comparison with the Eisenhower Matrix is an editorial observation, not part of the guide.
+Treat the date and hours as a hypothesis until the next session. If you use up the hours, review the estimate rather than quietly continuing. The date is a target, not a hard deadline. Treat it as hard only if missing it leads to a fatal error or if someone else set it and you cannot replace it with a time investment. This rule follows principle 9.
 
-Plan important work **every day** and put it in the best-protected slots, usually in the morning. “Investment projects are best done in the first half of the day and routine work in the second.” The guide suggests 1–5 hours a day for important work and 3–7 hours for routine work. You cannot predict how much urgent work will come up.
+If the project has a loss limit, record it in the same entry ([PD.METHOD.107](PD.METHOD.107-skin-in-the-game-three-stages.md)). The author adopted this rule on 18 December 2026. A loss limit is not a time budget. When you reach the loss limit, stop work until the next session. When you use up the hours, review the stage description.
+
+**Review at the strategizing session** (the author adopted this rule on 24 December 2026). At the weekly session ([PD.METHOD.008](PD.METHOD.008-strategizing.md), part 4), compare completed work and invested hours with the stage description. Keep the description, change the work product, target date, or hours, or stop the project. Record the reason for any change. When the work product is ready, the target date arrives, or the hours run out, use the session to describe the next stage with the same three fields, extend the current stage, or close the project. This procedure draws on section 8, the Skill stage, which uses table 8.6 "at the strategizing session to adjust the expected results of each project's current stage as needed," and on section 9's guidance for very difficult tasks: "Once you have used the allocated time, hold a strategizing session and then plan the work again."
+
+## Classifying tasks along three axes
+
+The guide classifies each task and instance of work along three axes (the [3×2 Task Classification](../02-domain-entities/formalizations/PD.FORM.010-task-classification.md) formalization, PD.FORM.010):
+
+- **Important / routine** (PD.D.039). Important work advances long-term goals and supports development. It uses invested time and often involves new methods. Routine work keeps daily operations running with established methods. You cannot sacrifice it: "The pipeline cannot stop."
+- **Ongoing / temporary** (PD.D.041). Ongoing work has no clear end date, such as learning, regular operations, or recurring strategizing sessions. Temporary work has a deadline or a clear endpoint. At each session, review only the time allocation for ongoing work. For temporary work, review both the time and the formulation.
+- **Planned / urgent** (PD.D.040). You identify planned work at the strategizing and planning session. The entire task list and weekly plan consist of planned items. Urgent work needs attention today or this week and cannot wait its turn. Do not put it on the task list or budget for it in advance. "A lot of urgent work usually means you are not giving important work enough attention."
+
+Classification is subjective: "Only you know where a given instance of work belongs." In the guide's example, studying foundational knowledge is important, ongoing, and planned. Operations are routine, ongoing, and planned. An unscheduled meeting is urgent.
+The guide makes two distinctions: "important / routine" and "planned / urgent." The resemblance to the Eisenhower matrix is a comparison, not a claim made in the guide.
+
+Schedule important work **every day** in the most protected time slots, usually in the morning. "It is better to work on investment projects in the first half of the day and handle routine work in the second half." The guide suggests 1–5 hours a day for important work and 3–7 hours for routine work. You cannot predict how much urgent work will arise.
 
 ## Time Budget
 
-The Time Budget (Work Product [PD.WP.001](../04-work-products/PD.WP.001-time-budget.md)) totals the hours for ongoing and temporary work for the week and, separately, for the day. The guide builds it from the Task List for priority projects. For each task, record the weekly hours and categories (important / routine, ongoing / temporary), then add up the hours. In the guide's example, the weekly budget is 53 hours: 31 important and 22 routine; 34 ongoing and 19 temporary. The table has no planned / urgent column because all the tasks are planned.
+The Time Budget (work product [PD.WP.001](../04-work-products/PD.WP.001-time-budget.md)) totals the hours for ongoing and temporary work for the week and, separately, for the day. To draw it up, write the weekly hours and categories next to each task in the priority project task list: important or routine, and ongoing or temporary. Then add up the hours. The guide gives a 53-hour week as an example: 31 important and 22 routine hours; 34 ongoing and 19 temporary hours. The table has no "planned / urgent" column because all its tasks are planned.
 
-Use Time Accounting ([PD.METHOD.001](PD.METHOD.001-time-accounting.md)) to find out how much time is available for planning. As the guide puts it, “By investing and accounting for time, you can find out how much time you currently have available for planning.” The same records show how long similar work actually takes. The Time Budget allocates that available time to the week's work. According to the guide, after sleep, personal care, and meals, 10–14 hours remain each day, of which 4–9 are available for productive work and invested time. Once you know how to account for your time, you can have 20–30 hours a week at your disposal. If you know how long similar work takes, you can estimate more precisely in Pomodoro sessions (“allocate six Pomodoro sessions to writing a Seed”). For learning, the guide recommends multiplying the initial estimate of invested time by two or three, using the analogy of “the number of sets in a weightlifting session.”
+Use Time Accounting ([PD.METHOD.001](PD.METHOD.001-time-accounting.md)) to find out how much time you can plan with. The guide explains: "By investing and accounting for time, you can find out how much time you currently have available to plan with." Time Accounting also shows how long similar work actually takes. The Time Budget allocates the available time to the week's work. According to the guide, after sleep, personal care, and meals, 10–14 hours remain each day. Of those, 4–9 hours are available for productive work and time investment. If you know how to account for your time, you can allocate 20–30 hours a week. When you know how long similar work takes, estimate more precisely in pomodoros: "Allocate six pomodoros to writing a Seed." For learning, the guide recommends immediately multiplying your first estimate of invested time by two or three, using the analogy of how many sets you need when lifting weights.
 
-If the total exceeds the available time, cut the list of tasks rather than sleep or leisure. Take that decision back to Strategizing. This is an editorial rule, not a quotation from the guide. The guide says that as Mastery grows, important work takes up “at least half” of working time and that performing at your best “requires paying particular attention to leisure.”
+
+If the hours exceed the time available, cut the work rather than sleep or leisure. Take that decision back to strategizing. This is a rule for this method, not a quote from the guide. The guide says that as mastery grows, important work takes up "at least half" of working time, and that to work at your best "you need to pay particular attention to leisure."
+
+**Time limit for each phase.** If the work has several phases, set a time limit for each in advance. For a Seed, the guide gives this example: review notes in 1–2 pomodoros, outline in 1 pomodoro, and write from the outline in 3 pomodoros (Self-Development Methods, section 9, "Additional Materials").
 
 ## Daily Routine, calendar, and spare moments
 
-**Daily Routine** (Work Product [PD.WP.014](../04-work-products/PD.WP.014-daily-routine.md), an Input to this Method) is “a model day that you use as a reference.” It sets wake-up and bedtimes, times for intellectual work, operations, and leisure, and the best-protected slots for important work. In the guide's example, intellectual activity and study run from 7:30 to 12:00 (“the best-protected slot”), operations from 14:00 to 18:00, and leisure from 12:00 to 14:00 and 18:00 to 22:00. Bedtime is at 22:00. The routine saves attention: you already know where to put routine work and unexpected urgent work. After a disruption, return to it “like a self-righting toy.” The guide recommends a “golden hour” right after waking up and gradually moving evening hours to the morning. Daily Development Slot Protection is a separate Method ([PD.METHOD.073](PD.METHOD.073-daily-development-slot-protection.md)).
+**Daily Routine** (work product [PD.WP.014](../04-work-products/PD.WP.014-daily-routine.md); an input to this method) is "a typical day that you use as a reference." It specifies when you get up and go to bed, when you do intellectual and operational work, when you take leisure, and which slots you protect most for important work. The guide gives this example: 7:30 a.m. to noon for intellectual work and study ("the most protected slot"); 2 to 6 p.m. for operations; noon to 2 p.m. and 6 to 10 p.m. for leisure; bedtime at 10 p.m. The routine saves attention: you know where to put routine work and unexpected urgent work. After a disruption, return to the routine "like a self-righting toy." The guide recommends a "golden hour" immediately after waking and gradually moving evening hours to the morning. Daily Development Slot Protection is a separate method ([PD.METHOD.073](PD.METHOD.073-daily-development-slot-protection.md)).
 
-**Calendar.** Add anything that requires coordinating with other people, such as meetings. Add slots for important work, such as 1–2 hours a day with the guide, and weekly recurring activities such as meetings, Strategizing sessions, study, and leisure. Enter obligations set by others first, then add your own plans in a different color. Use one calendar for work and personal activities. “Do not try to fill the calendar to capacity. It needs room to breathe.”
+**Calendar.** Schedule everything that requires contact with other people, such as meetings. Add slots for important work, such as 1–2 hours a day to work through a guide, and weekly events such as meetings, strategizing sessions, study, and leisure. Put obligations set by others in first. Then add your own work in a separate color. Use one calendar for work and personal commitments. "Do not fill the calendar to capacity. Give it room to breathe."
 
-**Spare moments.** Keep a Spare-Moment Task List of non-urgent, unimportant tasks you can do away from your workstation, such as reading, replying, calling, or writing. When you notice a few free minutes, pick something from the list instead of scrolling through a feed. You can skip Time Accounting for these tasks or log them under a single “Miscellaneous” project. For how to maintain this list and a reading list, see Keeping Reading and Task Lists for Spare Moments ([PD.METHOD.103](PD.METHOD.103-reading-and-time-crumbs-lists.md)).
+**Spare moments.** Prepare a Spare-Moment Task List of nonurgent, unimportant things you can do away from your desk, such as reading, replying, calling, or writing. When you notice a few free minutes, pick something from the list instead of scrolling through a feed. You can leave this time untracked or track it under a general project called "Miscellaneous." For how to keep this list and a reading list, see Keeping Reading and Task Lists for Spare Moments ([PD.METHOD.103](PD.METHOD.103-reading-and-time-crumbs-lists.md)).
 
 ## Steps
 
-In the guide, Planning follows Strategizing in this order: **work plan → Time Budget → calendar**. Then follow the plan throughout the day.
+According to the guide, planning follows strategizing in this order: **work plan → time budget → calendar**. Then follow the plan throughout the day.
 
 | No. | Step | Done when… |
 |---|---|---|
-| 1 | **Set aside time to prepare for the week.** You can do this during the weekly Strategizing session. The guide does not set a time limit. Course exercise 9.1 asks for 15–30 minutes to prepare for the study week. At the Skill stage, all planning takes no more than 15–25 minutes. Use the priority projects selected during Strategizing ([PD.METHOD.008](PD.METHOD.008-strategizing.md)), the Daily Routine, and last week's Time Accounting records. | You have a list of priority projects and know how many hours are available for the week. |
-| 2 | **Create or update a single Task List** for all projects ([PD.WP.015](../04-work-products/PD.WP.015-task-list.md)). Put routine tasks that have no project under a project such as “Operations.” For each project, focus on no more than two or three main tasks for the next stage and group the rest on the third line. | Each project has no more than three task lines. |
-| 3 | **Assign categories and weekly hours to each task.** Mark it as important or routine and ongoing or temporary. For ongoing tasks, review only the hours. | Each task has two categories and a time allocation. |
-| 4 | **Formulate the work** using six fields: performer, deadline, Role, Method, resources, and Work Product. Combine small, similar items in a checklist under one piece of work. Break complex work into simpler pieces. | Every piece of work in the plan has all six fields, and its Work Product is stated in terms you can verify. |
-| 5 | **Put together the Time Budget** for the week and, if needed, for the day. Add up the hours, compare the total with the hours available, and leave a buffer. If the work does not fit, drop or move tasks rather than cutting sleep or leisure. | Total planned hours fit within the available hours minus the buffer. |
-| 6 | **Schedule work in the calendar.** Start with meetings and commitments to others. Put important work in the best-protected slots every day, usually in the morning. Schedule routine work in the second half of the day. Leave some slots open. Give each piece of work its own time and setting. | Important work appears on every day of the week, and the calendar has open slots. |
-| 7 | **Write down the week's Work Product List**, with a time estimate for each item. As the week progresses, log the time spent using Time Accounting ([PD.METHOD.001](PD.METHOD.001-time-accounting.md)). | You have a written list of the week's Work Products. |
-| 8 | **Review new tasks throughout the day.** If a task takes up to two minutes, do it immediately. If it is urgent (due today or this week), put it in the work plan before doing it. If it is not urgent, capture it in a Fleeting note for the next session. | Everything you complete, except two-minute tasks, is in the plan. |
-| 9 | **Open the day with a plan and close it with a Work Product List.** In the morning, review and adjust the daily plan and budget. In the evening, name the Work Products you created. For the Opening and Closing routines, see Day Rhythm ([PD.METHOD.012](PD.METHOD.012-day-rhythm.md)). | The daily plan is updated in the morning, and the day's Work Products are listed in the evening. |
-| 10 | **Replan when a resource becomes unavailable**, for example because of illness or a change in circumstances. Pause the work, then repeat Strategizing and Planning. | You have a new weekly plan after the interruption. |
-| 11 | **Compare estimated time with actual time.** When preparing for the next week, enter the time logged through Time Accounting ([PD.METHOD.001](PD.METHOD.001-time-accounting.md)) next to the estimates from step 7. If the same type of work repeatedly takes more or less time than estimated, correct the estimate for that type and use it in future plans. The guide “Systemic Self-Development,” section 5, “Stages and Methods (Practices) of Self-Development,” says: “After using the Pomodoro practice, you can analyze the time allocated and the time spent on each type of work and each project. Over time, you learn to plan time accurately for recurring types of work and similar projects.” The program introduces this step in S2, topic 2, “All Commitments,” once you have several weeks of Time Accounting records. | You have a revised estimate for any type of work with a recurring difference. |
+| 1 | **Set aside time to prepare for the week.** You can do this within the weekly strategizing session. The guide sets no time limit. Course exercise 9.1 asks for 15–30 minutes to prepare for the study week. At the Skill degree, the entire planning process takes no more than 15–25 minutes. Gather the priority projects from Strategizing ([PD.METHOD.008](PD.METHOD.008-strategizing.md)), each project's current stage description, the Daily Routine, and last week's time records | You have a list of priority projects and know how many hours you can allocate this week. Each project has a named work product, target date, and hours for its current stage |
+| 2 | **Create or update one Task List** for all projects ([PD.WP.015](../04-work-products/PD.WP.015-task-list.md)). Put routine tasks with no project under a project such as "Operations." Keep only 2–3 main tasks for the next stage of each project. Group remaining tasks on the third line | Each project has no more than three task lines |
+| 3 | **Assign each task its categories** (important or routine, ongoing or temporary) and weekly hours. For ongoing tasks, review only the hours | Each task has two categories and a time allocation |
+| 4 | **Formulate the work** using six fields: performer, deadline, role, method, resources, and work product. Group small, similar items into a checklist within one larger item. Break complex work into simpler items | Each item in the work plan has all six fields, and you can check whether it produces the named product |
+| 5 | **Draw up the Time Budget** for the week and, if needed, the day. Add up the hours, compare them with the available time, and leave a buffer. If the work does not fit, drop or move items instead of cutting sleep or leisure | Total planned hours do not exceed the time available after the buffer |
+| 6 | **Schedule the work.** Put meetings and obligations to others first. Put important work in the most protected slots every day, usually in the morning. Put routine work in the second half of the day. Leave some windows open. Give each item its own time and place, following the principle "Each instance of work has its own time and environment" | You have important work scheduled every day of the week, and the calendar still has open windows |
+| 7 | **List the week's work products** with an estimated time for each. During the week, track the hours actually spent with Time Accounting ([PD.METHOD.001](PD.METHOD.001-time-accounting.md)) | You have a written list of the week's products |
+| 8 | **Handle new tasks as they arrive.** If a task takes up to two minutes, do it immediately. If it is urgent for today or this week, add it to the work plan before doing it. If it is not urgent, keep it in a Fleeting Note until the next session | Every completed item is in the plan except two-minute tasks |
+| 9 | **Open the day with the plan and close it with a list of work products.** In the morning, review and adjust the DayPlan and time budget. In the evening, name the products you created. For the opening and closing routine itself, see Day Rhythm ([PD.METHOD.012](PD.METHOD.012-day-rhythm.md)) | You adjust the DayPlan in the morning and record the day's products in the evening |
+| 10 | **Replan if you lose a resource**, for example because of illness or a change in circumstances. Pause the work, then repeat strategizing and planning | You have a new weekly plan after the interruption |
+| 11 | **Compare estimated and actual time.** When preparing for the next week, use Time Accounting ([PD.METHOD.001](PD.METHOD.001-time-accounting.md)) to record actual time next to the estimates from step 7. If a difference recurs for a type of work, adjust the estimate for that type and use it in future plans. Systemic Self-Development (section 5, "Phases and Methods (Practices) of Self-Development") explains: "After using the Pomodoro practice, you can analyze the time allocated and spent for each type of work and each project. Over time, you learn to estimate accurately for recurring types of work and similar projects." The program introduces this step in S2, topic 2, "All Commitments," once you have several weeks of time records | You have recorded an updated estimate for a type of work with a recurring difference |
 
-If you have not yet chosen an option, do not put any of the options in the plan. Once you choose one, add only that option. Record the others as deferred and note what event will prompt you to revisit the choice. For who accepts the result and where to see whether it is ready, see Work Product Formulation ([PD.METHOD.070](PD.METHOD.070-work-product-formulation.md)).
+Put only the option you choose in the plan. Record the other options as deferred and name the event that will prompt you to revisit the choice. For who accepts the result and where to see that it is ready, see Work Product Formulation ([PD.METHOD.070](PD.METHOD.070-work-product-formulation.md)).
 
-## Time buffer and list size
+## Time buffers and list size
 
-**Time buffer** (supplementary materials for section 9): “When planning work, leave spare time for unexpected delays, problems, or work that needs more time.” In the guide's example, you have 10 days before an exam and 30 sets of questions to study. Instead of studying three sets each day, study five sets a day for six days and leave the remaining days for review and contingencies. For coursework, read the guide section in the first 3–4 days of the week and finish the homework in 4–5 days.
+**Time buffer** (section 9, additional materials): "When planning work, leave time for unexpected delays, problems, or work that needs more time." The guide gives this example: you have 10 days before an exam and 30 sets of questions to study. Instead of covering three sets a day, cover five a day for six days. Keep the remaining days for delays and review. For study, read the guide section in the first 3–4 days of the week and complete the homework in 4–5 days.
 
-**Keep lists short.** The guide recommends “no more than 3–5 objects of attention” in each list, whether it contains priority projects, project tasks, or work formulations. For each project, list the first two tasks separately and group the rest on the third line.
+**Keep lists short.** The guide recommends "no more than 3–5 objects of attention" in each list: priority projects, project tasks, or work formulations. For project tasks, give the first two their own lines and group the rest on the third line.
+
+
 
 ## Resources and deadlines
 
-**Types of resources** in personal planning, according to the guide: time (the most important); money; physical and emotional state, which affect attention; qualifications and Mastery in the Practice; tools; and other resources such as information and other people. Take on tasks “at the edge of your Mastery or slightly above it,” following Mihaly Csikszentmihalyi. Take on very difficult work deliberately. Decide how much time to invest in the first stage, then repeat Strategizing and Planning after that stage. If you need tools or help from others, schedule preparatory work to secure them. With money, do not overlook anything that could lead to a “fatal financial mistake.”
+**Resources for personal planning** include, in the guide's list: time (the most important resource), money, physical and emotional condition (which affect attention), qualifications and mastery in a practice, tools, and other resources such as information and other people. Take on tasks "at the limit of your mastery or just beyond it" (Mihaly Csikszentmihalyi). For a very difficult task, deliberately decide how much time to invest in the first stage, then repeat strategizing and planning after it. If you need tools or other people, plan the preliminary work to obtain the tools or secure their help. With money, do not overlook anything that could lead to a "fatal financial error."
 
-**Turn deadlines into time investments** (principle 9, “Do not overuse deadlines”). Set fewer deadlines for yourself and reduce the number of priority projects that generate them. “It is better to turn deadlines into time you are willing to invest in a particular piece of work or project.” For intellectual or unfamiliar work, make a hypothesis about how much time to allocate, then put in that time. Keep deadlines as an exception for work that prevents a fatal mistake.
+**Replace deadlines with time investments** (principle 9, "Do not overuse deadlines"). Avoid setting too many deadlines for yourself. Reduce the number of priority projects, since they generate deadlines. "It is better to replace deadlines with the time you are willing to invest in a particular instance of work or project." For intellectual or unfamiliar work, make a hypothesis about how much time you will allocate and put in that time before reviewing it. Keep deadlines as exceptions for cases where they prevent a fatal error.
 
-**Make recurring work automatic** (principle 8). Keep the work in the daily plan until it becomes a habit. Once it is automatic, remove it from the plan.
+**Make recurring work automatic** (principle 8). Keep the work in the plan every day until it becomes automatic. Then remove it from the plan.
 
-## Work Products of the Practice
+## Work products of the practice
 
-According to the guide (subsections “Planning Mastery” and “Work Products of the Planning Practice”):
+According to the guide (subsections "Planning Mastery" and "Work Products of Planning"):
 
-| Inputs to Planning | Maintained within the Practice | Outputs of the Practice |
+| Inputs to planning | Maintained during planning | Outputs of planning |
 |---|---|---|
-| List of Dissatisfactions; Fleeting notes; list of priority projects and their tasks; Analytics from Time Accounting; assignments and ideas | List of difficulties with the Practice; Daily Routine ([PD.WP.014](../04-work-products/PD.WP.014-daily-routine.md)); resource list; my Roles | Task List by category ([PD.WP.015](../04-work-products/PD.WP.015-task-list.md)); weekly and daily work plans with Work Products; calendar with slots; Time Budget ([PD.WP.001](../04-work-products/PD.WP.001-time-budget.md)); Spare-Moment Task List; daily to-do list (a checklist without Time Accounting) |
+| Dissatisfaction List; Fleeting Notes; Priority Projects List and associated tasks; time accounting analytics; assignments and ideas | List of difficulties with the practice; Daily Routine ([PD.WP.014](../04-work-products/PD.WP.014-daily-routine.md)); resource list; my roles | Task List by category ([PD.WP.015](../04-work-products/PD.WP.015-task-list.md)); weekly and daily work plans with work products; Work Slot Calendar; Time Budget ([PD.WP.001](../04-work-products/PD.WP.001-time-budget.md)); Spare-Moment Task List; daily to-do list (a checklist without time accounting) |
 
-Keep these in the Exocortex, but not necessarily in one application. You can keep the Task List in one app, the work plan in a Pomodoro tracker, and meetings in the calendar. The daily to-do list can go on paper.
+Keep all of these in the exocortex, but not necessarily in one app. You can keep the Task List in one app, the work plan in a pomodoro tracker, and meetings in the calendar. You can keep the daily to-do list on paper.
 
 ## Checking the result
 
-The weekly plan is ready when:
+The weekly plan is ready if:
 
-- each piece of work has all six fields, and its result is stated in terms you can verify;
-- each task has an important / routine category, an ongoing / temporary category, and a time allocation;
-- total planned hours fit within the available time minus the buffer;
-- important work occupies protected slots every day, and the calendar has open slots;
-- for the week, the plan includes every completed task except two-minute tasks, and urgent tasks appear in the plan before you do them.
+- Each item has all six fields, and you can verify its stated result.
+- Each task has two categories, "important / routine" and "ongoing / temporary," and a time allocation.
+- Each priority project has a work product, target date, and hours for the whole stage and per week.
+- The total hours do not exceed the time available after the buffer.
+- Important work has a protected slot every day, and the calendar has open windows.
+- During the week, every item you complete is in the plan, except two-minute tasks. You add urgent items before doing them.
 
-**Sign of first use** (from the subsection on the Explanation stage): you have “a plan for ongoing, temporary, important, and routine work that specifies Work Products and a Time Budget for the coming week,” recorded in a tracker and linked to Time Accounting.
+**Evidence of first use** (from the subsection on the Explanation stage): you have "a plan for ongoing, temporary, important, and routine work for the coming week, with work products and a time budget." You record it in the tracker and link it to Time Accounting.
 
-## Principles of the Practice
+## Principles of the practice
 
-The guide's 19 principles in brief:
+The guide's nineteen principles in brief:
 
-1. Keep Strategizing, systems modeling, Planning, and execution distinct.
-2. “Plan and sleep soundly.” You can use planning in place of meditation.
+1. Do not confuse strategizing, systems modeling, planning, and execution.
+2. "Plan and sleep soundly." You can use planning in place of meditation.
 3. Speed up the flow of work while minimizing its cost.
-4. Planning matters more than the plan. Keep the process regular.
-5. Plan across different time horizons, and “do nothing that is not in the plan.” No work stays hidden except tasks that take up to two minutes.
-6. Use one work plan for all work and personal projects.
-7. Keep a planning rhythm throughout the day, week, and month. Plan continuously in small steps.
+4. Planning matters more than the plan. Plan regularly.
+5. Plan across time horizons and "do nothing that is not in the plan." The only exception is work that takes up to two minutes.
+6. Use one work plan for all projects, both work and personal.
+7. Maintain rhythmicity across the day, week, and month. Plan continuously in small steps.
 8. Make recurring work automatic.
 9. Do not overuse deadlines.
-10. Give each piece of work its own time and setting.
-11. The work formulation matters. Fill in all six fields.
-12. Use Fleeting notes for planning. Capture them and review them.
-13. Work produces a Work Product: a change in the physical world.
+10. Give each instance of work its own time and environment.
+11. Formulate the work using all six fields.
+12. Use Fleeting Notes for planning. Capture and review them.
+13. The result of work is a work product: a change in the physical world.
 14. Do not hesitate to schedule learning during working hours.
 15. Keep resources under control.
-16. Open the day with Planning and close it with a Work Product List.
-17. Try other principles as hypotheses when needed, such as timeboxing or the two-minute rule.
-18. Do not formulate all work for a project at once. Focus on the two or three main tasks for the next stage.
-19. Classify work as important or routine, ongoing or temporary, and planned or urgent.
+16. Open the day with planning and close it with a list of work products.
+17. Adopt other principles as needed and treat them as hypotheses. Examples include timeboxing and the two-minute rule.
+18. Do not formulate all the work for a project at once. Focus on the 2–3 main tasks for the next stage.
+19. Distinguish important from routine work, ongoing from temporary work, and planned from urgent work.
 
-## Planning Mastery stages
+## Planning mastery stages
 
 | Stage | What the person does (according to the guide) | Time |
 |---|---|---|
-| Explanation | Reviews past planning mistakes, identifies the Dissatisfactions that Planning addresses, and lists difficulties with the principles. Sets up the Environment, chooses where in the Exocortex to keep the Task List and work plan, lists the week's Work Products, and makes the first weekly plan and Time Budget. | About a week and 10 hours of invested time |
-| Ability | Follows the Planning Sequence: categorized Task List → work plan → weekly and daily Time Budget → execution according to plan → link to the calendar. Sets up a Daily Routine with self-development Practices in the first working hour. Works through the list of difficulties, uses spare moments, lists Work Products at the end of each day, and uses a Progress checklist once a week or month. Uses Time Accounting to find out how much time is available to plan each day. | Several months |
-| Skill | Plans in no more than 15–25 minutes, deals with noticeably less urgent work, and explains the principles to people close to them, for example when planning a family weekend. | — |
-| Mastery | Teaches others and applies Planning at the team and enterprise levels. The guide places this after the “Rational Work,” “Systems Thinking,” “Methodology,” “Systems Engineering,” and “Systems Management” programs. | — |
+| Explanation | Reviews past planning mistakes, identifies the dissatisfactions that planning addresses, lists difficulties against the principles, considers their environment, chooses where in the exocortex to keep the Task List and work plan, lists the week's work products, and makes a first weekly plan with a budget | About one week and 10 hours of invested time |
+| Ability | Follows the Planning Sequence: categorized task list → work plan → weekly and daily budgets → execution according to plan → calendar integration. Maintains a Daily Routine with Self-Development Practices in the first working hour. Works through the list of difficulties, uses spare moments, lists work products at the end of the day, and reviews progress with a checklist weekly or monthly. Uses Time Accounting to find out how much time they can allocate each day | Several months |
+| Skill | Plans in no more than 15–25 minutes. Has noticeably less urgent work. Explains the principles to people close to them, for example to plan a family weekend | — |
+| Mastery | Teaches others and uses planning at team and company level. The guide recommends doing this after the Rational Work, Systems Thinking, Methodology, Systems Engineering, and Systems Management programs | — |
 
-## Links to other Methods
+## Connections to other methods
 
 | Method | Connection |
 |---|---|
-| Strategizing ([PD.METHOD.008](PD.METHOD.008-strategizing.md)) | Comes first: selects projects and tasks and decides how much time to invest in a project stage. Planning decides when to allocate that time and how to divide it. Part 5 of the weekly session, the Time Budget, uses Planning. |
-| Work Product Formulation ([PD.METHOD.070](PD.METHOD.070-work-product-formulation.md)) and Work Product per Task ([PD.METHOD.072](PD.METHOD.072-work-product-per-task.md)) | Provide the result, Role, and completion criterion for the task. Planning adds the performer, deadline, Method, and resources. |
-| Time Accounting ([PD.METHOD.001](PD.METHOD.001-time-accounting.md)) | Provides actuals: how much time you invested and how long similar work takes. The guide also uses it to find out how much time is available for planning. During the week, log time against the work in the plan. |
-| Learner Planning Cascade ([PD.METHOD.025](PD.METHOD.025-planning-cascade.md)) | A related Method that connects planning horizons from program to day. Use Planning to schedule work when moving from week to day. |
-| Day Rhythm ([PD.METHOD.012](PD.METHOD.012-day-rhythm.md)) | Comes next: compare the plan with actuals each day and adjust the daily plan. |
-| Daily Development Slot Protection ([PD.METHOD.073](PD.METHOD.073-daily-development-slot-protection.md)) | Comes next: protects the slot where Planning places important work. |
-| Leisure Organization ([PD.METHOD.006](PD.METHOD.006-leisure-organization.md)) | Works alongside Planning: plan leisure as well as work, and follow Leisure Organization principles when catching up after illness. |
+| Strategizing ([PD.METHOD.008](PD.METHOD.008-strategizing.md)) | Before planning: choose which projects and tasks to pursue and approve the stage description: work product, target date, and hours. Planning decides when and in what blocks to allocate those hours. After planning: at the next session, compare the stage description with actual results and replan as needed. Use Planning for part 5 of the weekly session (the time budget) |
+| Choosing Priorities With Criteria and a Rating Scale ([PD.METHOD.105](PD.METHOD.105-priority-selection-by-criteria-scale.md)) | Before planning: choose a project and start the entry for its first stage (step 7). Planning defines the entry fields; strategizing determines what goes in them |
+| Work Product Formulation ([PD.METHOD.070](PD.METHOD.070-work-product-formulation.md)) and Work Product per Task ([PD.METHOD.072](PD.METHOD.072-work-product-per-task.md)) | Input: specify the task's result, role, and completion criterion. Planning adds the performer, deadline, method, and resources |
+| Time Accounting ([PD.METHOD.001](PD.METHOD.001-time-accounting.md)) | Provides actuals: how much time you invest and how long similar work takes. The guide uses time records to determine how much time you have available for planning. During the week, track the hours spent on planned work |
+| Learner Planning Cascade ([PD.METHOD.025](PD.METHOD.025-planning-cascade.md)) | Related method: connects planning horizons from the program to the day. Use Planning to schedule work when moving from week to day |
+| Day Rhythm ([PD.METHOD.012](PD.METHOD.012-day-rhythm.md)) | After planning: compare the plan with actual results each day and adjust the DayPlan |
+| Daily Development Slot Protection ([PD.METHOD.073](PD.METHOD.073-daily-development-slot-protection.md)) | After planning: keep the slot protected for the important work you schedule in it |
+| Leisure Organization ([PD.METHOD.006](PD.METHOD.006-leisure-organization.md)) | Complementary method: plan leisure alongside work. Use the principles of Leisure Organization when catching up after illness |
 
-## Key Distinctions
+## Key distinctions
 
-| Distinction | Why it matters for the Method |
+| Distinction | Why it matters |
 |---|---|
-| Task / Work Formulation / Work (PD.D.038) | Planning turns tasks into work formulations. Confusing the three leads to procrastination. |
-| Important / routine (PD.D.039) | Schedule important work every day in protected slots. |
-| Planned / urgent (PD.D.040) | Do not budget for urgent work in advance. Add it to the work plan before doing it. |
-| Ongoing / temporary tasks (PD.D.041) | For ongoing tasks, review only the time. For temporary tasks, review the work formulations as well. |
-| Strategizing horizon / Planning horizon (PD.D.042) | The Strategizing horizon concerns Dissatisfactions and projects. The Planning horizon concerns tasks and work. |
-| Goal setting / Strategizing / Planning / execution (PD.D.043) | Most complaints about Planning point to problems at earlier stages. |
-| Strategizing / Planning (PD.D.017) | Strategizing decides what to take on. Planning decides when and how to do it. |
+| Task / work formulation / instance of work (PD.D.038) | Planning turns tasks into work formulations. Confusing these leads to procrastination |
+| Important / routine (PD.D.039) | Schedule important work every day in protected slots |
+| Planned / urgent (PD.D.040) | Do not budget for urgent work in advance. Add it to the plan before doing it |
+| Ongoing / temporary tasks (PD.D.041) | For ongoing tasks, review only the time allocation. For temporary tasks, also review the formulation |
+| Strategizing horizon / planning horizon (PD.D.042) | The strategizing horizon concerns dissatisfactions and projects. The planning horizon concerns tasks and work |
+| Goal setting / strategizing / planning / execution (PD.D.043) | Most complaints about planning stem from failures at earlier stages |
+| Strategizing / planning (PD.D.017) | Strategizing determines what to pursue. Planning determines when and how to do it |
 
-## Strengths
+## Forces
 
-| Strength | Tension |
+| Force | Tension |
 |---|---|
-| Weekly horizon ↔ daily adjustments | The weekly plan sets the rhythm, but the daily plan changes every day. Too many adjustments undermine the weekly plan. |
-| Important ↔ urgent | Important work needs a protected morning slot, but urgent work comes up between sessions and competes for the same time. |
-| Buffer ↔ full schedule | A buffer protects the plan, but the desire to “get everything done” makes it tempting to fill the calendar. |
+| Weekly horizon ↔ daily adjustments | The WeekPlan sets the rhythm, but the DayPlan changes every day. Frequent adjustments can undermine the weekly plan |
+| Important ↔ urgent | Important work needs a protected morning slot, but urgent work arises between sessions and competes for the same time |
+| Buffer ↔ full schedule | A buffer protects the plan, but the urge to get everything done makes you want to fill the calendar |
 
 ## Distortions
 
 | Distortion | Where attention shifts |
 |---|---|
-| Scheduling replaces formulation | The calendar has a block for the work, but the six fields are not specified. |
-| Polishing a single task | Attention shifts from balancing the week and preserving the buffer to refining one task. |
-| Treating the buffer as free space | Another task takes up the buffer, and the first disruption derails the day. |
+| Scheduling in place of formulation | You put a block on the calendar without specifying all six fields |
+| Polishing one task | You focus on one task instead of balancing the week and leaving a buffer |
+| Treating the buffer as free space | You fill the buffer with another task, and the first disruption derails the day |
 
-## Typical failure modes
+## Typical failures
 
-| Failure mode | Description |
+| Failure | Description |
 |---|---|
-| Blaming Everything on Planning ([PD.FAIL.017](../05-failure-modes/PD.FAIL.017-blaming-everything-on-planning.md)) | People blame a bad plan for a problem in Strategizing or modeling. |
-| Too Much Urgent Displacing Important ([PD.FAIL.018](../05-failure-modes/PD.FAIL.018-urgent-displaces-important.md)) | Putting out fires takes time away from important work. |
-| Procrastination as Refusal of Unclear Task ([PD.FAIL.019](../05-failure-modes/PD.FAIL.019-procrastination-unclear-task.md)) | The task has no work formulation, so it is hard to get started. |
+| Blaming Everything on Planning ([PD.FAIL.017](../05-failure-modes/PD.FAIL.017-blaming-everything-on-planning.md)) | You blame a poor plan for a failure in strategizing or modeling |
+| Too Much Urgent Displacing Important ([PD.FAIL.018](../05-failure-modes/PD.FAIL.018-urgent-displaces-important.md)) | Putting out fires takes time away from important work |
+| Procrastination as Refusal of Unclear Task ([PD.FAIL.019](../05-failure-modes/PD.FAIL.019-procrastination-unclear-task.md)) | You have not formulated the work, so you are reluctant to start the task |
 
 ## References
 
-- “Self-Development Methods” (called “Self-Development Practices” in the course), LMS version, section 9, “Fundamentals of Planning and Organization”: definition, Dissatisfactions, Work Formulation, three-axis classification, Time Budget, resources, Work Products, 19 principles, Mastery stages, and supplementary material on buffers, calendars, timeboxing, and the golden hour. The guide provides the content; the Pack presents it as a Method description.
-- “Systemic Self-Development,” LMS version, section 5, “Stages and Methods (Practices) of Self-Development”: comparing allocated time with time spent after using the Pomodoro practice supports step 11.
-- The two-minute rule comes from David Allen's “Getting Things Done”: “If an action will take less than two minutes, it should be done at the moment it is defined.”
-- The guide makes two Distinctions: important / routine and planned / urgent. The similarity to the Eisenhower Matrix (important / urgent) is an editorial observation, not part of the guide.
-- Tasks “at the edge of your Mastery or slightly above it”: Mihaly Csikszentmihalyi, “Flow.” Checklists: Atul Gawande, “The Checklist Manifesto.”
-- The guide mentions project, process, and case management (advance and continuous Planning) as subjects with more detailed theory, but does not cover that theory.
-- On 15 December 2026, the pack author decided to retain the course wording: illustrate the buffer with an example, keep 3–5 objects of attention, and focus on 2–3 main tasks per project. The description does not adopt the draft guide's rules about the “three main tasks of the day,” a “buffer of about one-fifth,” or an allocation of all 168 hours in the week.
+- Self-Development Methods (titled Self-Development Practices in the course), LMS edition, section 9, "Planning and Organization Basics": definition, dissatisfactions, work formulation, classification along three axes, time budget, resources, work products, 19 principles, mastery stages, and additional materials on buffers, calendars, timeboxing, and the golden hour.
+- Systemic Self-Development, LMS edition, section 5, "Phases and Methods (Practices) of Self-Development": the retrospective comparison of allocated and actual time after using the Pomodoro practice supports step 11.
+- Two-minute rule: David Allen, Getting Things Done ("If something takes less than two minutes, do it now").
+- The guide distinguishes important work from routine work and planned work from urgent work. It does not make the comparison with the Eisenhower matrix (important / urgent).
+- Tasks "at the limit of your mastery or just beyond it": Mihaly Csikszentmihalyi, Flow. Checklists: Atul Gawande, The Checklist Manifesto.
+- The guide points to project, process, and case management as areas with more theory on preliminary and continuous planning. It does not cover that theory.
+- On 15 December 2026, the author decided to keep the course guidance: the buffer example, 3–5 objects of attention, and 2–3 main tasks per project. This method does not adopt three main tasks per day, a buffer of about one fifth, or a breakdown of all 168 hours in the week.
 
-## Status and Review
+## Status and review
 
-**Status:** Active. Review this Method if planned-versus-actual records show that scheduling proposed by the AI environment and confirmed by the person works at least as well as scheduling by the person alone, or if the guide changes the Planning Sequence.
+**Status:** active. Review the method if planned-versus-actual records show that scheduling proposed by the AI environment and confirmed by the person works at least as well as scheduling by the person alone, or if the guide's author changes the planning sequence.
 
 ## Related documents
 
-- Work Products: Time Budget ([PD.WP.001](../04-work-products/PD.WP.001-time-budget.md)) and Task List ([PD.WP.015](../04-work-products/PD.WP.015-task-list.md)); Input: Daily Routine ([PD.WP.014](../04-work-products/PD.WP.014-daily-routine.md))
+- Work products: Time Budget ([PD.WP.001](../04-work-products/PD.WP.001-time-budget.md)) and Task List ([PD.WP.015](../04-work-products/PD.WP.015-task-list.md)); input: Daily Routine ([PD.WP.014](../04-work-products/PD.WP.014-daily-routine.md))
 - Formalizations: 3×2 Task Classification ([PD.FORM.010](../02-domain-entities/formalizations/PD.FORM.010-task-classification.md)) and Work Formulation ([PD.FORM.014](../02-domain-entities/formalizations/PD.FORM.014-work-formulation.md))
 - Pack Navigation Map ([PD.MAP.001](../07-map/PD.MAP.001.md))
 
 ---
 
-> 23 July 2026 — The description adopted an expanded format with Strengths and Distortions.  
-> 15 December 2026 — The pack author approved Planning as a standalone Method based on section 9 of “Self-Development Methods” (called “Self-Development Practices” in the course). Its status became active.  
-> 16 December 2026 — The pack author approved adding step 11, “Compare estimated time with actual time,” from the retired Session Time Accounting Method (PD.METHOD.036).
+> 23 July 2026 — Added Forces and distortions to the description.
+> 15 December 2026 — The author approved Planning as a standalone method based on section 9 of Self-Development Methods (titled Self-Development Practices in the course). The method became active.
+> 16 December 2026 — The author approved moving step 11, "Compare estimated and actual time," from the retired Session Time Accounting method (PD.METHOD.036) into Planning.
+> 24 December 2026 — The author added the first-stage description: work product, target date, time budget, and review at the strategizing session.
+
+> 26 December 2026 — The pilot decided to add a time limit for each phase of work, based on Self-Development Methods. The author approved the addition after an independent check.
+
+> 28 December 2026 — The author confirmed that project entries belong in the Project List (PD.WP.042).
 

@@ -4,63 +4,63 @@
 
 > **Repository type:** `Pack`
 
-**Pack (domain passport) for the “Creator Characteristics and States” Domain**
+**Pack (domain passport) for the "Creator Characteristics and States" domain**
 
 ---
 
 ## What this is
 
-This Repository is the **source of truth** for the “Creator Characteristics and States” Domain.
+This repository is the **source of truth** for the "Creator Characteristics and States" domain.
 
-The Pack contains formalized engineering Knowledge for the Domain: what holds true, how to verify it, and what interpretation errors to avoid.
+The Pack contains formalized engineering knowledge about the domain: what is true, how to verify it, and which interpretation errors are common.
 
 > **What is a Pack, and how do you create one?** See [SPF — Second Principles Framework](https://github.com/TserenTserenov/SPF)
 >
 > **FPF/SPF/Pack conceptual model:** See [fpf-spf-pack.md](https://github.com/TserenTserenov/SPF/blob/main/docs/fpf-spf-pack.md)
 
 | A Pack is | A Pack is NOT |
-|------------|---------------|
-| The source of truth (the engineering core of the Knowledge) | A course or textbook |
-| The formalized second principles of the Domain | A development path |
-| A Knowledge Artifact | A collection of publications |
+|-----------|---------------|
+| A source of truth (the core body of engineering knowledge) | A course or textbook |
+| The domain's formalized second principles | A development path |
+| A knowledge artifact | A collection of publications |
 
 ---
 
 ## Domain
 
-**“Creator Characteristics and States”** describes the Creator as the subject of an engineering Assessment.
+**"Creator Characteristics and States"** describes the creator in engineering terms for assessment.
 
-**Engineering analogy**: A vehicle has characteristics such as safety and reliability, and engineers use test Methods to check them. A Creator likewise has characteristics and Methods for assessing and verifying them.
+**Engineering analogy**: An automotive product has characteristics such as safety and reliability, and engineers use testing methods to check them. A creator likewise has characteristics that can be assessed and verified.
 
 ### Creator Roles
 
 | Role | Description |
-|------|----------|
-| Learner | Learns new things |
+|------|-------------|
+| Learner | Masters new things |
 | Intellectual | Analyzes and reflects |
-| Professional | Does productive work |
-| Researcher | Seeks new Knowledge |
-| Educator | Shares Knowledge |
+| Professional | Carries out productive work |
+| Researcher | Seeks new knowledge |
+| Educator | Passes on knowledge |
 
-### Learner States
+### Learner states
 
 | State | Description |
-|-----------|----------|
+|-------|-------------|
 | Sporadic | Does not practice regularly |
 | Practitioner | Starts to practice regularly |
-| Systematic | Has a System and follows it |
-| Disciplined | Follows the System consistently |
-| Proactive | Anticipates needs and takes initiative |
+| Systematic | Has a system and follows it |
+| Disciplined | Follows the system consistently |
+| Proactive | Takes initiative and acts ahead of need |
 
 ### Characteristics (catalog)
 
 | Characteristic | Category | Priority |
-|----------------|-----------|-----------|
+|----------------|----------|----------|
 | Agency | Core | High |
-| Personal Caliber | Core | High |
-| Stress Resilience | Resilience | Medium |
+| Personal caliber | Core | High |
+| Stress tolerance | Resilience | Medium |
 
-**Bounded Context**: [01A-bounded-context.md](pack/personal-development/01-domain-contract/01A-bounded-context.md)
+**Bounded context**: [01A-bounded-context.md](pack/personal-development/01-domain-contract/01A-bounded-context.md)
 
 ---
 
@@ -77,76 +77,76 @@ PACK-personal/
         ├── 00-pack-manifest.md           # Metadata and scope
         ├── 01-domain-contract/           # Domain contract
         │   ├── 01A-bounded-context.md    # Domain boundaries
-        │   └── 01B-distinctions.md       # 12 Distinctions
+        │   └── 01B-distinctions.md       # 12 distinctions
         ├── 02-domain-entities/           # Roles and attention objects
         ├── 03-methods/                   # Methods
-        ├── 04-work-products/             # Work Products
+        ├── 04-work-products/             # Work products
         ├── 05-failure-modes/             # Common errors
         ├── 06-sota/                      # SoTA annotations
         └── 07-map/                       # Relationship maps
 ```
 
-**Note**: The folder keeps the name `personal-development` for historical reasons. The Domain name is “Creator Characteristics and States.”
+**Note**: The folder name `personal-development` is historical. The domain name is "Creator Characteristics and States".
 
 ---
 
 ## Upstream (dependencies)
 
 | Repository | Type | Role |
-|-------------|-----|------|
-| [SPF](https://github.com/TserenTserenov/SPF) | Framework | Pack structure and creation process |
-| [FPF](https://github.com/ailev/FPF) | Framework | Meta-ontology and basic Distinctions |
+|------------|------|------|
+| [SPF](https://github.com/TserenTserenov/SPF) | Framework | Defines the Pack format and creation process |
+| [FPF](https://github.com/ailev/FPF) | Framework | Provides the meta-ontology and foundational distinctions |
 
 ---
 
 ## Downstream (what uses this Pack)
 
 | Repository | Type | Purpose |
-|-------------|-----|------------|
-| [DS-twin](https://github.com/aisystant/DS-twin) | instrument | Digital twin MCP Service |
-| [DS-aist-bot](https://github.com/aisystant/DS-aist-bot) | instrument | Telegram bot for the Marathon |
+|------------|------|---------|
+| [DS-twin](https://github.com/aisystant/DS-twin) | instrument | Digital twin MCP service |
+| [DS-aist-bot](https://github.com/aisystant/DS-aist-bot) | instrument | Telegram bot for the marathon |
 | [DS-docs](https://github.com/aisystant/DS-docs) | surface | Courses and documentation |
 
 ---
 
 ## Relationship to DS-twin
 
-**DS-twin** serves as an external measurement System:
+**DS-twin** serves as the external measurement system:
 - It provides indicators and their types.
-- It calculates derived Assessments (stage/mastery/agency/risk).
-- Its generated text and interpretations **are not a source of truth**.
+- It calculates derived assessments (stage, mastery, agency, and risk).
+- Its generated text and interpretations are **not a source of truth**.
 
-The Pack defines the **Interface contract**: which indicators it uses and how it maps them to characteristics and states.
+The Pack defines an **interface contract**: which indicators it uses and how those indicators map to characteristics and states.
 
 ---
 
-## Common errors (antipatterns)
+## Common errors (anti-patterns)
 
 | Error | How to avoid it |
-|--------|--------------|
-| The Pack becomes a course | Keep instructional content downstream |
-| States become “stages” | Treat states as classes, not as a sequence |
-| Tools pass for Methods | Method ≠ tool |
-| SoTA becomes a “literature review” | SoTA = status + revision criterion |
-| A downstream Repository becomes a source of truth | Keep the Pack as the sole source of truth |
+|-------|-----------------|
+| The Pack becomes training material | Keep teaching material downstream. |
+| States become "stages" | Treat states as classes, not as steps in a sequence. |
+| Tools are treated as methods | A method is not a tool. |
+| SoTA becomes a literature review | Record the status and the criterion for revising it. |
+| A downstream repository becomes the source of truth | Keep the Pack as the only source of truth. |
 
 ---
 
-## What this Repository is NOT
+## What this repository is NOT
 
 | Excluded | Where it belongs |
-|-----------|-----------------|
-| Courses, lessons, Modules | Downstream/surface (docs) |
+|----------|------------------|
+| Courses, lessons, and modules | Downstream/surface (docs) |
 | Step-by-step scenarios | Downstream/surface |
-| “30-day programs” | Downstream/surface |
-| Code, MCP, bots | Downstream/instrument |
+| "30-day programs" | Downstream/surface |
+| Code, MCP, and bots | Downstream/instrument |
 
 ---
 
-## Current development Phase
+## Current development phase
 
 | Phase | Status |
-|------|--------|
+|-------|--------|
 | Phase 0: Infrastructure | Complete |
 | Phase 1: Domain Init (MVP) | Complete |
 | **Phase A: Domain Contract Stabilization** | In Progress |
@@ -156,21 +156,21 @@ The Pack defines the **Interface contract**: which indicators it uses and how it
 | Phase E: Expansion | Not Started |
 | Phase F: Evolution Loop | Ongoing |
 
-**Strategic Map** (Phases and stages): MAPSTRATEGIC.md
-**Operational Plan** (deadlines): [WORKPLAN.md](WORKPLAN.md)
+**Strategic map** (phases and stages): MAPSTRATEGIC.md  
+**Operational plan** (work products and deadlines): [WORKPLAN.md](WORKPLAN.md)
 
 ---
 
 ## Navigation
 
 | Task | Where to go |
-|--------|------|
+|------|-------------|
 | Understand what a Pack is | [SPF](https://github.com/TserenTserenov/SPF) |
-| View the Bounded Context | [01A-bounded-context.md](pack/personal-development/01-domain-contract/01A-bounded-context.md) |
-| Study the Distinctions | [01B-distinctions.md](pack/personal-development/01-domain-contract/01B-distinctions.md) |
-| Find a Method | [02C-methods-index.md](pack/personal-development/02-domain-entities/02C-methods-index.md) |
-| Understand an error | [05-failure-modes/](pack/personal-development/05-failure-modes/) |
-| View the map | [Pack Navigation Map](pack/personal-development/07-map/PD.MAP.001.md) |
+| View the bounded context | [01A-bounded-context.md](pack/personal-development/01-domain-contract/01A-bounded-context.md) |
+| Study the distinctions | [01B-distinctions.md](pack/personal-development/01-domain-contract/01B-distinctions.md) |
+| Find a method | [02C-methods-index.md](pack/personal-development/02-domain-entities/02C-methods-index.md) |
+| Understand a common error | [05-failure-modes/](pack/personal-development/05-failure-modes/) |
+| View the Pack Navigation Map | [PD.MAP.001.md](pack/personal-development/07-map/PD.MAP.001.md) |
 
 ---
 
@@ -180,14 +180,14 @@ MIT License. See [LICENSE](LICENSE).
 
 ## For subscribers (access through the Pack catalog)
 
-The subscription provides **read-only** access to this Pack. Use it without editing it. To get updates, run `git pull`. To adapt material, copy it into your own Pack and credit the source.
+The subscription gives you **read-only** access to this Pack. Use it without editing it. Get updates with `git pull`. To adapt material, copy it into your own Pack and credit the source.
 
-This Pack typically serves as a **dependency of PACK-rhetoric**: its technique cards refer to concepts in this Pack, including Creator characteristics, Roles, and states.
+This Pack usually serves as a **dependency of PACK-rhetoric**. Its technique cards reference concepts from this Pack: creator characteristics, roles, and states.
 
-**What to look for here (example queries for an agent):**
-- “What is Composure? Find the definition in the Pack about the Creator.”
-- “Which Creator characteristics does the Pack formalize?”
-- “Find common errors in interpreting ‘motivation.’”
+**What to look for here (example queries for your agent):**
+- "Find the definition of composure as a state in the Pack about the creator."
+- "Which creator characteristics does the Pack formalize?"
+- "Find common errors in interpreting 'motivation'."
 
-**What is not here:** presentation techniques and training programs. See PACK-rhetoric for presentation techniques and the Community of Engineer-Managers pack (not published in English) for training programs.
+**What you will not find here:** presentation techniques and training programs. See PACK-rhetoric and the Community of Engineer-Managers pack (not published in English).
 

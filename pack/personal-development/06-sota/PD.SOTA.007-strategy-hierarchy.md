@@ -1,18 +1,18 @@
 ---
-created: 2026-03-30
 id: PD.SOTA.007
-last_updated: 2026-04-01
 name: Strategy Hierarchy
+status: current
+summary: 'State-of-the-art foundations for Strategizing: a hierarchy of levels (Mission→Vision→Monthly
+  R→WeekPlan→Day→Session), cross-cutting inputs and tools (DEP (Dissatisfaction–Emotion–Problem),
+  Caliber, TOC, MAPSTRATEGIC), and a synthesis of five methods (RBM, OKR, TOC, Shape
+  Up, JTBD)'
+created: 2026-03-30
+last_updated: 2026-04-01
 related:
   produces: []
   supports:
   - PD.METHOD.008
   - PD.METHOD.009
-status: current
-summary: 'State-of-the-art basis for Strategizing: a hierarchy of levels (Mission
-  → Vision → Monthly R → WeekPlan → DayPlan → Session), cross-level instruments (DEP,
-  Caliber, TOC, MAPSTRATEGIC), and a synthesis of five methods (RBM, OKR, TOC, Shape
-  Up, JTBD)'
 tags:
 - strategy
 - hierarchy
@@ -21,100 +21,101 @@ tags:
 - TOC
 - JTBD
 - shape-up
+- DEP (Dissatisfaction–Emotion–Problem)
 ---
 
 # [PD.SOTA.007] Strategy Hierarchy
 
 ---
 
-## Hierarchy of Strategizing Levels
+## Strategizing hierarchy
 
-Four levels of Strategizing and three operational levels of execution:
+Four levels of Strategizing and three operational levels:
 
-```text
+```
                     S-DEP (PD.WP.005 Dissatisfaction List)
                     Source of meaning across the hierarchy
                     │
 MISSION             ├── S1, S3, S8
                     │
-VISION (YEAR)       ├── S1, S2, S6, S11 ◄── Thinking Horizon (scope of the vision; Caliber reflects what the person has built)
+VISION (year)       ├── S1, S2, S6, S11 ◄── Thinking horizon (scope of the vision; caliber is based on what the person has built)
                     │
-MONTHLY R           ├── S1, S4...       ◄── TOC (what is the Monthly Constraint?)
+MONTHLY R           ├── S1, S4...       ◄── TOC (What is the Monthly Constraint?)
                     │
 WEEKPLAN            │                  ◄── MAPSTRATEGIC (system phases)
                     │
 DAYPLAN             │
                     │
-WORK PRODUCT        ├── O1–O4
+WORK PRODUCT        ├── O1–O4 (WP-NNN)
                     │
 SESSION             │
                     │
-                    O-DEP (each entry creates a Work Product once, when recorded)
+                    O-DEP (each operational entry creates a work product once, when recorded)
 ```
 
-> **Decision (1 April 2026):** The quarterly level (quarterly goals) was removed. The planning horizons are Year (Vision + desired outcomes) → Month (Monthly R) → Week → Day. The quarter added a layer with no tangible benefit. A month is short enough to adjust course, and a year is long enough to set direction.
+> **Decision (1 April 2026):** The quarterly level (quarterly goals) was removed. The horizons are now Year (vision and desired outcomes) → Month (R results) → Week → Day. The quarter added a layer without a clear benefit. A month is short enough to adjust course, and a year is long enough to set direction.
 
-### Level Descriptions
+### Level descriptions
 
-| Level | Horizon | Document | When It Changes |
+| Level | Horizon | Document | When to update |
 |---------|----------|----------|-------------|
-| Mission | 10+ years | Strategy.md §Mission | Rarely, when the underlying purpose changes |
-| Vision / Year | 1–7 years | Strategy.md §Year | Annually (Annual Session) |
-| Monthly R | One month | Strategy.md §Monthly Results | At the first Strategy Session of the month |
-| WeekPlan | One week | WeekPlan W{N}.md | Every Monday (Strategy Session) |
-| DayPlan | One day | DayPlan YYYY-MM-DD.md | Every morning (Day Open) |
-| Work Product (WP) | Weeks to months | WORKPLAN.md (in each Repository) | At creation and completion |
-| Session | Hours | WP-context file | Before each work Session |
+| Mission | 10+ years | Strategy.md § Mission | Rarely, when the underlying purpose changes |
+| Vision / Year | 1–7 years | Strategy.md § Year | Annually (Annual Session) |
+| Monthly R | Month | Strategy.md § Monthly Results | At the first Strategy Session of the month |
+| WeekPlan | Week | WeekPlan W{N}.md | Every Monday (Strategy Session) |
+| DayPlan | Day | DayPlan YYYY-MM-DD.md | Every morning (Day Open) |
+| Work product (WP) | Weeks to months | WORKPLAN.md (in each repository) | When the work product is created or closed |
+| Session | Hours | WP-context file | Before each work session |
 
 ---
 
-## Cross-Level Tools
+## Cross-cutting tools
 
-Three tools work across the hierarchy rather than at just one level:
+Three tools span the hierarchy. Each enters at a specific level but is not limited to that level:
 
-| Tool | Entry Level | What It Does |
+| Tool | Entry level | What it does |
 |-----------|--------------|-----------|
-| **Caliber** (PD.CHR.007) | Vision / Year + Monthly R | Shows the level at which the System the person has built already operates and what it needs to reach the next level. The Thinking Horizon describes the scope of the Vision ([Caliber Lens (PD.METHOD.086)](../03-methods/PD.METHOD.086-calibre-lens.md)). |
-| **Monthly Constraint** | Monthly R | Identifies the single Constraint that blocks all results at lower levels. |
-| **MAPSTRATEGIC** | WeekPlan | Shows the current phase of each System when the Strategist brings the Work Products together. |
+| **Caliber** (PD.CHR.007) | Vision / Year + Monthly R | Shows the level at which the system the person has built already operates and what it needs to reach the next level. The thinking horizon describes the scope of the vision ([PD.METHOD.086](../03-methods/PD.METHOD.086-calibre-lens.md), Caliber Lens). |
+| **Monthly Constraint** | Monthly R | Identifies the single constraint that blocks all results at lower levels. |
+| **MAPSTRATEGIC** | WeekPlan | Shows the current phase of each system when the strategist aggregates work products. |
 
-**DEP (Dissatisfaction–Emotion–Problem)** is a source, not a tool. Strategic entries (S) inform the upper levels (Mission → Year). Operational entries (O) create specific Work Products.
+**DEP (Dissatisfaction–Emotion–Problem)** is a source, not a tool. Strategic (S) entries inform the upper levels (Mission → Year). Operational (O) entries create specific work products.
 
 ---
 
-## Synthesis of State-of-the-Art Methods
+## Synthesis of state-of-the-art methods
 
-| Method | What It Contributes | Where It Fits in the Hierarchy |
+| Method | What we adopt | Where it fits in the hierarchy |
 |-----------|-----------|---------------|
-| **RBM** (Results-Based Management) | The chain Impact → Outcomes → Outputs → Activities → Inputs | Entire hierarchy: Mission = Impact, Year = Outcomes, Monthly R = Outputs, Work Products = Activities, h = Inputs |
-| **OKR** | Objective (direction) ≠ Key Result (measurable result) ≠ Initiative (work) | Year = Objectives, Monthly R = Key Results, Work Products = Initiatives |
-| **TOC** (Theory of Constraints) | One Constraint per level; focus on the bottleneck | Monthly Constraint at the Monthly R level; Weekly Constraint at the WeekPlan level |
-| **Shape Up** | Appetite (time budget in hours) → Bet (result) → Scope (work) | Monthly R = Bet with an Appetite; Work Products = Scope |
-| **JTBD** | Jobs (why) are distinct from Solutions (what to do) | S-DEP = Jobs; Year and Monthly R = Solutions for those Jobs |
+| **RBM** (Results-Based Management) | The chain Impact → Outcomes → Outputs → Activities → Inputs | Across the hierarchy: Mission = Impact, Year = Outcomes, R = Outputs, work products = Activities, hours = Inputs |
+| **OKR** | Objective (direction) ≠ Key Result (measurable result) ≠ Initiative (work) | Year = Objectives, R = Key Results, work products = Initiatives |
+| **TOC** (Theory of Constraints) | One constraint per level, with a focus on the bottleneck | Monthly Constraint at the R level; Weekly Constraint at the WeekPlan level |
+| **Shape Up** | Appetite (budget in hours) → Bet (result) → Scope (work) | Monthly R = Bet with an appetite; work products = Scope |
+| **JTBD** | Jobs (why) are separate from Solutions (what to do) | S-DEP = Jobs; Year and R = solutions to those Jobs |
 
 ---
 
-## Key Distinctions
+## Key distinctions
 
-| Distinction | Why It Matters |
+| Distinction | Why it matters |
 |-----------|-------------|
-| Strategizing ≠ Planning (D.017) | Strategizing decides WHAT to do. Planning determines WHEN and HOW to do it. |
-| S-DEP ≠ O-DEP | Strategic entries provide a source of meaning and rarely change. Operational entries create specific Work Products and change often. |
-| Year Vision (Objectives) ≠ Monthly R (Key Results) | The Year sets desired states and direction. Monthly R defines a measurable result for the month that moves the Year forward. |
-| The quarter is not a level in the hierarchy | A quarter adds a layer without adding value. A month is short enough to adjust course, and a year is long enough to set direction. |
-| Work Product (Initiative) ≠ Task | A Work Product is an Artifact with completion criteria and a budget. A Task is an action without a completion criterion. |
-| Monthly Constraint ≠ Priority | The Constraint blocks EVERYTHING else. Priority reflects importance, all else being equal. |
+| Strategizing ≠ Planning (D.017) | Strategizing chooses WHAT to do. Planning determines WHEN and HOW to do it. |
+| S-DEP ≠ O-DEP | Strategic entries provide a source of meaning and change rarely. Operational entries create specific work products and change often. |
+| Year vision (Objectives) ≠ Monthly R (Key Results) | The year sets desired states and direction. R is a measurable result for the month that advances an annual objective. |
+| The quarter is not a level in the hierarchy | A quarter adds a layer without a clear benefit. A month is short enough to adjust course, and a year is long enough to set direction. |
+| Work product (Initiative) ≠ Task | A work product is an artifact with completion criteria and a budget. A task is an action without a completion criterion. |
+| Monthly Constraint ≠ Priority | The constraint blocks EVERYTHING else. A priority indicates importance, all else being equal. |
 
 ---
 
-## Links Between Levels (What to Make Explicit)
+## Links between levels (what to make explicit)
 
-```text
-Year (desired outcomes) ←── Monthly R (column links to a desired outcome for the Year)
-Monthly R               ←── DEP (DEP column)
-Monthly R               ←── Work Products (Work Products → Results table in Strategy.md)
-WeekPlan                ←── MAPSTRATEGIC (rollup of system phases)
-Work Product            ←── O-DEP (record the operational DEP entry when creating the Work Product)
+```
+Year (desired outcomes) ←── Monthly R (column links to a desired outcome for the year)
+Monthly R              ←── DEP (DEP column)
+Monthly R              ←── Work product (Work Products → Results table in Strategy.md)
+WeekPlan               ←── MAPSTRATEGIC (aggregates system phases)
+Work product           ←── O-DEP (specify the operational DEP entry when creating the work product)
 ```
 
 ---
@@ -122,9 +123,9 @@ Work Product            ←── O-DEP (record the operational DEP entry when c
 ## Revision Criterion
 
 The status changes if:
-- A method integrates all five methods into one formal system and demonstrates its effectiveness for individual strategists.
-- Practice shows that one of the five methods conflicts with the others in IWE.
+- A new method integrates all five methods into one formal system and demonstrates its effectiveness for individual strategists.
+- Practice shows that one of the five methods conflicts with the others in the IWE context.
 
-> 16 December 2026 — The author decided to distinguish the Thinking Horizon from Caliber in the diagram. Caliber reflects what the person has built (PD.METHOD.086).
-> 17 December 2026 — The author confirmed the wording.
+> 16 December 2026 — The author decided to distinguish the thinking horizon from caliber in the diagram. Caliber is based on what the person has built (PD.METHOD.086).
+> 17 December 2026 — The author confirmed the text and the criterion for caliber.
 

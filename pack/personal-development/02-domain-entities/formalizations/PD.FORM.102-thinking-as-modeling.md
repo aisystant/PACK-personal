@@ -15,95 +15,95 @@ related_methods:
 - PD.METHOD.035
 status: stable
 subtype: formalization
-summary: Thinking in the systems sense means building models of an object, not reciting
-  facts. A model consists of concepts and relationships. The modelling techniques
-  and concepts you use determine the model you build. Different modellers build different
-  models of the same object.
+summary: Thinking in the systems sense means building models of an object, not quoting
+  facts. A model consists of concepts and relationships. The concepts and modeling
+  techniques a modeler uses determine what model they build. Different modelers build
+  different models of the same object.
 type: domain-entity
 valid_from: 2026-05-17
 ---
 
-# Formalization: Thinking as Modelling
+# Formalization: Thinking as Modeling
 
 ## 1. Thesis
 
-**Thinking in the systems sense means building and rebuilding models of an object.** It does not mean memorizing facts, reciting terms, or following instructions. A model is a coherent structure of concepts and relationships. It lets you ask and answer questions about an object without having to test each question against the object itself.
+**Thinking in the systems sense means building and rebuilding models of an object.** It does not mean memorizing facts, quoting terms, or following instructions. A model is a coherent structure of concepts and relationships. It lets you ask and answer questions about an object without having to investigate the object directly each time.
 
-Distinction D.158 captures the contrast. This formalization explains how you build a model, what shapes its content, and why the same object yields many different models.
+Distinction D.158 captures this contrast. This formalization explains how modelers build models, what shapes their content, and why the same object yields many different models.
 
 ## 2. Two inputs to a model
 
-A model requires both inputs:
+A model requires two inputs:
 
 | Input | What it determines | Without it |
 |------|------------|----------|
-| **Concepts** | What the model consists of (nodes and node types) | The model is an unstructured set of relationships |
-| **Modelling techniques** | How the concepts form a structure (edges, hierarchy, dynamics) | The model is a list of concepts with no explanatory power |
+| **Concepts** | What the model consists of (nodes and node types) | The model is a shapeless set of relationships |
+| **Modeling techniques** | How the concepts form a structure (edges, hierarchy, dynamics) | The model is a list of concepts with no explanatory power |
 
-Concepts without techniques are a vocabulary. Techniques without concepts are an empty procedure. Only the combination produces a working model.
+Concepts without techniques are a glossary. Techniques without concepts are an empty procedure. Only the combination produces a working model.
 
-## 3. How the model depends on the modeller
+## 3. How the model depends on the modeler
 
-**Different modellers build different models of the same object.** This is a feature of modelling, not a flaw.
+**Different modelers build different models of the same object.** This is a feature of modeling, not a bug.
 
-Example: an early-stage startup. All three modellers consider the same physical object: the team, the product, and the market.
+Example: an early-stage startup (the same physical object in each case: the team, the product, and the market).
 
-| Modeller | Concepts | Techniques | Model |
+| Modeler | Concepts | Techniques | Model |
 |---------|---------|--------|--------|
-| Finance specialist | Cash flow, runway, burn rate, unit economics | Financial modelling, sensitivity analysis | "At the current burn rate, the company has 9 months of runway. If CAC rises by 30%, that drops to 5 months." |
-| Marketer | PMF, ICP, CAC/LTV, retention | Segmentation, ICP fit analysis | "We do not have PMF in segment A. Retention in segment B is 40%. That is where to investigate." |
-| Engineer | Architecture, technical debt, p99 latency, SLO | Architecture Review, load modelling | "The current Architecture can handle 10 times the load, but technical debt in the authentication layer prevents us from serving an enterprise customer." |
+| Finance specialist | Cash flow, runway, burn rate, unit economics | Financial modeling, sensitivity analysis | “At the current burn rate, the company has 9 months of runway. If CAC rises by 30%, it has 5 months.” |
+| Marketer | PMF, ICP, CAC/LTV, retention | Segmentation, ICP fit analysis | “Segment A does not show product-market fit. Retention in segment B is 40%, so investigate that segment further.” |
+| Engineer | Architecture, technical debt, p99 latency, SLO | Architecture review, load modeling | “The current architecture handles 10 times the current load, but technical debt in the authentication layer prevents us from serving enterprise customers.” |
 
-Three models of one object. **No model is inherently more correct than the others.** You get a fuller picture by **comparing models across Roles** and seeing where they intersect, not by choosing one as canonical.
+Three models of one object. **None is more correct than the others.** A fuller picture comes from **bringing the models together** by sharing them across roles, not from choosing one as canonical.
 
-**Implication for Practice**: One model is not enough when you work with a System. By design, it reflects only one set of modelling techniques and concepts. Decide explicitly **which models** describe the System and **whose perspectives** shape them.
+**Implication for practice**: One model is not enough when you work with a system. It reflects only the concepts and techniques used to build it. Decide explicitly **which models** you need to describe the system and **whose perspective** should shape each one.
 
-## 4. Modelling cycle
+## 4. The modeling cycle
 
-Working with a model involves two Operations that run in opposite directions:
+Working with a model is a cycle of two operations that run in opposite directions:
 
 | Operation | Direction | Result |
 |----------|-------------|-----------|
-| **Conceptualization** | From specific to general: observation → concept → relationship in the model | The model grows, and its abstractions become more compact |
-| **Grounding** | From general to specific: concept from the model → concrete situation → check | You check the model against the physical world and revise or confirm it |
+| **Conceptualization** | From concrete to general: observation → concept → relationship in the model | The model grows, and its abstractions become more compact |
+| **Grounding** | From general to concrete: concept from the model → specific situation → check | You check the model against the physical world and revise or confirm it |
 
-Sound thinking requires the **full cycle**: conceptualization → grounding → conceptualization. Stopping at conceptualization is the failure mode PD.FAIL.070: you turn everything into concepts without checking anything against the world.
+Sound thinking completes the **full cycle**: conceptualization → grounding → conceptualization. If you stop at conceptualization, you turn everything into concepts and check nothing against the world. This is the failure mode PD.FAIL.070, Conceptualization Without Grounding.
 
-See PD.FORM.101 (Grounding) for grounding as an Operation and a standard in its own right.
+See PD.FORM.101 (Grounding) for grounding as a rule in its own right.
 
-## 5. Worldview as the main model
+## 5. Worldview as the primary model
 
-A **worldview** is a specific but central type of model (see PD.FORM.097). It models **how the world works** in the areas relevant to the person's activity. The same properties apply:
+A **worldview** is a specific but central kind of model (see PD.FORM.097). It models **how the world works** in the areas relevant to what a person does. The same properties apply:
 
-- A worldview draws on concepts (systems concepts, Disciplines, and methodologies) and techniques (the systems approach, Work Rhythm (ORZ), and meme removal).
-- Different worldviews are different models of the same world. Compare them by asking what each person sees, not who is right.
-- Test a worldview through grounding: can the person apply it in situations unlike those they learned in?
+- A person builds a worldview from concepts (systems concepts, disciplines, methodologies) and techniques (the systems approach, ORZ, meme removal).
+- Different worldviews are different models of the same world. When you compare them, ask “What does each person see?” rather than “Who is right?”
+- To ground a worldview, check whether the person uses it in situations unlike those in which they learned it.
 
-FORM.097 and FORM.102 have different scopes: FORM.097 concerns the status of a worldview as executable code and an operational model. FORM.102 concerns how modelling works in general. Building a worldview is one case of modelling.
+FORM.097 and FORM.102 differ in scope. FORM.097 treats a worldview as executable code and as an operational model. FORM.102 explains how modeling works in general. Building a worldview is one example.
 
 ## 6. Mastery tests
 
 | Test | What it checks |
 |------|---------------|
-| **Rebuilding test** | "Explain the same situation using a different model." If the learner can switch models, they have mastered the concept as part of a modelling technique. |
-| **Novel application test** | "Apply the model to a situation that is not in the textbook." If the learner succeeds, they can use the model rather than just recite it. |
-| **Explanation test** | "Explain it using your own example rather than definitions." If the learner succeeds, the model is grounded (see PD.FORM.101 §3, level 4). |
-| **Disagreement test** | "Where do you disagree with the author of the concept?" A reasoned disagreement shows that the learner is building their own model rather than copying someone else's. |
+| **Model switching test** | “Explain the same situation using a different model.” If you can switch models, you have mastered the concept as part of a modeling technique. |
+| **Transfer test** | “Apply the model to a situation that is not in the textbook.” If you succeed, you can use the model, not just quote it. |
+| **Explanation test** | “Explain it using your own example rather than definitions.” If you succeed, your model is grounded (see PD.FORM.101 §3, level 4). |
+| **Disagreement test** | “Where do you disagree with the author of the concept?” If you can explain and justify a disagreement, you are building your own model rather than copying someone else's. |
 
-The Personal Development Program develops thinking as modelling through all four tests, not just the first.
+The Personal Development (LR) program develops thinking as modeling through all four tests, not just the first.
 
-## 7. Related entries
+## 7. Connections
 
-- **PD.FORM.097** — Worldview as Executable Code: a specific case of modelling that focuses on the person and the world around them.
-- **PD.FORM.101** — Grounding: the second Operation in the modelling cycle. Without formalizing grounding, the cycle remains incomplete.
-- **D.158** — Distinction: thinking is modelling, not memorizing facts.
-- **D.159** — A physical object is not its description. A model is a description. The goal of modelling is to describe the object so you can make predictions about it and change it.
-- **PD.FAIL.070** — Conceptualization Without Grounding: a modelling failure mode.
-- **PD.METHOD.035** — Anchor Question "Description of What?": a Practice that brings attention back to the object.
+- **PD.FORM.097** — a worldview as an operational model: a specific case of modeling that focuses on the person and the world around them.
+- **PD.FORM.101** — grounding: the second operation in the modeling cycle. Without an explicit rule for grounding, the cycle remains incomplete.
+- **D.158** — the distinction “thinking = modeling ≠ memorizing facts.”
+- **D.159** — a physical object is not its description. A model is a description. The goal of modeling is to describe an object in a way that lets you predict how it behaves and make changes to it.
+- **PD.FAIL.070** — Conceptualization Without Grounding: a modeling failure mode.
+- **PD.METHOD.035** — Anchor Question "Description of What?": a practice that brings attention back to the object.
 
 ## 8. SoTA
 
-`current` — Basis: the Seminar on 4D Ontology on 16 May 2026, which covered 4D Ontology and the use of multiple models through the example of a finance specialist, a marketer, and an engineer. The pack author ratified this formalization on 17 May 2026.
+`current` — The pilot ratified this formalization on 17 May 2026.
 
-Revision criterion: Revisit this formalization if you identify Operations on models that cannot be reduced to conceptualization and grounding, such as synthesis as a separate Operation.
+Revision criterion: Revisit this formalization if you identify operations on models that do not reduce to conceptualization and grounding, such as synthesis if it proves to be a distinct operation.
 
