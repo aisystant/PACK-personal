@@ -3,12 +3,12 @@ id: PD.WP.029
 name: Method Card
 aliases:
 - Personal Method Description
-name_en: Personal Method Description
+name_en: Method Card
 type: work-product
 status: draft
-summary: A document that lets a person, another performer or an AI follow the method
-  and get a verifiable result under the stated conditions. The person can document
-  their own method or one they have mastered from someone else.
+summary: A document that a person, another performer, or AI can follow to apply the
+  method and produce a verifiable result under specified conditions. The method can
+  be one the person learned from someone else or one they developed themselves.
 created: 2026-12-16
 last_updated: 2026-12-28
 source: LR.WPP.04
@@ -23,19 +23,19 @@ related:
 
 ## Definition
 
-A document that lets a person, another performer or an AI follow the method and get a verifiable result under the stated conditions. The person can document their own method or one they have mastered from someone else.
+A document that a person, another performer, or AI can follow to apply the method and produce a verifiable result under specified conditions. The method can be one the person learned from someone else or one they developed themselves.
 
 ## How to create and use it
 
-The pack does not fully describe how to create a method card. The closest method is [Describing a Process through Input, Action and Output (PD.METHOD.114)](../03-methods/PD.METHOD.114-input-action-output-description.md). Use it to document one of your own activities so someone else can carry it out. Specify the input, the order of actions and the output, then test the description with a reader. If the method comes from someone else, describe how you apply it and cite the source. If it is your own method, describe it based on how you have used it.
+The pack does not fully describe how to create a Method Card. The closest method is [Describing a Process through Input, Action and Output (PD.METHOD.114)](../03-methods/PD.METHOD.114-input-action-output-description.md). Use it to describe a task you do so someone else can take it over. Specify the input, the sequence of actions, and the output. Ask a reader to check whether they can follow the description. If you learned the method from someone else, describe how you use it and cite the source. If you developed it yourself, base the description on how you have used it.
 
-The person presents the result during a mastery assessment under the Personal Development (LR) program model. The card specifies the readiness criteria for the work product. The criteria for awarding a stage appear separately.
+Present the result during a mastery assessment based on the Personal Development (LR) program model. The card defines how to tell when the work product is ready. The criteria for awarding a stage are separate.
 
 ## Readiness criteria
 
-- The card states when to use the method, what inputs it requires, what result it produces and how to tell when the result is ready.
-- The description makes clear what order to follow, where key decisions change the next step and when to stop.
-- The card includes a worked example and explains a constraint. Another performer can repeat the essential actions and verify the result.
+- The card specifies when to use the method, what inputs it needs, what result it produces, and how to tell when the work product is ready.
+- A reader can determine the sequence of actions, the key decision points, and when to stop.
+- The card shows an example of the method in use and explains a constraint. Another performer can repeat the essential actions and verify the result.
 
-> On 28 December 2026, the pack author confirmed the new name, clarified that the card covers both personal methods and methods learned from others, and noted that the pack does not fully describe how to create the card.
+> On 28 December 2026, the pack author confirmed the new name and clarified that the card applies both to methods you develop and to methods you learn from others. The pack also noted that it does not fully describe how to create the card.
 

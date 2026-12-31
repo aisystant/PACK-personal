@@ -11,7 +11,7 @@ related:
   - PD.WP.027
   - PD.WP.056
 status: active
-summary: A short list of actions where mistakes are costly, with a check before each
+summary: A short list of actions where a mistake is costly, with a check before each
   action.
 type: work-product
 ---
@@ -20,7 +20,7 @@ type: work-product
 
 ## Definition
 
-A short list of actions where mistakes are costly, with a check before each action. Keep the list where you perform the action.
+A short list of actions where a mistake is costly, with a check before each action. Keep the list where you perform the action.
 
 ## How to create and use it
 
@@ -32,16 +32,16 @@ Create and use the list by following [Mandatory Check before a Risky Action (PD.
 |---|---|
 | Action | What you do yourself or delegate to AI |
 | Risk | What you cannot undo or what is costly to fix |
-| Check | What to check before acting |
-| If the check fails | What to do instead to stay safe |
+| Check | What to check before you act |
+| If the check fails | A safe step to take instead |
 
 ## Readiness criteria
 
-- The list includes three to five actions from your life or work.
-- Each action has a check that you perform before acting.
-- You record at least one check that you perform before acting.
+- The list contains three to five actions from your life or work.
+- Each action has a check that you perform before you act.
+- You have a record of at least one check you performed before an action.
 
 ## Related descriptions
 
-- Record failures in the Failure and Recovery Log (PD.WP.056).
+- Record any failures in the Failures and Recovery Journal (PD.WP.056).
 

@@ -2,7 +2,7 @@
 created: 2026-12-16
 id: PD.WP.035
 last_updated: 2026-12-16
-name: Lifework Repository With a Personal Charter
+name: Lifework Repository with a Personal Charter
 name_en: Lifework Repository with a Personal Charter
 related:
   see_also:
@@ -15,25 +15,25 @@ summary: A Lifework repository that the owner maintains, with a dated version of
 type: work-product
 ---
 
-# [PD.WP.035] Lifework Repository With a Personal Charter
+# [PD.WP.035] Lifework Repository with a Personal Charter
 
 ## Definition
 
 A Lifework repository that the owner maintains, with a dated version of the personal charter and a change history the owner can access.
 
-## How to Create and Use It
+## How to create and use it
 
-Related method: [Composing an Activity-Scale Document (PD.METHOD.018)](../03-methods/PD.METHOD.018-lifework-pack-composition.md). The method defines the purpose of the charter at scope level 1 and the conditions for using it.
+Related method: [Composing an Activity-Scale Document (PD.METHOD.018)](../03-methods/PD.METHOD.018-lifework-pack-composition.md). The method defines the purpose of the charter at activity scope 1 and the conditions for using it.
 
-The owner presents the result during a mastery assessment based on the Personal Development (LR) program model. This card defines the readiness criteria for the work product. The criteria for awarding a stage are separate.
+The owner presents the result during a mastery check under the Personal Development (LR) program model. This card defines the readiness criteria for the work product. The conditions for awarding a stage appear separately.
 
-## Readiness Criteria
+## Readiness criteria
 
-- The owner knows where to find the charter and can access it from their work environment.
+- The owner knows where to find the charter and can access it in their work environment.
 - The charter records the principles or constraints the owner chooses. The owner can show how one of them affects a real decision.
-- With the owner's consent, the reviewer can see an excerpt or other evidence sufficient for the assessment. The reviewer does not need full access to the repository.
+- With the owner's consent, the reviewer can see an excerpt or other evidence sufficient for the check. The reviewer does not need full access to the repository.
 
-## Related Descriptions
+## Related descriptions
 
 - [Personal charter template](lifework-templates/lifework-self-charter-template.md).
 

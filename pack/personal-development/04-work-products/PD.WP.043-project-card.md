@@ -13,8 +13,9 @@ related:
   - PD.WP.022
   - PD.METHOD.070
 status: active
-summary: 'A brief record of one project: what changes in the world, who needs the
-  change, how to tell when the project is complete, and which phase is underway.'
+summary: A brief record of one project that states what will change in the world,
+  who needs that change, how to tell when the project is complete, and which phase
+  is underway.
 type: work-product
 ---
 
@@ -22,28 +23,28 @@ type: work-product
 
 ## Definition
 
-A brief record of one project: what changes in the world, who needs the change, how to tell when the project is complete, and which phase is underway. Use the card to answer questions about one project. Use the Project List to compare projects.
+A brief record of one project that states what will change in the world, who needs that change, how to tell when the project is complete, and which phase is underway. Use the card to answer questions about one project and the Projects List to compare projects.
 
 ## How to create and use it
 
-Use [Defining a Goal as a System of Interest (PD.METHOD.106)](../03-methods/PD.METHOD.106-goal-as-target-system.md) to write down the goal. Use [Work Product Formulation (PD.METHOD.070)](../03-methods/PD.METHOD.070-work-product-formulation.md) to define the work product for the phase.
+Write the goal using [Goal Formulation as a System of Interest (PD.METHOD.106)](../03-methods/PD.METHOD.106-goal-as-target-system.md). Define the work product for the phase using [Work Product Formulation (PD.METHOD.070)](../03-methods/PD.METHOD.070-work-product-formulation.md).
 
 ## Fields
 
-| Field | Contents |
+| Field | Content |
 |---|---|
-| System of interest | What appears or changes in the physical world |
-| Intended user | Who uses the system and what they need |
-| Purpose | What dissatisfaction the project addresses |
+| System of interest | What will appear or change in the physical world |
+| Intended user | Who will use the system and what they need |
+| Why | What dissatisfaction the project addresses |
 | Scope boundary | What the project excludes |
-| Completion criterion | What you can observe to tell that the project is complete |
-| Current phase | A link to the row in the Project List (PD.WP.042). Do not repeat the deadline or hours here. |
+| Completion criterion | What observable evidence shows that the project is complete |
+| Current phase | Link to the row in the Projects List (PD.WP.042). Do not repeat the deadline or hours here. |
 
 ## Readiness criteria
 
-- The card names the system of interest with a noun. You can point to the system in the physical world. It is not a process or a statement of intent.
-- The card names an intended user who confirms the need, or marks the need as an assumption.
-- Someone outside the project can use the completion criterion to tell whether the project is complete or still underway.
+- A noun names the system of interest, and you can point to the system in the physical world. It is not a process or a statement of intent.
+- The card names an intended user who confirms the need or marks the need as an assumption.
+- An outside observer can use the completion criterion to tell whether the project is complete or still underway.
 
 ## Related descriptions
 

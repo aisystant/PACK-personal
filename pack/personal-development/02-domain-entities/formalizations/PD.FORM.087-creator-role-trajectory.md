@@ -18,9 +18,9 @@ related:
   - PD.FORM.091
 source: SC.020
 status: active
-summary: Creator Role Trajectory Model — a nonlinear pyramid of five roles (Learner
-  → Intellectual → Professional → Researcher → Educator) that shows how the focus
-  of investment shifts as a person develops
+summary: Creator Role Trajectory Model — a nonlinear pyramid of five roles (learner
+  → intellectual → professional → researcher → educator) that shows how investment
+  shifts as a person develops
 type: domain-entity
 updated: 2026-08-25
 valid_from: 2026-04-16
@@ -30,53 +30,53 @@ valid_from: 2026-04-16
 
 ## 1. Definition
 
-The **Creator Role Trajectory Model** describes five roles that a person learns and performs throughout their development. The roles form a pyramid. Each role builds on the ones below it, but all five are available at the same time.
+The **Creator Role Trajectory Model** describes five roles that a person masters and performs as they develop. The roles form a pyramid. Each role builds on the preceding roles, but all five are available at the same time.
 
-Do not confuse this model with the **development trajectory**, which describes how a person expands their caliber over four phases ([PD.CHR.007](../characteristics/PD.CHR.007-personality-caliber.md) §4). The development trajectory tracks changes in the scale of the systems a person works with. This model tracks how they divide their attention among roles.
+Do not confuse this model with the **development trajectory**, which describes how a person expands their caliber across four phases ([PD.CHR.007](../characteristics/PD.CHR.007-personality-caliber.md) §4). In the development trajectory, the scale of the systems changes. In this model, the distribution of attention across roles changes.
 
-**Key property:** the trajectory is **nonlinear**. A person does not leave one role behind to take on another. All roles are available from day one. What changes is the **focus of investment**: the share of time and attention that goes to each role.
+**Key property:** The trajectory is **nonlinear**. A person does not leave one role to enter another. All five roles are available from day one. What changes is the **investment focus**: the share of time and attention that goes to each role.
 
 ---
 
-## 2. Five Roles
+## 2. Five roles
 
-| # | Role | Object of attention | What the role performer does | Mastery | Min. activity scope (PD.FORM.090) |
-|---|------|---------------------|------------------------------|---------|-----------------------------------|
-| 1 | **Learner** | Yourself | Learns learning methods and develops habits and a rhythm | Learning | 1 (self) |
-| 2 | **Intellectual** | Thinking | Learns faster by thinking better; needs a partner to check their thinking | Thinking | 1 + 2 (inner circle) |
-| 3 | **Professional** | Domain | Masters the current state of the art (SoTA) in their domain; needs a team and customers | Professional | 1 + 2 + 3 (outer circle) |
+| # | Role | Object of attention | What the role does | Mastery | Minimum activity scope (PD.FORM.090) |
+|---|------|---------------------|--------------------|---------|-------------------------------------|
+| 1 | **Learner** | Yourself | Masters learning methods, develops habits, and establishes a rhythm | Learning | 1 (self) |
+| 2 | **Intellectual** | Thinking | Improves thinking quality to learn faster; needs a partner to check their thinking | Thinking | 1 + 2 (inner circle) |
+| 3 | **Professional** | Domain | Masters the current state of the art (SoTA) in their domain; needs a team and clients | Professional | 1 + 2 + 3 (outer circle) |
 | 4 | **Researcher** | Frontier of knowledge | Creates new theories and technologies; needs a community to challenge and peer-review their work | Research | 1 + 2 + 3 + 4 (community) |
-| 5 | **Educator** | Society | Drives change at higher levels; works across society and generations | Public education | 1 + 2 + 3 + 4 + 5 + 6 |
+| 5 | **Educator** | Society | Drives change at higher levels; works across society and generations | Education | 1 + 2 + 3 + 4 + 5 + 6 |
 
-The **minimum activity scope** is a prerequisite for performing a role. Without it, people perform the role erratically or merely go through the motions. A professional whose inner circle is in disarray burns out. An educator whose own life is in disarray becomes a self-appointed prophet. See [PD.FORM.090 Creator Activity Scope Levels](PD.FORM.090-creator-scope-levels.md) for the full formalization.
+The **minimum activity scope** is a requirement for performing a role. Without it, the person performs the role erratically or merely goes through the motions. A professional whose inner circle is in disarray burns out. An educator who does not have their own life in order becomes a self-appointed prophet. For the full formalization, see [PD.FORM.090 Creator Activity Scope Levels](PD.FORM.090-creator-scope-levels.md).
 
 ---
 
-## 3. Pyramid Structure
+## 3. Pyramid structure
 
 ```
          ┌──────────────┐
-         │ Educator     │  ← influence on society
+         │ Educator     │  ← influences society
          ├──────────────┤
-         │ Researcher   │  ← creation of new knowledge
+         │ Researcher   │  ← creates new knowledge
          ├──────────────┤
-         │ Professional │  ← mastery of the domain SoTA
+         │ Professional │  ← masters the domain's SoTA
          ├──────────────┤
-         │ Intellectual │  ← Thinking Quality
+         │ Intellectual │  ← improves thinking quality
          ├──────────────┤
-         │ Learner      │  ← meta-role, foundation
+         │ Learner      │  ← metarole and foundation
          └──────────────┘
 ```
 
-**The learner is a meta-role.** It is the only role in which you are your own object of attention. All other roles look outward. Without the learner role, people develop the other roles haphazardly and lose orders of magnitude in efficiency.
+**The learner is a metarole.** It is the only role in which you are the object of attention. All other roles look outward. Without the learner role, people develop the other roles haphazardly and lose orders of magnitude in efficiency.
 
-**Each role builds on the preceding roles without replacing them.** A professional who does not develop as an intellectual is a craftsperson who follows a template without understanding why it works. A researcher who lacks professional mastery dreams up theories detached from practice.
+**Each role builds on the preceding roles without replacing them.** A professional without the intellectual role follows templates without understanding why they work. A researcher without the professional role devises theories that have no grounding in practice.
 
 ---
 
-## 4. Shifting the Focus of Investment
+## 4. How investment shifts
 
-The model does not describe stages. It describes **how people redistribute the time they invest**:
+The model describes **changes in how people invest their time**, not a sequence of stages:
 
 | Period | Learner share | Intellectual share | Professional share | Researcher share | Educator share |
 |--------|---------------|--------------------|--------------------|------------------|----------------|
@@ -85,49 +85,49 @@ The model does not describe stages. It describes **how people redistribute the t
 | Maturity (stage 5) | ~50–60% | ~20–30% | ~10–20% | — | — |
 | After Personal Development (LR) | ~20–30% | ~30% | ~30% | ~10–20% | 0–10% |
 
-**The learner's share never drops to zero.** People learn throughout their lives. They spend a smaller share of their time learning, but they do not stop.
+**The learner share never drops to zero.** People learn throughout their lives. They spend a smaller share of their time learning, but they do not stop.
 
 ---
 
-## 5. Worldview Arc
+## 5. Worldview arc
 
-Each role broadens a person's worldview. The trajectory follows this arc:
+Each role helps broaden a person's worldview. The trajectory follows this arc:
 
 | Phase | Worldview | Role in focus |
 |-------|-----------|---------------|
-| “I can change” | Prerequisite: recognizing that change is possible. The person does not yet see themselves as a system, but they are ready to start. **Blocker:** “I need to clear up the chaos first” is a false choice. People can develop their style through whatever they are already working on (PD.FORM.098). | Learner (Occasional) |
-| “I am a system” | Understanding your own states, resources, and habits (PD.FORM.034, composure) | Learner |
-| “My surroundings affect me” | Understanding your environment: people, tools, and contexts (PD.METHOD.006) | Learner → Intellectual |
-| “The world is a system, and I act within it” | Systems Thinking, agency, and creation | Intellectual → Professional |
-| “The world changes, and I create something new” | Creating theories, technologies, and practices | Researcher |
-| “Others can do it too” | Scaling change through other people | Educator |
+| “I can change” | The starting point is recognizing that change is possible. The person does not yet see themselves as a system. They are simply ready to start. **Blocker:** “I need to get the chaos under control first” is a false choice. You can develop a style through whatever work is at hand (PD.FORM.098). | Learner (casual) |
+| “I am a system” | Understanding yourself: your states, resources, and habits (PD.FORM.034, composure). | Learner |
+| “My environment affects me” | Understanding your environment: people, tools, and contexts (PD.METHOD.006). | Learner → intellectual |
+| “The world is a system, and I act within it” | Systems thinking, agency, and creation. | Intellectual → professional |
+| “The world changes, and I create something new” | Creating theories, technologies, and practices. | Researcher |
+| “Others can do it too” | Scaling change through other people. | Educator |
 
 ---
 
-## 6. Relationship to Learner Stages (PD.FORM.003)
+## 6. Relationship to learner stages (PD.FORM.003)
 
-The learner stages (Occasional → Practitioner → Systematic → Disciplined → Proactive) describe **development within the learner role**. The role trajectory describes **the balance between roles**.
+The learner stages (Casual → Practitioner → Systematic → Disciplined → Proactive) describe **development within the learner role**. The role trajectory describes **the balance between roles**.
 
 | Learner stage | What happens in the role trajectory |
 |---------------|-------------------------------------|
-| 1 Occasional | Performs only the learner role, erratically |
-| 2 Practitioner | Performs only the learner role and starts using learning methods |
-| 3 Systematic | Focuses on the learner role and begins to develop as an intellectual |
-| 4 Disciplined | Performs the learner and intellectual roles and starts to develop as a professional |
-| 5 Proactive | Deliberately performs all available roles |
+| 1 Casual | Performs only the learner role, erratically. |
+| 2 Practitioner | Performs only the learner role and starts using methods. |
+| 3 Systematic | Focuses on the learner role and begins to develop the intellectual role. |
+| 4 Disciplined | Performs the learner and intellectual roles and starts to develop the professional role. |
+| 5 Proactive | Deliberately performs all available roles. |
 
-A **proactive learner** is ready for the Work Development (RR) program, where the focus of investment shifts from the learner role to the intellectual and professional roles.
+A **proactive learner** is ready for the Work Development (RR) program, where investment shifts from the learner role toward the intellectual and professional roles.
 
 ---
 
-## 7. Indicators of a Shift in Focus
+## 7. Indicators that the focus is shifting
 
-The focus shifts gradually. There is no moment when someone can say, “Now you are an intellectual.” These signs indicate that the shift is underway:
+The focus shifts gradually. There is no moment when “you are now an intellectual.” The following signs show that a shift is beginning:
 
-- **Learner → +Intellectual:** The person's worldview shifts from “I am a system” to “My surroundings affect me.” Learning methods become habitual and no longer take deliberate effort. The person wants to improve their Thinking Quality, not just their Discipline.
-- **+Intellectual → +Professional:** The person finds a domain where they want to master the SoTA. They apply their thinking tools to that domain.
-- **+Professional → +Researcher:** The person masters the SoTA in their domain and finds a question that existing knowledge does not answer.
-- **+Researcher → +Educator:** The person creates knowledge or a practice that others value and wants to scale the change.
+- **Learner → + intellectual:** The person's worldview shifts from “I am a system” to “my environment affects me.” Learning methods become habitual and no longer require deliberate effort. The person wants to improve their thinking quality, not just their discipline.
+- **+ Intellectual → + professional:** The person identifies a domain in which they want to master the SoTA. They apply their thinking tools to that domain.
+- **+ Professional → + researcher:** The person masters the SoTA in their domain and identifies a question that existing knowledge does not answer.
+- **+ Researcher → + educator:** The person creates knowledge or a practice that others find valuable and wants to spread the change.
 
 ---
 
@@ -135,84 +135,85 @@ The focus shifts gradually. There is no moment when someone can say, “Now you 
 
 | Antipattern | Description | Consequence |
 |-------------|-------------|-------------|
-| **Skipping the learner role** | Takes on the professional or researcher role without learning how to learn | Haphazard development and orders of magnitude lost in efficiency |
-| **Getting stuck in the learner role** | Prepares endlessly: “I am not ready yet” | Does not start creating; self-development becomes an end in itself |
-| **The “clear up the chaos first” false choice** | “I will deal with everything else first, then work on myself” | The environment keeps generating chaos, and the person does not develop their style. The solution is to develop a style through the work already at hand (PD.FORM.098). |
-| **Reading the trajectory as linear** | “First become a learner, then become an intellectual” | Puts off thinking and work in a domain |
-| **Abandoning the learner role** | “I am already a professional. I have nothing left to learn” | Knowledge becomes outdated, and adaptability declines |
+| **Skipping the learner role** | Moves straight into the professional or researcher role without mastering learning methods. | Development is erratic and loses orders of magnitude in efficiency. |
+| **Getting stuck in the learner role** | Prepares indefinitely: “I am not ready yet.” | The person does not move on to creating anything. Self-development becomes an end in itself. |
+| **False choice: “Deal with the chaos first”** | “I will get everything in order first, then work on myself.” | The environment keeps producing chaos, and the person does not develop a style. Instead, develop a style through the work at hand (PD.FORM.098). |
+| **Reading the trajectory as linear** | “First become a learner, then become an intellectual.” | The person puts off thinking and work in the domain. |
+| **Abandoning the learner role** | “I am already a professional. I have nothing to learn.” | The person's knowledge becomes outdated, and they lose adaptability. |
 
 ---
 
-## 8b. An Alternative Way to Frame the Narrative Around Outcomes
+## 8b. Alternative outcome frame for the narrative
 
-Introductory program materials (general guides, posts, Navigator dialogues, and the opening narrative of a personal guide) use the outcome frame in [PD.FORM.137 Four Levels of Transformation in the Personal Development Program Narrative](PD.FORM.137-narrative-4-levels.md). It maps four levels of outcomes to the phases of the worldview arc in §5: worldview and style; an AI tool with a dual role; Systems Thinking; and an environment of co-producers. PD.FORM.137 is for an external audience. This formalization is for internal use by the program compiler and role performers, and for the CP profile contract.
+Introductory program materials use the outcome frame in [PD.FORM.137 “Narrative of the Four Levels of Transformation in the Personal Development Program”](PD.FORM.137-narrative-4-levels.md). These materials include general guides, posts, navigator dialogues, and the opening narrative of the personal guide. The frame defines four outcome levels: worldview and style, an AI tool with a dual role, systems thinking, and an environment of co-producers. It maps them explicitly to the phases of the worldview arc in §5. FORM.137 is public-facing. This formalization serves internal users: the program compiler, role performers, and users of the CP profile contract.
 
 ---
 
-## 8c. Four Bases for Action
+## 8c. Four grounds for action
 
-> **Do not release this section to the Method Library until someone checks it against the recording of the talk.** The wording comes from a secondhand account. The repositories contain no transcript of the talk.
+> **Do not release this to the Method Library until you check it against the talk recording.** The wording comes from a summary in an Assistant note. The repositories do not contain a transcript of the talk.
 
-The speaker introduced this distinction at the Community of Engineer-Managers Lab on 7 May 2026, drawing on Neal Stephenson's novel *The Diamond Age*. The distinction identifies what people base their choices on:
+The speaker introduced the distinction in a talk at the Community of Engineer-Managers lab on 7 May 2026, drawing on Neal Stephenson's novel *The Diamond Age*. The distinction describes what people base their choices on (as paraphrased by the agent):
 
-| Basis | Wording from the previous record (PD.METHOD.066) | ≠ (the agent's paraphrase, not the speaker's wording) |
+| Ground | Wording from the earlier record (PD.METHOD.066), quoted verbatim | ≠ (the agent's paraphrase, not the speaker's wording) |
 |---|---|---|
-| **Want to** | Personal comfort, satisfying oneself | ≠ need to |
-| **Can** | Brownian motion, “it goes wherever it goes” | ≠ need to |
-| **Need to** | Taking aim, a design decision, Victorian discipline | ≠ want to |
-| **Do out of habit** | Culture: “one more thing people do in projects” | ≠ need to |
+| **What you want to do** | personal comfort, satisfying yourself | ≠ what you need to do |
+| **What you can do** | Brownian motion, “wherever it ends up, it ends up” | ≠ what you need to do |
+| **What you need to do** | taking aim, a project decision, Victorian discipline | ≠ what you want to do |
+| **What you do out of habit** | culture — “one more thing people do in projects” | ≠ what you need to do |
 
-The second column follows the wording of the previous PD.METHOD.066 record, which itself paraphrases the talk.
+The second column reproduces the wording of the earlier PD.METHOD.066 record, which itself summarizes the talk from an Assistant note.
 
-This distinction is a concept, not a method: it has no steps. There is no established mapping from these bases to the learner stages. The previous record included a mapping, but it did not carry over because no one checked it against the stage scale. The Personal Development program does not use this distinction. Guidance on how the AI navigator discusses it with a learner belongs in the navigator role description in the digital platform pack. The previous record is the retired [PD.METHOD.066 Four Modes of Action (Want To, Can, Need To, Do Out of Habit) — Domain Knowledge for the Navigator](../../03-methods/PD.METHOD.066-what-needed-vs-possible-quartet.md).
+This distinction is a concept, not a method. It has no steps. The grounds have no established mapping to learner stages. The earlier record proposed a mapping, but no one checked it against the stage scale, so this document does not carry it forward. The Personal Development program does not use the distinction. Guidance for how the AI navigator role discusses it with a learner belongs in the navigator role description in the digital platform pack. The earlier record, [PD.METHOD.066 Four Modes of Action (Want To, Can, Need To, Do Out of Habit) — Domain Knowledge for the Navigator](../../03-methods/PD.METHOD.066-what-needed-vs-possible-quartet.md), is retired.
 
 ---
 
-## 9. Use in the Personal Development Program
+## 9. Use in the Personal Development program
 
 The Personal Development program (SC.020) focuses on **the learner role** and **prepares participants to take on the intellectual role**:
 
-- **Content:** Memes, methods, and practices all address the learner role.
-- **Worldview arc:** From “I am a system” to “The world is a system.”
-- **Baseline LR outcome:** A disciplined learner (stage 4). Participants can end their chosen trajectory here.
-- **Advanced LR outcome:** A proactive learner (stage 5) who passes all three readiness checks and is confirmed ready for RR.
-- **Leaving LR and starting RR:** These are separate decisions made after a repeat readiness check. Reaching stage 5 does not automatically enroll the participant in RR or start the program.
+- **Content:** Memes, methods, and practices all focus on the learner role.
+- **Worldview arc:** From “I am a system” to “the world is a system.”
+- **Basic LR outcome:** A disciplined learner (stage 4). Participants can complete their chosen trajectory here.
+- **Advanced LR outcome:** A proactive learner (stage 5) who passes all three gate checks and has confirmed readiness for RR.
+- **Leaving LR and starting RR:** These are separate decisions that follow another readiness check. Reaching stage 5 does not by itself enroll a participant in RR or start the program.
 
 ---
 
-## 9b. Balancing the Two Development Tracks by Stage (PD.FORM.094)
+## 9b. Balancing the development strands by stage (PD.FORM.094)
 
-> See [PD.FORM.094 Development Directions](PD.FORM.094-development-directions.md) for the full formalization of the two development tracks.
+> For the full formalization of the two development strands, see [PD.FORM.094 “Development Directions”](PD.FORM.094-development-directions.md).
 
-The LR program works on two conceptual tracks in parallel: **worldview** and **mastery**. W and M1–M4 below label categories of course content in PD.FORM.094, not fields in the current RCS. The recommended balance changes by stage. These percentages are not requirements:
+The LR program develops two strands in parallel: **worldview** and **mastery**. W and M1–M4 below are curriculum categories in FORM.094, not fields in the current RCS. The recommended balance changes by stage. These proportions are guidance, not requirements:
 
 | Stage | Name | Mastery (M) | Worldview (W) | Rationale |
 |-------|------|-------------|---------------|-----------|
-| **1–2** | Occasional / Practitioner | **80%** | 20% | Build composure first. Without M1, practice does not become regular. Without regular practice, the learner cannot put a worldview into practice. |
-| **3–4** | Systematic / Disciplined | **50%** | 50% | Once learners establish composure, they can look outward. Both tracks progress at the same pace. |
-| **5** | Proactive | 20% | **80%** | The methods become automatic, so learners focus on changes in worldview. Passing on the culture can serve as a supporting practice. |
+| **1–2** | Casual / Practitioner | **80%** | 20% | Establish composure first. Without M1, practice does not become regular. Without regular practice, the worldview does not compile. |
+| **3–4** | Systematic / Disciplined | **50%** | 50% | Once learners establish composure, they can look outward. Both strands develop at the same pace. |
+| **5** | Proactive | 20% | **80%** | Methods become habitual and run automatically. The focus shifts to changes in worldview. Passing on the culture can serve as a supporting practice. |
 
-**Relationship to the role trajectory:** At stage 5, learners can shift their investment from methods to worldview. A proactive learner is ready to consider the Work Development program, but enrollment and start are separate decisions. Passing on the culture is not a requirement for stage 5.
-
----
-
-## 10. Relationship to Activity Scope Levels (PD.FORM.090)
-
-The role trajectory and the activity scope levels are **independent axes**:
-- The role (PD.FORM.087) describes **how the creator uses their intellect** in that role: learning, thinking, mastering the SoTA, creating something new, or spreading change.
-- The activity scope (PD.FORM.090) describes **what the creator's activity covers**: self, inner circle, outer circle, community, society, or humanity and generations.
-
-The axes connect through the minimum scope each role requires (see the “Min. activity scope” column in §2). A person can take on the professional role right away, but cannot sustain it without getting their own life in order (scope 1) and having a functioning inner circle (scope 2). Expanding activity scope and taking on more roles happen in parallel.
-
-**Composing an Activity-Scale Document** ([PD.METHOD.018](../../03-methods/PD.METHOD.018-lifework-pack-composition.md)) gives creators a framework for producing a document for each activity scope as they develop:
-- Scope 1 — the personal charter, which participants create in phase S3 of the LR program.
-- Scopes 2–6 — participants create the remaining documents in other development programs: Partnership Development, Work Development, Research Development (IR), and Public Education.
-
-The LR program covers scope 1 and prepares an outline for scope 2. Creators assemble the full Lifework pack over their lifetime as they progress through several development programs.
+**Relationship to the role trajectory:** At stage 5, investment can shift from methods to worldview. A proactive learner is ready to consider Work Development, but enrollment and the program start are separate decisions. Passing on the culture is not a required check at this stage.
 
 ---
 
-> 16 December 2026 — The pack author approved adding §8c, “Four Bases for Action,” from the retired PD.METHOD.066 without carrying over its mapping to learner stages. The section was not to be released to the Method Library until checked against the recording of the talk.
-> 16 December 2026 — The wording of the four bases was restored from the previous PD.METHOD.066 record. The “≠” column was marked as a paraphrase, and the text clarified that the Personal Development program does not use the distinction. The pack author confirmed the edits.
-> 17 December 2026 — The pack author confirmed the text.
+## 10. Relationship to activity scope levels (PD.FORM.090)
+
+The role trajectory and activity scope levels are **independent axes**:
+- The role (FORM.087) describes **how the creator uses their intellect** in that role: learning, thinking, mastering the SoTA, creating something new, or spreading change.
+- The activity scope (FORM.090) describes **what the creator's activity covers**: self, inner circle, outer circle, community, society, or humanity and generations.
+
+The axes connect through the minimum activity scope that each role requires (see the last column in §2). You can take on the professional role immediately, but you cannot sustain it without getting your own life in order (scope 1) and having a functioning inner circle (scope 2). Activity scope expands alongside the role pyramid.
+
+**Composing an Activity-Scale Document** ([PD.METHOD.018](../../03-methods/PD.METHOD.018-lifework-pack-composition.md)) is a framework method for creating a document at each activity scope as the creator develops:
+- Scope 1 — Personal Charter (created in phase S3 of the LR program).
+- Scopes 2–6 — The remaining documents in the pack take shape in other development programs: Partnership Development, Work Development, Research Development (IR), and Educator Development.
+
+The LR program completes scope 1 and prepares a sketch for scope 2. The creator assembles the full Lifework pack over a lifetime through several development programs.
+
+---
+
+> 16 December 2026 — The author decided to add §8c, “Four Grounds for Action,” from the retired PD.METHOD.066 record, without carrying over its mapping to learner stages. The author required a check against the talk recording before release to the Method Library.
+> 16 December 2026 — The section restored the wording from PD.METHOD.066 verbatim and identified the “≠” column and introductory sentence as the agent's paraphrase. It clarified that the recording check applies to release to the Method Library and that the program does not use the distinction.
+> 16 December 2026 — The author approved the revisions.
+> 17 December 2026 — The author confirmed the text, and the remaining “agent text” labels were removed.
 

@@ -12,9 +12,9 @@ name_en: Keeping Things in Working Order
 aliases:
 - Operational Discipline
 catalog_code: LMS.M.040
-summary: When something fails, restore it to working order right away and log the
-  incident. Put a lasting measure in place when the failure recurs, or immediately
-  after a costly failure. Review the log once a week.
+summary: When you notice a failure, restore normal operation right away and log the
+  incident. Put a lasting measure in place if the failure recurs, or immediately if
+  it is costly. Review the journal once a week.
 related:
   produces:
   - PD.WP.056
@@ -38,131 +38,129 @@ tags:
 
 # PD.METHOD.113 — Keeping Things in Working Order
 
-> Code in the catalog of lifestyle and work methods for the AI era: **LMS.M.040**, “Weekly Review of Recurring Failures.” The catalog names the weekly review. This description covers the whole process, from the failure to the measure that addresses it. This version is for program participants. The original description for engineering work is EM.METHOD.006 in the gated engineering management pack. The pack author is the method author and approved this text on 26 December 2026.
+> Code in the catalog of lifestyle and work methods for the AI era: **LMS.M.040** “Weekly Review of Recurring Failures.” The catalog names the weekly review; this description covers the full process from noticing a failure to putting a measure in place. This description is for program participants. The original description for engineering work is EM.METHOD.006 in the gated engineering management pack. The pack author is the method author and confirmed this description on 26 December 2026.
 
 ## Definition
 
-Keeping Things in Working Order is a method for maintaining what you already have in place: a daily routine, a workplace, an AI environment, or a process at work. Fix the failure and log it. If it recurs or costs you something that is hard to recover, put a measure in place to prevent it or detect it right away.
+Keeping Things in Working Order is a method for maintaining what you already have in place: a daily routine, a workplace, an AI environment, or a process at work. Fix the failure and log it. If it recurs or is costly, put a measure in place that prevents it or flags it immediately.
 
 This is NOT:
-- improving something or adding something new: the method restores what you already committed to;
+- improving what exists or adding something new: the method restores what you already promised;
 - Revision of One's Set of Methods ([PD.METHOD.112](PD.METHOD.112-method-set-revision.md)): that method changes the method or rule itself;
-- assigning blame: log what happened, not what you think of the person involved.
+- looking for someone to blame: log what happened, not what you think of the person.
 
 ## Purpose
 
-A quick fix removes the immediate inconvenience. The hypothesis is that without a record, the same failure comes back and looks like a new one. The log reveals recurring failures so you can address the cause instead of making the same repair a fifth time.
+A quick fix removes the immediate inconvenience. The hypothesis is that without a record, the same failure can recur and look like a new problem. The journal reveals patterns so you can address the cause instead of making the same fix for the fifth time.
 
 ## Method steps
 
 | Step | What you do | How you know the step is complete |
 |---|---|---|
-| 1. Notice the failure | Write down what happened, where it happened, and how you noticed it. | You describe the failure in one sentence. |
-| 2. Fix it | Restore what broke without delay. Check that it does what it is supposed to do. If you cannot fix it right away, write down a temporary workaround and a repair deadline. | The affected thing works again, or you record a workaround and a deadline. |
-| 3. Log it | Record the date, what happened, what you did, and a short name for the kind of failure so you can recognize it when it recurs. | The log contains an entry. |
-| 4. Put a measure in place | If this kind of failure recurs, write down the likely cause and take a measure to address it: set a reminder, add an automated check, or change the order of steps. Decide in advance how many incidents trigger a measure, for example, three. After a costly failure, where you lose something that is hard or impossible to recover, put a measure in place right away. | You put a measure in place or record why you do not need one. |
-| 5. Review the log | Once a week, check which failures recur, which ones you learned about outside the log, and whether the measures helped. | You record that you completed the review. |
+| 1. Notice the failure | Write down what happened, where it happened, and how you noticed it. | One sentence describes the failure |
+| 2. Fix it | Restore what failed without delay. Check that it does what you need it to do. If you cannot fix it immediately, record a temporary workaround and a deadline for the fix. | It works again, or you have recorded a workaround and a deadline |
+| 3. Log it | Record the date, what happened, what you did, and a short label for the kind of failure so you can spot recurrences. | The journal has an entry |
+| 4. Put a measure in place | If this kind of failure recurs, record the likely cause and take a measure to address it: set a reminder, add an automated check, or change the order of the steps. Decide in advance which occurrence triggers a measure, for example the third. If a failure costs you something that is hard or impossible to recover, put a measure in place immediately. | You have a measure in place or have recorded why you do not need one |
+| 5. Review the journal | Once a week, check which failures recur, which ones you learned about outside the journal, and whether the measures helped. | You have marked the review as complete |
 
-**A measure is also a rule.** Review it when you apply Revision of One's Set of Methods ([PD.METHOD.112](PD.METHOD.112-method-set-revision.md)). A measure after a costly failure does not wait for that review or count toward the limit of two new rules per cycle.
+**A measure is also a rule.** Review it when you apply Revision of One's Set of Methods ([PD.METHOD.112](PD.METHOD.112-method-set-revision.md)). A measure taken after a costly failure does not wait for that review and does not count toward the limit of two new rules per cycle.
 
-**Which method to use.** If you need to restore what you committed to, use this method. If the commitment itself is out of date, use Revision of One's Set of Methods ([PD.METHOD.112](PD.METHOD.112-method-set-revision.md)).
+**Which method to use.** If you need to restore what you promised, use this method. If the promise itself is outdated, use Revision of One's Set of Methods ([PD.METHOD.112](PD.METHOD.112-method-set-revision.md)).
 
-**Who does what.** You decide what counts as a failure and choose the measure. The AI environment can keep the log, find recurring failures, and remind you to review it. If the AI environment itself fails, it reports the failure rather than fixing it silently.
+**Who does what.** You decide what counts as a failure and choose the measure. The AI environment can keep the journal, spot recurrences, and remind you to review it. If the AI environment itself fails, it reports the failure instead of fixing it silently.
 
 ## Examples
 
-**At home.** A morning Practice Session did not go as planned: the workout clothes were in the wash. The person exercised without them and logged the incident. On the third occurrence, they put a measure in place: they kept a spare set in the closet.
+**At home.** A person's morning workout did not go as planned: their workout clothes were in the wash. They exercised without them and logged the incident. After the third occurrence, they put a measure in place: they kept a spare set in the closet at all times.
 
-**At work.** A client received a report with outdated data twice. The team corrected and logged the error both times. After the third incident, the team added an update date to the report. They now send the report only if that date is today's date.
+**At work.** A team sent a client a report with outdated data twice. Both times, they corrected the report and logged the incident. After the third occurrence, they added a date to show when the data was last updated. They now send the report only if that date is today's date.
 
 ## When to use it
 
 - Something you set up stops working.
 - The same problem keeps coming back.
-- No one checks the settings or the process until something breaks.
+- No one checks the settings or monitors the process until something breaks.
 
 ## When not to use it
 
 - You need to change the rule or setup itself. Use Revision of One's Set of Methods ([PD.METHOD.112](PD.METHOD.112-method-set-revision.md)).
-- You keep acting out of habit and want to replace that way of acting. Use Style Change ([PD.METHOD.069](PD.METHOD.069-style-change.md)).
+- You want to replace a habitual way of acting. Use Style Change ([PD.METHOD.069](PD.METHOD.069-style-change.md)).
 
 ## Place in the program
 
 Personal Development (LR). The method first appears in S2.6, and S3.6 is the main week for it. It appears as item S2.C5b on the S2 defense form.
 
-Use this method when you already have a daily routine, a workplace, an AI environment, or a process at work. The practical result is that what broke works again and recurring failures have a measure in place. You learn to recognize the same kind of failure across separate incidents. In your AI environment, you set up a Failure and Recovery Log and a reminder to review it weekly.
+Use this method when you already have a daily routine, a workplace, an AI environment, or a process at work. For this topic, restore what failed and put measures in place for recurring failures. Learn to see when separate incidents are the same kind of failure. Add a failure journal and a weekly review reminder to your AI environment.
 
 ## Inputs
 
 | Input | Description | Required? |
 |---|---|---|
 | Something that needs to work | A daily routine, a process, or an AI environment | Yes |
-| A sign of failure or a scheduled review | A reason to start | Yes |
+| A sign of failure or a scheduled review time | A reason to start | Yes |
 
 ## Result and how to check it
 
 | Output | Description |
 |---|---|
-| Failure and Recovery Log ([PD.WP.056](../04-work-products/PD.WP.056-failures-and-recovery-journal.md)) | Record the date, what happened, the fix, and the kind of failure. Keep the log in a note or notebook with your Learner Works ([PD.WP.002](../04-work-products/PD.WP.002-learner-works.md)). |
-| Measure against recurrence | A reminder, a check, or a change to the order of steps |
+| Failures and Recovery Journal ([PD.WP.056](../04-work-products/PD.WP.056-failures-and-recovery-journal.md)) | Record the date, incident, fix, and kind of failure. Keep it in a note or notebook as part of Learner Works ([PD.WP.002](../04-work-products/PD.WP.002-learner-works.md)) |
+| Measure to prevent recurrence | A reminder, a check, or a change to the order of the steps |
 
-**Checking the result:** after a failure, the affected thing works again and the log contains an entry. For each recurring or costly failure, you put a measure in place or record why you did not.
+**How to check the result:** After a failure, everything works again and the journal contains an entry. For each recurring or costly failure, there is a measure in place or a record of why there is none.
 
-**Evidence of first use.** Fix one failure and log it with the name of its kind. If nothing fails, start the log, review one thing you have in place, and add a dated entry that says “no failures.” To meet item S2.C5b on scheduled environment maintenance, review your own AI environment on a schedule. Check its Failure and Recovery Log, updates, and notifications. The program author decided this on 26 December 2026.
+**Evidence of first use.** Fix one failure and log it with a label for its kind. If there have been no failures, start a journal, review one thing you already have in place, and record the date and “no failures.” For item S2.C5b on scheduled environment maintenance, schedule a review of your AI environment and check its failure journal, updates, and notifications. The program author decided this on 26 December 2026.
 
 ## Related methods
 
-| Method | Relation |
+| Method | Relationship |
 |---|---|
-| [PD.METHOD.112](PD.METHOD.112-method-set-revision.md) Revision of One's Set of Methods | Follow-up: if a rule keeps getting broken, review the rule itself. |
-| [PD.METHOD.069](PD.METHOD.069-style-change.md) Style Change | Related: replace your usual way of acting. The log helps you notice repetition. From stage S2 onward, the weekly log review serves as the full version of the weekly check in PD.METHOD.069. |
-| [PD.METHOD.020](PD.METHOD.020-hygienic-minimum.md) Checking the Hygiene Minimum | Related: PD.METHOD.020 checks a defined list of program results. PD.METHOD.113 applies to anything you already have in place and uses a log and a measure. |
-| [PD.METHOD.012](PD.METHOD.012-day-rhythm.md) Day Rhythm | Timing: Day Close is a good time to log the day's failures. |
-| [PD.METHOD.008](PD.METHOD.008-strategizing.md) Strategizing | Timing: Week Close is a good time to review the log. |
-| [PD.METHOD.110](PD.METHOD.110-check-before-risky-action.md) Mandatory Check before a Risky Action | Related: a check before an action can serve as a measure against recurrence. |
+| [PD.METHOD.112](PD.METHOD.112-method-set-revision.md) Revision of One's Set of Methods | Follow-up: If a rule is repeatedly broken, review the rule itself |
+| [PD.METHOD.069](PD.METHOD.069-style-change.md) Style Change | Related: Replace a way of acting. The journal helps you spot recurrences. From stage S2 onward, the weekly journal review is the full version of the weekly check in PD.METHOD.069 |
+| [PD.METHOD.020](PD.METHOD.020-hygienic-minimum.md) Checking the Hygiene Minimum | Related: PD.METHOD.020 checks a specified list of program results. PD.METHOD.113 applies to anything you already have in place and uses a journal and a measure |
+| [PD.METHOD.012](PD.METHOD.012-day-rhythm.md) Day Rhythm | When to log: Day Close is a good time to record the day's failures |
+| [PD.METHOD.008](PD.METHOD.008-strategizing.md) Strategizing | When to review: Week Close is a good time to review the journal |
+| [PD.METHOD.110](PD.METHOD.110-check-before-risky-action.md) Mandatory Check before a Risky Action | Related: A check before an action can help prevent a failure from recurring |
 
 ## Key distinctions
 
-- Registration ≠ intervention ([D.009](../01-domain-contract/01B-distinctions.md#d009-registration-vs-intervention)): a log entry does not fix anything, and a fix without a log entry does not reveal a recurring failure.
-- Repair ≠ development: repair restores what worked before; development creates something new.
+- Registration ≠ intervention ([D.009](../01-domain-contract/01B-distinctions.md#d009-registration-vs-intervention)): A journal entry does not fix anything. A fix without an entry leaves no record that could reveal a recurrence.
+- Repair ≠ development: Repair restores a previous state. Development creates something new.
 
-## Typical failures
+## Common failures
 
-- You fix the problem but do not log it. The next occurrence looks like a new incident.
-- You hide a failure because it feels embarrassing.
-- You start redesigning the whole setup under the guise of fixing it.
-- You keep a log but never review it.
+- You fix the failure but do not log it. When it recurs, it looks like a new incident.
+- You hide the failure because it feels embarrassing.
+- You redesign the whole setup in the name of fixing it.
+- You keep the journal but never review it.
 
-## Basis in the principles
+## Supporting principles
 
-The review against FPF on 26 December 2026 found no pattern that describes the same method among those reviewed.
-- OPS.18 is related and overlaps with steps 2 and 4: restore operation, review possible explanations, and choose a preventive measure. It does not specify a log that names the kind of failure or a threshold for taking action.
-- SYSE.38 and MNT.10 support step 2: check that the intended function works again, not just that the device turns on.
-- C.41, example 5.1, supports step 4: use a cue to address a recurring omission.
+A review of FPF on 26 December 2026 found no pattern that describes the same method.
+- OPS.18 is related and overlaps with steps 2 and 4: restore operation, review the explanations, and choose a preventive measure. It does not include a journal with labels for kinds of failure or a recurrence threshold.
+- SYSE.38 and MNT.10 support step 2: Check that the equipment does what it needs to do, not just that it turns on again.
+- C.41, example 5.1, supports step 4: Turn a recurring omission into a cue.
 
 Overlap with these patterns does not prove that the method helps participants.
 
 ## Status
 
-**Status:** `hypothesis`; the pack author approved the text on 26 December 2026. The method comes from the engineering description EM.METHOD.006. Its suitability for daily routines and life at home remains a hypothesis. It has not been tested with program participants.
+**Status:** `hypothesis`; the pack author confirmed the description on 26 December 2026. The method comes from engineering work and is based on EM.METHOD.006. Whether it works for routines and everyday life remains a hypothesis. Program participants have not tested it.
 
-**What the source does not include:** examples from daily life; checking that the fix works (step 2); recording the cause and putting a measure in place immediately after a costly failure (step 4); asking whether the measures helped (step 5); a “no failures” entry; or a recommendation to act after three occurrences. The source leaves the threshold open and uses the third occurrence only as an example.
+**What the original description does not include:** everyday examples; a check that the fix works (step 2); a record of the cause and an immediate measure after a costly failure (step 4); a check of whether the measures helped (step 5); a “no failures” entry; or a recommendation to act on the third occurrence. The original description leaves the recurrence threshold open and uses the third occurrence only as an example.
 
-**Responsibility.** The pack author is the method author and is responsible for the method. There is no verified outcome or example of the method failing for participants yet.
+**Responsibility and evidence.** The pack author is responsible for the method. There are no verified participant outcomes or examples of unsuccessful use yet.
 
-**Review criterion:** review the method if participants' logs show that failures of the same kind recur just as often after they put measures in place.
+**Revision criterion:** Participant journals show that failures of the same kind recur just as often after participants put measures in place.
 
 Pack Navigation Map: [PD.MAP.001](../07-map/PD.MAP.001.md).
 
-> 26 December 2026 — The initial description drew on EM.METHOD.006 and awaited the pack author's approval.
+> 26 December 2026 — The revision narrowed item S2.C5b to the AI environment and added guidance for cases where an immediate fix is not possible.
 
-> 26 December 2026 — An independent review narrowed the scope of item S2.C5b to the AI environment and added the case where an immediate fix is not possible. The text still awaited approval.
+> 26 December 2026 — The pack author confirmed the description, set `status: active`, and accepted the completion criterion for item S2.C5b.
 
-> 26 December 2026 — The pack author approved the text, and the status changed to active. The program author accepted the criterion for meeting item S2.C5b.
+> 26 December 2026 — The revision added an immediate measure after a costly failure, checks of fixes and measures, evidence of first use on a day without failures, a comparison with FPF, and the method's place in the program.
 
-> 26 December 2026 — The review found no duplicates in the Method Library or in the FPF patterns reviewed. The revision added an immediate measure after a costly failure, checks of fixes and measures, evidence of first use when no failures occur, a comparison with FPF, and the method's place in the program. These changes awaited approval.
+> 26 December 2026 — The pack author confirmed the revisions. A measure after a costly failure does not count toward the limit on new rules in PD.METHOD.112.
 
-> 26 December 2026 — The pack author approved the changes. The description identifies the method author and clarifies that a measure after a costly failure does not count toward the PD.METHOD.112 limit on new rules.
-
-> 28 December 2026 — The pack author approved the link from the output to PD.WP.056.
+> 28 December 2026 — The pack author confirmed the link between the output and PD.WP.056.
 

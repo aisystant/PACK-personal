@@ -2,7 +2,7 @@
 created: 2026-12-11
 id: PD.WP.025
 last_updated: 2026-12-11
-name: Environment Checklist
+name: Workplace Checklist
 name_en: Workplace Checklist
 related:
   produced_by:
@@ -10,26 +10,26 @@ related:
   see_also:
   - PD.WP.014
 status: draft
-summary: The minimum conditions for a work slot (device, access, quiet, and time),
-  with a record of when and where the checklist was used to set up a slot away from
+summary: The minimum conditions needed for a work slot (device, access, quiet, time),
+  with a record of where and when the checklist was used to set up a slot away from
   the usual workplace
 ---
 
 
 
-# [PD.WP.025] Environment Checklist
+# [PD.WP.025] Workplace Checklist
 
 ---
 
 ## Definition
 
-The **Environment Checklist** (workplace checklist) records the minimum conditions a person needs for a work slot: a device, access (network, accounts, and materials), quiet or a way to get it, and time. Every condition on the checklist is essential. Leave out anything that is convenient but not essential. The checklist includes a record of the date and place where the person uses it to set up a slot away from their usual workplace.
+A **Workplace Checklist** lists the minimum conditions needed for a person to use a work slot: a device, access (network, accounts, and materials), quiet or a way to get it, and time. Every condition on the checklist is essential. Leave out anything that is convenient but not necessary. The checklist includes a test record with the date and location where the person used it to set up a work slot away from their usual workplace.
 
-Its kind is a document that describes the conditions for a work slot. To create it, use [PD.METHOD.085](../03-methods/PD.METHOD.085-minimal-workplace-setup.md).
+Its kind is a document that describes the conditions for a work slot. Creating it is an instance of work that uses [PD.METHOD.085](../03-methods/PD.METHOD.085-minimal-workplace-setup.md).
 
-The Environment Checklist is NOT:
-- A description of the ideal workplace or a shopping list: it lists only the conditions the slot cannot go ahead without.
-- A list of digital sources to disable: that is part of Digital Environment Cleanup ([PD.METHOD.084](../03-methods/PD.METHOD.084-digital-environment-cleanup.md)).
+A workplace checklist is NOT:
+- A description of the ideal workplace or a shopping list: it lists only the conditions the work slot requires.
+- A list of digital sources to turn off: Digital Environment Cleanup covers that ([PD.METHOD.084](../03-methods/PD.METHOD.084-digital-environment-cleanup.md)).
 
 ---
 
@@ -37,7 +37,7 @@ The Environment Checklist is NOT:
 
 | Method | Notes |
 |--------|-------|
-| [PD.METHOD.085 Minimal Workplace Setup](../03-methods/PD.METHOD.085-minimal-workplace-setup.md) | List the conditions, remove anything nonessential, write the checklist, and test it by setting up a slot somewhere else. |
+| [PD.METHOD.085 Minimal Workplace Setup](../03-methods/PD.METHOD.085-minimal-workplace-setup.md) | The person lists the conditions, removes anything unnecessary, writes the checklist, and tests it by setting up a work slot somewhere else. |
 
 ---
 
@@ -45,7 +45,7 @@ The Environment Checklist is NOT:
 
 | Consumer | How Used |
 |----------|----------|
-| [PD.METHOD.073 Daily Development Slot Protection](../03-methods/PD.METHOD.073-daily-development-slot-protection.md) | The checklist makes the daily development slot possible anywhere. |
+| [PD.METHOD.073 Daily Development Slot Protection](../03-methods/PD.METHOD.073-daily-development-slot-protection.md) | The checklist makes a daily development slot possible anywhere. |
 
 ---
 
@@ -53,11 +53,11 @@ The Environment Checklist is NOT:
 
 | Criterion | Test |
 |-----------|------|
-| **Written down** | The checklist exists and you can open it. |
-| **Minimal** | Every condition on the checklist is essential for the slot. |
-| **Tested** | A record gives the date and place where the person used the checklist to set up a slot away from their usual workplace. |
+| **Written down** | The checklist exists and the person can open it. |
+| **Minimal** | The work slot requires every condition on the checklist. |
+| **Tested** | The test record gives the date and location where the person used the checklist to set up a work slot away from their usual workplace. |
 
-**Existence check**: Can you use the checklist to set up a slot in an unfamiliar place without having to remember any other requirements?
+**Existence check**: Can the person use the checklist to set up a work slot in an unfamiliar place without having to remember what else they need?
 
 ---
 
@@ -65,7 +65,7 @@ The Environment Checklist is NOT:
 
 | Criterion | Description | How to Verify |
 |-----------|-------------|---------------|
-| **Updated after testing** | Add anything that was missing when you set up the slot elsewhere. Remove anything you did not need. | Compare the checklist with the test records. |
+| **Updated after testing** | After testing the checklist somewhere else, the person adds any missing conditions and removes any unnecessary ones. | Compare the checklist with the test records. |
 
-> 17 December 2026 — The pack author confirmed the text, and the remaining “agent-written text” labels were removed.
+> On 17 December 2026, the pack author confirmed the text, and the remaining "agent-written text" labels were removed.
 

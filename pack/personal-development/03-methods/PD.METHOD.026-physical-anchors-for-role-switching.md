@@ -5,15 +5,15 @@ domain: personal-development
 name: Physical Cue for a New Practice
 name_en: Physical Cue for a New Practice
 aliases:
-- Physical anchors for switching roles
+- Physical cues for switching roles
 status: active
 title: Physical Cue for a New Practice
-summary: A person places a written action on a sticky note, a card, or a board along
-  their daily route, just before the point when they need to do the new practice.
-  Each day, they record "saw it and did it," "saw it but did not do it," or "did not
-  see it." After a week, they use the records to decide whether to keep, move, or
-  remove the cue, or switch to Style Change (PD.METHOD.069). Use this method when
-  you know how to do a practice but forget it at the right moment.
+summary: Place an object with a written action, such as a sticky note, a card, or
+  a message on a board, somewhere on your daily route just before you need to perform
+  the new practice. Each day, record "saw it and did it / saw it but did not do it
+  / did not see it." After a week, use the records to decide whether to keep, move,
+  or remove the cue, or switch to Style Change (PD.METHOD.069). Use this method when
+  you know how to perform a practice but forget at the right moment.
 catalog_code: not assigned
 sota: hypothesis
 epistemic_stage: hypothesis
@@ -45,118 +45,118 @@ tags:
 
 # Physical Cue for a New Practice (PD.METHOD.026)
 
-> Former title: "Physical Anchors for Switching Roles." Quotes that cite a guide come from the LMS versions of the pack author's guides, *Self-Development Methods* and *Systemic Self-Development*. The catalog of lifestyle and work methods for the AI era does not assign this method a code.
+> Previous title: "Physical Anchors for Switching Roles." Quotations that cite a guide come from the LMS versions of *Self-Development Methods* and *Systemic Self-Development*. The catalog of methods for living and working in the AI era does not assign this method a code.
 
 ## What is a physical cue for a new practice?
 
-A physical cue helps a person remember a practice they have already chosen and know how to do. They write the action on a sticky note, a card, or a board and place it somewhere they pass every day, just before they need to do the practice. Each day, they record whether the cue worked. After a week, they use those records to decide what to do with the cue. Once they do the practice without it, they remove it.
+A physical cue helps you remember a practice that you have already decided to adopt and know how to perform. Put a written action on a sticky note, a card, or a board somewhere you pass every day just before you need to perform the practice. Record whether the cue works each day. After a week, use the records to decide what to do with it. Remove the cue when you keep up the practice without it.
 
-A cue is temporary support. It helps until the practice becomes a habit. It does not teach the person how to do the practice.
+The cue is temporary. It helps until the practice becomes a habit, but it does not teach you how to perform the practice.
 
-The pack author describes a similar approach for a daily checklist: "Add tasks to this checklist, such as drinking a glass of water before a meal." A footnote adds: "You can hang the checklist somewhere visible, such as on the bathroom mirror or the refrigerator" (*Self-Development Methods*, section 9, "Work Products for the Planning Practice"). In the habit formation model, motivation fades at the "I Can" phase, but the skill is not yet automatic. The pack author writes: "You can also come up with your own external prompts" (*Systemic Self-Development*, section 2, "Learning Models"). A physical cue is one such prompt.
+The daily checklist in *Self-Development Methods* uses a similar approach: "Write tasks such as drinking a glass of water before a meal on this checklist." A footnote adds: "You can hang the checklist somewhere visible, such as on the bathroom mirror or the refrigerator" (section 9, "Work Products for the Practice of Planning"). In the "I Can" phase of habit formation, motivation fades and the skill is not yet automatic. *Systemic Self-Development* suggests: "You can also come up with your own external prompts" (section 2, "Learning Models"). A physical cue is one such prompt.
 
-One cohort participant described using cues: "I put whatever I am focusing on right now on the board. On my way back into the room, I see 'Ritual' and remember right away. I put sticky notes on the bathroom glass and on the refrigerator. After a while, the habit becomes automatic."
+A cohort participant described using physical cues on 10 May 2026: "I put whatever I am focusing on right now on the board. I walk back into the room, see 'Ritual,' and remember right away. I put sticky notes on the bathroom glass and the refrigerator. After a while, the habit becomes automatic."
 
 A physical cue for a new practice is NOT:
-- a bot or calendar reminder: a digital reminder interrupts work at a set time, while a physical cue waits along the route. They fail in different ways, and this method does not cover digital reminders. The pack author lists them separately as "Automatic reminders and notifications" (*Systemic Self-Development*, section 3, "Exocortex for Composure");
-- the workplace setup: use Minimal Workplace Setup to prepare the conditions for a work slot ([PD.METHOD.085](PD.METHOD.085-minimal-workplace-setup.md));
-- the role entry ritual itself: [PD.METHOD.090](PD.METHOD.090-role-entry-ritual.md) describes the ritual. A cue can remind someone to perform it, which is one use of this method;
+- a bot or calendar reminder: a digital reminder interrupts your work at a set time, while a physical cue waits where you will pass it. They fail in different ways, and this method does not cover digital reminders. *Systemic Self-Development* lists them separately as "Automatic reminders and notifications" (section 3, "An Exocortex for Composure");
+- a workplace setup: use [PD.METHOD.085](PD.METHOD.085-minimal-workplace-setup.md) Minimal Workplace Setup to prepare the conditions for a work slot;
+- the Role-Entry Ritual itself: [PD.METHOD.090](PD.METHOD.090-role-entry-ritual.md) describes that method. Reminding yourself to perform the ritual is one use for a physical cue;
 - a way to exit a role: this method does not cover role exit.
 
 ## When to use it
 
-- I have already chosen a new practice and know how to do it, but I forget it at the right moment: "I only remembered in the evening that I forgot to open the day that morning."
-- In phase S0, week 1, "Set Up the Day": learners are just establishing their first daily practices, such as opening the day and setting aside a daily development slot for their own work. Forgetting is the most common reason they miss a practice.
-- The practice takes place in the same location or immediately after walking the same route through the home or office.
+- You have chosen a new practice and know how to perform it, but you forget at the right moment: "Once again, I did not remember until the evening that I had skipped Day Open that morning."
+- In phase S0, week 1, "Organize Your Day," you are just starting your first daily practices, such as Day Open and a daily development slot for your own work. Forgetting is the most common reason for missing them.
+- You perform the practice in the same place each time or just after taking the same route through your home or office.
 
 ## When not to use it
 
-- I remember the practice but struggle to do it or put it off. This is not a memory problem, so more reminders will not help. I need to practice or change how I act using Style Change ([PD.METHOD.069](PD.METHOD.069-style-change.md)).
-- An existing ritual can already serve as a trigger for the new rule. Use the "Choose a New Method" phase of Style Change ([PD.METHOD.069](PD.METHOD.069-style-change.md)).
-- I need to set up the conditions for a work slot rather than remember a practice. Use [PD.METHOD.085](PD.METHOD.085-minimal-workplace-setup.md).
-- I have not chosen or described the practice yet. Choose it first: for opening the day, see [PD.METHOD.012](PD.METHOD.012-day-rhythm.md); for the daily development slot, see [PD.METHOD.073](PD.METHOD.073-daily-development-slot-protection.md); for role entry, see [PD.METHOD.090](PD.METHOD.090-role-entry-ritual.md).
-- I need a reminder at a specific time rather than at a point along my route. Use a bot or calendar reminder. This method does not cover those reminders.
+- You remember the practice but struggle to perform it or put it off. The problem is not forgetting, so more reminders do not help. Practice the action or replace it using [PD.METHOD.069](PD.METHOD.069-style-change.md) Style Change.
+- You already have a ritual that can trigger the new rule. Use the "Choose a New Method" phase of [PD.METHOD.069](PD.METHOD.069-style-change.md) Style Change.
+- You need to prepare the conditions for a work slot rather than remind yourself of a practice. Use [PD.METHOD.085](PD.METHOD.085-minimal-workplace-setup.md) Minimal Workplace Setup.
+- You have not yet chosen or described the practice. Choose it first: for Day Open, see [PD.METHOD.012](PD.METHOD.012-day-rhythm.md) Day Rhythm; for the daily development slot, see [PD.METHOD.073](PD.METHOD.073-daily-development-slot-protection.md) Daily Development Slot Protection; for role entry, see [PD.METHOD.090](PD.METHOD.090-role-entry-ritual.md) Role-Entry Ritual.
+- You need a reminder at a set time rather than at a point on your route. Use a bot or calendar reminder. This method does not cover those reminders.
 
 ## Steps
 
 
-| Step | What the person does | Completion criterion |
+| Step | What you do | How to tell the step is complete |
 |---|---|---|
-| 1. Choose a practice | Choose one practice you already intend to do but miss because you forget. Write it as a single action phrase. | You have one practice written as an action phrase. |
-| 2. Find a point along your route | Find a spot you pass every day just before you need to act. For example, use the door to the room where you work just before your slot, or the bathroom mirror in the morning. | You can name the spot and say what you do right after passing it. |
-| 3. Write and place the cue | Start with a verb rather than a label: "Open the slot: name the role, method, and work product," not "Ritual." Use one cue per action and no more than two cues at a time. The two-cue limit is a hypothesis to test in trials. Record the practice, location, wording, and placement date. | The cue is along your route, and you have a dated record. |
-| 4. Record what happens each day | At the end of the day, record one outcome: "saw it and did it," "saw it but did not do it," or "did not see it." | You have one entry per day. |
-| 5. Decide after a week | Review the week's entries. If you did not see the cue, move it or change what you write it on. If you saw it but did not do the practice, the cue is not the problem: switch to Style Change (069) or, for role entry, Role Entry Ritual (090). If you do the practice without looking at the cue or it blends into the background, remove it or change the wording. Record the decision: keep, move, remove, or "not a cue problem — switch to 069." | You record a decision based on the week's entries. |
+| 1. Choose a practice | Choose one practice that you have already decided to adopt but keep forgetting. Write it as a single action phrase. | You have one practice written as an action phrase. |
+| 2. Find a spot on your route | Find a place you pass every day just before you need to act. For example, use the door to your room just before the slot or the bathroom mirror in the morning. | You can name the spot and say when you pass it in relation to the practice. |
+| 3. Write and place the cue | Write an instruction that starts with a verb, not a slogan. Write "Open the slot: role, method, work product," not "Ritual." Use one cue per action. Keep no more than two cues in place at once (a hypothesis to test in trials). Record the practice, location, wording, and date placed. | The cue is on your route, and you have a dated record. |
+| 4. Record what happens each day | At the end of the day, record one outcome: "saw it and did it," "saw it but did not do it," or "did not see it." | You have one entry for each day. |
+| 5. Decide after a week | Review the week's entries. If you did not see the cue, move it or use a different object. If you saw it but did not act, the cue is not the problem. Switch to Style Change (PD.METHOD.069) or, for role entry, Role-Entry Ritual (PD.METHOD.090). If you perform the practice without looking at the cue or the cue blends into the background, remove it or change the wording. Record your decision: "keep," "move," "remove," or "not a cue problem — switch to PD.METHOD.069." | You have a decision based on the week's entries. |
 
 ## Result and how to check it
 
-**Result:** A cue record that includes the practice, location, wording, placement date, daily entries, and the decision after a week ("keep," "move," "remove," or "not a cue problem — switch to 069"). Keep the record with your other notes, for example in a notebook, a spreadsheet, or your AI environment.
+**Result:** A cue record with the practice, location, wording, date placed, daily outcomes, and a decision after one week ("keep," "move," "remove," or "not a cue problem — switch to PD.METHOD.069"). Keep the record with your other records, in a notebook, a spreadsheet, or your AI environment.
 
-**How to check the result:** Base the decision on the week's entries, not on the feeling that the cue "seems to help." If you remove the cue, check that you did the practice on days that week when you did not notice the cue or it had already blended into the background.
+**How to check the result:** Base your decision on the week's entries, not on a feeling that the cue seems to help. Remove a cue only after a week when you performed the practice even on days when you did not notice the cue or it had already blended into the background.
 
-**Sign of first use.** One cue with a written action is in place along your route, and you have a first entry showing whether you saw it and whether you did the practice. You can observe this on any day, including a day when you did not do the practice.
+**Sign of first use.** There is one cue on your route with a written action. Your first entry records whether you saw it and whether you acted. You can observe this sign on any day, even if you do not perform the practice.
 
 ## The person and the AI environment
 
-The person chooses the practice, the location, and the wording. They also place and remove the cue. If they use an AI environment, it keeps a list of active cues and their daily entries. Once a week, it asks about each cue: Did you see it? Did you do the practice? Has the cue blended into the background? The person makes the decision. A bot or calendar reminder uses a different medium and is outside the scope of this method. Without an AI environment, the person can keep the records in a notebook. They do not need a mentor either.
+You choose the practice, the location, and the wording. You also place and remove the cue. If you have connected an AI environment, it keeps a list of active cues and their daily outcomes. Once a week, it asks whether you saw each cue, whether you acted on it, and whether it has blended into the background. You make the decision. A bot or calendar reminder uses a different medium and is outside the scope of this method. Without an AI environment, use a notebook. You do not need a mentor either.
 
 ## Place in the program
 
-The learner uses this method ([PD.ROLE.001](../02-domain-entities/roles/PD.ROLE.001-learner.md)). Its main use is as a supporting method in phase S0, week 1, "Set Up the Day." The learner places their first cue for the daily development slot they use for their own work. The first meeting of the week takes place without AI, and a physical cue does not require AI. Proposed catalog entry for S0, week 1: activity — a daily development slot for your own work; method — one cue along the route to the slot, with daily entries and a decision after a week; AI environment — if you use one, add a line to the slot log: "Cue: location, wording, saw it / did it."
+The [learner](../02-domain-entities/roles/PD.ROLE.001-learner.md) (PD.ROLE.001) uses this method. It mainly serves as a supporting method in phase S0, week 1, "Organize Your Day." The learner places the first cue for a daily development slot dedicated to their own work. The first meeting of the week does not use AI, and the physical cue works without it. Proposed catalog entry for S0, week 1: activity — a daily development slot for your own work; method — one cue on the route to the slot, with daily entries and a decision after one week; AI environment — if connected, add a line to the slot log: "cue: location, wording, saw it / acted on it."
 
-In phase S1, topic 3, "Entry and Attention," the program suggests this method if the learner forgets to open the slot.
+In phase S1, topic 3, "Entry and Attention," the program suggests this method if you forget to open a slot.
 
-[PD.FORM.003](../02-domain-entities/formalizations/PD.FORM.003-learner-maturity.md) defines the learner stages. This method is for stages 1–2, when learners use their environment rather than willpower to establish new practices.
+[PD.FORM.003](../02-domain-entities/formalizations/PD.FORM.003-learner-maturity.md) defines the learner stages. This method is for stages 1–2, when learners use their environment, rather than willpower, to establish new practices.
 
 ## Related methods
 
 
 | Method | Relationship |
 |---|---|
-| [PD.METHOD.069](PD.METHOD.069-style-change.md) Style Change | Inclusion: use this method to set up the cue from the "Choose a New Method" phase of 069. Next: if you see the cue but do not do the practice, switch to 069. |
-| [PD.METHOD.090](PD.METHOD.090-role-entry-ritual.md) Role Entry Ritual | One use case: the cue reminds the person to perform the role entry ritual. |
-| [PD.METHOD.012](PD.METHOD.012-day-rhythm.md) Day Rhythm | Before: defines the practice the cue calls to mind, such as opening the day. |
-| [PD.METHOD.073](PD.METHOD.073-daily-development-slot-protection.md) Daily Development Slot Protection | Before: defines the daily development slot for which the learner sets up their first cue in S0. |
-| [PD.METHOD.085](PD.METHOD.085-minimal-workplace-setup.md) Minimal Workplace Setup | Related: sets up the conditions for a work slot rather than placing a cue along a route. |
+| [PD.METHOD.069](PD.METHOD.069-style-change.md) Style Change | Includes this method: use it to place a cue from the "Choose a New Method" phase. Follow-up: if you see the cue but do not act, switch to Style Change. |
+| [PD.METHOD.090](PD.METHOD.090-role-entry-ritual.md) Role-Entry Ritual | Use case: the cue reminds you to perform the ritual before entering a role. |
+| [PD.METHOD.012](PD.METHOD.012-day-rhythm.md) Day Rhythm | Comes first: it defines Day Open, one practice that a cue can help you remember. |
+| [PD.METHOD.073](PD.METHOD.073-daily-development-slot-protection.md) Daily Development Slot Protection | Comes first: it defines the daily development slot for which you place the first cue in S0. |
+| [PD.METHOD.085](PD.METHOD.085-minimal-workplace-setup.md) Minimal Workplace Setup | Related: it sets up the conditions for the work slot rather than placing a cue on your route. |
 
 ## Forces
 
 
 | Force | Tension |
 |---|---|
-| Cue visibility ↔ environmental noise | Put the cue where your eye naturally falls. The more cues you add for different practices, the sooner they turn into noise and stop drawing attention. Use no more than two at a time. |
-| Temporary support ↔ habit formation | The cue needs to stay noticeable while gradually becoming unnecessary. Leave it too long and it blends into the background. Remove it too soon and the practice loses its support. Use the week's entries to decide when to remove it. |
+| Cue visibility ↔ visual noise | Put the cue where your eyes naturally fall. The more cues you add for different practices, the faster they become visual noise and the less any one cue stands out. Keep no more than two cues in place at once. |
+| Temporary support ↔ habit formation | The cue needs to stay noticeable until you no longer need it. Leave it up too long and it blends into the background. Remove it too soon and the practice loses its support. Use the week's entries to decide when to remove it. |
 
 ## Distortions
 
 
-| Distortion | What goes wrong |
+| Distortion | How it develops |
 |---|---|
-| The cue replaces the practice | Attention shifts from "Did I do it?" to "Did I put up the sticky note?" Placing the cue feels like progress, but it is only preparation. Record whether you do the practice, not whether the cue is in place. |
-| No follow-up on removal | The person puts up the cue but does not check it again. They do not notice when it blends into the background. That is why the decision after a week is a separate step. |
+| The cue replaces the practice | Your attention shifts from "Did I do it?" to "Did I put up the sticky note?" Placing the cue feels like progress, but it is only preparation. Record whether you performed the practice, not whether the cue is there. |
+| You do not revisit the cue | You focus on placing the cue and do not check it again. You miss the point when it blends into the background. Make the weekly decision a separate step. |
 
 ## Evidence and status
 
-**Status:** Hypothesis. The agent drafted the description. The pack author confirmed the text on 16 December 2026.
+**Status:** Hypothesis. The pack author confirmed the description on 16 December 2026.
 
 **Evidence:**
-- A cohort participant used cues on a board, on the bathroom glass, and on the refrigerator.
-- *Self-Development Methods* (LMS version), section 9, "Work Products for the Planning Practice": put the daily checklist "somewhere visible, such as on the bathroom mirror or the refrigerator."
-- *Systemic Self-Development* (LMS version), section 2, "Learning Models": the "I Can" phase of habit formation uses "your own external prompts."
-- *Intelligence Development Ecosystem Principles*, pattern A.15.11, "Make Methods Visible in Work": place the cue where it can take advantage of an existing trigger in the work. Distinguish "did not encounter the cue," "did not understand what it was for," and "cannot do the practice." In the last case, reminders alone are not enough. Keep, revise, or remove a cue based on its benefit and cost. Remove it if it blends into the background and no longer helps.
-- Method author: the pack author, as established on 16 December 2026.
+- A cohort participant described using cues on a board, on bathroom glass, and on a refrigerator on 10 May 2026.
+- *Self-Development Methods* (LMS version), section 9, "Work Products for the Practice of Planning": put the daily checklist "somewhere visible, such as on the bathroom mirror or the refrigerator."
+- *Systemic Self-Development* (LMS version), section 2, "Learning Models": use "your own external prompts" in the "I Can" phase of habit formation.
+- *Intelligence Development Ecosystem Principles*, pattern A.15.11, "Make Methods Visible in Work": place the cue where something that already happens in the work can trigger it. Distinguish "did not encounter the cue," "did not understand what it was for," and "cannot perform the action." In the last case, reminders alone are not enough. Weigh the cue's benefit and cost when deciding whether to keep, revise, or remove it. Remove it once the action becomes a habit and the cue no longer helps.
+- Method author: the pack author, as recorded in the decision on 16 December 2026.
 
-**Differences from the guides:** The guides do not describe a separate method for physical cues. The pack author puts the daily checklist in a visible place and uses the ritual itself as a reminder of the role. The agent drafted the steps, daily entries, two-cue limit, and decision after a week. The pack author confirmed them on 16 December 2026. "The habit becomes automatic" is one participant's observation, not a property of the method.
+**Differences from the guides:** The guides do not describe a separate physical cue method. They describe a daily checklist in a visible spot and a ritual that itself serves as a reminder of the role. The pack author confirmed the steps, daily entries, two-cue limit, and weekly decision on 16 December 2026. "The habit becomes automatic" is the participant's observation, not a guaranteed result of the method.
 
-**Criterion for revisiting the method:** Review the first 2–3 weeks of S0 trial entries. Revisit the method or fold it into Style Change (069) if moving the cues does not increase the proportion of "saw it and did it" entries, or if most missed practices are "saw it but did not do it."
+**Review criterion:** Review the first 2–3 weeks of S0 trials. If the share of "saw it and did it" entries does not increase after you move the cues, or if most missed practices are marked "saw it but did not do it," revise the method or fold it into Style Change (PD.METHOD.069).
 
 ---
 
-> 23 July 2026 — The card moved to the expanded format with Forces and Distortions.
-> 16 December 2026 — The pack author renamed the method "Physical Cue for a New Practice" and kept the former name in `aliases`. The method applies only to a physical cue along a daily route. Role entry is one use case. Bot and calendar reminders are outside its scope. The card added daily entries, a decision after a week, guidance on when not to use the method, related methods, learner stages from PD.FORM.003, and placement in S0, week 1. The pack author took authorship of the method. Its status remained a hypothesis.
-> 16 December 2026 — The card clarified that timed reminders are outside the method's scope and that Style Change can incorporate this method.
+> 23 July 2026 — The card moved to an expanded format that includes Forces and distortions.
+> 16 December 2026 — The pack author renamed the method "Physical Cue for a New Practice" and kept the previous title in `aliases`. The author limited the scope to physical objects on a daily route, kept role entry as one use, and excluded bot and calendar reminders. The card added daily tracking, a weekly decision, guidance on when not to use the method, and its place in S0, week 1. It identified the pack author as the method author and retained the hypothesis status.
+> 16 December 2026 — The card clarified that timed reminders are outside the method's scope and that Style Change can include this method.
 > 16 December 2026 — The pack author confirmed the text.
-> 16 December 2026 — References to PD.M.068 changed to PD.METHOD.090, Role Entry Ritual, when the method moved to the new code. The confirmed content did not change.
-> 16 December 2026 — The pack author confirmed the reference updates.
-> 16 December 2026 — In "When not to use it," a link to Style Change (PD.METHOD.069) replaced the link to the retired Three-Step Adoption of a New Work Culture Rule (PD.M.067). The card removed PD.M.067 from "Related methods" and `see_also`. The confirmed content did not change.
+> 16 December 2026 — Links to PD.M.068 changed to PD.METHOD.090 Role-Entry Ritual after the method moved to the new code. The confirmed content did not change.
+> 16 December 2026 — The pack author confirmed the edits.
+> 16 December 2026 — A link to PD.METHOD.069 Style Change replaced the reference to the retired PD.M.067 Three-Step Adoption of a New Work Culture Rule in "When not to use it." The card removed PD.M.067 from "Related methods" and `see_also`. The confirmed content did not change.
 

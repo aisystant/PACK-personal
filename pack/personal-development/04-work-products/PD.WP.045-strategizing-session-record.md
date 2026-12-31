@@ -13,7 +13,7 @@ related:
   - PD.WP.042
 status: active
 summary: A dated record of one strategizing session that captures what the person
-  decided, which options they rejected and why, and what they deferred.
+  decided, what they rejected and why, and what they deferred.
 type: work-product
 ---
 
@@ -21,7 +21,7 @@ type: work-product
 
 ## Definition
 
-A dated record of one strategizing session that captures what the person decided, which options they rejected and why, and what they deferred. The record shows how they made their choices. Enter the decisions themselves in the Strategy (Document), the Project List, and the WeekPlan.
+A dated record of one strategizing session that captures what the person decided, what they rejected and why, and what they deferred. The record shows how the person made their choices. Enter the decisions themselves in the Strategy (Document), Projects List, and WeekPlan.
 
 ## How to create and use it
 
@@ -29,22 +29,22 @@ Create the record during a session that follows the [Strategizing (PD.METHOD.008
 
 ## Fields
 
-| Field | Contents |
+| Field | Content |
 |---|---|
-| Session date and type | Weekly or monthly, short or full |
-| Results from the previous period | What was done, what was not done, and why |
+| Date and session type | Weekly or monthly, short or full |
+| Results from the previous period | What the person completed, what they did not complete, and why |
 | Decisions | What the person chose and why |
-| Rejected options | Which options the person considered and why they rejected them |
+| Rejected options | What the person considered and why they rejected it |
 | Deferred items | What to revisit at the next session |
-| Review of the previous decision | What the change agreed on at the previous session achieved |
+| Review of the previous decision | What resulted from the change the person agreed to last time |
 
 ## Completion criteria
 
-- The record includes a date and at least one decision with a reason.
+- The record includes a date and at least one decision with its rationale.
 - Each decision that changes a plan appears in the document it changes.
-- The record lists any rejected options and deferred items, or states that there are none.
+- The record lists rejected options and deferred items or explicitly states when there are none.
 
 ## Related descriptions
 
-- The Strategy (Document) (PD.WP.006) records the direction and focus for the month.
+- The Strategy (Document) (PD.WP.006) captures the direction and focus for the month.
 

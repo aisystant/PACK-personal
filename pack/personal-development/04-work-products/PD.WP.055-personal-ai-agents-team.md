@@ -2,7 +2,7 @@
 created: 2026-12-28
 id: PD.WP.055
 last_updated: 2026-12-28
-name: Personal AI Agent Team
+name: Personal AI Agents Team
 name_en: Personal AI Agents Team
 related:
   see_also:
@@ -16,19 +16,19 @@ summary: Several operational AI agents with different roles carry out tasks for 
 type: work-product
 ---
 
-# [PD.WP.055] Personal AI Agent Team
+# [PD.WP.055] Personal AI Agents Team
 
 ## Definition
 
-Several operational AI agents with different roles carry out tasks for a person and pass results to one another under that person's direction. The work product is a functioning system. The agent cards and a record of one task they complete together show that the system works.
+Several operational AI agents with different roles carry out tasks for a person and pass results to one another under that person's direction. The work product is a functioning system. The agent cards and a record of one joint task show that the system works.
 
-## How to create and use it
+## How to set it up and use it
 
-Use the [Multi-Agent Mode Selection method (DP.M.644)](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/03-methods/DP.M.644-multi-agent-mode-choice.md) to choose how the agents work together.
+Use the [Multi-Agent Mode Selection (DP.M.644)](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/03-methods/DP.M.644-multi-agent-mode-choice.md) method to choose how the agents work together.
 
 ## Agent card fields
 
-| Field | Contents |
+| Field | Content |
 |---|---|
 | Agent role | What the agent is responsible for |
 | Assignment | What the agent receives as input and produces as output |
@@ -38,11 +38,11 @@ Use the [Multi-Agent Mode Selection method (DP.M.644)](https://github.com/aisyst
 
 ## Readiness criteria
 
-- At least two agents complete a real task together, and one agent uses another agent's result.
-- Each agent's card identifies its role, permissions, and who accepts its result.
-- The team demonstrates on a real task that it can pause and resume from a saved point without redoing accepted work.
+- At least two agents complete one real task, and one agent uses another agent's result.
+- For each agent, the card identifies its role, its permissions, and who accepts its result.
+- The team tests stopping and resuming on a real task: it resumes from the saved point without redoing accepted work.
 
 ## Related descriptions
 
-- The Personal AI Environment Architecture Diagram (PD.WP.028) shows how the environment the team works in is organized.
+- The Personal AI Environment Architecture Diagram (PD.WP.028) shows how the environment in which the team operates is organized.
 

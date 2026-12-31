@@ -2,7 +2,7 @@
 created: 2026-12-28
 id: PD.WP.054
 last_updated: 2026-12-28
-name: Record Routing Map
+name: Records Routing Map
 name_en: Records Routing Map
 related:
   produced_by:
@@ -12,37 +12,37 @@ related:
   - PD.WP.028
 status: active
 summary: A table that a person and an AI agent use to determine where to store each
-  kind of record and who enters it.
+  kind of record and who adds it.
 type: work-product
 ---
 
-# [PD.WP.054] Record Routing Map
+# [PD.WP.054] Records Routing Map
 
 ## Definition
 
-A table that a person and an AI agent use to determine where to store each kind of record and who enters it. The map assigns each kind of record to exactly one location.
+A table that a person and an AI agent use to determine where to store each kind of record and who adds it. The map assigns each kind of record to a single location.
 
 ## How to create and use it
 
-Create the map during the “Record the Storage Rule” phase of [Digital Exocortex Building (PD.METHOD.079)](../03-methods/PD.METHOD.079-digital-exocortex-building.md).
+Create the map during the “Writing Down the Storage Rule” phase of [Digital Exocortex Building (PD.METHOD.079)](../03-methods/PD.METHOD.079-digital-exocortex-building.md).
 
 ## Fields
 
 | Field | Contents |
 |---|---|
-| Record kind | Note, decision, draft, or personal data |
+| Record kind | Note, decision, draft, personal data |
 | Location | Storage address |
-| Who enters it | A person, an AI agent, or a program |
-| Access | What you can share with AI and other people |
-| Timing | When to review, move, or delete the record |
+| Who adds it | Person, AI agent, or program |
+| Access | What can be shared with AI and other people |
+| Review deadline | When to review, move, or delete the record |
 
 ## Readiness criteria
 
-- Each kind of record the person used in the past week has exactly one location.
-- Another person or an AI agent can use the map to find the correct location for a new record.
-- For personal data, the map specifies who must not receive it.
+- Every kind of record the person used in the past week has exactly one location.
+- Another person or AI agent can use the map to find the correct location for a new record.
+- The map specifies who must not receive personal data.
 
 ## Related descriptions
 
-- The Personal AI Environment Passport (PD.WP.027) describes what the AI environment contains. The map covers only records.
+- The Personal AI Environment Passport (PD.WP.027) describes what makes up the AI environment. The map covers only records.
 

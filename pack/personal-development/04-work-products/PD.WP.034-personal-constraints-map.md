@@ -2,7 +2,7 @@
 created: 2026-12-16
 id: PD.WP.034
 last_updated: 2026-12-16
-name: Map of Constraints on Your Activities
+name: Personal Constraints Map
 name_en: Personal Constraints Map
 related:
   see_also:
@@ -10,27 +10,27 @@ related:
   - PD.FORM.139
 source: LR.WPP.09
 status: draft
-summary: A single map of your projects and other activities that records observations
-  about the constraints that keep you from getting the results you need. The map highlights
-  the main constraint across your current activities.
+summary: A single map of a person's projects and tasks, with observations about the
+  constraints that keep them from getting the results they need. The map highlights
+  the main constraint across their current projects and tasks.
 type: work-product
 ---
 
-# [PD.WP.034] Map of Constraints on Your Activities
+# [PD.WP.034] Personal Constraints Map
 
 ## Definition
 
-A single map of your projects and other activities that records observations about the constraints that keep you from getting the results you need. The map highlights the main constraint across your current activities.
+A single map of a person's projects and tasks, with observations about the constraints that keep them from getting the results they need. The map highlights the main constraint across their current projects and tasks.
 
-## How to Create and Use the Map
+## How to create and use it
 
-Related method: [Strategizing (PD.METHOD.008)](../03-methods/PD.METHOD.008-strategizing.md). Strategizing links the choice of priorities and the plan for changes to observed constraints.
+Related method: [Strategizing (PD.METHOD.008)](../03-methods/PD.METHOD.008-strategizing.md). Strategizing links priority choices and the change plan to observed constraints.
 
-Present the map when your mastery is assessed against the Personal Development (LR) program model. This card defines the readiness criteria for the work product. The criteria for awarding a stage appear separately.
+The person presents the map during a mastery assessment based on the Personal Development (LR) program model. This card defines how to tell when the work product is ready. The conditions for awarding a stage are separate.
 
-## Readiness Criteria
+## Readiness criteria
 
-- The map shows the activities under review, their expected results, and any observed delays or failures.
-- For the main constraint, the map shows which activities it slows down and which results it delays. It also records the observations that support the conclusion and the alternative explanations that remain possible.
-- The map links the planned change to an observation you can use to tell whether the constraint has eased.
+- A single map shows the tasks under review, their expected results, and any observed delays or failures.
+- For the main constraint, the map shows which tasks it slows and which results it delays, what observations support the conclusion, and what other explanations remain possible.
+- The map links the planned change to an observation that can show whether the constraint has eased.
 

@@ -2,7 +2,7 @@
 created: 2026-12-28
 id: PD.WP.048
 last_updated: 2026-12-28
-name: Method Log
+name: Methods Journal
 name_en: Methods Journal
 related:
   produced_by:
@@ -13,35 +13,35 @@ related:
   - PD.METHOD.010
 status: active
 summary: A dated list of methods a person uses or tries, with observations and a decision
-  for each.
+  for each method.
 type: work-product
 ---
 
-# [PD.WP.048] Method Log
+# [PD.WP.048] Methods Journal
 
 ## Definition
 
-A dated list of methods a person uses or tries, with observations and a decision for each. The log shows which methods work for that person.
+A dated list of methods a person uses or tries, with observations and a decision for each method. The journal shows which methods work for that person.
 
 ## How to create and use it
 
-Record a decision for each method during [Revision of One's Set of Methods (PD.METHOD.112)](../03-methods/PD.METHOD.112-method-set-revision.md). The person logs each use of a method, drawing on notes from the [Daily Reflective Role-Product Review (PD.METHOD.010)](../03-methods/PD.METHOD.010-daily-reflective-review.md).
+Record a decision for each method during the [Revision of One's Set of Methods (PD.METHOD.112)](../03-methods/PD.METHOD.112-method-set-revision.md). The person logs each use, drawing on notes from the [Daily Reflective Role-Product Review (PD.METHOD.010)](../03-methods/PD.METHOD.010-daily-reflective-review.md).
 
 ## Fields
 
 | Field | Content |
 |---|---|
-| Method | Name and link to the description or card |
+| Method | Name and link to the description or Method Card |
 | Purpose | The difficulty the method addresses |
 | Uses | Dates and outcomes |
-| Decision | Keep, change, or remove, with the date and reason |
+| Decision | Kept, changed, or removed, with the date and reason |
 
 ## Readiness criteria
 
-- Each method has at least one dated use or a note that says “Not yet tried.”
+- Each method has at least one dated use or a note that says “not yet tried.”
 - After the revision, each method has a decision and a reason.
 
 ## Related descriptions
 
-- The Method Card (PD.WP.029) describes how to use the method. The log records what happens when the person uses it.
+- The Method Card (PD.WP.029) describes how to apply the method. The journal records what happens when the person uses it.
 

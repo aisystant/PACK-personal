@@ -12,7 +12,7 @@ related:
   - PD.WP.052
   - PD.METHOD.072
 status: active
-summary: 'A record of one expected work product: what it is, who it is for, how to
+summary: 'A record for one expected work product: what it is, who it is for, how to
   tell when it is ready, and when to show it to the recipient.'
 type: work-product
 ---
@@ -21,28 +21,28 @@ type: work-product
 
 ## Definition
 
-A record of one expected work product: what it is, who it is for, how to tell when it is ready, and when to show it to the recipient. The card expands an entry in the Work Product List when one line is not enough.
+A record for one expected work product: what it is, who it is for, how to tell when it is ready, and when to show it to the recipient. The card adds detail to an entry in the Work Product List when one line is not enough.
 
-## How to create and use it
+## How to create and use the card
 
-Use [Work Product Formulation (PD.METHOD.070)](../03-methods/PD.METHOD.070-work-product-formulation.md) to define the work product. In [Work Product per Task (PD.METHOD.072)](../03-methods/PD.METHOD.072-work-product-per-task.md), a single list entry is enough for a program participant. Create a card when that entry needs more detail.
+Use [Work Product Formulation (PD.METHOD.070)](../03-methods/PD.METHOD.070-work-product-formulation.md) to define the expected work product. A program participant who follows [Work Product per Task (PD.METHOD.072)](../03-methods/PD.METHOD.072-work-product-per-task.md) needs only one line in the list. Create a card when one line is not enough.
 
 ## Fields
 
 | Field | Content |
 |---|---|
-| Name | A noun that names the thing people use |
-| Kind of result | A new product, a change to an existing product, or the maintenance of a condition |
+| Name | A noun that names what the recipient uses |
+| Kind of result | A new product, a change to an existing product, or a condition to maintain |
 | Role | The role the person performs when creating the product |
 | Recipient | Who uses the product |
-| Readiness criterion | What someone must observe to accept the product |
-| Dates | The due date and the dates when the recipient sees the product |
-| Status | In progress, ready, paused, or stopped, with the reason |
+| Completion criterion | What to observe to decide whether to accept the product |
+| Dates | The due date and the dates for showing the product to the recipient |
+| Status | In progress, ready, paused, or stopped, with a reason |
 
-## Readiness criteria
+## Completion criteria
 
-- The name identifies a thing, not an action.
-- The card states the readiness criterion before work begins. Another person can use it to say "ready" or "not ready."
+- The name identifies something the recipient uses, not an action.
+- The creator records the completion criterion before starting work. Another person can use it to decide whether the product is ready.
 - The card names the recipient. If the creator is also the recipient, the card states how they use the product.
 
 ## Related descriptions

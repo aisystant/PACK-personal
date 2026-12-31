@@ -8,15 +8,15 @@ aliases:
 - Preregistering hypotheses and metrics before querying the data
 status: active
 title: Writing Down a Hypothesis Before Looking at the Data
-summary: 'Before looking at their data, the person makes a dated record of what they
-  are testing, what they expect to see, what indicator and threshold count as confirmation,
-  and what time frame applies. They do not edit the record after looking at the data.
-  They then compare the data with the recorded criterion and note the result: confirmed,
-  not confirmed, or insufficient data. They label anything else they notice “incidental
-  finding — test with the next hypothesis” and formulate the next hypothesis. The
-  method specifies how to carry out the testing step of the hypothesis cycle in Section
-  8 of Self-Development Methods.'
-catalog_code: not assigned
+summary: Before looking at their data, the person makes a dated record of what they
+  are testing, what they expect to see, what criterion and threshold count as confirmation,
+  and what period the test covers. They do not edit the record after looking at the
+  data. They then check the data against the criterion and record the result (confirmed
+  / not confirmed / insufficient data). They label anything else they notice "found
+  along the way — test with the next hypothesis" and formulate the next hypothesis.
+  The method clarifies the testing step of the author's hypothesis cycle in section
+  8 of Self-Development Methods.
+catalog_code: unassigned
 created: 2026-07-22
 last_updated: 2026-12-28
 valid_from: 2026-07-22
@@ -42,7 +42,7 @@ related:
 tags:
 - hypothesis
 - hypothesis testing
-- test criterion
+- test indicator
 - data
 - incidental finding
 - hypothesis cycle
@@ -51,87 +51,89 @@ tags:
 
 # Writing Down a Hypothesis Before Looking at the Data (PD.METHOD.060)
 
-> Previous title: “Preregistering Hypotheses and Metrics Before Querying the Data.” On 16 December 2026, the pack author split the description into two methods. This page covers how a person tests a hypothesis against their own data. The case card a mentor uses to assess a learner’s growth belongs to a separate mentor method, MIM.M.039, in the Community of Engineer-Managers pack (not published in English). The Catalog of Lifestyle and Work Methods for the AI Era does not assign this method a code.
+> Previous title: "Preregistration of Hypotheses and Metrics Before Querying the Data." On 16 December 2026, the pack author split the description into two methods. This page covers how a person tests a hypothesis on their own data. The case card that a mentor uses to assess learner growth is now part of a separate method, MIM.M.039 (the Community of Engineer-Managers pack (not published in English)). This method has no assigned code in the catalog of methods for life and work in the AI era.
 
-## What is writing down a hypothesis before looking at the data?
+## What is Writing Down a Hypothesis Before Looking at the Data?
 
-Writing down a hypothesis before looking at the data keeps you from fitting the test to what you find. When you want to know whether a change works, such as a new routine, a different way of working on a project, or a recovery experiment, make a dated record before you look at the measurements. State what you expect to see and what counts as confirmation. Do not edit the record after looking at the data. Anything else you notice is a finding to test with the next hypothesis, not confirmation of the current one.
+This method lets a person test a hypothesis on their own data without adjusting the test to fit what they find. A person may want to know whether a change works: a new daily routine, a different way of working on a project, or an experiment with recovery. Before looking at the metrics, they make a dated record of what they expect to see and what criterion counts as confirmation. After looking at the data, they do not edit the record. Anything they notice beyond what they wrote is not confirmation. It is a finding for the next hypothesis.
 
-The method specifies how to carry out the testing step of the hypothesis cycle: “It is much more important to keep cycling through the steps for describing strategic hypotheses: formulate a hypothesis – test it – obtain and process feedback – formulate a new hypothesis” (*Self-Development Methods*, Section 8, “Strategizing,” under “Strategizing Mastery”). If you set the criterion after seeing the data, you can easily pick one that fits what you saw. The resulting “confirmation” tells you nothing about the hypothesis.
+The method clarifies the testing step of the author's hypothesis cycle: "It is much more important to keep running the cycle of describing strategic hypotheses: formulate a hypothesis – test it – get and process feedback – formulate a new hypothesis" (*Self-Development Methods*, section 8, "Strategizing," subsection "Strategizing Mastery"). If you define the test criterion after seeing the data, you can easily choose one that fits what you saw. The resulting "confirmation" tells you nothing about the hypothesis.
 
-Writing down a hypothesis before looking at the data is NOT:
-- descriptive tracking without a hypothesis, such as a weekly time accounting summary or state logs: there is nothing to confirm;
-- a mentor’s assessment of a learner’s growth: the mentor uses a growth case card for that (MIM.M.039 in the Community of Engineer-Managers pack (not published in English));
-- scientific research: the method borrows one rule from research—record the test criterion before looking at the data—but does not use samples, peer reviewers, or statistical analysis.
+Writing Down a Hypothesis Before Looking at the Data is NOT:
+- descriptive tracking without a hypothesis (a weekly Time Accounting summary or state logs): there is nothing to confirm;
+- a mentor's assessment of learner growth: the mentor uses a growth case card for that (MIM.M.039 in the Community of Engineer-Managers pack (not published in English));
+- scientific research: the method borrows one rule from research (write down the test criterion before looking at the data), but it does not use sampling, peer review, or statistics.
 
-## When to use it
+## When to apply it
 
-- In phase S2 of the program, Topic 4, “Acting Under Uncertainty”: test one project hypothesis.
-- In phase S2, Topic 5, “Load and Recovery”: set up a recovery experiment and decide what to change and what to measure.
-- You want to know whether a change you made helped, and you have or expect to have data such as notes, logs, or measurements.
-- You ask your AI environment to analyze your data and want the conclusion to answer your question rather than fit whatever turns up.
+- In program phase S2, topic 4, "Acting Under Uncertainty": test one hypothesis about your project.
+- In phase S2, topic 5, "Load and Recovery": set up a recovery experiment and decide what to change and what to measure.
+- You want to know whether a change you made helped, and you have or expect to have data (records, logs, or metrics).
+- You ask your AI environment to analyze your data and want the conclusion to answer your question rather than fit whatever the analysis turns up.
 
-## When not to use it
+## When not to apply it
 
-- You only need a summary of how much time you spent or how the week went. There is no hypothesis to record.
-- You have already looked at the data. You cannot make a genuine record in advance. Record what you saw as an incidental finding and test it against the next set of data.
-- You need to assess a learner’s growth to make a decision about their stage. The mentor uses MIM.M.039 in the Community of Engineer-Managers pack (not published in English).
+- You only need a summary of how much time you spent or how the week went. There is no hypothesis to write down.
+- You have already looked at the data. You cannot make an honest record of what you expected beforehand. Record what you saw as a finding from this test and check it against new data.
+- You need to assess a learner's growth to make a stage decision. The mentor does this using MIM.M.039 in the Community of Engineer-Managers pack (not published in English).
 
 ## Steps
 
-| Step | What you do | How you know the step is complete |
+| Step | What the person does | How to tell the step is complete |
 |---|---|---|
-| 1. Record the hypothesis before looking at the data | Before you look at the data, record what you are testing (in one sentence), what you expect to see, what indicator and threshold count as confirmation, and what time frame applies. | You have a dated record with four items. |
-| 2. Keep the original record unchanged | Date the record and do not edit it after looking at the data. If you need to clarify anything, make a new dated entry, explain why, and keep the original. | The record predates the data review, and there are no retroactive edits. |
-| 3. Compare the data with the criterion | Review the data and use the recorded criterion to note the result: confirmed, not confirmed, or insufficient data. | You have a recorded result that follows from the criterion in step 1. |
-| 4. Separate incidental findings | Record anything else you notice in a separate entry labeled “incidental finding — test with the next hypothesis.” | Incidental findings are separate from the result in step 3. |
-| 5. Formulate the next hypothesis | Use the result from step 3 and, if relevant, an incidental finding to formulate a new hypothesis. Start again at step 1. | You have a new hypothesis or a note explaining why you are ending the test. |
+| 1. Write down the hypothesis before looking at the data | Before looking at the data, write down four things: what you are testing (in one phrase), what you expect to see, what criterion and threshold count as confirmation, and what period the test covers. | A dated record contains all four items. |
+| 2. Keep the record unchanged | Date the record and leave it unchanged after looking at the data. If you need to clarify it, make a new record with the date and reason. Keep the original. | The record predates the review of the data and contains no retroactive edits. |
+| 3. Check the data against the criterion | Review the data and record the result against the criterion: confirmed, not confirmed, or insufficient data. | The record states the result, which follows from the criterion in step 1. |
+| 4. Separate other findings | Record anything else you notice separately and label it "found along the way — test with the next hypothesis." | Other findings stay separate from the result in step 3. |
+| 5. Formulate the next hypothesis | Use the result from step 3 and, if relevant, a finding from step 4 to formulate a new hypothesis. Start again at step 1. | The record contains either the next hypothesis or a reason for ending the test. |
+
 
 ## Result and how to check it
 
-**Result:** a dated hypothesis record with a test criterion, a record of the test result, and a separate entry for any incidental findings. Keep these records with your other notes in a notebook, spreadsheet, or AI environment.
+**Result:** A dated hypothesis record with a test criterion, a record of the test result, and a separate record of any other findings. Keep the records with your other notes in a notebook, a spreadsheet, or your AI environment.
 
-**How to check the result:** the hypothesis record predates the data review, the result follows from the recorded criterion, and any incidental findings are labeled and do not count as confirmation.
+**How to check the result:** The hypothesis record predates the review of the data. The result follows from the recorded criterion. Other findings carry a separate label and do not count as confirmation.
 
-**Evidence of first use.** You have a hypothesis record with a test criterion dated before you looked at the data, and a record of the result. A record without a criterion or one made after you looked at the data does not count.
+**Evidence of first use.** The person records a hypothesis and its test criterion before looking at the data, then records the test result. A record without a criterion or one made after looking at the data does not count.
 
 ## The person and the AI environment
 
-You formulate the hypothesis, set the test criterion, and draw the conclusion. The AI environment keeps the dated record, compares the data with the recorded criterion on request, and shows incidental findings separately from the result. Do not ask the AI environment to “formulate a hypothesis” from data you have already shown it. It will fit the wording to the result. You can use a notebook or spreadsheet instead of an AI environment. You do not need a mentor either.
+The person formulates the hypothesis, the test criterion, and the conclusion. The AI environment stores the dated record. On request, it checks the data against the recorded criterion and displays other findings separately from the result. Do not ask the AI environment to "formulate a hypothesis" from data you have already shown it. It will tailor the wording to the result. You can use the method in a notebook or a spreadsheet without an AI environment. You do not need a mentor either.
 
 ## Place in the program
 
-The [learner](../02-domain-entities/roles/PD.ROLE.001-learner.md) (PD.ROLE.001) uses the method in phase S2. In Topic 4, “Acting Under Uncertainty,” the learner tests one project hypothesis. In Topic 5, “Load and Recovery,” the learner runs a recovery experiment and answers “What am I changing, and what am I measuring?” In S1, the learner does not yet have their own data to test a hypothesis against.
+The learner ([PD.ROLE.001](../02-domain-entities/roles/PD.ROLE.001-learner.md)) uses the method in phase S2. In topic 4, "Acting Under Uncertainty," the learner tests one project hypothesis. In topic 5, "Load and Recovery," the learner runs a recovery experiment and answers, "What am I changing, and what am I measuring?" In S1, the learner does not yet have their own data for testing a hypothesis.
 
 ## Related methods
 
 | Method | Relationship |
 |---|---|
-| Strategic Hypothesis Cycle (no code, a candidate for the pack author’s method collection) | Broader method: “formulate a hypothesis – test it – obtain and process feedback – formulate a new hypothesis.” This method specifies how to carry out the testing step. |
-| [PD.METHOD.008](PD.METHOD.008-strategizing.md) Strategizing | Complementary: the outcomes of your work test your strategic hypotheses. |
-| [PD.METHOD.070](PD.METHOD.070-work-product-formulation.md) Work Product Formulation, [PD.METHOD.072](PD.METHOD.072-work-product-per-task.md) Work Product per Task | Comes before: use a work product and its completion criterion to define the test criterion for a project hypothesis. |
-| [PD.METHOD.088](PD.METHOD.088-physical-layer-check.md) Physical Condition Check | Complementary, in S2 Topic 5: helps you decide what to measure in a recovery experiment. |
-| [PD.METHOD.061](PD.METHOD.061-session-three-results-test.md) Session Three-Results Test | Complementary: also separates claims from confirmed results, but applies to the results of a work session rather than to a hypothesis tested against data. |
-| MIM.M.039 Growth Case Assessment by Case Card, in the Community of Engineer-Managers pack (not published in English) | Alternative for mentors: assess a learner’s growth using before-and-after records. |
+| Strategic Hypothesis Cycle (no code assigned; candidate for the pack author's method collection) | Broader method: "formulate a hypothesis – test it – get and process feedback – formulate a new hypothesis." This method clarifies the testing step. |
+| [PD.METHOD.008](PD.METHOD.008-strategizing.md) Strategizing | Complementary: test strategic hypotheses against the results of your work. |
+| [PD.METHOD.070](PD.METHOD.070-work-product-formulation.md) Work Product Formulation, [PD.METHOD.072](PD.METHOD.072-work-product-per-task.md) Work Product per Task | Before: use the work product and its completion criterion to define the test criterion for a project hypothesis. |
+| [PD.METHOD.088](PD.METHOD.088-physical-layer-check.md) Physical Condition Check | Complementary, in S2 topic 5: helps you decide what to measure in a recovery experiment. |
+| [PD.METHOD.061](PD.METHOD.061-session-three-results-test.md) Session Three-Results Test | Complementary: also separates what was stated from what was confirmed, but applies to work session results rather than hypotheses tested against data. |
+| MIM.M.039 (the Community of Engineer-Managers pack (not published in English)) Assessing Learner Growth by a Case Card | Alternative for mentors: assess learner growth using before-and-after records. |
+
 
 ## Basis and status
 
-**Status:** `active`. The pack author confirmed the text on 16 December 2026.
+**Status:** Active (`active`). The pack author confirmed the text on 16 December 2026.
 
 **Basis:**
-- *Self-Development Methods* (LMS edition), Section 8, “Strategizing,” under “Strategizing Mastery”: the strategic hypothesis cycle quoted above.
-- Scientific research practice: record the test plan and outcome criterion before collecting data. Whether this rule works for personal experiments is itself an untested hypothesis.
+- *Self-Development Methods* guide (LMS version), section 8, "Strategizing," subsection "Strategizing Mastery": the Strategic Hypothesis Cycle (quoted above).
+- Scientific research practice: write down the test plan and the outcome criterion before collecting data. Whether this rule works for personal experiments is itself a hypothesis. No one has tested it with participants.
 - The pack author is responsible for the method and accepted it on 16 December 2026.
 
-**Differences from the guide:** the guide describes a cycle of “hypothesis → testing → feedback → new hypothesis” but does not require you to record the test criterion before looking at the data or to separate incidental findings. This method adds both requirements.
+**Differences from the guide:** The guide includes the cycle "hypothesis → testing → feedback → new hypothesis." This method adds two requirements: write down the test criterion before looking at the data, and keep other findings separate from the result.
 
-**When to revisit the method:** revisit steps 1 and 4 if S2 participants’ records show that people commonly set the test criterion after looking at the data or do not turn incidental findings into new hypotheses.
+**Revisit criterion:** Revisit steps 1 and 4 if S2 participant records show that participants routinely define the test criterion after looking at the data or do not turn other findings into new hypotheses.
 
 ---
 
-> 22 July 2026 — The initial description was titled “Preregistering Hypotheses and Metrics Before Querying the Data.” On 2 October 2026, it gained a test of the main constraint and a robustness check.
-> 16 December 2026 — The pack author split the description and moved the growth case card to the mentor method PD.METHOD.089. This method took the title “Writing Down a Hypothesis Before Looking at the Data” and gained steps, guidance on when to use it and when not to, the result, evidence of first use, guidance on the person and the AI environment, its place in the program (S2, Topics 4–5), related methods, and its basis.
-> 16 December 2026 — The name of PD.METHOD.061 was standardized. The relationship to PD.METHOD.088 changed from “After” to “Complementary.” The mentor method PD.METHOD.089 took the name “Growth Case Assessment by Case Card.”
-> 16 December 2026 — The pack author confirmed the text, and its status became `active`.
-> 16 December 2026 — The pack author moved the mentor method PD.METHOD.089 to the Community of Engineer-Managers pack (not published in English) as MIM.M.039.
+> 22 July 2026 — The description first appeared under the title "Preregistration of Hypotheses and Metrics Before Querying the Data." On 2 October 2026, the description gained a test of the main constraint and a robustness check.
+> 16 December 2026 — The pack author split the description and moved the growth case card to the mentor's method, PD.METHOD.089. The remaining method took the title "Writing Down a Hypothesis Before Looking at the Data" and gained steps, guidance on when to use it and when not to, the result, evidence of first use, the section "The person and the AI environment," its place in the program (S2, topics 4–5), related methods, and its basis.
+> 16 December 2026 — The description adopted the standard name for PD.METHOD.061, changed the relationship to PD.METHOD.088 from "After" to "Complementary," and listed PD.METHOD.089 as "Assessing Learner Growth by a Case Card."
+> 16 December 2026 — The pack author confirmed the text. The status changed to `active`.
+> 16 December 2026 — The pack author moved the mentor's method PD.METHOD.089 to the Community of Engineer-Managers pack (not published in English) as MIM.M.039. Plain-text references replaced the links to that method.
 
