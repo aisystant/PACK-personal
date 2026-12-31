@@ -6,8 +6,8 @@ aliases:
 name_en: Lifework Iron Human Charter and Community Manifesto
 type: work-product
 status: draft
-summary: Two Lifework documents serve different audiences. The charter sets out the
-  terms on which a person works with their AI environment. The manifesto describes
+summary: Two Lifework documents for different audiences. The charter sets out the
+  person's agreements for working with their AI environment. The manifesto describes
   the direction of the community's joint work.
 created: 2026-12-16
 last_updated: 2026-12-28
@@ -22,19 +22,19 @@ related:
 
 ## Definition
 
-Two Lifework documents serve different audiences. The charter sets out the terms on which a person works with their AI environment. The manifesto describes the direction of the community's joint work.
+Two Lifework documents for different audiences. The charter sets out the person's agreements for working with their AI environment. The manifesto describes the direction of the community's joint work.
 
 ## How to create and use the documents
 
-Related method: [Composing a Scope-Level Document (PD.METHOD.018)](../03-methods/PD.METHOD.018-lifework-pack-composition.md). The method distinguishes documents by audience and scope of activity.
+Related method: [Composing a Scope-Level Document (PD.METHOD.018)](../03-methods/PD.METHOD.018-lifework-pack-composition.md). The method distinguishes documents by their audience and scope of activity.
 
-The person presents the documents for a mastery assessment under the Personal Development (LR) program model. This card defines the criteria for work product readiness. Separate documentation describes the requirements for awarding a stage.
+The person presents the documents during a mastery assessment based on the Personal Development (LR) program model. This card lists the readiness criteria for the work product. The requirements for awarding a stage are separate.
 
 ## Readiness criteria
 
-- Current versions of both documents are available. They identify who uses them and who is responsible for each part of the content.
+- Current versions of both documents are available. They identify who uses them and who is responsible for which parts of the content.
 - The charter records what the person delegates to their AI environment, which decisions they keep for themselves, and how they verify the results.
-- The manifesto names the community, the direction of its joint work, and the intended benefit for participants. If the community has not yet agreed to it, the manifesto clearly shows that it is a draft.
+- The manifesto names the community and describes the direction of its joint work and the expected benefit for participants. If the community has not yet agreed to it, the manifesto is clearly marked as a draft.
 
 ## Related descriptions
 

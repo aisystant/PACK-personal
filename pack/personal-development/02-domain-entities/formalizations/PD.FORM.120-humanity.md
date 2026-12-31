@@ -10,9 +10,9 @@ related:
   - PD.FORM.116
 status: draft
 subtype: formalization
-summary: 'The highest system level: all people as a species with a shared evolutionary
-  fate, culture, and technology. ≠ humanity as the sum of individuals, ≠ civilization
-  (the cultural layer), ≠ planet Earth'
+summary: The largest scale of human organization. It includes all humans as a species
+  with a shared evolutionary fate, culture, and technology. ≠ the sum of individuals,
+  ≠ civilization (the cultural layer), ≠ planet Earth
 trust: 2
 type: domain-entity
 valid_from: 2026-05-19
@@ -22,12 +22,12 @@ valid_from: 2026-05-19
 
 ## 1. Definition
 
-**Humanity** is the highest system level of human organization. It comprises all people as a biological species with a shared evolutionary fate, culture (memes), and technology.
+**Humanity** is the largest scale of human organization. It includes all humans as a biological species with a shared evolutionary fate, culture (memes), and technology.
 
 Key aspects:
-- **Evolution** — biological evolution and technoevolution
+- **Evolution** — biological and technological evolution
 - **Culture** — transmission of knowledge through memes (education and upbringing)
-- **Technology** — the methods and tools that civilization accumulates
+- **Technology** — the methods and tools civilization accumulates
 - **Problems** — global challenges in climate, health, space, and education
 
 ## 2. Distinctions
@@ -41,10 +41,10 @@ Key aspects:
 
 ## 3. Relationships
 
-- **Society** (PD.FORM.119) — a subsystem of humanity (for example, an individual country or culture)
+- **Society** (PD.FORM.119) — a subsystem of humanity (for example, a country or culture)
 - **Elite** (PD.FORM.112) — a community that creates systems at the scale of humanity
-- **Great Idea** (PD.FORM.116) — a far-reaching idea that sets the direction of humanity's development
-- **Technoevolution** — evolution through the accumulation of technologies, not genes
+- **Great Idea** (PD.FORM.116) — a broad idea that sets the direction of humanity's development
+- **Technological evolution** — evolution through the accumulation of technology rather than genes
 - **Creator** — an agent that can create systems at the scale of humanity
 
 ## 4. Global Projects
@@ -52,14 +52,14 @@ Key aspects:
 Examples of systems people create at the scale of humanity:
 - **Life extension** — medicine and biotechnology
 - **Space exploration** — becoming an interplanetary species
-- **Equal educational opportunity** — global literacy
+- **Equal educational opportunities** — global literacy
 - **Sustainable development** — ecology and energy
 
 ## 5. The Future of Humanity
 
 The future elite thinks at the scale of humanity:
 - Looks beyond any one country or society
-- Addresses problems that affect the entire species
-- Pursues ongoing development through learning and creation
-- Sees technoevolution as a path to survival and development
+- Tackles problems that affect the entire species
+- Pursues open-ended development through learning and creation
+- Sees technological evolution as a path to survival and development
 

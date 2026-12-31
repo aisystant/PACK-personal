@@ -82,7 +82,7 @@ A person receives a stage in the learner role. A person with no assigned degree 
 
 ## 3. Advancement Criteria
 
-The Assessor can automatically assign a stage from 1 to 4 after verifying all mandatory requirements and can give a recommendation from the checklist. A mentor or a Diagnostician can also assign a stage. Every route checks the mandatory requirements for that stage and all lower stages. Learning frequency, hours, and the learner's own development trajectory count as evidence under the [stage assignment rule](PD.FORM.089-learner-rcs.md#51-stage-assignment-based-on-mandatory-requirements). The same section describes the calculation that remains in use until the adopted procedure takes effect.
+The Assessor can automatically assign a stage from 1 to 4 after verifying all mandatory requirements and can give a recommendation from the checklist. A mentor or a Diagnostician can also assign a stage. Every route checks the mandatory requirements for that stage and all lower stages. Learning frequency, hours, and the learner's own development trajectory count as evidence under the [stage assignment rule](PD.FORM.089-learner-rcs.md#51-assigning-stages-based-on-mandatory-requirements). The same section describes the calculation that remains in use until the adopted procedure takes effect.
 
 The decision to assign stage 5 uses three sets of evidence under PD.FORM.089 §5.2 and PD.FORM.093 §7: an assessment of the current mandatory slices, the proactive learner profile assessed against all five mandatory characteristics, and evidence of a recent verified change at scope level 2 or higher. Community participation and passing on the culture can provide evidence of change.
 

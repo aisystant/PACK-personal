@@ -6,9 +6,9 @@ aliases:
 - Agreement with Loved Ones
 type: work-product
 status: active
-summary: 'A document that describes how a person''s close circle lives: who belongs,
-  what they do not do, how they make decisions, how much attention they give each
-  other, and what promises they make to each other.'
+summary: 'A document that describes how a person''s inner circle lives: who belongs
+  to it, what they do not do, how they make decisions, how much attention they give
+  one another, and what promises they make to one another.'
 created: 2026-12-28
 last_updated: 2026-12-28
 related:
@@ -23,7 +23,7 @@ related:
 
 ## Definition
 
-A document that describes how a person's close circle lives: who belongs, what they do not do, how they make decisions, how much attention they give each other, and what promises they make to each other. This is a scope-level 2 document (PD.FORM.090). Its previous name was "Close Circle Agreement." The author renamed it on 28 December 2026. The document records existing arrangements and reflects the agreement of those it affects.
+A document that describes how a person's inner circle lives: who belongs to it, what they do not do, how they make decisions, how much attention they give one another, and what promises they make to one another. This document covers activity scope level 2 (PD.FORM.090). It was previously called "Agreement with Loved Ones." The author decided to rename it on 28 December 2026. The document records arrangements already in place, and the people it affects agree on its contents.
 
 ## How to create and use it
 
@@ -31,22 +31,22 @@ Use the [Composing a Scope-Level Document (PD.METHOD.018)](../03-methods/PD.METH
 
 ## Fields
 
-| Field | Content |
+| Field | Contents |
 |---|---|
-| Who is in the close circle | The people the document applies to |
-| What we do not do | What members of the circle do not do |
-| Decisions | What members decide together and what each person decides on their own |
-| Attention | How much time members give each other and how they protect that time |
-| Promises | What counts as breaking a promise and how members respond |
-| Review | The date of the next review, which takes place once a year |
+| Who belongs to the inner circle | The people the document applies to |
+| Boundaries | What people in the circle do not do |
+| Decisions | What people decide together and what each person decides independently |
+| Attention | How much time people give one another and what protects that time |
+| Promises | What counts as a breach and how people respond to it |
+| Review | The date of the next review. Review the document once a year. |
 
 ## Readiness criteria
 
-- The rules describe what the family already does. The document lists aspirations separately.
-- Each adult member has read the text and either agreed to it or proposed a change.
-- The document names at least one decision that members made using it.
+- The rules describe how the family already lives. List aspirations separately.
+- Each adult participant has read the text and either agreed to it or proposed a change.
+- The document names at least one decision that people made using it.
 
 ## Related descriptions
 
-- A family can also follow unwritten arrangements. This card describes the written form.
+- A family can agree on its way of life verbally without writing it down. This card describes the written form.
 

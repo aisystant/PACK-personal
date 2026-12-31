@@ -60,7 +60,7 @@ The assessment counts real results, not completed courses: the systems you build
 
 ### Awarding a Degree
 
-The Methods Council awards qualification degrees based on a defense and a review of the person's work. The learning system sends the confirmed result to the platform, including the Learner degree, as decided on 21 November 2026. The [qualification scale of the School of Systems Management (ShSM)](../formalizations/PD.FORM.105-msh-qualifications.md#4-criteria-for-moving-between-degrees) sets out the assessment and defense rules. A [separate procedure](../formalizations/PD.FORM.089-learner-rcs.md#51-stage-assignment-based-on-mandatory-requirements) applies when assigning a stage to someone in the learner role.
+The Methods Council awards qualification degrees based on a defense and a review of the person's work. The learning system sends the confirmed result to the platform, including the Learner degree, as decided on 21 November 2026. The [qualification scale of the School of Systems Management (ShSM)](../formalizations/PD.FORM.105-msh-qualifications.md#4-criteria-for-moving-between-degrees) sets out the assessment and defense rules. A [separate procedure](../formalizations/PD.FORM.089-learner-rcs.md#51-assigning-stages-based-on-mandatory-requirements) applies when assigning a stage to someone in the learner role.
 
 ### Initial Platform Statuses
 

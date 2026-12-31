@@ -25,13 +25,13 @@ A Lifework repository that the owner maintains, with a dated version of the pers
 
 Related method: [Composing a Scope-Level Document (PD.METHOD.018)](../03-methods/PD.METHOD.018-lifework-pack-composition.md). The method defines the purpose of the charter at scope level 1 and the conditions for using it.
 
-The person presents the result during a mastery assessment based on the Personal Development (LR) program model. This card defines how to tell when the work product is ready. The criteria for awarding a stage appear separately.
+The person presents the result for a mastery check under the Personal Development (LR) program model. This card defines the readiness criteria for the work product. The criteria for awarding a stage appear separately.
 
 ## Readiness criteria
 
 - The owner knows where to find the charter and can access it in their work environment.
-- The charter records the principles or constraints the owner chooses. The owner can show how one of them influences a real decision.
-- With the owner's consent, the reviewer can see an excerpt or other evidence sufficient for the check. The reviewer does not need full access to the repository.
+- The charter records the principles or constraints the owner has chosen. The owner can show how one of them affects a real decision.
+- With the owner's consent, the reviewer can receive an excerpt or other evidence sufficient for the check. The reviewer does not need full access to the repository.
 
 ## Related descriptions
 

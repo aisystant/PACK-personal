@@ -9,16 +9,16 @@ template: lifework-community-manifesto
 uses: PD.FORM.090
 ---
 
-# Movement Manifesto — Template (Level 4: Community)
+# School Manifesto — Template (Scope 4: Community)
 
-> **Agent note: The pack author needs to decide whether to publish** this template alongside the method. Publish it only after the pack author confirms that it contains no personal material.
+> **Agent note: Should the pack author publish this template with the method?** Publish it only after the pack author checks that it contains no personal material.
 
-> **Scope level:** 4 (Community). Size: 150–1,500 people (Dunbar's layers: about 150 in a stable community, about 500 acquaintances, and about 1,500 people you recognize).
-> **Audience:** Community members, learners, and followers of the movement.
+> **Activity scope:** 4 (Community). Size: 150–1,500 people (Dunbar's layers: about 150 in a stable community, about 500 acquaintances, and about 1,500 people you recognize).
+> **Audience:** Community members, learners, and followers of the school.
 > **Review cycle:** 2–3 years.
-> **Criteria for moving up:** Your professional position has worked in practice for at least one year. You have an active community of at least 150 people who share your framework. You have developed a style of work that you can describe as a school or movement.
+> **When to move up:** Your professional position has worked for at least one year. At least 150 people form a community that shares your framework. Your way of working is established enough to describe it as a school or movement.
 
-> **⚠️ This template is specific to one domain and reflects one author's context.** The idea of a movement or school manifesto reflects the pack author's context: the field of Systemic Creation and a school founded around the author's own method. For creators in other contexts, level 4 can take other forms: leading in an industry without founding a school, taking a distinct position in a professional community without writing a manifesto, or organizing a research group. For many creators, **level 4 is an endpoint**, and that is fine. Not everyone founds a school. See the [template README](README.md).
+> **⚠️ This template is specific to one domain and reflects a single author's context.** It assumes a founder with a method of their own, as in the Systemic Creation domain. For other creators, scope 4 may take a different form: industry leadership without founding a school, a distinctive position in a professional community without a manifesto, or setting up a research group. For many creators, **scope 4 is a valid endpoint**. Not everyone goes on to found a school. See the [template README](README.md).
 
 ---
 
@@ -33,85 +33,85 @@ version: 0.1
 created: YYYY-MM-DD
 updated: YYYY-MM-DD
 author: <author name | author names>
-audience: ["community", "learners", "prospective members"]
+audience: ["community members", "learners", "prospective members"]
 scope: lifework
 review_cycle: 2-3-years
 ---
 ```
 
-## Document structure
+## Document Structure
 
-### 0. What this is and why it exists
+### 0. What This Is and Why It Exists
 
-Use a few lines. The manifesto invites people to join the movement, clarifies who shares its framework and who does not, and describes what members do together. It is not marketing copy. It gives members a framework for recognizing one another.
+In a few lines, explain how the manifesto invites people to join the school, makes clear what defines membership, and describes what members do together. This is not marketing copy. It gives members a framework for recognizing one another as part of the community.
 
-### I. What we do
+### I. What We Do
 
-- What problem we address as a movement, school, or community
-- What changes we bring about in the world or among our members
-- What sets our movement apart from related movements
+- What problem we tackle as a movement, school, or community
+- What changes we bring about in the world and among our members
+- What sets our school apart from related schools or movements
 
 ### II. Principles
 
 State 3–7 principles that guide how we act as a community. Each principle:
-- Is concrete: you can test it by looking at what we do
-- Includes a “do not”: it states what we do not do
-- Briefly explains why
+- Is concrete: you can check it against what people do.
+- Says what we do not do.
+- Briefly explains why.
 
-### III. Who shares the framework and who does not
+### III. Who Belongs and Who Does Not
 
 > Make the basis for mutual recognition explicit. Do not discriminate.
 
-- What attitudes, practices, or choices show that someone shares the movement's framework
-- What attitudes or practices put someone outside the framework without making them an enemy
-- What is neutral and does not determine whether someone belongs
+- Which attitudes, practices, or decisions show that someone shares the school's framework
+- Which attitudes or practices put someone outside that framework, without making them an enemy
+- Which differences are neutral and do not affect membership
 
-### IV. Rules for joining and leaving
+### IV. Joining and Leaving
 
-- How people join the movement
-- What explicit or implicit commitments members take on
+- How people join the school
+- Which commitments members take on, whether explicit or implicit
 - How people leave without conflict and maintain their relationships
 
-### V. Structure (if applicable)
+### V. Structure (If Any)
 
-> Optional: Document any formal structure the movement has, such as roles, councils, or working groups. Skip this section if no formal structure exists yet.
+> Optional: Document any formal structure, including roles, councils, and working groups. If no structure has taken shape yet, skip this section.
 
-- What roles the community has, such as teacher, mentor, learner, and coordinator
-- Who is accountable to whom, if applicable
-- How the community makes decisions that affect all its members
+- Which roles exist in the community (teacher, mentor, learner, coordinator, and so on)
+- Who answers to whom, if applicable
+- How the community makes decisions that affect all members
 
-### VI. Connection to level 3 (professional position)
+### VI. Link to Scope 3 (Professional Position)
 
-- How the movement grows out of my professional work
+- How the school grows out of my professional work
 - Which invariants of my professional position the community's principles reflect
 
 ---
 
-## Readiness checklist (phase 5 of PD.METHOD.018)
+## Readiness Checklist (Phase 5 of PD.METHOD.018, Composing a Scope-Level Document)
 
-- [ ] An active community of at least 150 people exists, and its members recognize themselves in the manifesto
-- [ ] §II “Principles” contains 3–7 principles, each stating what the community does not do and why
-- [ ] §III “Who shares the framework and who does not” passes a test against at least five real cases of people joining or leaving the community
-- [ ] Five to ten community members, not just founders, have read the manifesto, and it addresses their questions
-- [ ] The manifesto reflects the level 3 invariants and does not conflict with the professional position
-- [ ] A date is set for the next review in 2–3 years, with at least five community members taking part
-
----
-
-## Antipatterns to avoid
-
-- **A manifesto without a community.** You write the document before a real community forms. It is too soon to move up: there is no community to test the manifesto against.
-- **Principles without a “do not.”** “We are open, innovative, and effective” says nothing concrete. Write instead: “We do not work with models we do not understand. We do not promise results we cannot deliver.”
-- **Discrimination instead of a shared framework.** §III describes what members share and where they differ. It does not judge people as right or wrong.
-- **A manifesto as marketing.** If you address outsiders to recruit them, the document is marketing copy, not a level 4 manifesto. A manifesto speaks to people who already share the framework. Marketing speaks to people who do not yet share it.
+- [ ] An actual community of at least 150 people recognizes itself in the manifesto.
+- [ ] §II, “Principles,” contains 3–7 principles. Each says what the community does not do and explains why.
+- [ ] §III, “Who Belongs and Who Does Not,” holds up against at least five actual cases of people joining or leaving the community.
+- [ ] 5–10 community members, not just founders, have read the manifesto, and it addresses their questions.
+- [ ] The manifesto reflects the scope 3 invariants and does not conflict with the professional position.
+- [ ] The next review is scheduled for 2–3 years from now and includes at least five community members.
 
 ---
 
-## Example (from the pack author's practice, for reference)
+## Common Mistakes
 
-The pack author's Creators Manifesto v0.4 contains six principles, a description of the fifth layer of civilization's infrastructure, three invariants, and an invitation to four audiences: learners, masters, partners, and co-producers. It connects to the 2026 Ecosystem Strategy, which sets out the year's tactics, and the Lifework Constitution, which provides a long-term framework. The pack author reviews it every 2–3 years as the community evolves.
+- **A manifesto without a community.** You write the document before a real community takes shape. It is too early to move up: you have no community to test the manifesto with.
+- **Principles that never say what you do not do.** “We are open, innovative, and effective” tells readers nothing. Instead: “We do not work with models we do not understand. We do not promise results we cannot deliver.”
+- **Discrimination instead of a shared framework.** §III describes what members share and where they differ. It does not judge people.
+- **A manifesto written as marketing copy.** If you write the document to attract outsiders, it is marketing copy, not a scope 4 manifesto. A manifesto speaks to members. Marketing speaks to people who have not joined.
 
 ---
 
-> 16 December 2026 — The pack author added a note asking whether to publish the template.
+## Example from the Pack Author's Practice
+
+The pack author's Creators Manifesto v0.4 contains six principles, a description of the fifth layer of civilizational infrastructure, three invariants, and an invitation to four audiences: learners, masters, partners, and co-producers. It links to the 2026 Ecosystem Strategy, which sets out the year's tactics, and the Lifework Constitution, which provides a long-term framework. The review takes place every 2–3 years and follows the community's evolution.
+
+---
+
+> 16 December 2026 — The note asking the pack author whether to publish the template was added.
 

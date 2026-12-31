@@ -17,10 +17,10 @@ related:
 schema_version: 1
 source: 20.11.2026 (Programs ba214be)
 status: draft
-summary: 'Describe your own work system in six steps, with half a page per step: system
-  of interest → creation system → performers → input and output checklists → trial
-  run on one task. The pipeline describes one aspect of the system. It does not define
-  the system, and it comes fourth.'
+summary: 'Describe your work system in six steps, half a page each: system of interest
+  → creation system → performers → pipeline → input and output checklists → trial
+  run on one task. The pipeline is one description of the system, not its definition.
+  It comes fourth.'
 trust: proposed
 type: method
 valid_from: 2026-11-20
@@ -30,31 +30,31 @@ valid_from: 2026-11-20
 
 ## Inputs and outputs
 
-**Input:** You want to describe how you work: “my pipeline” or “my development system.” You have one real task to use as an example.  
-**Output:** Six half-page descriptions. Each builds on the previous one. You also test the descriptions on one task.
+**Input:** You want to describe how you work: “my pipeline” or “my development system.” You have one real task at hand.
+**Output:** Six half-page descriptions. Each builds on the previous one. The output includes a trial run on one task.
 
 ## Method
 
-1. **System of interest.** What changes in the physical world as a result of the work? What is the supersystem? Who are the stakeholders? Answer using one real task. If the result is a description, such as code or text, ask which system will operate according to it and who will use that system.
-2. **Creation system.** Name the system after what actually does the work. Do not call it a “pipeline.” State its input and output.
-3. **Performers.** Identify who performs each action. For each performer, name the document that describes their work.
-4. **Pipeline.** List the stages and show where work loops back to an earlier stage. Check that every stage has an input, an action, and an output.
-5. **Input and output checklists.** List what must be in place before work starts and what to check before handoff.
-6. **Trial run on one task.** Walk through the descriptions using a real task. Revise anything that does not match what happens.
+1. **System of interest.** What changes in the physical world as a result of the work? What is the supersystem? Who are the stakeholders? Answer using one real task. If the result is a description (code or text), ask which system will operate according to it and who will use that system.
+2. **Creation system.** Name the system after what does the work. Do not call it a “pipeline.” State its input and output.
+3. **Performers.** Identify who performs each action. For each performer, name the document that describes what they do.
+4. **Pipeline.** List the stages and show where work returns to an earlier stage. Check that each stage has an input, an action, and an output.
+5. **Input and output checklists.** List what must be in place before you start and what to check before you hand over the result.
+6. **Trial run on one task.** Walk through the description using a real task and fix anything that does not match how the work happens.
 
-Keep the steps in order. Each builds on the previous one.
+Keep the steps in order: each builds on the previous one.
 
-## Common mistake this method addresses
+## Common mistake this method prevents
 
-You start with the pipeline: “my personal developer pipeline.” This defines the system by its sequence of actions rather than by what it changes in the world. Roles become confused with steps, and there is no clear basis for answering “Why do we need this step?” The pipeline is one description of the creation system. It makes sense only after you identify both the system of interest and the creation system.
+You start with the pipeline: “my personal developer pipeline.” That defines the system by a sequence of actions rather than by what it changes in the world. Roles get confused with steps, and you have no basis for answering “Why is this step needed?” The pipeline is one description of the creation system. It only makes sense once you name both the system of interest and the creation system.
 
 ## Related entries
 
-- `PD.METHOD.038` — Modelling as Thinking Technique: the system of interest, the supersystem, and creation systems. This method specifies the order in which you describe them for your own work.
-- `PD.FORM.027` — system levels; the distinction “creation system ≠ system of interest.”
-- `PD.FORM.106` — R5, “Systems Thinking”: functional and structural descriptions.
+- `PD.METHOD.038` — Modelling as Thinking Technique: system of interest, supersystem, and creation systems. The method on this page sets the order for describing them in your own work.
+- `PD.FORM.027` — System scales; the distinction “creation system ≠ system of interest.”
+- `PD.FORM.106` — R5 “Systems Thinking”: functional and constructional descriptions.
 
 ## Limitations
 
-The step order has not been checked against the text in the Programs repository. Half a page per step is a recommendation, not a validated standard.
+This method has not been checked against the text in the Programs repository. Half a page per step is a recommendation, not a validated standard.
 

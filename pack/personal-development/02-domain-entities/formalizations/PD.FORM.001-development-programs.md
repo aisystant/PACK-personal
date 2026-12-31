@@ -34,238 +34,237 @@ updated: 2026-08-25
 
 **Development programs** provide a structure for systematic self-development at different levels of system complexity.
 
-## 2. Three Development Programs
+## 2. Three development programs
 
-| Program | Level | Focus | System of Interest | Scope Level (PD.FORM.090) |
+| Program | Scale | Focus | System of interest | Activity scope (PD.FORM.090) |
 |-----------|---------|-------|------------------|--------------------------------|
-| **Personal Development (LR)** | Self | Learn to manage yourself, master Self-Development Methods, and build a personal IWE. AI can be one of its replaceable components. | Operational projection of the biological body ↔ personal IWE relationship (the Iron Human) | 1 (Self) |
-| **Work Development (RR)** | Work | Find and master the current state of the art in your work. | The Iron Human's work system in action | 3 (Outer circle) |
-| **Research Development (IR)** | Research | Advance the state of the art at the research frontier. | Community / knowledge frontier | 4 (Community) |
+| **Personal Development (LR)** | Self | Learn to manage yourself, master Self-Development Methods, and build a personal IWE. AI can be one of its replaceable components. | Operational projection of the relationship between the biological body and the personal IWE (the Iron Human) | 1 (Self) |
+| **Work Development (RR)** | Work | Find and master the current state of the art for your work. | The work system: the Iron Human in action | 3 (Wider circle) |
+| **Research Development (IR)** | Research | Advance the state of the art at the frontier. | Community / knowledge frontier | 4 (Community) |
 
-**Scope levels the programs cover:** The three existing programs cover levels 1, 3, and 4. They do not cover level 2 (the inner circle: family and partner) or levels 5–6 (society and humanity). The table maps these gaps.
+**Activity scopes covered by the programs:** The three existing programs cover scopes 1, 3, and 4. The current program system does not cover scope 2 (the inner circle: family and partner) or scopes 5–6 (society and humanity).
 
-| Scope Level | Program | Program Status |
+| Activity scope | Program | Program status |
 |-----------------|------------|-------------------|
 | 1. Self | Personal Development | Exists |
-| 2. Inner circle | Partnership Development | Does not exist — planned as a separate program |
-| 3. Outer circle | Work Development | Exists |
+| 2. Inner circle | Partnership Development | Does not exist yet; planned as a separate program |
+| 3. Wider circle | Work Development | Exists |
 | 4. Community | Research Development | Exists |
-| 5–6. Society, humanity, and generations | Public Education Program | Does not exist — a future program |
+| 5–6. Society, humanity, and generations | Public Education Program | Does not exist yet; planned for the future |
 
-One Public Education Program covers levels 5–6 across two horizons: the country and humanity. Both use the same role (public educator, PD.FORM.087) and similar tools. The horizon and audience differ.
+Scopes 5–6 share one program for the Public Educator, with two horizons: the country and humanity. The role is the same (Public Educator, PD.FORM.087), and the tools are similar. The horizon and the audience differ.
 
-> **How to add a development program.** See the extension recipe in §11 of the `program × stage × domain` contract. The recipe describes three steps (DS program → optional new universal seeds → optional content repository), the `roadmap.yaml` format, three levels of linting, and a smoke test. When adding a program, update **the map above** (§2). It is the other end of the two-way cross-reference in §11.7 of the contract.
+> **How to add a development program.** See the extension recipe in §11 of the `program × stage × domain` contract. The recipe describes three steps: add a DS program, optionally add new universal seeds, and optionally add a content repository. It also describes the `roadmap.yaml` format, three levels of linting, and a smoke test. When you add a program, update **the map above** (§2). It is the other end of the two-way cross-reference in §11.7 of the contract.
 
 ---
 
-## 2a. Relationship to the Lifework Package (a Framing Artifact)
+## 2a. How the programs contribute to the Lifework Package (a framing artifact)
 
-Each development program produces documents for a specific scope level. Together, they form the creator's **Lifework package**, a framing artifact that describes the creator's life, activity, and lifework across six scope levels.
+Each development program produces documents for a particular activity scope. Together, these documents form the creator’s **Lifework Package**, a framing artifact that describes the creator’s life, activities, and life’s work across six activity scopes.
 
-The method is [PD.METHOD.018 Composing a Scope-Level Document](../../03-methods/PD.METHOD.018-lifework-pack-composition.md). Each level has one required document:
+Use [PD.METHOD.018 Composing a Scope-Level Document](../../03-methods/PD.METHOD.018-lifework-pack-composition.md). Each scope has one invariant document:
 
-| Scope Level | Program | Required Lifework Document |
+| Activity scope | Program | Invariant Lifework document |
 |-----------------|------------|-----------------------------------|
 | 1. Self | Personal Development | Personal Charter |
 | 2. Inner circle | Partnership Development | Family Way of Life |
-| 3. Outer circle | Work Development | Professional Position + Personal Strategy |
-| 4. Community | Research Development | Field Manifesto (+ Community Charter) |
+| 3. Wider circle | Work Development | Professional Position + Personal Strategy |
+| 4. Community | Research Development | Manifesto for the Field (+ Community Charter) |
 | 5. Society | Public Education Program | Mission |
-| 6. Humanity and generations | Public Education Program | Lifework Constitution (+ Lifework Defense, Ecosystem Charter) |
+| 6. Humanity and generations | Public Education Program | Constitution of the Life’s Work (+ Protection of the Life’s Work, Ecosystem Charter) |
 
-Personal Development produces the first document in the package, the Personal Charter, in phase S3 as part of the outcome “describe your own rules and methods.” The creator builds the full package over a lifetime by completing several development programs.
+LR produces the first document in the package, the Personal Charter, at phase S3 as part of the outcome “describing your own rules and methods.” The creator assembles the full package over a lifetime by completing several development programs.
 
-## 3. Hygiene Minimum Principle
+## 3. The hygiene minimum principle
 
-> Some practices do not build mastery directly, but they are **necessary for developing and sustaining it**.
+> Some practices do not build mastery directly, but they are **necessary to develop and sustain it**.
 
-The pack author's analogy: “It is like washing your hands. Washing your hands does not make you a surgeon or equip you to perform a complex operation. That takes a different kind of mastery and a great deal of hard work, including learning complex material. But without basic hygiene, you will not get an excellent result” (club post, “The Hygiene Minimum for Work Development: What Personal Development Provides,” 5 December 2025).
+The pack author compares it to washing your hands: “Washing your hands does not make you a surgeon or enable you to perform a complex operation. That takes a distinct mastery and a lot of hard work, including mastering complex knowledge. But without basic hygiene, you cannot achieve an excellent result” (“The Hygiene Minimum for Work Development: What Personal Development Provides,” club post, 5 December 2025).
 
-**The hygiene minimum consists of six Personal Development outcomes** (from the headings of the pack author's post of 5 December 2025; see section 4 for the characteristics of each):
+**The hygiene minimum consists of six Personal Development outcomes** (from the pack author’s post of 5 December 2025; see section 4 for their characteristics):
 
-1. “A development rhythm that does not require heroics: daily attention + a weekly time budget” — section 4.1
-2. “I am my own client: purpose, meaning, lifework, and personal caliber” — section 4.2
+1. “A development rhythm you can sustain without heroic effort: daily attention and a weekly time budget” — section 4.1
+2. “I am my own client: purpose, meaning, life’s work, and personal caliber” — section 4.2
 3. “Balance and resources: state, workload, recovery, and self-support” — section 4.3
-4. “Getting unstuck: worldview, habits, quick rewards, and resilience to stress” — section 4.4
-5. “Staying organized and filtering out noise: priorities, strategizing, iterations, work products, and responding to dissatisfaction” — section 4.5
-6. “Exocortex and modeling: the Creative Pipeline and turning thoughts into public artifacts” — section 4.6
+4. “Getting unstuck: worldview, habits, instant gratification, and resilience to stress” — section 4.4
+5. “Staying organized and cutting noise: priorities, strategizing, iterations, work products, and working with dissatisfaction” — section 4.5
+6. “Exocortex and modeling: the creative pipeline and turning thoughts into public artifacts” — section 4.6
 
-The pack has no other hygiene minimum lists. On 16 December 2026, the pack author retired the earlier list (“Sustainable Practice Rhythm, Attention Management, Recovery, Noise Reduction, Organizing Actions, Exocortex”) and the “six pillars” from PD.METHOD.020. Each outcome depends on its own set of methods. Check whether it still holds once a week and after a disruption using [PD.METHOD.020 Checking the Hygiene Minimum](../../03-methods/PD.METHOD.020-hygienic-minimum.md). The pack links the practices that sustain rhythm, resources, organization, and the exocortex to learner culture as a prerequisite for taking on complexity ([PD.FORM.147](PD.FORM.147-learner-culture-as-admission.md)).
+The pack has no other hygiene minimum lists. On 16 December 2026, the pack author retired the previous list (“Sustainable Practice Rhythm, Attention Management, Recovery Routine, Noise Reduction, Organizing Actions, Exocortex”) and the “six pillars” in PD.METHOD.020. Each outcome relies on its own methods. Use [PD.METHOD.020 Checking the Hygiene Minimum](../../03-methods/PD.METHOD.020-hygienic-minimum.md) to check whether each outcome holds, once a week and after any disruption. The pack links the practices that sustain rhythm, resources, organization, and the exocortex to [learner culture as admission to complexity](PD.FORM.147-learner-culture-as-admission.md) (PD.FORM.147).
 
-## 4. Personal Development Outcomes
+## 4. Personal Development outcomes
 
-### 4.1. A Development Rhythm Without Heroics
+### 4.1. A development rhythm without heroic effort
 
 **Characteristics:**
-- Protect a daily development slot on the calendar.
-- Budget about 10 hours a week for learning new things, spread across **all seven days**, not just the five workdays.
-- Give development attention **every day**. It does not have to be exactly two hours a day.
-- Build stability through architecture, not inspiration.
-- Keep the minimum needed to get started low enough to maintain continuity.
-- Make development a way of life that does not demand large amounts of time, energy, or other resources (PD.D.100).
-- Take development time **from** the workday rather than adding it on top (PD.D.101).
+- A protected Daily development slot on the calendar
+- A weekly Time Budget for learning new things (about 10 hours per week, **all seven days**, not just five)
+- Attention to development **every day**, without requiring exactly two hours each day
+- Stability through architecture rather than inspiration
+- A low threshold for getting started so practice stays continuous
+- Development as a lifestyle that does not take a lot of time or energy (PD.D.100)
+- Development time comes **out of** the workday rather than adding to it (PD.D.101)
 
-### 4.2. I Am My Own Client (Agency in Development)
+### 4.2. I am my own client (agency in development)
 
 **Characteristics:**
 - An explicit development goal and a clear reason for pursuing it
-- An understanding of how development benefits you
+- Understanding how development benefits you personally
 - Intrinsic motivation to explore the world
-- A focus on increasing personal caliber
+- A focus on expanding personal caliber
 
-### 4.3. Balance and Resources
-
-**Characteristics:**
-- Manage the conditions for productive work through routine, sleep, and movement.
-- Adjust cognitive load.
-- Use self-reflection to support yourself.
-- Balance roles and areas of life.
-
-### 4.4. Getting Unstuck
+### 4.3. Balance and resources
 
 **Characteristics:**
-- Review your worldview regularly.
-- Rely less on quick ways to relieve tension.
-- Use practices that replace unhelpful habits.
-- Treat resilience to stress as a capability you can use in practice.
-- Build the skill of getting back on track (“bouncing back”).
+- Managing a productive state through routine, sleep, and movement
+- Adjusting cognitive load
+- Using self-reflection to support yourself
+- Balancing roles and areas of life
 
-### 4.5. Staying Organized and Filtering Out Noise
-
-**Characteristics:**
-- Resist information noise and distractions.
-- Separate important, ongoing, and urgent work.
-- Move forward in iterations.
-- Treat dissatisfaction as a signal.
-
-### 4.6. Exocortex and Modeling
+### 4.4. Getting unstuck
 
 **Characteristics:**
-- Use the exocortex to work with methodology.
-- Use the Creative Pipeline (thought → note → draft → seed → public text → decision).
-- Understand what a work product is.
+- Reviewing your worldview regularly
+- Relying less on quick fixes for relief
+- Practicing replacement behaviors
+- Using resilience to stress as an operational capability
+- Building the skill of bouncing back
 
-## 5. Personal Development Program Architecture (v3)
+### 4.5. Staying organized and cutting noise
 
-### 5.1. Two Objects of Development
+**Characteristics:**
+- Resisting information noise and distractions
+- Keeping important, current, and urgent work separate
+- Making progress in iterations
+- Treating dissatisfaction as a signal
 
-Personal Development develops **two aspects of the person**:
+### 4.6. Exocortex and modeling
 
-| Object | What It Is | Analogy | How to Develop It | Antipattern |
+**Characteristics:**
+- Using the exocortex to work with methodology
+- Using the Creative Pipeline (thought → note → draft → seed → public text → decision)
+- Understanding what a work product is
+
+## 5. Personal Development program architecture (v3)
+
+### 5.1. Two objects of development
+
+LR develops **two things in a person**:
+
+| Object | What it is | Analogy | How to develop it | Antipattern |
 |--------|---------|----------|---------------|-------------|
-| **Worldview** | Memes, beliefs, and compiled distinctions that guide behavior automatically | Machine code (PD.FORM.022, PD.FORM.042) | The program provides knowledge, and the learner compiles it through practice, reflection, and engagement with contradictions. | PD.FAIL.055 Knowledge Without Compilation: the learner gains knowledge, but behavior does not change. |
-| **Mastery** | Degree of command of methods (method = knowledge + tool) | Runtime | Practice: assignments × repetition × increasing difficulty | PD.FAIL.040: the learner gets stuck in the current model. |
+| **Worldview** | Memes, beliefs, and compiled distinctions that guide behavior automatically | Machine code (PD.FORM.022, PD.FORM.042) | Provide knowledge, then compile it through practice, reflection, and engagement with contradictions. | PD.FAIL.055: Knowledge Without Compilation. The person gains knowledge, but their behavior does not change. |
+| **Mastery** | How well a person applies methods (method = knowledge + tool) | Runtime | Practice through assignments, repetition, and increasing difficulty. | PD.FAIL.040: Getting stuck in the current model. |
 
-**Knowledge** (source code) is not a third object. It is **program content**, the input material. The program provides knowledge. The learner compiles it into a worldview and builds mastery.
+**Knowledge** (source code) is not a third object of development. It is the **program content** (input material). The program provides knowledge. The learner compiles it into their worldview and builds mastery.
 
-**Reverse cycle (decompilation):** The learner tests mastery in real situations, reflects, and produces new knowledge. The pack captures that knowledge and feeds it back into the program.
+**Reverse cycle (decompilation):** Test mastery in practice → reflect → identify new knowledge → capture it in the pack → enrich the program.
 
-### 5.2. Five Areas of Application
+### 5.2. Five application areas
 
-> The six development directions (PD.FORM.002) map to five areas. The mapping omits “skills and mastery” as redundant: a method is knowledge plus a tool, and skill is the degree to which someone masters a method. PD.FORM.079 uses a similar mapping from six to three for beginners. See PD.FORM.081 for details.
+> The program maps six development directions (PD.FORM.002) to five application areas. It omits “skills and mastery” as redundant: a method combines knowledge and a tool, and skill reflects how well someone has mastered a method. PD.FORM.079 uses a similar approach for beginners, reducing six directions to three. See PD.FORM.081 for details.
 
-The areas are contexts in which worldview and mastery show up. Both contribute to every area, but their relative importance varies by stage.
+The areas are contexts in which worldview and mastery show up. Both matter in every area, but their relative importance changes by stage.
 
-| Area | Worldview (What the Learner Compiles) | Mastery (What the Learner Builds) |
+| Area | Worldview (what the learner compiles) | Mastery (what the learner develops) |
 |---------|-----------------------------------|---------------------------|
-| **Knowledge** | Memes, distinctions, and a conceptual toolkit | Thinking in Writing, reading, and refactoring assumptions |
-| **Tools** (developing the exobody: media and information content; the modular assembly is commonly called the exocortex) | “IWE is an environment, not a set of tools.” | Setting up and using the pipeline |
-| **Constraints** | “Disruptions are normal. The skill is getting back on track.” | Pausing, breaking problems down, and interrupting recurring loops |
-| **Environment** | Scope of vision: “us and the world”; seeing systems | Shaping the environment and passing on culture |
-| **Organism** | “Resources are a foundation, not a luxury.” | Method ladder and daily routine |
+| **Knowledge** | Memes, distinctions, and a set of concepts | Thinking in Writing, reading, and refactoring assumptions |
+| **Tools** (developing the exobody: physical media and information content; the familiar name for the modular assembly is the exocortex) | “IWE is an environment, not a set of tools” | Setting up and using the pipeline |
+| **Constraints** | “Setbacks are normal; the skill is getting back on track” | Pausing, breaking problems down, and interrupting unproductive loops |
+| **Social surroundings** | Seeing systems and broadening the scope of vision to include “us and the world” | Shaping the environment and passing on culture |
+| **Organism** | “Resources are a foundation, not a luxury” | Progressing through increasingly advanced methods and keeping a routine |
 
-### 5.3. Generative Framework
+### 5.3. Generative framework
 
-Personal Development uses three axes:
-- **Objects axis** (what the learner develops): Worldview + Mastery
+LR has three axes:
+- **Objects axis** (what the program develops): worldview + mastery
 - **Content axis** (four phases): Foundations → Distinctions → Creation → Autonomy
-- **Learner stage axis** (PD.FORM.003): Casual → Practitioner → Systematic → Disciplined → Proactive
+- **Learner stage axis** (PD.FORM.003): Occasional → Practitioner → Systematic → Disciplined → Proactive
 
-Each phase introduces a new layer of content and its own learning practices. A phase can prepare the learner for a stage transition, but it is not the transition itself. Completing the lessons and meeting the phase criteria does not confer a new stage unless the learner meets the full gate in PD.FORM.089.
+Each phase introduces a new layer of content and its own learning practices. A phase can prepare learners for a stage transition, but it does not determine that transition. Completing the lessons and meeting the local criteria does not confer a stage unless the learner meets all the gate requirements in PD.FORM.089.
 
-### 5.4. Four Phases
+### 5.4. Four phases
 
-| Phase | Stage Range | Content | Practices | Phase Completion Criteria |
+| Phase | Content range | Content | Practices | Local phase completion criterion |
 |------|-------------------------|-----------|----------|-------------------------------------|
-| **1. Foundations** | Casual → Practitioner | ZP.1, ZP.5, composure, emotions, worldview, technological evolution, life mastery, roadmap | Time Accounting, slow reading | 2 slots/week × 2 weeks |
-| **2. Distinctions** | Practitioner → Systematic | Systems Thinking (Guide 3), ZP.2, ZP.3, Creative Pipeline, exocortex | + Thinking in Writing, Planning, leisure | Daily × 4 weeks, 6 hours/week |
-| **3. Creation** | Systematic → Disciplined | Strategizing, AI, IWE, pack, transdisciplinary transfer, ZP.4, ZP.6, method ladder | + Strategizing, Thinking by Speaking, Environment Formation (conscious shaping of one's social surroundings) | 10 hours/week × 12 weeks |
-| **4. Autonomy** | Disciplined → Proactive | Lifework, ethics, IWE integration, pack validation, digital twin, mentoring, lifestyle | All at the skill level | Learning evidence A+B+C; the separate stage 4→5 gate is in PD.FORM.089 and PD.FORM.093 |
+| **1. Foundations** | Occasional → Practitioner | ZP.1, ZP.5, composure, emotions, worldview, technological evolution, life mastery, road map | Time Accounting, slow reading | 2 slots per week × 2 weeks |
+| **2. Distinctions** | Practitioner → Systematic | Systems Thinking (Guide 3), ZP.2, ZP.3, Creative Pipeline, exocortex | + Thinking in Writing, Planning, leisure | Daily × 4 weeks, 6 hours per week |
+| **3. Creation** | Systematic → Disciplined | Strategizing, AI, IWE, packs, transdisciplinary transfer, ZP.4, ZP.6, progression through methods | + Strategizing, Thinking by Speaking, Environment Formation | 10 hours per week × 12 weeks |
+| **4. Autonomy** | Disciplined → Proactive | Life’s work, ethics, IWE integration, pack validation, digital twin, mentoring, lifestyle | All practices at the skill level | Learning evidence A+B+C; separate gate for stage 4→5 under PD.FORM.089/.093 |
 
-The local criteria of two slots, daily practice, and 6 or 10 hours check whether the learner completes a phase. Stages 2–4 also require the corresponding `recommended_stage` and a recent `core_cp_floor`. Stage 5 requires all three parts of its gate. A participant can master the phase content and remain at the previous stage until the profile is confirmed.
+The local criteria of two slots, daily practice, and six or ten hours check whether a learner completes a phase. Stages 2–4 also require the corresponding `recommended_stage` and a recent `core_cp_floor`. Stage 5 requires all three gate conditions. Participants can master the phase content and remain at their current stage until they confirm their profile.
 
-Phase 4 is an advanced path within Personal Development, not a requirement for completing the program. A participant can finish Personal Development at confirmed stage 4 or continue to stage 5. In the latter case, the result also serves as a readiness profile for Work Development. Starting Work Development requires a separate step and does not follow automatically from the stage number.
+Phase 4 is an advanced path within LR, not a requirement for everyone who completes the program. Participants can complete LR at confirmed stage 4 or continue to stage 5. In the latter case, the result also serves as their readiness profile for RR. Starting RR requires a separate decision. The stage number does not grant entry automatically.
 
-### 5.5. Phase 4 Learning Evidence (Not a Stage Gate)
+### 5.5. Phase 4 learning evidence (not a stage gate)
 
-A+B+C help the mentor and participant judge whether the participant is ready to present evidence. They do not confer stage 5. PD.FORM.089 §5.2 and PD.FORM.093 §7 define the only gate for the Disciplined → Proactive transition: a composite RCS profile, five mandatory characteristics, and a recent, actual change in scope at level 2 or higher.
+A+B+C help the mentor and the participant assess whether the participant is ready to present evidence. They do not confer stage 5. PD.FORM.089 §5.2 and PD.FORM.093 §7 define the only gate for the Disciplined → Proactive transition: a composite RCS profile, five required characteristics, and a recent, real change in scope to at least scope 2.
 
 **A. Work products:**
-- A pack with at least 10 entities that passes peer review
-- An IWE that operates autonomously
-- At least one project completed with a result
-- At least one act of passing on knowledge or practice (a post, mentoring, or a talk)
+- A pack contains at least 10 entities and passes peer review.
+- IWE operates autonomously.
+- The participant brings at least one project to a result.
+- The participant shares what they know at least once through a post, mentoring, or a talk.
 
-**B. IWE maturity (four architectural kinds):**
+**B. IWE maturity (four architectural views):**
 - Systems (U.System): Claude Code, the bot, MCP, and Git work together.
-- Descriptions (U.Description): The exocortex contains 15 or more notes per week, the pack has a clear structure, and the learner uses the methodology at the skill level.
-- Roles (U.RoleAssignment): The learner configures and uses the strategist, extractor, and synchronizer roles.
-- Artifacts (U.Work): `DS-strategy` is up to date, the pack repository contains at least 10 entities, and the learner uses the digital twin for reflection.
+- Descriptions (U.Description): The exocortex gains at least 15 notes per week, the pack has a clear structure, and the participant applies methodology at the skill level.
+- Roles (U.RoleAssignment): The participant configures and uses the Strategist, Extractor, and Synchronizer roles.
+- Artifacts (U.Work): DS-strategy is up to date, the pack repository contains at least 10 entities, and the participant uses the digital twin for reflection.
 
 **C. Autonomy:**
-- The participant maintains the rhythm for four weeks without an external assignment.
+- The participant sustains the rhythm for four weeks without an external assignment.
 
-### 5.6. Variation
+### 5.6. What can vary
 
-The framework (four phases × learner stages) stays fixed. Teaching methods vary by age, the digital twin supports personalization, and the interface can be a bot, a web interface, or a seminar. Depth (Express/Standard/Deep) and timing (gate metrics) can also vary.
+The framework (four phases × learner stages) stays fixed. The teaching methods can vary by age. The digital twin supports personalization. The interface can be a bot, web app, or seminar. Depth can vary (Express, Standard, or Deep), as can time requirements in the gate metrics.
 
-### 5.7. Graduate Profile
+### 5.7. Graduate profile
 
-Personal Development has two valid, confirmed outcomes: the baseline outcome of a disciplined learner (stage 4) and the advanced outcome of a proactive learner (stage 5). The program lets participants reach stage 5 but does not require it.
+LR has two valid, confirmed outcomes: a basic outcome, the disciplined learner (stage 4), and an advanced outcome, the proactive learner (stage 5). The program lets participants reach stage 5 but does not require it.
 
-**Advanced profile — proactive learner (stage 5 in PD.FORM.003):**
-- Bases their worldview on testable assumptions
-- Distinguishes a system from a process, a role from a role performer, and a function from a construction
-- Performs Self-Development Methods at the skill level
-- Has a working IWE and a pack for their domain
-- Passes on the culture of self-development to others
-- Is ready for Work Development
+**Advanced profile — proactive learner (stage 5 under PD.FORM.003):**
+- Bases their worldview on testable assumptions.
+- Distinguishes a system from a process, a role from its performer, and a function from its construction.
+- Uses self-development practices at the skill level.
+- Has a working IWE and a pack for their domain.
+- Passes on the culture of self-development to others.
+- Is ready for Work Development.
 
-> **Implementation Note.** See `DS-principles-curriculum/programs/personal-development-v3.md` for the detailed downstream implementation.
+> **Implementation Note.** See `DS-principles-curriculum/programs/personal-development-v3.md` for the downstream implementation.
 
-## 6. How the Programs Connect
+## 6. How the programs relate
 
 ```
-Personal Development (LR)  ← 4 phases, stages 1→5; can finish at stage 4 or 5
+Personal Development (LR)  ← 4 phases, stage transitions 1→5; completion at stage 4 or 5
         ↓ (foundation)
-Work Development (RR)  ← intellectual and professional roles
+Work Development (RR)  ← Intellectual and Professional roles
         ↓ (expansion)
-        ├──────────────────────────────┐ (equally valid choices, PD.FORM.105 §5)
+        ├──────────────────────────────┐ (two equally valid options, PD.FORM.105 §5)
         ↓                              ↓
-Research Development (IR)      Public Education Program (does not exist)
-  ← researcher role             ← public educator role
+Research Development (IR)          Public Education Program (does not exist yet)
+  ← Researcher role                  ← Public Educator role
 ```
 
-[PD.CHR.007](../characteristics/PD.CHR.007-personality-caliber.md) §4 maps the programs to the phases of the development trajectory, the path of increasing caliber. The mapping is not one-to-one: Work Development spans phase 2 and the transition into phase 3.
+[PD.CHR.007](../characteristics/PD.CHR.007-personality-caliber.md) §4 maps the programs to the phases of the development trajectory, which expands personal caliber. The mapping is not one-to-one: Work Development covers phase 2 and the transition into phase 3.
 
-**Rule:** Each subsequent program requires mastery of the preceding program.
+**Rule:** Each successive program requires mastery of the previous one.
 
-The three programs develop the same system. Personal Development creates a functioning Iron Human: the biological person works with their personal IWE. The link between them is a relationship, not a third module. The IWE is part of the exobody and can include notes, knowledge bases, tools, and replaceable AI components. It is not limited to a single Assistant. Work Development uses this system to master the current state of the art in work. Research Development uses it to advance the state of the art at the research frontier.
+The three programs develop one system. LR creates a functioning Iron Human: the biological person works with their personal IWE. The link between them is a relationship, not a third module. IWE is part of the exobody. It can include notes, knowledge bases, tools, and replaceable AI components. It is more than a single assistant. RR directs this system toward mastering the current state of the art in the person’s work. IR takes it to the frontier, where it advances the state of the art.
 
-## 7. Related Documents
+## 7. Related documents
 
 - [PD.FORM.002 Development Directions](PD.FORM.002-development-directions.md)
 - [PD.FORM.003 Learner Stages](PD.FORM.003-learner-maturity.md)
-- [PD.FORM.096 3×3 Matrix “Areas of Interest × Activity Roles”](PD.FORM.096-three-by-three-areas-and-roles.md) — a tool learners can use from stage 3 to explore work roles: domain / work method / team × entrepreneur / engineer / manager. Using the tool does not count as entry into Work Development. Formal enrollment and start require confirmed stage 5 and a separate decision.
+- [PD.FORM.096 3×3 Matrix: Areas of Interest × Activity Roles](PD.FORM.096-three-by-three-areas-and-roles.md) — a tool for exploring work roles from stage 3: domain / work method / team × entrepreneur / engineer / manager. Using the tool does not count as entry into RR. Formal enrollment and the start of the program require confirmed stage 5 and a separate decision.
 - [PD.ROLE.001 Learner](../roles/PD.ROLE.001-learner.md)
 - [PD.FORM.087 Creator Role Trajectory Model](PD.FORM.087-creator-role-trajectory.md)
 - Implementation: `DS-principles-curriculum/programs/personal-development-v3.md`
 - [PD.METHOD.020 Checking the Hygiene Minimum](../../03-methods/PD.METHOD.020-hygienic-minimum.md)
-- [PD.FORM.147 Learner Culture as a Prerequisite for Complexity](PD.FORM.147-learner-culture-as-admission.md)
+- [PD.FORM.147 Learner Culture as Admission to Complexity](PD.FORM.147-learner-culture-as-admission.md)
 
 ---
 
-> 16 December 2026 — The pack author decided to align section 3 with the six Personal Development outcomes from the post of 5 December 2025. The update removed the previous list of hygiene minimum components, used the pack author's wording for the headings of sections 4.2 and 4.3, and added links to Checking the Hygiene Minimum (PD.METHOD.020) and the learner culture concept (PD.FORM.147).
-> 16 December 2026 — The pack author confirmed the revisions. The pack associates the practices with learner culture without attributing that association to the pack author.
-> 17 December 2026 — The pack author decided to use “scope of vision” as the worldview parameter because caliber is assessed by what the person creates. See Caliber Lens (PD.METHOD.086) for field of vision.
+> 16 December 2026 — The pack author approved aligning section 3 with the six Personal Development outcomes from the post of 5 December 2025, retiring the previous hygiene minimum list, updating the headings in sections 4.2 and 4.3, and adding links to Checking the Hygiene Minimum (PD.METHOD.020) and Learner Culture as Admission to Complexity (PD.FORM.147).
+> 17 December 2026 — The pack author decided to assess caliber by what a person creates and to use “scope of vision” as the worldview parameter (see Caliber Lens, PD.METHOD.086, for “field of vision”).
 

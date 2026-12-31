@@ -8,67 +8,65 @@ related:
   - PD.D.048
 status: active
 subtype: formalization
-summary: Formalization of dissatisfaction levels by system level, from the organism
-  to humanity
+summary: Formalizing dissatisfaction by system scale, from the organism to humanity
 type: domain-entity
 ---
 
-# Formalization: Dissatisfaction Levels by System Level
+# Formalization: Dissatisfaction by System Scale (Dissatisfaction Levels)
 
 ## 1. Definition
 
-Dissatisfaction is an agent characteristic: the ability to sense a gap between the current and desired states. The model groups dissatisfactions by system level, not by a hierarchy of needs as in Maslow's pyramid. The higher the system level of a dissatisfaction, the greater the personal caliber needed to address it.
+Dissatisfaction is an agent characteristic that describes the ability to sense a gap between the current and desired states. The systems approach organizes dissatisfactions by system scale rather than by a hierarchy of needs, as Maslow's pyramid does. The larger the system scale of a dissatisfaction, the greater the personal caliber needed to address it.
 
-## 2. Dissatisfactions by system level
+## 2. Dissatisfaction by system scale
 
-| System level | Examples of dissatisfaction | What it takes to address them |
-|--------------|-----------------------------|------------------------------|
-| **Organism** (living being) | Hunger, thirst, pain, need for rest, concerns about physical safety | These are easy to recognize and require basic resources |
-| **Person** (agent) | Gaps in mastery, education, emotional stability, agency, resources, or exocortex capabilities | Awareness and analysis; investment in development |
-| **Team** | Dissatisfaction with processes, communication, or role assignments | Mastery of management and communication |
+| System scale | Examples of dissatisfaction | What it takes to address them |
+|--------------|-----------------------------|-------------------------------|
+| **Organism** (living being) | Hunger, thirst, pain, need for rest, concerns about physical safety | Basic resources; these dissatisfactions are easy to recognize |
+| **Person** (agent) | Lack of mastery, education, emotional stability, agency, resources, or an exocortex | Awareness and analysis; investment in development |
+| **Team** | Dissatisfaction with processes, communication, or how roles are assigned | Mastery of management and communication |
 | **Organization** | Dissatisfaction with culture, structure, or strategy | High personal caliber and management mastery |
 | **Community / city** | A desire to improve relationships in the community or influence local processes | High agency and social capital |
-| **Country / humanity** | A desire to address global problems involving the environment, inequality, or education | High personal caliber, high mastery, and substantial resources |
+| **Country / humanity** | A desire to solve global problems in areas such as the environment, inequality, and education | High personal caliber, advanced mastery, and substantial resources |
 
-## 3. Two types: unrecognized vs. recognized
+## 3. Two types: recognized vs. unrecognized
 
 | Type | How it shows up | What to do |
 |------|-----------------|------------|
 | **Unrecognized** | Emotions and feelings such as irritation, anxiety, or apathy | Form hypotheses about the causes |
-| **Recognized** | Hypotheses about what is missing that still need testing | Test the hypotheses by taking action and collecting feedback |
+| **Recognized** | Hypotheses about what is missing that still need testing | Test the hypotheses through action and feedback |
 
 ## 4. Relationship to other characteristics
 
 ```
 Dissatisfaction → (energy) → Agency → (action) → Personal caliber
-       ↑                                                ↑
-   Signals the gap                            Reflects the system level
-   between current and                        at which the system the
-   desired states                             person creates operates
+       ↑                                                 ↑
+Signals a gap between                           Scale at which the
+current and desired states                      system created operates
 ```
 
-- **Dissatisfaction** provides a signal and energy.
-- **Agency** is the ability to respond deliberately.
-- **Personal caliber** is the highest system level at which a system the person has created already operates (PD.CHR.007).
+- **Dissatisfaction** — a signal and a source of energy
+- **Agency** — the ability to respond deliberately
+- **Personal caliber** — the largest system scale at which a system the person creates already operates (PD.CHR.007)
 
 ## 5. How this differs from Maslow's pyramid
 
 | Aspect | Maslow's pyramid | Systems approach |
 |--------|------------------|------------------|
-| Structure | Hierarchy: basic needs come before higher needs | No hierarchy: all levels can be active at the same time |
+| Structure | A hierarchy: basic needs come before higher needs | No hierarchy; all levels can be active at once |
 | Term | Needs | Dissatisfactions |
-| Principle | People satisfy needs in sequence | Higher system levels require more mastery and resources |
+| Principle | Satisfy needs in order | The larger the system scale, the more mastery and resources it takes |
 | Link to action | Unmet need → motivation | Dissatisfaction → motivation → intention → action |
 
 ## 6. Practical application
 
-Work through dissatisfactions in four steps:
-1. **Awareness** — recognize and describe them through thinking in writing.
-2. **Grounding** — connect them to external problems and system levels.
-3. **Prioritization** — use Strategizing to identify the most significant ones.
-4. **Action** — turn the priorities into projects and tasks, and collect feedback.
+Address dissatisfactions in four steps:
+1. **Recognize** — identify and describe the dissatisfactions through thinking in writing.
+2. **Ground** — link them to external problems and system scales.
+3. **Prioritize** — use strategizing to select the most significant ones.
+4. **Act** — turn the priorities into projects and tasks, and gather feedback.
 
-Repeat this process weekly. Dissatisfactions change as you gain experience and knowledge.
+Repeat this process weekly. Dissatisfactions change with new experience and knowledge.
 
 ## 7. Related documents
 
@@ -77,6 +75,6 @@ Repeat this process weekly. Dissatisfactions change as you gain experience and k
 - [PD.METHOD.008 Strategizing](../../03-methods/PD.METHOD.008-strategizing.md)
 - [PD.FORM.016 Desires-Abilities-Resources Balance](./PD.FORM.016-desires-abilities-resources-balance.md)
 
-> On 16 December 2026, the pack author decided to define personal caliber by what the person has actually created (PD.CHR.007). The text still awaited approval.
-> On 17 December 2026, the pack author approved the text, and the agent-draft labels were removed.
+> 16 December 2026 — The pack author decided to define personal caliber by what the person has already created (PD.CHR.007).
+> 17 December 2026 — The pack author confirmed the text.
 
