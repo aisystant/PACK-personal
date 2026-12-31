@@ -9,16 +9,16 @@ template: lifework-mission
 uses: PD.FORM.090
 ---
 
-# Mission — Template (Scope Level 5: Society)
+# Mission — Template (Scale 5: Society)
 
-> **Agent note: The pack author needs to decide whether to publish** this template with the method. Publish it only after the pack author confirms that it contains no personal information.
+> **Agent note: Ask the pack author whether to publish** this template with the method. The template draws on the pack author's personal documents. Publish it only after the pack author checks that no personal material remains.
 
-> **Activity scope:** 5 (Society). Size: millions to tens of millions of people (a country, a culture, or a generation).
-> **Audience:** The general public, the media, and people in the wider culture. They are not part of the community in the field, but the mission speaks to them.
+> **Activity scale:** 5 (society). Size: millions to tens of millions of people (a country, a culture, or a generation of contemporaries).
+> **Audience:** the general public, the media, and the wider cultural sphere. The mission addresses people outside the community that pursues this direction.
 > **Review cycle:** 5–10 years.
-> **When to move up:** The Field Manifesto has guided the community for at least one year, the community is stable, and the creator's activity extends beyond it into areas such as the media, legislation, or culture.
+> **When to move up to this scale:** The Direction Manifest has been in use for at least one year, the community is stable, and the creator's activity reaches beyond the community into areas such as media, legislation, or culture.
 
-> **⚠️ This template reflects one author's approach.** The one-page structure for a public mission (formula / standard / 3 principles / 3 horizons) reflects how one author developed their mission. "Society" is a broad category that can include a country or a culture. In another context, it might mean a specific industry, a nationwide professional community, or a cultural movement. See the [templates README](README.md). Theory of Change provides a well-established way to map a chain of changes. Treat the specific sections as a **starting point**.
+> **⚠️ This template reflects one author's practice.** The structure of the one-page public mission (formula / standard / 3 principles / 3 horizons) reflects how the pack author developed their mission. “Society” is a broad audience category that can cover a country or a culture. In another creator's context, it may mean a specific industry, a nationwide professional community, or a cultural movement. See the [template README](README.md). Theory of Change provides a well-supported, state-of-the-art framework for mapping how one change leads to another. The specific sections are a **starting point**.
 
 ---
 
@@ -40,71 +40,75 @@ length: ~1-page
 ---
 ```
 
-## Document structure
+## Document Structure
 
-### 0. What changes in society
+### 0. What Changes in Society
 
-State exactly what you change in society in one to three lines at the top. Keep it brief and do not explain it here. This is the mission heading. People outside the community must be able to verify it by observing what changes.
+State at the top, in one to three lines, exactly what you change in society. Keep it brief and leave out explanations. This is the mission headline. People outside the community must be able to verify it by observing what changes.
 
-### I. What I do (formula)
+### I. What I Do (Formula)
 
-Use one formula to explain the core of the mission. It must:
+Write one formula that captures the mission. It must:
 - Fit in one sentence
-- Name who acts (I / we), what they do, and what they change
-- Use abstract terms only if it makes clear what they mean in practice
+- Identify who acts (I / we), what they do, and what they change
+- Avoid abstract terms unless you explain what they mean in practice
 
-Example formula (Theory of Change): "I give [a specific audience] access to [methods / a resource] so they can [change what they do], leading to [a long-term effect in society]."
+Example formula (Theory of Change): “I give [specific audience] access to [methods / a resource] so they can [change what they do], which leads to [a long-term effect in society].”
 
-### II. What standard I uphold
+### II. What Standard I Uphold
 
-> What makes the mission distinctive is the standard I guarantee to society. Without that standard, the mission is just a declaration.
+> What sets the mission apart is the standard I guarantee to society. Without it, the mission is just a declaration.
 
-- What I do at a scale that few or no others match
-- What level of quality, transparency, or consistency I guarantee
+- What I do at a scale few or no others reach
+- What quality / transparency / consistency I guarantee
 - What I consider a failure of the mission
 
 ### III. Principles (3–5)
 
-State the three to five principles that underpin the mission. Unlike the Field Manifesto (scope level 4), the mission addresses a broad audience. Write its principles without jargon from the field.
+State the 3–5 principles that guide the mission. Unlike the principles in the Direction Manifest (scale 4), these are for the general public. Leave out community jargon.
 
 ### IV. Horizons
 
-Describe change at three horizons:
-- In 5–10 years (easiest to verify)
-- In 10–20 years (direction)
-- In 20–30 years or more (vision)
+Set three horizons for change:
+- In 5–10 years (the easiest to verify)
+- In 10–20 years (the direction)
+- In 20–30 years or more (the vision)
 
 Give a concrete sign of change for each horizon, not a slogan.
 
-### V. Connection to scope level 4 (community)
+### V. Link to Scale 4 (Community)
 
-- Which community carries out the mission (see its scope-level 4 manifesto)
+- Which community carries out the mission, and which scale 4 manifest describes it
 - What role the community plays in advancing the mission
-- Which parts of the mission require action from wider society because the community cannot carry them out on its own
+- Which parts the community cannot carry out on its own and which therefore require broader public action
 
 ---
 
-## Readiness checklist (phase 5 of PD.METHOD.018, Composing a Scope-Level Document)
+## Readiness Checklist (Phase 5 of PD.METHOD.018, Composing an Activity-Scale Document)
 
 - [ ] The document fits on one page without losing meaning
-- [ ] Section II, "What standard I uphold," states a concrete standard that outsiders can verify, not a slogan
-- [ ] Section IV, "Horizons," gives a verifiable sign of change for each horizon (Theory of Change)
-- [ ] Three to five members of the target audience from outside the community read and understand the mission without explanation
-- [ ] The mission connects to the Field Manifesto and does not conflict with the community's principles
-- [ ] The next review date is set for 5–10 years from now
+- [ ] §II, “What Standard I Uphold,” states specific commitments that outsiders can verify, not a slogan
+- [ ] §IV, “Horizons,” gives a verifiable sign of change for each horizon (Theory of Change)
+- [ ] 3–5 members of the target audience from outside the community read and understood the document without explanation
+- [ ] The mission links to the Direction Manifest and does not conflict with the community's principles
+- [ ] The document gives a date for the next review (in 5–10 years)
 
 ---
 
-## Common mistakes when filling in the template
+## Common Mistakes
 
-- **Mission as ambition rather than action.** "I want to make the world better" is not a mission. A mission states what I already **do** at a scale that changes society.
-- **Jargon from the field.** Community members and outsiders should be able to read the mission in the same way. The community's own terms and labels belong at scope level 4, not level 5. Write for a broad audience.
-- **SMART goals for the horizons.** Forcing a 30-year horizon into a numeric target creates false precision. Theory of Change is more precise here (see PD.SOTA.005, Lifework Design Methods Across Scope Levels): name a sign of change, not a number.
-- **Going over one page.** A mission longer than one page is a program description, not a mission. Keeping it short is part of the method.
+- **Stating an ambition instead of an action.** “I want to make the world better” is not a mission. A mission states what I already **do** at a scale that changes society.
+- **Using community jargon.** The mission needs to make sense to insiders and outsiders alike. Community-specific terms and labels belong at scale 4, not at scale 5. Write the mission for the general public.
+- **Setting SMART goals for the horizons.** Forcing a numerical target onto a 30-year horizon creates false precision. Theory of Change works better here (see PD.SOTA.005, Lifework Design Methods Across Activity Scales): give a sign of change, not a number.
+- **Going over one page.** A mission that runs longer than one page becomes a program description. Keeping it short is part of the method.
 
 ---
 
-## Example (from the pack author's practice)
+## Example (from the Pack Author's Practice)
 
-The pack author's mission fits on one page: a fifth layer of civilizational infrastructure (formula), $10 / 10 hours (standard), five principles, and horizons of 2030, 2040, and 2050. It is publicly available, and potential partners, the media, and the general public read it. It connects to the Lifework Constitution (the long-term framework) and the 2026 Ecosystem Strategy (the tactical plan). The example shows that a mission can refer to more detailed documents and still fit on one page.
+The pack author's mission fits on one page: a fifth layer of civilizational infrastructure (formula), $10 / 10 hours (standard), 5 principles, and horizons for 2030 / 2040 / 2050. It is publicly available, and potential partners, the media, and the general public read it. It links to the Lifework Constitution (the long-term framework) and the 2026 Ecosystem Strategy (the tactical plan). The example shows how a mission can point to detailed documents and still fit on one page.
+
+---
+
+> 16 December 2026 — The note asking the pack author whether to publish was added.
 

@@ -11,8 +11,9 @@ related:
   - PD.D.017
   - PD.CHR.007
 status: current
-summary: Four states of strategic position (Growth, Chaos, Ceiling, Pivot), with diagnostic
-  criteria, playbooks, transition conditions, and common traps for each state
+summary: Four states of strategic position (Development, Chaos, Ceiling, Pivot), with
+  diagnostic criteria, playbooks, transition conditions, and common traps for each
+  state
 tags:
 - strategy
 - states
@@ -29,48 +30,48 @@ In each strategic period, the agent operates in one of four states. Knowing the 
 ## The Four States
 
 ```
-Growth      ←→   Chaos
-   ↕               ↕
-Ceiling     ←→   Pivot
+Development ←→ Chaos
+     ↕              ↕
+  Ceiling  ←→   Pivot
 ```
 
-Transitions are not linear. Any state can follow any other. Declare the state at the start of each monthly focus period and reassess it weekly.
+Transitions are not linear. Any state can follow any other. Declare the state when you set the monthly focus and reassess it weekly.
 
 ---
 
-## State 1: Growth
+## State 1: Development
 
 ### Diagnostics
 
 | Signal | Indicator |
 |--------|-----------|
 | Completion rate | Rising or stable at 60% or higher |
-| Projects | Advancing toward monthly results |
-| Pipeline | Healthy: enough Work Products to fill the month |
+| Projects | Moving toward the month's intended results |
+| Pipeline | Healthy: enough work products to fill the month |
 | Emotions | Satisfaction, momentum, occasional fatigue |
-| Monthly Constraint | Known and under active work |
+| Constraint | You know what it is and are working on it |
 
 ### Playbook
 
-1. **Continue the current strategy** — do not fix what is not broken.
+1. **Continue the current strategy** — keep what works.
 2. **Improve execution** — look for 10–20% improvements in the process without changing direction.
-3. **Prepare for the next constraint** — identify it before you finish resolving the current one.
-4. **Build reserves** — set aside drafts, backlog items, and captured Knowledge for future use.
-5. **Watch for signs of Ceiling** — if your completion rate is high but the results feel repetitive, you may be approaching Ceiling.
+3. **Identify the next constraint early** — do this as you get close to resolving the current one.
+4. **Build reserves** — set aside drafts, backlog items, and captured knowledge for later use.
+5. **Watch for signs of Ceiling** — a high completion rate with repetitive results can signal that you are approaching Ceiling.
 
 ### Avoid
 
-- Radical strategy changes ("Things are going well, so let us change everything")
-- Taking on too many new projects and overloading the pipeline
-- Ignoring signs of fatigue (Growth can mask burnout)
+- Radical strategy changes just because things are going well.
+- Taking on more projects than the pipeline can handle.
+- Ignoring fatigue. Development can mask burnout.
 
 ### Transition out
 
 | To | When |
 |----|------|
-| Chaos | The completion rate drops below 30% for at least 2 weeks, and too many urgent items emerge. |
-| Ceiling | The completion rate stays at 80% or higher, but the quality of results does not improve for at least 3 weeks. |
-| Pivot | Evidence invalidates a core assumption about the market, technology, or your personal situation. |
+| Chaos | The completion rate stays below 30% for at least two weeks, and too many urgent items emerge. |
+| Ceiling | The completion rate stays at 80% or higher, but the results do not improve in kind for at least three weeks. |
+| Pivot | Evidence invalidates a core assumption about the market, technology, or your own circumstances. |
 
 ---
 
@@ -84,29 +85,29 @@ Transitions are not linear. Any state can follow any other. Declare the state at
 | Projects | Too many urgent items and no clear focus |
 | Pipeline | Overloaded or blocked |
 | Emotions | Anxiety, feeling overwhelmed, fatigue from switching contexts |
-| Monthly Constraint | Unknown, or too many apparent constraints to single one out |
+| Constraint | You cannot identify a single constraint |
 
 ### Playbook
 
-1. **Reduce scope drastically** — keep only 1–3 projects. Move everything else to the backlog.
-2. **Identify the single constraint** — in Chaos, everything feels urgent. Find the constraint whose removal would unblock the most work.
-3. **Keep your routines** — hold the weekly Strategizing Session and keep up Day Planning, even if both are brief. The routine helps you stay on track.
-4. **Say no explicitly** — say "not this week" to every new request unless it directly addresses the constraint.
-5. **Set strict time limits** — dedicate 2–3-hour blocks to the constraint and nothing else.
-6. **Seek help** — Chaos often means the Problem is more than you can handle alone. Identify who can help: a Mentor, a colleague, or an AI agent.
+1. **Cut scope sharply** — keep no more than three projects. Move everything else to the backlog.
+2. **Identify the one constraint** — everything feels urgent in Chaos. Find the one thing that would unblock the most work if you resolved it.
+3. **Keep your routines** — hold the weekly strategy session and plan each day, even if you keep both brief. A regular schedule helps you regain stability.
+4. **Say no explicitly** — respond to each new request with “not this week” unless it addresses the constraint.
+5. **Set strict time limits** — devote two- to three-hour blocks to the constraint alone.
+6. **Seek help** — Chaos often means the problem is more than you can handle alone. Identify a mentor, colleague, or AI agent who can help.
 
 ### Avoid
 
-- Adding "just one more quick thing" — this keeps you in Chaos
-- Working through the night — this drains your reserves and deepens Chaos
-- Blaming yourself ("I should be more disciplined") — Chaos is a System state, not a character flaw
+- Adding “just one more quick thing.” This keeps you in Chaos.
+- Working through the night. It depletes your reserves and makes Chaos worse.
+- Blaming yourself for a lack of discipline. Chaos is a system state, not a character flaw.
 
 ### Transition out
 
 | To | When |
 |----|------|
-| Growth | The completion rate returns to 50% or higher for 2 consecutive weeks, and you identify the constraint and start working on it. |
-| Pivot | After stabilizing, you realize the underlying strategy is wrong. |
+| Development | The completion rate returns to 50% or higher for two consecutive weeks, and you know the constraint and are working on it. |
+| Pivot | Once work stabilizes, you recognize that the underlying strategy is wrong. |
 
 ---
 
@@ -117,33 +118,33 @@ Transitions are not linear. Any state can follow any other. Declare the state at
 | Signal | Indicator |
 |--------|-----------|
 | Completion rate | High (80% or higher) but flat |
-| Projects | Same kind of results, with no change in quality |
+| Projects | The same kind of results, with no qualitative change |
 | Pipeline | Manageable but uninspiring |
-| Emotions | Boredom, "Is this all there is?", competence without challenge |
-| Monthly Constraint | Your current Skills, Methods, or level of Mastery |
+| Emotions | Boredom, a sense of “is this all?”, competence without challenge |
+| Constraint | Your current skills, methods, or caliber limit further progress |
 
 ### Playbook
 
-1. **Change the Method, not the effort** — working more hours does not break the ceiling. Try a different tool, Practice, or perspective.
-2. **Look for new leverage** — consider working with a Mentor or partner, adopting new technology, or delegating. Which option can multiply what you achieve?
-3. **Look at the next level** — revisit PD.CHR.007. Ceiling often means you have outgrown your current level. Consider the next System level (PD.FORM.027).
-4. **Take on one stretch project** — choose a project that requires the next level of Mastery. Make it challenging without taking reckless risks.
-5. **Learn from someone ahead of you** — find Practitioners working at the next level. Study their Methods, not their results.
-6. **Revisit your Dissatisfactions** — in Ceiling, comfortable routines can mask strategic DEP (Dissatisfaction–Emotion–Problem) signals that point to higher-level Needs.
+1. **Change the method, not the effort** — more hours do not break the ceiling. Try a different tool, practice, or perspective.
+2. **Find a way to multiply your impact** — consider a mentor, a partner, new technology, or delegation.
+3. **Use the Caliber Lens to look beyond your current level** — revisit PD.CHR.007. Ceiling often means you have outgrown the current level. Look at the next system scale (PD.FORM.027).
+4. **Take on one stretch project** — choose a project that requires the next caliber level. It should push you beyond what feels comfortable without taking undue risks.
+5. **Learn from practitioners at the next level** — study their methods, not just their results.
+6. **Revisit your dissatisfactions** — operational comfort can mask higher-level needs that a strategic DEP (Dissatisfaction–Emotion–Problem) review can uncover.
 
 ### Avoid
 
-- Fine-tuning the current approach — polishing what already works does not break the ceiling
-- Waiting for something outside your control to change
-- Confusing Ceiling with Growth ("The completion rate is high, so everything is fine")
+- Refining the current approach without changing it. Polishing what works does not break the ceiling.
+- Waiting for circumstances to change on their own.
+- Mistaking Ceiling for Development because the completion rate is high.
 
 ### Transition out
 
 | To | When |
 |----|------|
-| Growth | You find a new Method or source of leverage that changes the quality of your results. |
-| Chaos | The stretch project disrupts routine work. This disruption can be temporary and healthy. |
-| Pivot | You realize you need to change the entire direction, not just the Method. |
+| Development | A new method or source of leverage produces a different kind of result. |
+| Chaos | The stretch project disrupts current operations. A temporary disruption can be healthy. |
+| Pivot | You recognize that the direction needs to change, not just the method. |
 
 ---
 
@@ -153,50 +154,50 @@ Transitions are not linear. Any state can follow any other. Declare the state at
 
 | Signal | Indicator |
 |--------|-----------|
-| Completion rate | Irrelevant: the goals themselves are in question |
-| Projects | Current projects no longer fit your Understanding |
+| Completion rate | Not useful: the goals themselves are in question |
+| Projects | Current projects no longer fit what you now understand |
 | Pipeline | Needs rebuilding |
-| Emotions | Disorientation mixed with clarity ("I now see where I went wrong") |
-| Monthly Constraint | The strategy itself |
+| Emotions | Disorientation mixed with clarity: “I now see what was wrong.” |
+| Constraint | The strategy itself limits progress |
 
 ### Playbook
 
-1. **Reassess your Dissatisfactions from scratch** — return to DEP (Dissatisfaction–Emotion–Problem). What has changed? Which Needs are new, which are already met, and which Priorities have shifted?
-2. **Name the Assumption that no longer holds** — be explicit: "I assumed X, but Y is true." The more clearly you name the Assumption, the easier it is to change direction.
-3. **Keep what works** — a Pivot does not mean starting over. Identify the assets, Skills, relationships, and Systems you can carry forward.
-4. **Allow yourself to grieve** — letting go of a strategy you invested in can be painful. Name the loss and give yourself time to process it before moving on.
-5. **Prototype before you commit** — test the new direction with a small experiment that lasts 1–2 weeks before rebuilding the whole plan.
-6. **Update Strategy.md** — record the new state, hypothesis, and monthly focus. This is the most important Strategizing Session of the quarter.
+1. **Reassess your dissatisfactions from scratch** — return to DEP. What has changed? Which needs are new? Which are already met? Which priorities have shifted?
+2. **Name the assumption that no longer holds** — state it plainly: “I assumed X, but Y is true.” The more precisely you name the assumption, the easier it is to change direction.
+3. **Keep what works** — a Pivot does not mean starting over. Identify the assets, skills, relationships, and systems you can carry forward.
+4. **Allow yourself to grieve** — letting go of a strategy you invested in can be painful. Acknowledge the loss and give yourself time to process it before moving on.
+5. **Prototype before committing** — test the new direction in a small experiment that lasts one to two weeks before rebuilding the whole plan.
+6. **Update Strategy.md** — record the new state, hypothesis, and monthly focus. Treat this as the quarter's most important strategy session.
 
 ### Avoid
 
-- Pivoting at every setback — check whether you are in Chaos instead
-- Pivoting too late — do not hold on to invalidated Assumptions because of what you already invested
-- Pivoting without naming what went wrong — you may repeat the same mistake in a new direction
+- Pivoting after every setback. Check whether you are in Chaos instead.
+- Holding on to invalidated assumptions because you have already invested in them.
+- Changing direction without naming what went wrong. You may repeat the same mistake in a new direction.
 
 ### Transition out
 
 | To | When |
 |----|------|
-| Growth | You validate the new direction and it starts producing results. |
-| Chaos | The Pivot creates too many unknowns at once. |
+| Development | The test supports the new direction, and it produces results. |
+| Chaos | The Pivot introduces too many unknowns at once. |
 
 ---
 
 ## Decision Matrix: "Which State Am I In?"
 
-| Question | Growth | Chaos | Ceiling | Pivot |
-|----------|--------|-------|---------|-------|
-| Am I completing projects? | Yes, and my results are improving | No, I am stuck | Yes, but the results stay the same | The goals are wrong |
-| Do I know my constraint? | Yes | No, or I see too many | Yes, it is me | It is the strategy |
-| How do I feel? | I have momentum | Overwhelmed | Bored | Disoriented |
-| What do I need? | Better execution | Less scope | New leverage | A new direction |
+| Question | Development | Chaos | Ceiling | Pivot |
+|----------|-------------|-------|---------|-------|
+| Am I completing projects? | Yes, and I am making progress | No, I am stuck | Yes, but I get the same results | The goals themselves need to change |
+| Do I know my constraint? | Yes | No, or I see too many | Yes, it is my current capability | It is the strategy |
+| How do I feel? | I have momentum | I feel overwhelmed | I am bored | I feel disoriented |
+| What do I need? | Better execution | Less scope | A new way to multiply my impact | A new direction |
 
 ## SoTA Status
 
 **Status**: `current`
 
-**Basis**: The four-state model draws on the Theory of Constraints (TOC) (Goldratt), strategic pivoting (Ries, Blank), and personal development cycles. The playbooks draw on observations from IWE practice.
+**Basis**: The four-state model draws on the Theory of Constraints (Goldratt), strategic pivoting (Ries, Blank), and personal development cycles. The playbooks draw on observations from IWE practice.
 
-**Revision criterion**: Revise the status if evidence shows that a model with more or fewer states better describes how personal development agents operate.
+**Revision criterion**: Change the status if evidence shows that a model with more or fewer states better describes the strategic situations personal development agents face.
 
