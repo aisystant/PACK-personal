@@ -13,9 +13,9 @@ related:
   - PD.WP.043
   - PD.WP.041
 status: active
-summary: 'A single list of all of a person''s projects, with a status for each. For
-  each priority project, the list records the current phase: the work product and
-  its completion criterion, the recipient, the deadline, and the hours.'
+summary: One list of all your projects and their statuses. For each priority project,
+  the list records the current phase, including the work product and how to tell when
+  it is ready, the recipient, the deadline, and the hours.
 type: work-product
 ---
 
@@ -23,11 +23,11 @@ type: work-product
 
 ## Definition
 
-A single list of all of a person's projects, with a status for each. For each priority project, the list records the current phase: the work product and its completion criterion, the recipient, the deadline, and the hours. Deferred and completed projects stay on the list with their statuses. Record tasks and hours for the next seven days in the WeekPlan (DP.WP.004).
+One list of all your projects and their statuses. For each priority project, the list records the current phase, including the work product and how to tell when it is ready, the recipient, the deadline, and the hours. Deferred and completed projects stay on the list with their statuses. Record tasks and hours for the next seven days in the WeekPlan (DP.WP.004).
 
-## How to create and use it
+## How to Create and Use It
 
-Review the list during sessions that use [Strategizing (PD.METHOD.008)](../03-methods/PD.METHOD.008-strategizing.md). To describe the current phase, follow the “Describing the first project phase” section of [Planning (PD.METHOD.009)](../03-methods/PD.METHOD.009-planning.md).
+Review the list in sessions that follow [Strategizing (PD.METHOD.008)](../03-methods/PD.METHOD.008-strategizing.md). To describe the current phase, follow the "Describing the First Project Phase" section of [Planning (PD.METHOD.009)](../03-methods/PD.METHOD.009-planning.md).
 
 ## Fields
 
@@ -35,19 +35,19 @@ Review the list during sessions that use [Strategizing (PD.METHOD.008)](../03-me
 |---|---|
 | Project | Name that identifies the main method and the final work product |
 | Status | In progress, deferred, completed, or stopped |
-| Priority | Flag set after selection. Mark one to seven projects. |
-| Activity scope and roles | The scope of the project and the roles the person performs in it |
-| Links | Projects that share resources with this project and projects that benefit from it |
-| Current phase | For priority projects only: the work product and its completion criterion, the recipient, the deadline, and the hours for the phase and per week |
+| Priority | Mark one to seven projects as priorities after selection |
+| Activity scale and roles | The scale at which the project operates and the roles you perform in it |
+| Links | Which projects share resources with this project and which projects it strengthens |
+| Current phase | Priority projects only: the work product and how to tell when it is ready, the recipient, the deadline, and the hours for the phase and per week |
 
-## Completion criteria
+## Readiness Criteria
 
-- The list includes every project the person spends time on, and each project has a status.
-- Each priority project has a complete entry for its current phase.
-- The date and edits show that the person reviewed the list during the most recent session.
+- The list includes every project you spend time on, and each has a status.
+- Every priority project has a completed current phase field.
+- The date and edits show that you reviewed the list in the most recent session.
 
-## Related descriptions
+## Related Descriptions
 
-- The Priority Projects List consists of selected rows from this same list. PD.WP.007 describes the selection rules and limits. No separate document is needed.
-- The Project Card (PD.WP.043) holds the details of a single project. Record the deadline and hours for its current phase only in the Projects List.
+- Priority projects are selected rows in this same list. See PD.WP.007 for the selection rules and limits. You do not need a separate document.
+- The Project Card (PD.WP.043) holds the details of an individual project. Record the deadline and hours for the current phase only in the Projects List.
 
