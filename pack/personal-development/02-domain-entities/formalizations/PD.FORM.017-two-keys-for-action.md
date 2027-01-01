@@ -22,8 +22,8 @@ For an agent to act, two factors must align: external conditions (the environmen
 ## 2. Two keys
 
 | Key | What it includes | Analogy | Role |
-|------|-----------|----------|------|
-| **Key 1: Environment** | Physical space, social surroundings, deadlines, and other people's expectations | A "prompt" for the agent | Sets the boundaries and context and provides the initial impetus to act |
+|-----|------------------|---------|------|
+| **Key 1: Environment** | Physical space, social environment, deadlines, and other people's expectations | A "prompt" for the agent | Sets the boundaries and context and provides the initial impulse to act |
 | **Key 2: Internal state** | Dissatisfactions, motivation, intentions, emotions, and feelings | An internal "engine" | Determines the direction and intensity of the action and what makes it meaningful |
 
 ## 3. From motivation to action
@@ -31,30 +31,30 @@ For an agent to act, two factors must align: external conditions (the environmen
 ```
 Dissatisfaction → Motivation → Intention → Action
        ↑                                      ↑
-   Worldview                              Environment
-                                          (context)
+Picture of the world                      Environment
+    (worldview)                            (context)
 ```
 
-- **Dissatisfaction** signals a gap between the current and desired states.
-- **Motivation** is the energy associated with the free-energy minimization principle (Active Inference).
-- **Intention** is a conscious strategy that links motives to actions. The agent uses intelligence to form the intention by selecting methods and resources.
-- **Action** can be conscious or unconscious, as when the agent acts automatically or out of habit.
+- **Dissatisfaction** signals a gap between the current state and the desired state.
+- **Motivation** is the energy associated with the principle of minimizing free energy (Active Inference).
+- **Intention** is a deliberate strategy that bridges motives and actions. Intelligence forms intentions by selecting methods and resources.
+- **Action** can be deliberate or automatic, as when acting out of habit.
 
 ## 4. How human agents differ from AI
 
 | Aspect | Human | AI |
-|--------|---------|-----|
+|--------|-------|----|
 | Key 1 (environment) | Gathers context independently through multimodal attention | Receives a prompt from the user |
-| Key 2 (internal state) | Experiences dissatisfactions at multiple levels and has motivation and intentions | Does not typically exhibit these factors yet |
-| Multilevel optimization | Considers interests at different system levels: organism, family, organization, and society | Optimizes within a single context |
-| Action under pressure | Acts less effectively because pressure suppresses internal factors and creates a negative experience | Not applicable |
+| Key 2 (internal state) | Has dissatisfactions, motivation, and intentions at multiple levels | Does not typically exhibit these internal factors yet |
+| Optimization across levels | Considers interests across different system scales: the organism, family, organization, and society | Optimizes within a single context |
+| Acting under pressure | Acts less effectively: pressure suppresses internal factors and leaves negative impressions | Not applicable |
 
 ## 5. Key rules
 
-- The environment provides only the initial impetus. It does not determine how the action plays out.
-- To act deliberately more often, make a habit of taking a "stop moment" to direct your attention in the moment.
-- Which dissatisfactions take priority depends on how a person sees the world, including their worldview, personal caliber, and agency.
-- The greater a person's intelligence and the broader their range of applied methods, the better they can analyze the situation and choose the best course of action.
+- The environment only provides the initial impulse. It does not determine how the action plays out.
+- To act deliberately more often, develop a habit of taking a "momentary pause" to manage your attention in the moment.
+- Which dissatisfactions take priority depends on your picture of the world: your worldview, personal caliber, and agency.
+- The greater your intelligence and the wider your range of applied methods, the better you can analyze the situation and choose the best course of action.
 
 ## 6. Related documents
 

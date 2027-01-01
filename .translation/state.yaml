@@ -1,5 +1,5 @@
-engine_commit: d73a2243ed74ec99ed621e95f26d9e8c8c8c4c35
-generated_at: '2026-12-31T20:39:47Z'
+engine_commit: a49c3cd50e1c85e17753c445357a1b04aced248d
+generated_at: '2027-01-01T08:30:05Z'
 files:
   README.md: a14176ca9a66bdafbe05f47bfc4e3e6ab0802618e928bdb3941c935566cdf7ee
   ontology.md: 6accf9c0e813bf74038ddb973718f0c9d3320b1538229d6d41580920ecbb49f0
@@ -16,7 +16,7 @@ files:
   pack/_template/06-sota/_sota-annotation-template.md: b9931169d3d153bb8fd98484ac93e5ff8fd0143b7c626a1b6f751b5b69b3d88c
   pack/_template/07-map/_T.MAP.001.md: e9c1cb9c6ab08390e448d9ecc818afa54f80aac1e24d335010f3bf8f01016aa7
   pack/_template/07-map/_map-template.md: 103870e0c17557790f4fe2c1c0178366eeff9bb5dbf4268241e1821f3919e1fb
-  pack/personal-development/00-pack-manifest.md: 76c267dc336a7170969846a4b64e8670f4c96bb1b8c1d36ee940d9bf0ebfb422
+  pack/personal-development/00-pack-manifest.md: 23ce5d7ff32ed3cbedfa18547934f891fde83a40bf822214da05fb151f1f0353
   pack/personal-development/01-domain-contract/01A-bounded-context.md: b9cf5f8f65376efe0d13368c5196dfaba971716afa2f6658a1248b70f2e951a6
   pack/personal-development/01-domain-contract/01B-distinctions.md: 9e640c9d3ef0b4af71dd984afd27411bf3ac23fd8297dc194ed04ea33bc8ca2f
   pack/personal-development/01-domain-contract/01C-principles.md: c17477eb24bdd10ae208ac84f41784b3d23f92115f63eae47e096cc17158d357
@@ -47,7 +47,7 @@ files:
   pack/personal-development/02-domain-entities/characteristics/PD.CHR.012-ai-delegation-boundary-awareness.md: b43eb04c38e0ca4f99f793000ca38cd2decd58899525ad62c2edae48e6893372
   pack/personal-development/02-domain-entities/formalizations/PD.FORM.001-development-programs.md: 89e4546737378d9918dfdd0dd0c02afce71e8e1b8ce0be3020030978e1929082
   pack/personal-development/02-domain-entities/formalizations/PD.FORM.002-development-directions.md: 9b45037221450870ce2b01bba042680ab054828c9ce54e75245b5c8215f79a77
-  pack/personal-development/02-domain-entities/formalizations/PD.FORM.003-learner-maturity.md: 0b36efff361fd51e7e183af751db5ea6cfce1b5b3426b5d46f874873a9da6d0c
+  pack/personal-development/02-domain-entities/formalizations/PD.FORM.003-learner-maturity.md: 16f92fe9d2aad903f87eeddfe0f5f17a97c683bd45ccc64385fce61f1a118a4f
   pack/personal-development/02-domain-entities/formalizations/PD.FORM.004-agent-cognitive-layers.md: d92a737994d5c0695ab5170d657f4c51369213fd9ac14718f0526fe7ad9eb764
   pack/personal-development/02-domain-entities/formalizations/PD.FORM.005-creative-pipeline.md: a5b8c8bb8e5ea795f7310c26b941fc61e83065ea2414717dbf70bc07a6d93169
   pack/personal-development/02-domain-entities/formalizations/PD.FORM.006-mastery-degrees.md: 049aefebebf88dd05c139b95b07b40d9fbecad7501c72a2523ceb779e716786a
@@ -64,14 +64,14 @@ files:
   pack/personal-development/02-domain-entities/formalizations/PD.FORM.017-two-keys-for-action.md: 34a49f6901d8ea6aba7654b1c1fd30775ebfea348c37925a2ed3beeba2885055
   pack/personal-development/02-domain-entities/formalizations/PD.FORM.018-agent-model.md: fa170c63b7664816cb8ca78464b4e367b3284672d1bb994fe98d4f4a5da4522e
   pack/personal-development/02-domain-entities/formalizations/PD.FORM.019-intelligence-stack.md: 5a071bca9f48e0a25bd309d6be9d2fe4f0ebbcf7d638b4337d4d173a0eca7fc7
-  pack/personal-development/02-domain-entities/formalizations/PD.FORM.020-dissatisfaction-levels.md: 1c9556f5c37008aeb3d4ff9a4fa04aa48659f544eadae1ff78e66c4f22b54c7e
+  pack/personal-development/02-domain-entities/formalizations/PD.FORM.020-dissatisfaction-levels.md: d2bcd9c3e4e762224214d26c2998f1a1b3fd381ccd55faf84953894336f8ff2e
   pack/personal-development/02-domain-entities/formalizations/PD.FORM.021-integral-success-model.md: 5bb66cadd4c52f0c2b090234fad85b71e64e55b828e6e838225f177feebe7777
   pack/personal-development/02-domain-entities/formalizations/PD.FORM.022-worldview-structure.md: 8e553d0e40e9b352e18a3374555c18fa541fc9f774542db42f72bae59653c923
   pack/personal-development/02-domain-entities/formalizations/PD.FORM.023-competence-quadrant.md: 0c33fdbb4c7846f5ac42ca93c01df1639c6ed953d732df24c5fee4a1efbe65fc
   pack/personal-development/02-domain-entities/formalizations/PD.FORM.024-composure-actions.md: 1ffd1a146a3bd0150af0a9dbf32c0b8c5bfde86131201559f6c875f544d3835b
   pack/personal-development/02-domain-entities/formalizations/PD.FORM.025-attention-loss-types.md: 7f1e4f48f783db75011fb06dd023cc6225ed6d2ca36f10ba997ae1cc189fa4a7
   pack/personal-development/02-domain-entities/formalizations/PD.FORM.026-attention-time-scales.md: 719eb174de3c425a8233a8a37a7d7d3fc3f1f19027a85e7168616c10bd48c571
-  pack/personal-development/02-domain-entities/formalizations/PD.FORM.027-system-levels.md: 5ad712f527e2230d9b5482f4abaaed665341a9c0460eb7ea8c096a7a4e5a93b2
+  pack/personal-development/02-domain-entities/formalizations/PD.FORM.027-system-levels.md: 89b5e9a4902400f7cb99f73d8c024e456f3ea497b6cbd89e65ede33ccbc11fc7
   pack/personal-development/02-domain-entities/formalizations/PD.FORM.028-impression-memory-belief.md: 9b153fe2662a90a443198004197731610927f28297ec8d785f8c74a1e6242cf3
   pack/personal-development/02-domain-entities/formalizations/PD.FORM.029-priority-characteristics.md: 4610df925d1bafc6db9dce569f0e0582b1efa3ed177cfe613a35f342c7269037
   pack/personal-development/02-domain-entities/formalizations/PD.FORM.030-life-activity-stages.md: 04d02ce31287d85632e3af095f958bfc1a0f6a61ad5a65614b0dcae04106d1f2
@@ -121,7 +121,7 @@ files:
   pack/personal-development/02-domain-entities/formalizations/PD.FORM.077-art-as-method-of-perception-transformation.md: 9cc0a8bc122450d114c64897d36fc9e85c2c4527d767c3ceffc6c79c70ddfa85
   pack/personal-development/02-domain-entities/formalizations/PD.FORM.078-strategic-position-playbooks.md: f79229554f7621fbd3aed7448e18fc5ac2aa4e02fd3ec7c16a32b319c4e98242
   pack/personal-development/02-domain-entities/formalizations/PD.FORM.079-three-attention-objects-beginner.md: c7adf81f1960e345bd0ab34407a6edfe4f312f41e8a535aff93ca2119a6fc8d9
-  pack/personal-development/02-domain-entities/formalizations/PD.FORM.080-stage-direction-normative-matrix.md: da22dd48fc9782c96e6b9aa77342dc5d387ce046306456d39e4485910d1643a7
+  pack/personal-development/02-domain-entities/formalizations/PD.FORM.080-stage-direction-normative-matrix.md: 27bac4e4d5262a42fbf063a8b708ab32e6631604753e9d1215b203102a175209
   pack/personal-development/02-domain-entities/formalizations/PD.FORM.081-five-development-areas.md: e6b38e455b1239e79f9a436ced3cd99b04624549b562cfb212ec0ece47072def
   pack/personal-development/02-domain-entities/formalizations/PD.FORM.082-three-lifestyle-contexts.md: c345cfc8580c0768d8f46ebcde1b0a998ea55c55203e220dcf04383b88a92934
   pack/personal-development/02-domain-entities/formalizations/PD.FORM.083-note-categories.md: 0eee93916840dccfced232d3eebaee476806123f61d18498b148537e0157dbf6
@@ -131,10 +131,10 @@ files:
   pack/personal-development/02-domain-entities/formalizations/PD.FORM.087-creator-role-trajectory.md: 1b8a163c61dc4c64d09e23773eeb970f19b97fc2cfbe341bec49cd125b3affe2
   pack/personal-development/02-domain-entities/formalizations/PD.FORM.088-human-potential.md: 239ac009cc09c3ca68b3c1288a7d4d9ba1525f24c52a94f21a95f1842339d9a8
   pack/personal-development/02-domain-entities/formalizations/PD.FORM.089-learner-rcs.md: f1d63226c88fe1409a697d22b929158859280c9e5fcef41b74d43ba525bcf2b3
-  pack/personal-development/02-domain-entities/formalizations/PD.FORM.090-creator-scope-levels.md: 18080467dfdb5342c8756c500d252dbc9cfa30cfe433009c951c97b23e05c58d
-  pack/personal-development/02-domain-entities/formalizations/PD.FORM.091-creator-growth-map.md: cb99a7ee2f3706889f4e75269af6f5966b0594acdbfc1e0d3b09cb4e5f073e14
+  pack/personal-development/02-domain-entities/formalizations/PD.FORM.090-creator-scope-levels.md: 0facdf937f493e679aa13410ef2c4384713e0dbeb0f69c72ece38ae9ae04ee01
+  pack/personal-development/02-domain-entities/formalizations/PD.FORM.091-creator-growth-map.md: 3d6274866b52531929072804498f2543949301adcd6d5ac8afe8da188dc7fae9
   pack/personal-development/02-domain-entities/formalizations/PD.FORM.092-lr-as-mass-program.md: 3725802ea2b9a9302102b5003e50c35a91125f37d1c1505eb4326acc0f732578
-  pack/personal-development/02-domain-entities/formalizations/PD.FORM.093-graduate-characteristics-catalog.md: e31c05a2513d9e4826041cd98275d27c712490b40279898502fefeef47f531de
+  pack/personal-development/02-domain-entities/formalizations/PD.FORM.093-graduate-characteristics-catalog.md: 91b0da45a9639bdb89d8dab043779b6458b04715110f5797af5ff0f1ec432c2a
   pack/personal-development/02-domain-entities/formalizations/PD.FORM.094-development-directions.md: 54e4bfec699a1aa0b5598f239963b1ad59fc7ab658ed235f2b5923566553976e
   pack/personal-development/02-domain-entities/formalizations/PD.FORM.095-artifact-role-accounting.md: 2ae7aceb6f88460dc97680fda535afa547fed805f2e25a5a84d6d26458559510
   pack/personal-development/02-domain-entities/formalizations/PD.FORM.096-three-by-three-areas-and-roles.md: 2556308df1fdedb19bdf35ffe299153059e735506f7b87d6c3f9d0babeaeed18
@@ -146,7 +146,7 @@ files:
   pack/personal-development/02-domain-entities/formalizations/PD.FORM.102-thinking-as-modeling.md: 8fd0e630318a25f55b37793ef7cd498bed4a79e526137b32fd91c184b3c5083c
   pack/personal-development/02-domain-entities/formalizations/PD.FORM.103-guide-development-pipeline.md: 4fef3a1bd724b15ebe6686f10de4431969dd06c090b8d4f39205c3a93bc6ad45
   pack/personal-development/02-domain-entities/formalizations/PD.FORM.104-iwe-multiplier.md: 3340381e762363b34b4e5775e01e049515f5256df60be03f1216184b3abb2c54
-  pack/personal-development/02-domain-entities/formalizations/PD.FORM.105-msh-qualifications.md: f4e2bbd3991cfb91f33df4fe6fccbb394b2de424db16263d94770907e560d24a
+  pack/personal-development/02-domain-entities/formalizations/PD.FORM.105-msh-qualifications.md: 7b16cc36996c5523eb58aa908db1c938567f78c60f68a993e8bcf105a5d5d5ab
   pack/personal-development/02-domain-entities/formalizations/PD.FORM.106-worker-stages.md: d6ec17d1296f948f18b12d4e68d7ccb67e8856e0e696200632c77d054d056e25
   pack/personal-development/02-domain-entities/formalizations/PD.FORM.107-worker-stage-matrix.md: 7a66269f784a492543b9b20943159dc0e16003fef1c990147b9cc56fea85a50a
   pack/personal-development/02-domain-entities/formalizations/PD.FORM.108-intellectual-rcs.md: 0b57595b659d40f5464065cfaf85a5f3f418fd81dc2dd12761a397a018a1a5ff
@@ -342,7 +342,7 @@ files:
   pack/personal-development/04-work-products/PD.WP.003-educational-notes.md: b2d93ad8a7bdfc34dcf42e48824879e8122a7b2fbc699c7d226f3371bb480d8d
   pack/personal-development/04-work-products/PD.WP.004-draft.md: 146a2d27ce29b102118dd6c70dd4a0fc397d1e3b8ca74ab6a1ff35af84fb3aef
   pack/personal-development/04-work-products/PD.WP.005-dissatisfaction-list.md: b5820efd91fa63f468bce03fa6e4ce5354400e3eb0b87ca4dda72139ab7d7666
-  pack/personal-development/04-work-products/PD.WP.006-strategy.md: 5aa8d401d0b54affe0e51875c007273662b68184f3992bcd6c4e869acbf274c3
+  pack/personal-development/04-work-products/PD.WP.006-strategy.md: 9cda58aef80d7bc38852e616c542ba883da10362f3893eb6bc7d3d78f58b32bd
   pack/personal-development/04-work-products/PD.WP.007-priority-projects-list.md: af0b0bf961731fae0db74e984637cd7e30e74f9888a03866bbd7b962c9341b71
   pack/personal-development/04-work-products/PD.WP.008-mastery-progress.md: 15b9cf82a8fdd3aa85c42fe1c6a2e4204dced230ed8acf1e49231c1a6f01e2cb
   pack/personal-development/04-work-products/PD.WP.009-information-resources-list.md: a3f46f2fc3fe928a2b5820d615fb70cab2609d4c9c37f687c0a6449c83ffb3bb
@@ -370,7 +370,7 @@ files:
   pack/personal-development/04-work-products/PD.WP.032-target-mastery-description.md: 2de30ef8fd475b91017f0fed54dae68bb06a3f719322a8c1c65c021cba3808a1
   pack/personal-development/04-work-products/PD.WP.033-personal-method-session-plan.md: d10995a316bb534e2582e1172fe29a949519bfa25f846c662a5d344ee429c45f
   pack/personal-development/04-work-products/PD.WP.034-personal-constraints-map.md: 5a757832d6f08f867c38926b601a06faa5cb8e3f687c08f35ea940b8c49caef8
-  pack/personal-development/04-work-products/PD.WP.035-lifework-repository-with-personal-charter.md: e880eba97e77b28616553933e4b21595f5c70970c786dcf7ba555c003b217204
+  pack/personal-development/04-work-products/PD.WP.035-lifework-repository-with-personal-charter.md: 466644ddaed525b1d7d2cea21b036f9575ae89793b9da0b394eeda5396056b01
   pack/personal-development/04-work-products/PD.WP.036-terminal-iwe-in-operation.md: 7c2cff3920277fc7384ec23754108c20a9cc1d7eadd857fcc65f2707c89b6e6d
   pack/personal-development/04-work-products/PD.WP.037-project-system-description.md: 3fa6419eba52633e1f283f00950c2fc0ba764215dcf01f37241e2459573a22d3
   pack/personal-development/04-work-products/PD.WP.038-lifework-mission-and-professional-position.md: 2ee1499d73b292cf4090860bc5c5db18b65ad7cb7f8d2939763ad38ae6eeae7f
@@ -502,7 +502,7 @@ files:
   pack/personal-development/06-sota/PD.SOTA.012-environment-cued-reminders-prospective-memory-2023.md: 44e0669cca29cb458d6494fd3c2f20339114a4c33d399bb0236b250a172ff516
   pack/personal-development/06-sota/PD.SOTA.013-verbalization-explanation-vs-think-aloud.md: 07a6894c5c989274496ba74f878d43e6019b50a30c10ab22dcd7ae4a1809f94b
   pack/personal-development/06-sota/PD.SOTA.014-simple-telling-reveals-gaps.md: 931b8d730ab1cb411a60e8408e3a5ff588dc3becb42f7ebc717f819e42689057
-  pack/personal-development/07-map/PD.MAP.001.md: dac11238b7fbcda4e7a98d3df6b63745c5da3df67ab20b7aff18527fa38d5162
+  pack/personal-development/07-map/PD.MAP.001.md: c8467e72c62c3e554fc1bcc2e2833dfdbc600ccd8d7e62be3c94389c3bbde00c
   pack/personal-development/07-map/PD.MAP.002.md: 93883718904ca09794b60c1cc2bc0423a530eea7197967e07f743c21ce89582c
 names:
   PD.FAIL.001:

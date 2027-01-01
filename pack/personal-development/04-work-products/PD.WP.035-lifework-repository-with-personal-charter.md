@@ -10,8 +10,8 @@ related:
   - PD.FORM.139
 source: LR.WPP.10
 status: draft
-summary: A Lifework repository that the owner maintains, with a dated version of the
-  personal charter and a change history the owner can access.
+summary: The owner maintains a Lifework repository with a dated version of their personal
+  charter and can access its change history.
 type: work-product
 ---
 
@@ -19,18 +19,18 @@ type: work-product
 
 ## Definition
 
-A Lifework repository that the owner maintains, with a dated version of the personal charter and a change history the owner can access.
+The owner maintains a Lifework repository with a dated version of their personal charter and can access its change history.
 
 ## How to create and use it
 
-Related method: [Composing an Activity-Scale Document (PD.METHOD.018)](../03-methods/PD.METHOD.018-lifework-pack-composition.md). The method defines the purpose of the charter at activity scope 1 and the conditions for using it.
+Related method: [Composing an Activity-Scale Document (PD.METHOD.018)](../03-methods/PD.METHOD.018-lifework-pack-composition.md). The method defines the purpose of the charter at activity scale 1 and the conditions for using it.
 
-The owner presents the result during a mastery check under the Personal Development (LR) program model. This card defines the readiness criteria for the work product. The conditions for awarding a stage appear separately.
+The owner presents the work product for a mastery check based on the Personal Development (LR) program model. This card defines the readiness criteria for the work product. The criteria for awarding a stage appear separately.
 
 ## Readiness criteria
 
 - The owner knows where to find the charter and can access it in their work environment.
-- The charter records the principles or constraints the owner chooses. The owner can show how one of them affects a real decision.
+- The charter records the principles or constraints the owner chooses. The owner can show how one of them influences a real decision.
 - With the owner's consent, the reviewer can see an excerpt or other evidence sufficient for the check. The reviewer does not need full access to the repository.
 
 ## Related descriptions

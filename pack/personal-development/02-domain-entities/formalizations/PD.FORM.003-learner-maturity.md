@@ -11,8 +11,8 @@ related:
   - PD.FORM.089
   - PD.FORM.093
 status: active
-summary: 'Five learner stages: from incidental learning to proactive self-development
-  with a fully systematic practice'
+summary: Five learner stages, from incidental learning to fully systematic, proactive
+  self-development
 trust:
   F: 4
   G: domain
@@ -27,9 +27,9 @@ updated: 2026-12-17
 
 **Learner stages** form an internal scale for mastering the learner role, from incidental learning to proactive self-development.
 
-> **Name of the scale (recorded on 21 November 2026).** Call this scale "learner stages." Use "maturity" for the characteristic "worldview maturity" (PD.FORM.089 §13.1.3). The pack replaced the former name, "learner maturity stages," on 21 November 2026. The former name remains verbatim in historical records and stays in file names and anchors (`learner-maturity`; the document list uses `Learner Maturity` from the file name). Outside the pack, it remains a synonym. The calculation key for maturity stays unchanged.
+> **Name of the scale (recorded on 21 November 2026).** Call the scale “learner stages.” Reserve the word “maturity” for the “worldview maturity” characteristic (PD.FORM.089 §13.1.3). The pack replaced the former name “learner maturity stages” throughout on 21 November 2026. The former name remains verbatim in historical records. It also remains in file names and anchors (`learner-maturity`) and as a synonym outside the pack. The document list takes `Learner Maturity` from the file name. The `maturity` key in the stage calculation stays unchanged.
 
-A stage applies to a person in the learner role. A person without a qualification degree or a First-Year Student with verified work actions can qualify for stage 1. For people at the Worker degree or above, the indicators for their degree describe their current progress. The Methods Council awards degrees under the [qualification rules](../qualification/PD.QUAL.001-qualification-system.md#awarding-a-degree).
+A person in the learner role receives a stage. A person with no assigned degree or a First-Year Student with verified work actions can receive stage 1. For a Worker or anyone with a higher degree, the indicators for their degree describe their current progress. The Methods Council awards degrees under the [qualification rules](../qualification/PD.QUAL.001-qualification-system.md#awarding-a-degree).
 
 ## 2. Five Stages
 
@@ -37,34 +37,34 @@ A stage applies to a person in the learner role. A person without a qualificatio
 
 | Parameter | Value |
 |----------|----------|
-| **Characteristic** | I learn when someone makes me or when I feel like it |
+| **Characteristic** | I learn when someone makes me or when I feel like it. |
 | **Learning trigger** | External pressure or an emotional impulse |
 | **Systematic practice** | None |
 | **Transfer** | Incidental |
 
-### Stage 2: Practitioner Learner
+### Stage 2: Practicing Learner
 
 | Parameter | Value |
 |----------|----------|
-| **Characteristic** | I learn when I feel like it, often without a plan |
+| **Characteristic** | I learn when I feel like it, often without a plan. |
 | **Learning trigger** | A prompt, such as a course starting or a deadline approaching |
-| **Systematic practice** | Occasional |
+| **Systematic practice** | Sporadic |
 | **Transfer** | Partial |
 
 ### Stage 3: Systematic Learner
 
 | Parameter | Value |
 |----------|----------|
-| **Characteristic** | I follow a learning process almost every day |
+| **Characteristic** | I follow a learning routine almost every day. |
 | **Learning trigger** | Rhythm or habit |
-| **Systematic practice** | Established but incomplete (<10 hours per week) |
-| **Transfer** | Regular, but without deeply rethinking what I learn |
+| **Systematic practice** | Present but incomplete (<10 hours per week) |
+| **Transfer** | Regular, but without rethinking what I have learned in depth |
 
 ### Stage 4: Disciplined Learner
 
 | Parameter | Value |
 |----------|----------|
-| **Characteristic** | I build my own development trajectory |
+| **Characteristic** | I build my own development trajectory. |
 | **Learning trigger** | A goal I set for myself |
 | **Systematic practice** | Full (≥10 hours per week) |
 | **Transfer** | Deep and reflective |
@@ -73,37 +73,37 @@ A stage applies to a person in the learner role. A person without a qualificatio
 
 | Parameter | Value |
 |----------|----------|
-| **Characteristic** | I build my development trajectory and show evidence of real change that extends beyond me |
+| **Characteristic** | I build my own development trajectory and verify that it produces real change beyond myself. |
 | **Learning trigger** | A mission and a contribution to the world |
-| **Demonstration** | The learner demonstrates the culture through their behavior and projects |
-| **Participation** | Community participation and initiative are desirable profile indicators, but they do not form a separate formal gate |
-| **Passing on the culture** | Passing on the culture to others is strong evidence of a change at scope level 2 or higher, but it is not the only way to verify such a change |
-| **Mastery** | The core RCS slices and all five mandatory characteristics of the proactive learner profile meet their thresholds. Supporting indicators remain visible but do not block progression (PD.FORM.089 §5.2; PD.FORM.093 §7) |
+| **Demonstration** | The learner demonstrates the culture in their behavior and projects. |
+| **Participation** | Community participation and initiative are desirable profile traits, not a separate formal gate. |
+| **Passing on the culture** | Passing on the culture to others provides strong evidence of change at activity scale 2 or higher, but it is not the only way to verify that change. |
+| **Mastery** | The core RCS slices and the five mandatory characteristics of the proactive learner profile meet their thresholds. Supporting indicators remain visible but do not block advancement (PD.FORM.089 §5.2; PD.FORM.093 §7). |
 
-## 3. Progression Criteria
+## 3. Advancement Criteria
 
-The Assessor can automatically assign a stage from 1 to 4 after confirming all mandatory requirements. The Assessor can also give a recommendation from the checklist. A mentor or diagnostician can also assign a stage. Every assignment method considers the mandatory requirements for that stage and all lower stages. Regularity, hours, and the learner's own development trajectory count as evidence under the [stage assignment rule](PD.FORM.089-learner-rcs.md#51-assigning-stages-based-on-mandatory-requirements). The same section describes the calculation that remains in use until the adopted procedure takes effect.
+The Assessor can automatically assign a stage from 1 to 4 after verifying all mandatory requirements and can offer a recommendation from the checklist. A mentor or a diagnostician can also assign a stage. Every assignment route considers the mandatory requirements for that stage and all lower stages. Regularity, hours, and the learner’s own development trajectory count as evidence under the [stage assignment rule](PD.FORM.089-learner-rcs.md#51-assigning-stages-based-on-mandatory-requirements). The same section describes the calculation in use until the approved procedure takes effect.
 
-Stage 5 assignment uses three groups of evidence under PD.FORM.089 §5.2 and PD.FORM.093 §7: an assessment of the current mandatory slices, a proactive learner profile that meets all five mandatory characteristics, and a recent verified change at scope level 2 or higher. Community participation and passing on the culture can provide evidence of that change.
+A stage 5 decision uses three groups of evidence under PD.FORM.089 §5.2 and PD.FORM.093 §7: an assessment of the current mandatory slices, the proactive learner profile assessed against its five mandatory characteristics, and a recent verified change at activity scale 2 or higher. Community participation and passing on the culture can provide evidence of that change.
 
 ## 4. Diagnostic Questions
 
 | Stage | Key question |
 |---------|-----------------|
-| 1→2 | Which actions show that the learner meets the stage 2 requirements? |
-| 2→3 | Which actions and work products show that the learner meets the requirements for stages 2 and 3? |
+| 1→2 | What actions show that the learner meets the stage 2 requirements? |
+| 2→3 | What actions and work products show that the learner meets the requirements for stages 2 and 3? |
 | 3→4 | What evidence shows that the learner meets the requirements for stage 4 and all lower stages? |
-| 4→5 | Do all three groups of evidence meet the stage 5 requirements, including a recent change at scope level 2 or higher? |
+| 4→5 | Do all three groups of evidence for stage 5 check out, including a recent change at activity scale 2 or higher? |
 
-## 5. Relationship to the Programs
+## 5. How the Stages Relate to the Programs
 
-| Stage | Relationship to the program |
+| Stage | Relation to the program |
 |---------|---------------------|
 | 3 | Possible entry point or start of the main Personal Development (LR) trajectory |
 | 4 | Standard completion outcome for Personal Development |
-| 5 | Advanced completion outcome for Personal Development, with verified readiness and admission to Work Development (RR) |
+| 5 | Advanced completion outcome for Personal Development; verified readiness and eligibility for Work Development (RR) |
 
-**The boundary is not exclusive.** A learner can complete Personal Development at stage 4 or continue within the program to stage 5. A proactive learner is always at stage 5. For someone who reaches it in Personal Development, stage 5 marks both advanced completion of LR and readiness to move into RR. Stage 5 is not exclusive to Work Development and does not mean the person has started RR. Enrollment and the actual start are separate events.
+**The programs do not have an exclusive claim to any stage.** A learner can complete Personal Development at stage 4 or continue within the program to stage 5. A proactive learner is always at stage 5. For someone who reaches it in LR, stage 5 marks both advanced completion of LR and readiness to move on to RR. Stage 5 is not reserved for Work Development, and reaching it does not mean the learner has started RR. Enrollment and actually starting the program are separate events.
 
 ## 6. Related Documents
 
