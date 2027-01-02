@@ -1,5 +1,5 @@
 engine_commit: a49c3cd50e1c85e17753c445357a1b04aced248d
-generated_at: '2027-01-01T08:30:05Z'
+generated_at: '2027-01-02T08:32:41Z'
 files:
   README.md: a14176ca9a66bdafbe05f47bfc4e3e6ab0802618e928bdb3941c935566cdf7ee
   ontology.md: 6accf9c0e813bf74038ddb973718f0c9d3320b1538229d6d41580920ecbb49f0
@@ -130,7 +130,7 @@ files:
   pack/personal-development/02-domain-entities/formalizations/PD.FORM.086-semiosis-as-metanoia-mechanism.md: 0341e990218d0b12768f7f46a6364330631b3adeab2f24404546ea28669dae69
   pack/personal-development/02-domain-entities/formalizations/PD.FORM.087-creator-role-trajectory.md: 1b8a163c61dc4c64d09e23773eeb970f19b97fc2cfbe341bec49cd125b3affe2
   pack/personal-development/02-domain-entities/formalizations/PD.FORM.088-human-potential.md: 239ac009cc09c3ca68b3c1288a7d4d9ba1525f24c52a94f21a95f1842339d9a8
-  pack/personal-development/02-domain-entities/formalizations/PD.FORM.089-learner-rcs.md: f1d63226c88fe1409a697d22b929158859280c9e5fcef41b74d43ba525bcf2b3
+  pack/personal-development/02-domain-entities/formalizations/PD.FORM.089-learner-rcs.md: 2cfa21bbd915cb5e3a44206e68967d1474699091580c2764ef82ef8bbe9382d8
   pack/personal-development/02-domain-entities/formalizations/PD.FORM.090-creator-scope-levels.md: 0facdf937f493e679aa13410ef2c4384713e0dbeb0f69c72ece38ae9ae04ee01
   pack/personal-development/02-domain-entities/formalizations/PD.FORM.091-creator-growth-map.md: 3d6274866b52531929072804498f2543949301adcd6d5ac8afe8da188dc7fae9
   pack/personal-development/02-domain-entities/formalizations/PD.FORM.092-lr-as-mass-program.md: 3725802ea2b9a9302102b5003e50c35a91125f37d1c1505eb4326acc0f732578

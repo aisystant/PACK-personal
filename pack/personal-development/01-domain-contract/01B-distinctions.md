@@ -4461,7 +4461,7 @@ This is **not a fixed mapping**. The focus shifts as people progress: a qualific
 
 **Related Items**:
 - Formalization: [PD.FORM.003](../02-domain-entities/formalizations/PD.FORM.003-learner-maturity.md) — five learner stages
-- Formalization: [PD.FORM.089 §5.1](../02-domain-entities/formalizations/PD.FORM.089-learner-rcs.md#51-stage-assignment-based-on-mandatory-requirements) — stage assignment procedure
+- Formalization: [PD.FORM.089 §5.1](../02-domain-entities/formalizations/PD.FORM.089-learner-rcs.md#51-assigning-a-stage-based-on-mandatory-requirements) — stage assignment procedure
 - Formalization: [PD.FORM.105](../02-domain-entities/formalizations/PD.FORM.105-msh-qualifications.md) — eight ShSM qualification degrees
 - Formalization: [PD.FORM.106](../02-domain-entities/formalizations/PD.FORM.106-worker-stages.md) — qualification degrees in RR
 - Distinction: [D.162](#d162-qualification-vs-role) — Qualification ≠ Creator Role (a related axis)
